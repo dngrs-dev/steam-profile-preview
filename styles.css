@@ -1,0 +1,36 @@
+.no_header.profile_page[data-preview-background] {
+  background-image: var(--preview-profile-background, url("https://community.fastly.steamstatic.com/public/images/profile/2020/bg_dots.png"));
+  background-size: var(--preview-profile-background-size, auto);
+  background-position: var(--preview-profile-background-position, center top);
+  background-repeat: var(--preview-profile-background-repeat, repeat);
+}
+
+#global_header .content,
+.responsive_header_content {
+  min-height: inherit;
+}
+
+.playerAvatar[data-preview-avatar-frame] {
+  position: relative;
+}
+
+.playerAvatar[data-preview-avatar-frame]::after {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  pointer-events: none;
+  background-image: var(--preview-avatar-frame, none);
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 5;
+}
+
+.playerAvatar[data-preview-avatar-frame] .playerAvatarAutoSizeInner {
+  position: relative;
+  z-index: 1;
+}
+
+[data-preview-avatar] {
+  display: block;
+}
