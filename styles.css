@@ -2,7 +2,7 @@
   background-image: var(--preview-profile-background, url("https://community.fastly.steamstatic.com/public/images/profile/2020/bg_dots.png"));
   background-size: var(--preview-profile-background-size, auto);
   background-position: var(--preview-profile-background-position, center top);
-  background-repeat: var(--preview-profile-background-repeat, repeat);
+  background-repeat: var(--preview-profile-background-repeat, no-repeat);
 }
 
 #global_header .content,
