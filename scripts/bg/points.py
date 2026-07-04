@@ -13,7 +13,7 @@ from urllib.request import Request, urlopen
 POINTS_SHOP_SOURCE_URL = "https://store.steampowered.com/points/shop/c/backgrounds/cluster/0"
 POINTS_SHOP_API_URL = "https://api.steampowered.com/ILoyaltyRewardsService/QueryRewardItems/v1/"
 COMMUNITY_ITEM_CLASS_BACKGROUND = 3
-COMMUNITY_ASSET_BASE_URL = "https://cdn.fastly.steamstatic.com/steamcommunity/public/images/items"
+COMMUNITY_ASSET_BASE_URL = "https://shared.fastly.steamstatic.com/community_assets/images/items"
 DEFAULT_OUTPUT = Path(__file__).resolve().parents[2] / "data" / "bg" / "points.json"
 DEFAULT_PAGE_SIZE = 100
 DEFAULT_DELAY = 2.0
