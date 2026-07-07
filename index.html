@@ -28,11 +28,18 @@
     <div class="responsive_page_content">
       <div role="banner" id="global_header">
         <div class="content">
+          <button type="button" class="profile-customize-button" data-open-customizer>
+            Customize Profile
+          </button>
         </div>
       </div>
 
       <div role="main" class="responsive_page_template_content" id="responsive_page_template_content">
         <div class="no_header profile_page" data-preview-background style="">
+          <div class="preview_animated_background" data-preview-background-video hidden>
+            <video playsinline autoplay muted loop poster="" data-preview-background-video-player></video>
+          </div>
+
           <div class="profile_header_bg">
             <div class="profile_header_bg_texture">
               <div class="profile_header">
@@ -191,5 +198,36 @@
       </div>
     </div>
   </div>
+
+  <div class="customizer-modal" data-customizer-modal aria-hidden="true">
+    <div class="customizer-backdrop" data-close-customizer></div>
+    <div class="customizer-dialog" role="dialog" aria-modal="true" aria-labelledby="customizer-title">
+      <div class="customizer-header">
+        <div>
+          <div class="customizer-kicker">Profile preview</div>
+          <h2 id="customizer-title">Customize Profile</h2>
+        </div>
+        <button type="button" class="customizer-close" data-close-customizer aria-label="Close">X</button>
+      </div>
+
+      <div class="customizer-toolbar">
+        <div class="customizer-tabs" role="tablist" aria-label="Customization category">
+          <button type="button" class="customizer-tab is-active" data-customizer-tab="backgrounds" role="tab" aria-selected="true">Backgrounds</button>
+          <button type="button" class="customizer-tab" data-customizer-tab="avatars" role="tab" aria-selected="false">Avatars</button>
+          <button type="button" class="customizer-tab" data-customizer-tab="frames" role="tab" aria-selected="false">Frames</button>
+        </div>
+
+        <label class="customizer-search">
+          <span class="customizer-search-icon" aria-hidden="true"></span>
+          <input type="search" data-customizer-search placeholder="Search backgrounds" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="customizer-status" data-customizer-status>Loading items...</div>
+      <div class="customizer-grid" data-customizer-grid></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
