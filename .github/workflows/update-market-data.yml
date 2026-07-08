@@ -1,0 +1,114 @@
+name: Update Market data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 15 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-market-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Prepare data directory
+        run: mkdir -p data/bg
+
+      - name: Count existing Market rows
+        id: before
+        shell: python
+        run: |
+          import os
+          import json
+          from pathlib import Path
+
+          path = Path("data/bg/market.json")
+          count = 0
+          if path.exists() and path.stat().st_size:
+              data = json.loads(path.read_text(encoding="utf-8"))
+              count = (
+                  len(data.get("backgrounds") or [])
+                  + len(data.get("failed") or [])
+                  + len(data.get("skipped") or [])
+              )
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"count={count}\n")
+
+      - name: Update Market backgrounds
+        id: market
+        continue-on-error: true
+        run: python scripts/bg/market.py --delay 2 --retry-delay 180 --max-retries 8 --max-failed-attempts 3
+
+      - name: Count updated Market rows
+        id: after
+        if: always()
+        shell: python
+        run: |
+          import os
+          import json
+          from pathlib import Path
+
+          path = Path("data/bg/market.json")
+          count = 0
+          if path.exists() and path.stat().st_size:
+              data = json.loads(path.read_text(encoding="utf-8"))
+              count = (
+                  len(data.get("backgrounds") or [])
+                  + len(data.get("failed") or [])
+                  + len(data.get("skipped") or [])
+              )
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"count={count}\n")
+
+      - name: Commit Market data if row count increased
+        if: >-
+          ${{
+            always() &&
+            fromJSON(steps.after.outputs.count) > fromJSON(steps.before.outputs.count)
+          }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f data/bg/market.json
+          if git diff --cached --quiet; then
+            echo "Market row count increased, but no file diff was produced."
+          else
+            git commit -m "Update Market background data"
+            git push
+          fi
+
+      - name: Report unchanged Market row count
+        if: >-
+          ${{
+            always() &&
+            fromJSON(steps.after.outputs.count) <= fromJSON(steps.before.outputs.count)
+          }}
+        run: |
+          echo "Market row count did not increase."
+          echo "Before: ${{ steps.before.outputs.count }}"
+          echo "After:  ${{ steps.after.outputs.count }}"
+
+      - name: Fail if Market updater failed without progress
+        if: >-
+          ${{
+            steps.market.outcome == 'failure' &&
+            fromJSON(steps.after.outputs.count) <= fromJSON(steps.before.outputs.count)
+          }}
+        run: exit 1
