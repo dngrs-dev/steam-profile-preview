@@ -13,10 +13,11 @@ from urllib.request import Request, urlopen
 MARKET_ORIGIN = "https://steamcommunity.com"
 MARKET_RENDER_URL = f"{MARKET_ORIGIN}/market/search/render/"
 DEFAULT_OUTPUT = Path(__file__).resolve().parents[2] / "data" / "bg" / "market.json"
-DEFAULT_PAGE_SIZE = 100
+DEFAULT_PAGE_SIZE = 10
 DEFAULT_DELAY = 2.0
 DEFAULT_RETRY_DELAY = 60.0
 DEFAULT_MAX_RETRIES = 5
+DEFAULT_MAX_FAILED_ATTEMPTS = 3
 
 def build_market_url(start: int, count: int) -> str:
     params = [
@@ -137,6 +138,116 @@ def normalize_background(result: dict[str, Any]) -> dict[str, Any] | None:
         "preview_url": economy_image_url(icon_url, "1920x1080f"),
         "market_url": market_listing_url(market_hash_name),
     }
+
+def failure_key(result: dict[str, Any], start: int, offset: int) -> str:
+    row = start + offset
+    description = result.get("asset_description", {})
+    if isinstance(description, dict):
+        classid = description.get("classid")
+        if classid:
+            return f"failed:{row}:classid:{classid}"
+
+        market_hash_name = (
+            description.get("market_hash_name")
+            or description.get("market_name")
+            or description.get("name")
+        )
+        if market_hash_name:
+            return f"failed:{row}:market:{market_hash_name}"
+
+    hash_name = result.get("hash_name") or result.get("strHash")
+    if hash_name:
+        return f"failed:{row}:hash:{hash_name}"
+
+    return f"failed:{row}:position"
+
+def skipped_key(background: dict[str, Any], start: int, offset: int) -> str:
+    return f"skipped:{start + offset}:duplicate:{background.get('id') or background.get('market_hash_name')}"
+
+def failure_reason(result: dict[str, Any]) -> str:
+    description = result.get("asset_description")
+    if not isinstance(description, dict):
+        return "missing_asset_description"
+
+    if int(description.get("appid", 0)) != 753:
+        return "unexpected_appid"
+
+    item_type = description.get("type", "")
+    if "Profile Background" not in item_type:
+        return "not_profile_background"
+
+    market_hash_name = (
+        description.get("market_hash_name")
+        or description.get("market_name")
+        or description.get("name")
+        or result.get("hash_name")
+        or result.get("strHash")
+        or ""
+    )
+    if not market_hash_name:
+        return "missing_market_hash_name"
+
+    return "unknown_normalization_failure"
+
+def failed_result_summary(
+    result: dict[str, Any],
+    start: int,
+    offset: int,
+    attempts: int,
+    reason: str,
+    error: str | None = None,
+) -> dict[str, Any]:
+    description = result.get("asset_description", {})
+    if not isinstance(description, dict):
+        description = {}
+
+    market_hash_name = (
+        description.get("market_hash_name")
+        or description.get("market_name")
+        or description.get("name")
+        or result.get("hash_name")
+        or result.get("strHash")
+        or ""
+    )
+
+    failed: dict[str, Any] = {
+        "id": failure_key(result, start, offset),
+        "attempts": attempts,
+        "reason": reason,
+        "last_start": start,
+        "last_offset": offset,
+        "last_seen_at": datetime.now(timezone.utc).isoformat(),
+        "appid": description.get("appid"),
+        "classid": description.get("classid", ""),
+        "name": description.get("market_name") or description.get("name") or result.get("name") or market_hash_name,
+        "market_hash_name": market_hash_name,
+        "type": description.get("type", ""),
+    }
+
+    if error:
+        failed["last_error"] = error
+
+    return failed
+
+def skipped_result_summary(
+    background: dict[str, Any],
+    start: int,
+    offset: int,
+    duplicate_of: str,
+) -> dict[str, Any]:
+    return {
+        "id": skipped_key(background, start, offset),
+        "reason": "duplicate_background",
+        "duplicate_of": duplicate_of,
+        "last_start": start,
+        "last_offset": offset,
+        "last_seen_at": datetime.now(timezone.utc).isoformat(),
+        "appid": background.get("appid"),
+        "classid": background.get("classid", ""),
+        "name": background.get("name", ""),
+        "market_hash_name": background.get("market_hash_name", ""),
+        "type": background.get("type", ""),
+    }
     
 def load_existing(path: Path) -> dict[str, Any] | None:
     if not path.exists() or path.stat().st_size == 0:
@@ -156,11 +267,20 @@ def existing_is_complete(existing: dict[str, Any] | None, total_count: int) -> b
     
     metadata = existing.get("metadata", {})
     backgrounds = existing.get("backgrounds")
+    failed = existing.get("failed", [])
+    skipped = existing.get("skipped", [])
+    saved_count = len(backgrounds) if isinstance(backgrounds, list) else 0
+    failed_count = len(failed) if isinstance(failed, list) else 0
+    skipped_count = len(skipped) if isinstance(skipped, list) else 0
+    covered_count = saved_count + failed_count + skipped_count
+    target_count = int(metadata.get("target_count") or total_count)
+    processed_complete = int(metadata.get("next_start") or 0) >= min(total_count, target_count)
     
     return (
         metadata.get("total_count") == total_count
+        and metadata.get("status") == "complete"
         and isinstance(backgrounds, list)
-        and len(backgrounds) >= total_count
+        and (covered_count >= min(total_count, target_count) or processed_complete)
     )
     
 def save_market_json(
@@ -168,12 +288,19 @@ def save_market_json(
     total_count: int,
     page_size: int,
     backgrounds: list[dict[str, Any]],
+    failed: list[dict[str, Any]],
+    skipped: list[dict[str, Any]],
     target_count: int,
     status: str,
     next_start: int,
+    max_failed_attempts: int,
     failed_start: int | None = None,
     error: str | None = None,
 ) -> None:
+    processed_count = min(next_start, target_count)
+    failed_count = len(failed)
+    skipped_count = len(skipped)
+    covered_count = len(backgrounds) + failed_count + skipped_count
     metadata: dict[str, Any] = {
         "source": MARKET_RENDER_URL,
         "category": "tag_item_class_3",
@@ -181,8 +308,14 @@ def save_market_json(
         "total_count": total_count,
         "target_count": target_count,
         "saved_count": len(backgrounds),
+        "failed_count": failed_count,
+        "skipped_count": skipped_count,
+        "covered_count": covered_count,
+        "processed_count": processed_count,
+        "remaining_count": max(target_count - covered_count, 0),
         "page_size": page_size,
         "next_start": next_start,
+        "max_failed_attempts": max_failed_attempts,
         "status": status,
         "last_updated": datetime.now(timezone.utc).isoformat(),
     }
@@ -195,8 +328,11 @@ def save_market_json(
     payload = {
         "metadata": metadata,
         "backgrounds": backgrounds,
+        "failed": failed,
+        "skipped": skipped,
     }
     
+    path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="\n") as file:
         json.dump(payload, file, ensure_ascii=False, indent=2)
         file.write("\n")
@@ -209,6 +345,7 @@ def download_backgrounds(
     limit: int | None,
     max_retries: int,
     retry_delay: float,
+    max_failed_attempts: int,
 ) -> None:
     print("Fetching first page...")
     first_page = fetch_json(build_market_url(0, page_size), max_retries, retry_delay)
@@ -227,6 +364,8 @@ def download_backgrounds(
     
     target_count = min(total_count, limit) if limit else total_count
     by_id: dict[str, dict[str, Any]] = {}
+    failed_by_id: dict[str, dict[str, Any]] = {}
+    skipped_by_id: dict[str, dict[str, Any]] = {}
     metadata = {}
     if not force and isinstance(existing, dict):
         metadata = existing.get("metadata", {})
@@ -238,17 +377,66 @@ def download_backgrounds(
         
         if by_id:
             print(f"Loaded existing items: {len(by_id)}/{target_count}")
+
+        for failed in existing.get("failed", []):
+            if isinstance(failed, dict) and failed.get("id"):
+                failed_by_id[failed["id"]] = failed
+
+        if failed_by_id:
+            print(f"Loaded failed items: {len(failed_by_id)}/{target_count}")
+
+        for skipped in existing.get("skipped", []):
+            if isinstance(skipped, dict) and skipped.get("id"):
+                skipped_by_id[skipped["id"]] = skipped
+
+        if skipped_by_id:
+            print(f"Loaded skipped duplicate rows: {len(skipped_by_id)}/{target_count}")
     
-    def add_page(data: dict[str, Any]) -> None:
-        for result in data.get("results", []):
+    def add_page(data: dict[str, Any], page_start: int) -> dict[str, int]:
+        stats = {"saved": 0, "failed": 0, "skipped": 0, "duplicates": 0}
+
+        for offset, result in enumerate(data.get("results", [])):
+            failed_id = failure_key(result, page_start, offset)
+            failed_item = failed_by_id.get(failed_id)
+            if failed_item and int(failed_item.get("attempts") or 0) >= max_failed_attempts:
+                stats["skipped"] += 1
+                continue
+
             background = normalize_background(result)
-            if background:
-                by_id[background["id"]] = background
+            if not background:
+                attempts = int(failed_item.get("attempts") or 0) + 1 if failed_item else 1
+                failed_by_id[failed_id] = failed_result_summary(
+                    result,
+                    page_start,
+                    offset,
+                    attempts,
+                    failure_reason(result),
+                )
+                stats["failed"] += 1
+                continue
+
+            failed_by_id.pop(failed_id, None)
+
+            if background["id"] in by_id:
+                skipped_id = skipped_key(background, page_start, offset)
+                skipped_by_id[skipped_id] = skipped_result_summary(
+                    background,
+                    page_start,
+                    offset,
+                    duplicate_of=background["id"],
+                )
+                stats["duplicates"] += 1
+                continue
+
+            by_id[background["id"]] = background
+            stats["saved"] += 1
+
+        return stats
                 
-    add_page(first_page)
-    print(f"Saved in memory: {len(by_id)}/{target_count}")
-    
     first_page_step = int(first_page.get("pagesize") or len(first_page.get("results", [])) or page_size)
+    if first_page_step != page_size:
+        print(f"Steam returned pagesize={first_page_step} even though count={page_size} was requested.")
+
     can_resume = metadata.get("page_size") == page_size
     resume_start = (
         metadata.get("next_start") or metadata.get("failed_start")
@@ -256,26 +444,50 @@ def download_backgrounds(
         else first_page_step
     )
     start = max(first_page_step, int(resume_start or 0))
+
+    should_process_first_page = force or not by_id or not can_resume or int(metadata.get("next_start") or 0) <= first_page_step
+    if should_process_first_page:
+        first_stats = add_page(first_page, 0)
+        if first_stats["failed"] or first_stats["skipped"] or first_stats["duplicates"]:
+            print(
+                "First page skipped: "
+                f"failed={first_stats['failed']}, "
+                f"duplicates={first_stats['duplicates']}, "
+                f"max-attempt-skipped={first_stats['skipped']}."
+            )
+    else:
+        print("Keeping already saved first page data from existing JSON.")
+
+    print(
+        f"Saved in memory: {len(by_id)}/{target_count}; "
+        f"failed: {len(failed_by_id)}; skipped: {len(skipped_by_id)}"
+    )
     
     if start > first_page_step:
         print(f"Resuming from market start={start}")
     
     while start < target_count:
         time.sleep(delay)
-        print(f"Fetching {start}-{min(start + page_size, target_count)}...")
+        request_count = min(page_size, target_count - start)
+        print(f"Fetching {start}-{min(start + first_page_step, target_count)} (request count={request_count})...")
         
         try:
-            page = fetch_json(build_market_url(start, page_size), max_retries, retry_delay)
+            page = fetch_json(build_market_url(start, request_count), max_retries, retry_delay)
         except Exception as error:
             backgrounds = list(by_id.values())
+            failed = list(failed_by_id.values())
+            skipped = list(skipped_by_id.values())
             save_market_json(
                 output,
                 total_count,
                 page_size,
                 backgrounds,
+                failed,
+                skipped,
                 target_count,
                 status="partial",
                 next_start=start,
+                max_failed_attempts=max_failed_attempts,
                 failed_start=start,
                 error=str(error),
             )
@@ -288,20 +500,52 @@ def download_backgrounds(
             print("No more results returned; stopping.")
             break
         
-        add_page(page)
-        print(f"Saved in memory: {len(by_id)}/{target_count}")
+        page_stats = add_page(page, start)
+        if page_stats["failed"] or page_stats["skipped"] or page_stats["duplicates"]:
+            print(
+                "Page skipped: "
+                f"failed={page_stats['failed']}, "
+                f"duplicates={page_stats['duplicates']}, "
+                f"max-attempt-skipped={page_stats['skipped']}."
+            )
+        print(
+            f"Saved in memory: {len(by_id)}/{target_count}; "
+            f"failed: {len(failed_by_id)}; skipped: {len(skipped_by_id)}"
+        )
         
         page_step = int(page.get("pagesize") or len(results) or page_size)
         start += max(page_step, 1)
-        save_market_json(output, total_count, page_size, list(by_id.values()), target_count, "partial", start)
+        save_market_json(
+            output,
+            total_count,
+            page_size,
+            list(by_id.values()),
+            list(failed_by_id.values()),
+            list(skipped_by_id.values()),
+            target_count,
+            "partial",
+            start,
+            max_failed_attempts,
+        )
         
-    backgrounds = list(by_id.values())
-    status = "complete" if len(backgrounds) >= target_count else "partial"
-    save_market_json(output, total_count, page_size, backgrounds, target_count, status, start)
-    print(f"Wrote {len(backgrounds)} backgrounds to {output}")
+    backgrounds = list(by_id.values())[:target_count]
+    failed = list(failed_by_id.values())
+    skipped = list(skipped_by_id.values())
+    covered_count = len(backgrounds) + len(failed) + len(skipped)
+    status = "complete" if start >= target_count or covered_count >= target_count else "partial"
+    save_market_json(output, total_count, page_size, backgrounds, failed, skipped, target_count, status, start, max_failed_attempts)
+    print(
+        f"Wrote {len(backgrounds)} backgrounds, {len(failed)} failed items, "
+        f"and {len(skipped)} skipped duplicate rows to {output}"
+    )
     
-    if len(backgrounds) < target_count:
-        print(f"Warning: only {len(backgrounds)} backgrounds were saved, but {target_count} were expected.", file=sys.stderr)
+    if covered_count < target_count and start < target_count:
+        print(
+            f"Warning: only {covered_count} items are covered "
+            f"({len(backgrounds)} saved + {len(failed)} failed + {len(skipped)} skipped), "
+            f"but {target_count} were expected.",
+            file=sys.stderr,
+        )
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Parse Steam market data for profile backgrounds.")
@@ -319,6 +563,12 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--max-retries", type=int, default=DEFAULT_MAX_RETRIES, help="Maximum retries for each request."
+    )
+    parser.add_argument(
+        "--max-failed-attempts",
+        type=int,
+        default=DEFAULT_MAX_FAILED_ATTEMPTS,
+        help="Skip already failed market items after this many normalization attempts.",
     )
     parser.add_argument(
         "-f", "--force", action="store_true", default=False, help="Force re-download even if existing data is complete."
@@ -340,6 +590,7 @@ def main() -> int:
             limit=args.limit,
             max_retries=args.max_retries,
             retry_delay=args.retry_delay,
+            max_failed_attempts=args.max_failed_attempts,
         )
     except Exception as error:
         print(f"Error: {error}", file=sys.stderr)
