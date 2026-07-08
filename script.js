@@ -65,6 +65,7 @@ const elements = {
   backgroundVideo: document.querySelector("[data-preview-background-video-player]"),
   avatar: document.querySelector("[data-preview-avatar]"),
   avatarFrame: document.querySelector("[data-preview-avatar-frame]"),
+  avatarFrameImage: document.querySelector("[data-preview-avatar-frame-image]"),
 };
 
 function escapeHtml(value) {
@@ -418,11 +419,13 @@ function applyAvatar(item) {
 }
 
 function applyFrame(item) {
-  const frameUrl = item.previewUrl || item.thumbnailUrl;
+  const frameUrl = item.animated
+    ? item.thumbnailUrl || item.previewUrl
+    : item.previewUrl || item.thumbnailUrl;
   if (!frameUrl) {
     return;
   }
-  elements.avatarFrame.style.setProperty("--preview-avatar-frame", cssUrl(frameUrl));
+  elements.avatarFrameImage.src = frameUrl;
 }
 
 function applyItem(item) {

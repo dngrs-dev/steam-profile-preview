@@ -62,16 +62,27 @@
   position: relative;
 }
 
-.playerAvatar[data-preview-avatar-frame]::after {
-  content: "";
+.playerAvatar[data-preview-avatar-frame] > .preview_avatar_frame_image {
   position: absolute;
-  inset: -10px;
+  left: 50%;
+  top: 50%;
+  width: calc(100% + 24px) !important;
+  height: calc(100% + 24px) !important;
+  max-width: none !important;
+  max-height: none !important;
+  transform: translate(-50%, -50%);
+  display: none;
+  object-fit: contain;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
   pointer-events: none;
-  background-image: var(--preview-avatar-frame, none);
-  background-size: contain;
-  background-position: center;
-  background-repeat: no-repeat;
   z-index: 5;
+}
+
+.playerAvatar[data-preview-avatar-frame] > .preview_avatar_frame_image[src]:not([src=""]) {
+  display: block !important;
 }
 
 .playerAvatar[data-preview-avatar-frame] .playerAvatarAutoSizeInner {
