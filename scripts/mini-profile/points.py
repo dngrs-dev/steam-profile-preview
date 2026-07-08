@@ -255,6 +255,7 @@ def download_mini_profile_backgrounds(
     metadata = {}
     if not force and isinstance(existing, dict):
         metadata = existing.get("metadata", {})
+    same_total_count = metadata.get("total_count") == total_count
 
     if not force:
         for background in existing.get("mini_profile_backgrounds", []):
@@ -276,6 +277,7 @@ def download_mini_profile_backgrounds(
     next_cursor = first_page.get("next_cursor")
     can_resume = (
         not force
+        and same_total_count
         and metadata.get("page_size") == page_size
         and metadata.get("language") == language
     )

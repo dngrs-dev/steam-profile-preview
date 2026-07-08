@@ -369,6 +369,7 @@ def download_backgrounds(
     metadata = {}
     if not force and isinstance(existing, dict):
         metadata = existing.get("metadata", {})
+    same_total_count = metadata.get("total_count") == total_count
     
     if not force:
         for background in existing.get("backgrounds", []):
@@ -378,19 +379,22 @@ def download_backgrounds(
         if by_id:
             print(f"Loaded existing items: {len(by_id)}/{target_count}")
 
-        for failed in existing.get("failed", []):
-            if isinstance(failed, dict) and failed.get("id"):
-                failed_by_id[failed["id"]] = failed
+        if same_total_count:
+            for failed in existing.get("failed", []):
+                if isinstance(failed, dict) and failed.get("id"):
+                    failed_by_id[failed["id"]] = failed
 
-        if failed_by_id:
-            print(f"Loaded failed items: {len(failed_by_id)}/{target_count}")
+            if failed_by_id:
+                print(f"Loaded failed items: {len(failed_by_id)}/{target_count}")
 
-        for skipped in existing.get("skipped", []):
-            if isinstance(skipped, dict) and skipped.get("id"):
-                skipped_by_id[skipped["id"]] = skipped
+            for skipped in existing.get("skipped", []):
+                if isinstance(skipped, dict) and skipped.get("id"):
+                    skipped_by_id[skipped["id"]] = skipped
 
-        if skipped_by_id:
-            print(f"Loaded skipped duplicate rows: {len(skipped_by_id)}/{target_count}")
+            if skipped_by_id:
+                print(f"Loaded skipped duplicate rows: {len(skipped_by_id)}/{target_count}")
+        elif metadata:
+            print("Total count changed; rescanning market rows instead of using old failed/skipped row state.")
     
     def add_page(data: dict[str, Any], page_start: int) -> dict[str, int]:
         stats = {"saved": 0, "failed": 0, "skipped": 0, "duplicates": 0}
@@ -437,7 +441,7 @@ def download_backgrounds(
     if first_page_step != page_size:
         print(f"Steam returned pagesize={first_page_step} even though count={page_size} was requested.")
 
-    can_resume = metadata.get("page_size") == page_size
+    can_resume = same_total_count and metadata.get("page_size") == page_size
     resume_start = (
         metadata.get("next_start") or metadata.get("failed_start")
         if can_resume

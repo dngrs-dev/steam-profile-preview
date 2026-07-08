@@ -251,6 +251,7 @@ def download_frames(
     metadata = {}
     if not force and isinstance(existing, dict):
         metadata = existing.get("metadata", {})
+    same_total_count = metadata.get("total_count") == total_count
 
     if not force:
         for frame in existing.get("frames", []):
@@ -272,6 +273,7 @@ def download_frames(
     next_cursor = first_page.get("next_cursor")
     can_resume = (
         not force
+        and same_total_count
         and metadata.get("page_size") == page_size
         and metadata.get("language") == language
     )

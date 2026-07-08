@@ -251,6 +251,7 @@ def download_avatars(
     metadata = {}
     if not force and isinstance(existing, dict):
         metadata = existing.get("metadata", {})
+    same_total_count = metadata.get("total_count") == total_count
 
     if not force:
         for avatar in existing.get("avatars", []):
@@ -272,6 +273,7 @@ def download_avatars(
     next_cursor = first_page.get("next_cursor")
     can_resume = (
         not force
+        and same_total_count
         and metadata.get("page_size") == page_size
         and metadata.get("language") == language
     )
