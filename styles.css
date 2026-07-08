@@ -62,6 +62,23 @@
   position: relative;
 }
 
+.playerAvatar.profile_header_size[data-preview-avatar-frame] .playerAvatarAutoSizeInner,
+.playerAvatar.profile_header_size[data-preview-avatar-frame] picture,
+.playerAvatar.profile_header_size[data-preview-avatar-frame] [data-preview-avatar] {
+  width: 164px !important;
+  height: 164px !important;
+}
+
+.playerAvatar.profile_header_size[data-preview-avatar-frame] picture,
+.playerAvatar.profile_header_size[data-preview-avatar-frame] [data-preview-avatar] {
+  display: block;
+}
+
+.playerAvatar.profile_header_size[data-preview-avatar-frame] [data-preview-avatar] {
+  max-width: none !important;
+  max-height: none !important;
+}
+
 .playerAvatar[data-preview-avatar-frame] > .preview_avatar_frame_image {
   position: absolute;
   left: 50%;
