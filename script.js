@@ -37,11 +37,28 @@ const RESET_LABELS = {
   frames: "Reset frame",
 };
 
+const BACKGROUND_SOURCES = {
+  all: "All",
+  points: "Points Shop",
+  market: "Community Market",
+};
+
+const BACKGROUND_SOURCE_LABELS = {
+  all: "All",
+  points: "Points Shop",
+  market: "Market",
+};
+
 const DEFAULT_AVATAR = "fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg";
 const COIN_IMAGE = "coin_single.png";
+const VIRTUAL_COLUMN_MIN_WIDTH = 188;
+const VIRTUAL_DEFAULT_ROW_HEIGHT = 177;
+const VIRTUAL_OVERSCAN_ROWS = 4;
+const VIRTUAL_MIN_RENDER_ROWS = 8;
 
 const state = {
   activeTab: "backgrounds",
+  backgroundSource: "points",
   query: "",
   loading: false,
   loaded: false,
@@ -56,6 +73,12 @@ const state = {
     avatars: "",
     frames: "",
   },
+  virtual: {
+    columns: 1,
+    rowHeight: VIRTUAL_DEFAULT_ROW_HEIGHT,
+    start: 0,
+    end: 0,
+  },
 };
 
 const elements = {
@@ -63,6 +86,8 @@ const elements = {
   modal: document.querySelector("[data-customizer-modal]"),
   closeButtons: document.querySelectorAll("[data-close-customizer]"),
   tabs: document.querySelectorAll("[data-customizer-tab]"),
+  backgroundSourceTabs: document.querySelector("[data-background-source-tabs]"),
+  backgroundSourceButtons: document.querySelectorAll("[data-background-source]"),
   resetButton: document.querySelector("[data-customizer-reset]"),
   search: document.querySelector("[data-customizer-search]"),
   status: document.querySelector("[data-customizer-status]"),
@@ -224,11 +249,28 @@ function closeCustomizer() {
   elements.openButton.focus();
 }
 
+function resetVirtualScroll() {
+  state.virtual.start = 0;
+  state.virtual.end = 0;
+  if (elements.grid) {
+    elements.grid.scrollTop = 0;
+  }
+}
+
 function setActiveTab(tab) {
   state.activeTab = tab;
   state.query = "";
+  resetVirtualScroll();
   elements.search.value = "";
   elements.search.placeholder = `Search ${TAB_LABELS[tab].toLowerCase()}`;
+  render();
+}
+
+function setBackgroundSource(source) {
+  state.backgroundSource = source;
+  state.query = "";
+  resetVirtualScroll();
+  elements.search.value = "";
   render();
 }
 
@@ -364,13 +406,76 @@ function itemCardHtml(item) {
 
 function activeItems() {
   const query = state.query.trim().toLowerCase();
-  const items = state.items[state.activeTab] || [];
+  let items = state.items[state.activeTab] || [];
+
+  if (state.activeTab === "backgrounds" && state.backgroundSource !== "all") {
+    const sourceName = BACKGROUND_SOURCES[state.backgroundSource];
+    items = items.filter((item) => item.source === sourceName);
+  }
 
   if (!query) {
     return items;
   }
 
   return items.filter((item) => item.searchText.includes(query));
+}
+
+function gridColumnCount() {
+  const style = window.getComputedStyle(elements.grid);
+  const tracks = style.gridTemplateColumns
+    .split(" ")
+    .filter((track) => track && track !== "none");
+
+  if (tracks.length) {
+    return tracks.length;
+  }
+
+  const columnGap = Number.parseFloat(style.columnGap) || 0;
+  return Math.max(1, Math.floor((elements.grid.clientWidth + columnGap) / (VIRTUAL_COLUMN_MIN_WIDTH + columnGap)));
+}
+
+function updateVirtualMetrics() {
+  state.virtual.columns = gridColumnCount();
+
+  const firstCard = elements.grid.querySelector(".customizer-item");
+  if (!firstCard) {
+    return;
+  }
+
+  const style = window.getComputedStyle(elements.grid);
+  const rowGap = Number.parseFloat(style.rowGap) || 0;
+  const cardHeight = firstCard.getBoundingClientRect().height;
+
+  if (cardHeight > 0) {
+    state.virtual.rowHeight = cardHeight + rowGap;
+  }
+}
+
+function virtualWindow(items) {
+  const columns = gridColumnCount();
+  const rowHeight = state.virtual.rowHeight || VIRTUAL_DEFAULT_ROW_HEIGHT;
+  const viewportHeight = elements.grid.clientHeight || rowHeight * VIRTUAL_MIN_RENDER_ROWS;
+  const totalRows = Math.ceil(items.length / columns);
+  const firstVisibleRow = Math.max(0, Math.floor(elements.grid.scrollTop / rowHeight));
+  const visibleRows = Math.max(VIRTUAL_MIN_RENDER_ROWS, Math.ceil(viewportHeight / rowHeight));
+  const startRow = Math.max(0, firstVisibleRow - VIRTUAL_OVERSCAN_ROWS);
+  const endRow = Math.min(totalRows, firstVisibleRow + visibleRows + VIRTUAL_OVERSCAN_ROWS);
+
+  return {
+    columns,
+    start: startRow * columns,
+    end: Math.min(items.length, endRow * columns),
+    topHeight: startRow * rowHeight,
+    bottomHeight: Math.max(0, (totalRows - endRow) * rowHeight),
+  };
+}
+
+function virtualSpacerHtml(position, height) {
+  if (height <= 1) {
+    return "";
+  }
+
+  return `<div class="customizer-virtual-spacer" data-virtual-spacer="${position}" style="height: ${Math.round(height)}px"></div>`;
 }
 
 function renderTabs() {
@@ -386,9 +491,25 @@ function renderTabs() {
 
   elements.resetButton.textContent = RESET_LABELS[state.activeTab];
   elements.resetButton.disabled = !state.selected[state.activeTab];
+
+  elements.backgroundSourceTabs.hidden = state.activeTab !== "backgrounds";
+  elements.backgroundSourceButtons.forEach((sourceButton) => {
+    const source = sourceButton.dataset.backgroundSource;
+    const isActive = source === state.backgroundSource;
+    const sourceName = BACKGROUND_SOURCES[source];
+    const count = source === "all"
+      ? state.items.backgrounds.length
+      : state.items.backgrounds.filter((item) => item.source === sourceName).length;
+
+    sourceButton.classList.toggle("is-active", isActive);
+    sourceButton.setAttribute("aria-selected", String(isActive));
+    sourceButton.textContent = state.loaded
+      ? `${BACKGROUND_SOURCE_LABELS[source]} (${count})`
+      : BACKGROUND_SOURCE_LABELS[source];
+  });
 }
 
-function renderStatus(items) {
+function renderStatus(items, range) {
   if (state.loading) {
     elements.status.textContent = "Loading items...";
     return;
@@ -406,7 +527,10 @@ function renderStatus(items) {
 
   const label = TAB_LABELS[state.activeTab].toLowerCase();
   const errorNote = state.loadErrors.length ? ` Some data files failed to load.` : "";
-  elements.status.textContent = `${items.length} ${label} found.${errorNote}`;
+  const showingText = items.length > range.count
+    ? ` Showing ${range.start + 1}-${range.end}.`
+    : "";
+  elements.status.textContent = `${items.length} ${label} found.${showingText}${errorNote}`;
 }
 
 function renderReceipt() {
@@ -473,9 +597,15 @@ function renderReceipt() {
 
 function render() {
   const items = activeItems();
+  const range = virtualWindow(items);
+  const visibleItems = items.slice(range.start, range.end);
 
   renderTabs();
-  renderStatus(items);
+  renderStatus(items, {
+    start: range.start,
+    end: range.end,
+    count: visibleItems.length,
+  });
   renderReceipt();
 
   if (state.loading) {
@@ -483,7 +613,21 @@ function render() {
     return;
   }
 
-  elements.grid.innerHTML = items.map(itemCardHtml).join("");
+  state.virtual.columns = range.columns;
+  state.virtual.start = range.start;
+  state.virtual.end = range.end;
+
+  if (!items.length) {
+    elements.grid.innerHTML = "";
+    return;
+  }
+
+  elements.grid.innerHTML = [
+    virtualSpacerHtml("top", range.topHeight),
+    visibleItems.map(itemCardHtml).join(""),
+    virtualSpacerHtml("bottom", range.bottomHeight),
+  ].join("");
+  updateVirtualMetrics();
 }
 
 function findItemById(id) {
@@ -642,12 +786,37 @@ elements.tabs.forEach((tabButton) => {
   });
 });
 
+elements.backgroundSourceButtons.forEach((sourceButton) => {
+  sourceButton.addEventListener("click", () => {
+    setBackgroundSource(sourceButton.dataset.backgroundSource);
+  });
+});
+
 elements.search.addEventListener("input", (event) => {
   state.query = event.target.value;
+  resetVirtualScroll();
   render();
 });
 
 elements.resetButton.addEventListener("click", resetActiveCategory);
+
+let virtualScrollFrame = 0;
+
+elements.grid.addEventListener("scroll", () => {
+  if (virtualScrollFrame || state.loading) {
+    return;
+  }
+
+  virtualScrollFrame = window.requestAnimationFrame(() => {
+    virtualScrollFrame = 0;
+
+    const items = activeItems();
+    const range = virtualWindow(items);
+    if (range.start !== state.virtual.start || range.end !== state.virtual.end) {
+      render();
+    }
+  });
+});
 
 elements.grid.addEventListener("click", (event) => {
   const itemButton = event.target.closest("[data-customizer-item]");
