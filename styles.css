@@ -142,7 +142,7 @@ body.customizer-open {
   max-height: min(780px, calc(100vh - 32px));
   transform: translate(-50%, -50%);
   display: grid;
-  grid-template-rows: auto auto auto 1fr;
+  grid-template-rows: auto auto auto auto minmax(0, 1fr);
   overflow: hidden;
   border: 1px solid rgba(103, 193, 245, 0.28);
   border-radius: 4px;
@@ -325,11 +325,83 @@ body.customizer-open {
   display: none;
 }
 
+.customizer-receipt {
+  margin: 0 16px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 4px;
+  background: rgba(7, 14, 21, 0.46);
+  overflow: hidden;
+}
+
+.customizer-receipt-empty {
+  padding: 10px 12px;
+  color: #8f98a0;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.customizer-receipt-title {
+  padding: 8px 12px;
+  color: #66c0f4;
+  background: rgba(255, 255, 255, 0.04);
+  font-size: 12px;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.customizer-receipt-rows {
+  display: grid;
+}
+
+.customizer-receipt-row {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  padding: 8px 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  color: #c7d5e0;
+  font-size: 12px;
+  line-height: 17px;
+}
+
+.customizer-receipt-category {
+  color: #8f98a0;
+}
+
+.customizer-receipt-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.customizer-receipt-price {
+  color: #dfe3e6;
+}
+
+.customizer-receipt-muted {
+  color: #8f98a0;
+}
+
+.customizer-receipt-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 12px;
+  border-top: 1px solid rgba(103, 193, 245, 0.18);
+  color: #fff;
+  background: rgba(103, 193, 245, 0.07);
+  font-size: 13px;
+  line-height: 18px;
+}
+
 .customizer-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(188px, 1fr));
   gap: 12px;
-  min-height: 260px;
+  min-height: 0;
   overflow: auto;
   padding: 0 16px 16px;
   scrollbar-color: #35536b rgba(0, 0, 0, 0.25);
@@ -513,5 +585,13 @@ body.customizer-open {
 
   .customizer-grid {
     grid-template-columns: repeat(auto-fill, minmax(154px, 1fr));
+  }
+
+  .customizer-receipt-row {
+    grid-template-columns: 1fr auto;
+  }
+
+  .customizer-receipt-category {
+    display: none;
   }
 }

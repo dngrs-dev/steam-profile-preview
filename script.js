@@ -66,6 +66,7 @@ const elements = {
   resetButton: document.querySelector("[data-customizer-reset]"),
   search: document.querySelector("[data-customizer-search]"),
   status: document.querySelector("[data-customizer-status]"),
+  receipt: document.querySelector("[data-customizer-receipt]"),
   grid: document.querySelector("[data-customizer-grid]"),
   profileBackground: document.querySelector("[data-preview-background]"),
   backgroundVideoLayer: document.querySelector("[data-preview-background-video]"),
@@ -248,6 +249,60 @@ function itemPriceHtml(item) {
   return `<span class="customizer-price">-</span>`;
 }
 
+function parsePointCost(item) {
+  const value = String(item.pointCost || "").replace(/[^\d]/g, "");
+  return value ? Number(value) : 0;
+}
+
+function marketPriceInfo(item) {
+  if (!item.marketPrice) {
+    return null;
+  }
+
+  const value = String(item.marketPrice).trim();
+  const match = value.match(/^([^\d.,-]*)([\d.,]+)(.*)$/);
+  if (!match) {
+    return { raw: value, amount: Number.NaN, prefix: "", suffix: "" };
+  }
+
+  return {
+    raw: value,
+    amount: Number(match[2].replace(/,/g, "")),
+    prefix: match[1] || "",
+    suffix: match[3] || "",
+  };
+}
+
+function receiptPriceHtml(item) {
+  if (item.pointCost) {
+    return `
+      <span class="customizer-price">
+        <img src="${COIN_IMAGE}" alt="">
+        <span>${escapeHtml(item.pointCost)}</span>
+      </span>
+    `;
+  }
+
+  if (item.marketPrice) {
+    return `<span class="customizer-price">${escapeHtml(item.marketPrice)}</span>`;
+  }
+
+  return `<span class="customizer-receipt-muted">-</span>`;
+}
+
+function selectedItems() {
+  return Object.entries(state.selected)
+    .map(([type, id]) => {
+      if (!id) {
+        return null;
+      }
+
+      const item = state.items[type].find((candidate) => candidate.id === id);
+      return item ? { type, item } : null;
+    })
+    .filter(Boolean);
+}
+
 function previewHtml(item) {
   const imageUrl = item.thumbnailUrl || item.previewUrl;
 
@@ -354,11 +409,74 @@ function renderStatus(items) {
   elements.status.textContent = `${items.length} ${label} found.${errorNote}`;
 }
 
+function renderReceipt() {
+  const selections = selectedItems();
+
+  if (!selections.length) {
+    elements.receipt.innerHTML = `
+      <div class="customizer-receipt-empty">No items selected</div>
+    `;
+    return;
+  }
+
+  let pointTotal = 0;
+  const marketTotals = new Map();
+
+  const rows = selections.map(({ type, item }) => {
+    pointTotal += parsePointCost(item);
+
+    const marketInfo = marketPriceInfo(item);
+    if (marketInfo && Number.isFinite(marketInfo.amount)) {
+      const key = `${marketInfo.prefix}|${marketInfo.suffix}`;
+      const existing = marketTotals.get(key) || { ...marketInfo, amount: 0 };
+      existing.amount += marketInfo.amount;
+      marketTotals.set(key, existing);
+    }
+
+    return `
+      <div class="customizer-receipt-row">
+        <span class="customizer-receipt-category">${escapeHtml(TAB_LABELS[type])}</span>
+        <span class="customizer-receipt-name">${escapeHtml(item.name)}</span>
+        <span class="customizer-receipt-price">${receiptPriceHtml(item)}</span>
+      </div>
+    `;
+  });
+
+  const marketTotalHtml = Array.from(marketTotals.values())
+    .map((total) => `${escapeHtml(total.prefix)}${total.amount.toFixed(2)}${escapeHtml(total.suffix)}`)
+    .join(" + ");
+
+  const totals = [];
+  if (pointTotal > 0) {
+    totals.push(`
+      <span class="customizer-price">
+        <img src="${COIN_IMAGE}" alt="">
+        <span>${pointTotal}</span>
+      </span>
+    `);
+  }
+  if (marketTotalHtml) {
+    totals.push(`<span>${marketTotalHtml}</span>`);
+  }
+
+  elements.receipt.innerHTML = `
+    <div class="customizer-receipt-title">Selected items</div>
+    <div class="customizer-receipt-rows">
+      ${rows.join("")}
+    </div>
+    <div class="customizer-receipt-total">
+      <span>Total</span>
+      <span>${totals.join(" + ") || "-"}</span>
+    </div>
+  `;
+}
+
 function render() {
   const items = activeItems();
 
   renderTabs();
   renderStatus(items);
+  renderReceipt();
 
   if (state.loading) {
     elements.grid.innerHTML = "";
