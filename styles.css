@@ -79,27 +79,31 @@
   max-height: none !important;
 }
 
-.playerAvatar[data-preview-avatar-frame] > .preview_avatar_frame_image {
+.playerAvatar[data-preview-avatar-frame] .preview_avatar_frame {
   position: absolute;
-  left: 50%;
-  top: 50%;
-  width: calc(100% + 24px) !important;
-  height: calc(100% + 24px) !important;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.playerAvatar[data-preview-avatar-frame] .preview_avatar_frame[hidden] {
+  display: none !important;
+}
+
+.playerAvatar[data-preview-avatar-frame] .preview_avatar_frame > .preview_avatar_frame_image {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
   max-width: none !important;
   max-height: none !important;
-  transform: translate(-50%, -50%);
-  display: none;
   object-fit: contain;
+  transform: scale(1.22);
+  transform-origin: center;
   padding: 0 !important;
   border: 0 !important;
   background: transparent !important;
   box-shadow: none !important;
   pointer-events: none;
-  z-index: 5;
-}
-
-.playerAvatar[data-preview-avatar-frame] > .preview_avatar_frame_image[src]:not([src=""]) {
-  display: block !important;
 }
 
 .playerAvatar[data-preview-avatar-frame] .playerAvatarAutoSizeInner {
@@ -535,24 +539,26 @@ body.customizer-open {
 
 .customizer-frame-sample {
   position: relative;
-  width: 76px;
-  height: 76px;
+  width: 72px;
+  height: 72px;
 }
 
 .customizer-frame-sample .customizer-avatar-base {
   position: absolute;
-  inset: 8px;
-  width: 60px;
-  height: 60px;
+  inset: 0;
+  width: 72px;
+  height: 72px;
   object-fit: cover;
 }
 
 .customizer-frame-sample .customizer-frame-overlay {
   position: absolute;
-  inset: -7px;
-  width: calc(100% + 14px);
-  height: calc(100% + 14px);
+  inset: 0;
+  width: 72px;
+  height: 72px;
   object-fit: contain;
+  transform: scale(1.22);
+  transform-origin: center;
   pointer-events: none;
 }
 

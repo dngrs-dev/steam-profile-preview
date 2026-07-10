@@ -98,6 +98,7 @@ const elements = {
   backgroundVideo: document.querySelector("[data-preview-background-video-player]"),
   avatar: document.querySelector("[data-preview-avatar]"),
   avatarFrame: document.querySelector("[data-preview-avatar-frame]"),
+  avatarFrameHolder: document.querySelector("[data-preview-avatar-frame-holder]"),
   avatarFrameImage: document.querySelector("[data-preview-avatar-frame-image]"),
 };
 
@@ -711,6 +712,7 @@ function applyFrame(item) {
   if (!frameUrl) {
     return;
   }
+  elements.avatarFrameHolder.hidden = false;
   elements.avatarFrameImage.src = frameUrl;
 }
 
@@ -744,6 +746,7 @@ function resetAvatar() {
 
 function resetFrame() {
   elements.avatarFrameImage.removeAttribute("src");
+  elements.avatarFrameHolder.hidden = true;
 }
 
 function resetActiveCategory() {
