@@ -712,6 +712,7 @@ function applyFrame(item) {
   if (!frameUrl) {
     return;
   }
+  elements.avatarFrame.classList.add("has-preview-avatar-frame");
   elements.avatarFrameHolder.hidden = false;
   elements.avatarFrameImage.src = frameUrl;
 }
@@ -747,6 +748,7 @@ function resetAvatar() {
 function resetFrame() {
   elements.avatarFrameImage.removeAttribute("src");
   elements.avatarFrameHolder.hidden = true;
+  elements.avatarFrame.classList.remove("has-preview-avatar-frame");
 }
 
 function resetActiveCategory() {

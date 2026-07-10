@@ -79,6 +79,12 @@
   max-height: none !important;
 }
 
+.playerAvatar.profile_header_size[data-preview-avatar-frame].has-preview-avatar-frame {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
 .playerAvatar[data-preview-avatar-frame] .preview_avatar_frame {
   position: absolute;
   inset: 0;
