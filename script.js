@@ -31,6 +31,12 @@ const TAB_LABELS = {
   frames: "Frames",
 };
 
+const RESET_LABELS = {
+  backgrounds: "Reset background",
+  avatars: "Reset avatar",
+  frames: "Reset frame",
+};
+
 const DEFAULT_AVATAR = "fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg";
 const COIN_IMAGE = "coin_single.png";
 
@@ -57,6 +63,7 @@ const elements = {
   modal: document.querySelector("[data-customizer-modal]"),
   closeButtons: document.querySelectorAll("[data-close-customizer]"),
   tabs: document.querySelectorAll("[data-customizer-tab]"),
+  resetButton: document.querySelector("[data-customizer-reset]"),
   search: document.querySelector("[data-customizer-search]"),
   status: document.querySelector("[data-customizer-status]"),
   grid: document.querySelector("[data-customizer-grid]"),
@@ -66,6 +73,20 @@ const elements = {
   avatar: document.querySelector("[data-preview-avatar]"),
   avatarFrame: document.querySelector("[data-preview-avatar-frame]"),
   avatarFrameImage: document.querySelector("[data-preview-avatar-frame-image]"),
+};
+
+const defaults = {
+  avatarSrc: elements.avatar.getAttribute("src") || DEFAULT_AVATAR,
+  avatarSources: Array.from(elements.avatar.closest("picture")?.querySelectorAll("source") || []).map((source) => ({
+    element: source,
+    srcset: source.getAttribute("srcset") || "",
+  })),
+  background: {
+    image: "",
+    size: "",
+    repeat: "",
+    position: "",
+  },
 };
 
 function escapeHtml(value) {
@@ -307,6 +328,9 @@ function renderTabs() {
     tabButton.setAttribute("aria-selected", String(isActive));
     tabButton.textContent = state.loaded ? `${TAB_LABELS[tab]} (${count})` : TAB_LABELS[tab];
   });
+
+  elements.resetButton.textContent = RESET_LABELS[state.activeTab];
+  elements.resetButton.disabled = !state.selected[state.activeTab];
 }
 
 function renderStatus(items) {
@@ -428,6 +452,52 @@ function applyFrame(item) {
   elements.avatarFrameImage.src = frameUrl;
 }
 
+function resetBackground() {
+  for (const [property, value] of Object.entries(defaults.background)) {
+    const cssProperty = `--preview-profile-background-${property}`;
+    if (property === "image") {
+      elements.profileBackground.style.removeProperty("--preview-profile-background");
+      continue;
+    }
+
+    if (value) {
+      elements.profileBackground.style.setProperty(cssProperty, value);
+    } else {
+      elements.profileBackground.style.removeProperty(cssProperty);
+    }
+  }
+
+  elements.backgroundVideo.pause();
+  elements.backgroundVideo.removeAttribute("poster");
+  elements.backgroundVideo.innerHTML = "";
+  elements.backgroundVideoLayer.hidden = true;
+}
+
+function resetAvatar() {
+  defaults.avatarSources.forEach(({ element, srcset }) => {
+    element.setAttribute("srcset", srcset);
+  });
+  elements.avatar.src = defaults.avatarSrc;
+}
+
+function resetFrame() {
+  elements.avatarFrameImage.removeAttribute("src");
+}
+
+function resetActiveCategory() {
+  state.selected[state.activeTab] = "";
+
+  if (state.activeTab === "backgrounds") {
+    resetBackground();
+  } else if (state.activeTab === "avatars") {
+    resetAvatar();
+  } else if (state.activeTab === "frames") {
+    resetFrame();
+  }
+
+  render();
+}
+
 function applyItem(item) {
   state.selected[item.type] = item.id;
 
@@ -458,6 +528,8 @@ elements.search.addEventListener("input", (event) => {
   state.query = event.target.value;
   render();
 });
+
+elements.resetButton.addEventListener("click", resetActiveCategory);
 
 elements.grid.addEventListener("click", (event) => {
   const itemButton = event.target.closest("[data-customizer-item]");
