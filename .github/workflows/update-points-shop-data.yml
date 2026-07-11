@@ -49,6 +49,10 @@ jobs:
         continue-on-error: true
         run: python scripts/mini-profile/points.py --delay 2 --retry-delay 120 --max-retries 8
 
+      - name: Keep only files with more items
+        if: always()
+        run: python .github/scripts/keep-points-growth-only.py
+
       - name: Commit changed data
         if: always()
         run: |

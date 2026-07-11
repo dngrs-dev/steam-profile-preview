@@ -1,0 +1,88 @@
+import json
+import subprocess
+from pathlib import Path
+
+
+POINTS_FILES = [
+    ("data/bg/points.json", "backgrounds"),
+    ("data/avatar/points.json", "avatars"),
+    ("data/frames/points.json", "frames"),
+    ("data/mini-profile/points.json", "mini_profile_backgrounds"),
+]
+
+
+def load_current(path: str) -> dict:
+    with Path(path).open("r", encoding="utf-8") as file:
+        return json.load(file)
+
+
+def load_head(path: str) -> dict | None:
+    try:
+        content = subprocess.check_output(
+            ["git", "show", f"HEAD:{path}"],
+            text=True,
+            encoding="utf-8",
+        )
+    except subprocess.CalledProcessError:
+        return None
+
+    return json.loads(content)
+
+
+def item_count(data: dict, item_key: str) -> int:
+    items = data.get(item_key, []) if isinstance(data, dict) else []
+    return len(items) if isinstance(items, list) else 0
+
+
+def restore_from_head(path: str) -> None:
+    subprocess.run(["git", "restore", "--source=HEAD", "--", path], check=True)
+
+
+def main() -> int:
+    restored = []
+    kept = []
+
+    for path, item_key in POINTS_FILES:
+        if not Path(path).exists():
+            continue
+
+        current_count = item_count(load_current(path), item_key)
+        previous = load_head(path)
+
+        if previous is None:
+            if current_count > 0:
+                print(f"{path}: new file with {current_count} items; keeping.")
+                kept.append(path)
+            continue
+
+        previous_count = item_count(previous, item_key)
+        if current_count > previous_count:
+            print(f"{path}: item count increased {previous_count}->{current_count}; keeping.")
+            kept.append(path)
+            continue
+
+        print(
+            f"{path}: item count did not increase "
+            f"({previous_count}->{current_count}); restoring HEAD version."
+        )
+        restore_from_head(path)
+        restored.append(path)
+
+    if kept:
+        print("Kept files with more items:")
+        for path in kept:
+            print(f"- {path}")
+
+    if restored:
+        print("Restored files without item growth:")
+        for path in restored:
+            print(f"- {path}")
+
+    if not kept and not restored:
+        print("No Points Shop data files changed.")
+
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
