@@ -45,10 +45,12 @@
 }
 
 .preview_animated_background video {
-  width: 100%;
+  position: absolute;
+  left: 50%;
+  width: max(1920px, 100%);
+  height: auto;
   min-height: 620px;
-  object-fit: cover;
-  object-position: center top;
+  transform: translateX(-50%);
   display: block;
 }
 

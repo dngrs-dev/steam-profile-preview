@@ -649,7 +649,7 @@ function applyBackground(item) {
   elements.profileBackground.style.setProperty("--preview-profile-background", cssUrl(item.previewUrl));
   elements.profileBackground.style.setProperty(
     "--preview-profile-background-size",
-    item.tiled ? "auto" : "cover"
+    item.tiled ? "auto" : "max(1920px, 100%) auto"
   );
   elements.profileBackground.style.setProperty(
     "--preview-profile-background-repeat",
