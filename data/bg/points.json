@@ -4,8 +4,8 @@
     "api_source": "https://api.steampowered.com/ILoyaltyRewardsService/QueryRewardItems/v1/",
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62449,
-    "target_count": 62449,
+    "total_count": 62439,
+    "target_count": 62439,
     "saved_count": 62312,
     "tiled_count": 67,
     "animated_count": 1522,
@@ -13,7 +13,7 @@
     "next_cursor": "AoJw7Y3A1L4CVKMn",
     "language": "english",
     "status": "partial",
-    "last_updated": "2026-07-10T07:33:32.390086+00:00"
+    "last_updated": "2026-07-11T06:33:10.132427+00:00"
   },
   "backgrounds": [
     {
@@ -31462,7 +31462,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1773727392,
-      "timestamp_updated": 1777455109,
+      "timestamp_updated": 1783748511,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     },
@@ -31487,7 +31487,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1773727364,
-      "timestamp_updated": 1777455109,
+      "timestamp_updated": 1783748511,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     },
@@ -32487,7 +32487,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1773481033,
-      "timestamp_updated": 1777455109,
+      "timestamp_updated": 1783748511,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     },
@@ -400612,7 +400612,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1655132051,
-      "timestamp_updated": 1775171686,
+      "timestamp_updated": 1783690115,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     },
@@ -445562,7 +445562,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1636973658,
-      "timestamp_updated": 1775171686,
+      "timestamp_updated": 1783690115,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     },
@@ -445587,7 +445587,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1636973629,
-      "timestamp_updated": 1775171686,
+      "timestamp_updated": 1783690115,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     },
