@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Steam Profile Preview",
+  "description": "Preview Steam profile backgrounds, avatars, and avatar frames from Points Shop and Market.",
+  "version": "0.1.0",
+  "host_permissions": [
+    "https://dngrs-dev.github.io/steam-profile-preview/data/*",
+    "https://raw.githubusercontent.com/dngrs-dev/steam-profile-preview/*",
+    "https://cdn.jsdelivr.net/gh/dngrs-dev/steam-profile-preview*"
+  ],
+  "background": {
+    "service_worker": "src/background/service-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://steamcommunity.com/id/*",
+        "https://steamcommunity.com/profiles/*"
+      ],
+      "js": [
+        "src/shared/constants.js",
+        "src/data/normalize.js",
+        "src/data/catalog-cache.js",
+        "src/data/catalog-api.js",
+        "src/steam/selectors.js",
+        "src/steam/apply-background.js",
+        "src/steam/apply-avatar.js",
+        "src/steam/apply-frame.js",
+        "src/ui/customizer-modal.js",
+        "src/content/steam-profile.js"
+      ],
+      "css": [
+        "src/content/steam-profile.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Steam Profile Preview"
+  }
+}
