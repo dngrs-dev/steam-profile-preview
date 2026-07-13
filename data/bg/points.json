@@ -4,16 +4,16 @@
     "api_source": "https://api.steampowered.com/ILoyaltyRewardsService/QueryRewardItems/v1/",
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62442,
-    "target_count": 62442,
-    "saved_count": 62315,
+    "total_count": 62443,
+    "target_count": 62443,
+    "saved_count": 62316,
     "tiled_count": 67,
-    "animated_count": 1522,
+    "animated_count": 1523,
     "page_size": 100,
     "next_cursor": "AoJw7Y3A1L4CVKMn",
     "language": "english",
     "status": "partial",
-    "last_updated": "2026-07-12T06:51:49.503007+00:00"
+    "last_updated": "2026-07-13T07:10:05.274213+00:00"
   },
   "backgrounds": [
     {
@@ -3212,7 +3212,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1782379150,
-      "timestamp_updated": 1783409286,
+      "timestamp_updated": 1783913635,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     },
@@ -3237,7 +3237,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1782379150,
-      "timestamp_updated": 1783409286,
+      "timestamp_updated": 1783913635,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     },
@@ -3262,7 +3262,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1782379150,
-      "timestamp_updated": 1783409286,
+      "timestamp_updated": 1783913635,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     },
@@ -9837,7 +9837,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1780324431,
-      "timestamp_updated": 1780562989,
+      "timestamp_updated": 1783862173,
       "timestamp_available": 1780819200,
       "timestamp_available_end": 0
     },
@@ -9862,7 +9862,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1780324176,
-      "timestamp_updated": 1780562989,
+      "timestamp_updated": 1783862173,
       "timestamp_available": 1781596800,
       "timestamp_available_end": 0
     },
@@ -9887,7 +9887,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1780324143,
-      "timestamp_updated": 1780562989,
+      "timestamp_updated": 1783862173,
       "timestamp_available": 1780819200,
       "timestamp_available_end": 0
     },
@@ -148387,7 +148387,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1739597586,
-      "timestamp_updated": 1775202279,
+      "timestamp_updated": 1783845352,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     },
@@ -148412,7 +148412,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1739597559,
-      "timestamp_updated": 1775202279,
+      "timestamp_updated": 1783845352,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     },
@@ -148437,7 +148437,7 @@
       "movie_webm_small": "",
       "movie_mp4_small": "",
       "timestamp_created": 1739597533,
-      "timestamp_updated": 1775202279,
+      "timestamp_updated": 1783845352,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     },
@@ -1557888,6 +1557888,31 @@
       "movie_mp4_small": "",
       "timestamp_created": 1779988604,
       "timestamp_updated": 1783789446,
+      "timestamp_available": 0,
+      "timestamp_available_end": 0
+    },
+    {
+      "id": "3570587",
+      "defid": 3570587,
+      "appid": 4508340,
+      "community_item_class": 3,
+      "community_item_type": 4,
+      "name": "Mint Profile",
+      "title": "Mint Profile",
+      "description": "",
+      "point_cost": "2000",
+      "quantity": "1",
+      "active": true,
+      "animated": true,
+      "tiled": false,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/2d81f248261986f3e5b3439c97beb603c2f8a934.jpg",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/2d81f248261986f3e5b3439c97beb603c2f8a934.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/69b9efc556d6901fdee243de9dbd02a2b1e70a34.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/0f8be528566756f9232295a35ffe0a1562f0a65d.mp4",
+      "movie_webm_small": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/53726e5ce35840fc0d9da407fe8659873d9c0187.webm",
+      "movie_mp4_small": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/a3435f37a7d393b2c4a4556bb53ff976815090c2.mp4",
+      "timestamp_created": 1783589901,
+      "timestamp_updated": 1783923860,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     }

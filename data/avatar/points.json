@@ -4,15 +4,15 @@
     "api_source": "https://api.steampowered.com/ILoyaltyRewardsService/QueryRewardItems/v1/",
     "category": "animated_avatars",
     "community_item_class": 15,
-    "total_count": 3017,
-    "target_count": 3017,
-    "saved_count": 3014,
-    "animated_count": 3008,
+    "total_count": 3018,
+    "target_count": 3018,
+    "saved_count": 3015,
+    "animated_count": 3009,
     "page_size": 100,
     "next_cursor": "AoJ4tI3Z3vQCW9Uw",
     "language": "english",
     "status": "partial",
-    "last_updated": "2026-07-11T06:33:13.992688+00:00"
+    "last_updated": "2026-07-13T07:11:14.597839+00:00"
   },
   "avatars": [
     {
@@ -66320,6 +66320,28 @@
       "image_large": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/bc05338152b39577b165c5fbe436f46c91c22ed9.jpg",
       "timestamp_created": 1782939627,
       "timestamp_updated": 1783556441,
+      "timestamp_available": 0,
+      "timestamp_available_end": 0
+    },
+    {
+      "id": "3570585",
+      "defid": 3570585,
+      "appid": 4508340,
+      "community_item_class": 15,
+      "community_item_type": 2,
+      "name": "Mint Avatar",
+      "title": "Mint Avatar",
+      "description": "",
+      "point_cost": "3000",
+      "quantity": "1",
+      "active": true,
+      "animated": true,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/a672f12d220353e9b8a6a8691a3722551e57a63e.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/5d6659b1505dc3851adb230ee58e7c6e78cff6da.jpg",
+      "image_small": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/a672f12d220353e9b8a6a8691a3722551e57a63e.gif",
+      "image_large": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/5d6659b1505dc3851adb230ee58e7c6e78cff6da.jpg",
+      "timestamp_created": 1783499066,
+      "timestamp_updated": 1783923860,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     }

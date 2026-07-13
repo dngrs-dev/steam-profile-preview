@@ -4,15 +4,15 @@
     "api_source": "https://api.steampowered.com/ILoyaltyRewardsService/QueryRewardItems/v1/",
     "category": "animated_mini_profile_backgrounds",
     "community_item_class": 13,
-    "total_count": 1221,
-    "target_count": 1221,
-    "saved_count": 1219,
-    "animated_count": 1219,
+    "total_count": 1222,
+    "target_count": 1222,
+    "saved_count": 1220,
+    "animated_count": 1220,
     "page_size": 100,
     "next_cursor": "AoJwpNfX3vQCX48x",
     "language": "english",
     "status": "partial",
-    "last_updated": "2026-07-11T06:33:21.017156+00:00"
+    "last_updated": "2026-07-13T07:12:26.158070+00:00"
   },
   "mini_profile_backgrounds": [
     {
@@ -31706,6 +31706,32 @@
       "movie_mp4_small": "",
       "timestamp_created": 1600904936,
       "timestamp_updated": 1775168776,
+      "timestamp_available": 0,
+      "timestamp_available_end": 0
+    },
+    {
+      "id": "3570586",
+      "defid": 3570586,
+      "appid": 4508340,
+      "community_item_class": 13,
+      "community_item_type": 3,
+      "name": "Mint Miniprofile",
+      "title": "Mint Miniprofile",
+      "description": "",
+      "point_cost": "2000",
+      "quantity": "1",
+      "active": true,
+      "animated": true,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/ad6fcab6a95cb93880f4dee7965dfa20de987c67.jpg",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/ad6fcab6a95cb93880f4dee7965dfa20de987c67.jpg",
+      "image_small": "",
+      "image_large": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/ad6fcab6a95cb93880f4dee7965dfa20de987c67.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/d69a8e45da4621c6fdf42abd9b1e69981bb8e4c6.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/ed264c0291274624f6a374d1cba7a308cb343c85.mp4",
+      "movie_webm_small": "",
+      "movie_mp4_small": "",
+      "timestamp_created": 1783666194,
+      "timestamp_updated": 1783923860,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     }

@@ -4,15 +4,15 @@
     "api_source": "https://api.steampowered.com/ILoyaltyRewardsService/QueryRewardItems/v1/",
     "category": "avatar_frames",
     "community_item_class": 14,
-    "total_count": 1987,
-    "target_count": 1987,
-    "saved_count": 1985,
-    "animated_count": 1970,
+    "total_count": 1988,
+    "target_count": 1988,
+    "saved_count": 1986,
+    "animated_count": 1971,
     "page_size": 100,
     "next_cursor": "AoJwh9HC9vICXZAn",
     "language": "english",
     "status": "partial",
-    "last_updated": "2026-07-11T06:33:17.434506+00:00"
+    "last_updated": "2026-07-13T07:11:58.136301+00:00"
   },
   "frames": [
     {
@@ -43682,6 +43682,28 @@
       "image_large": "",
       "timestamp_created": 1593114790,
       "timestamp_updated": 1775164089,
+      "timestamp_available": 0,
+      "timestamp_available_end": 0
+    },
+    {
+      "id": "3570584",
+      "defid": 3570584,
+      "appid": 4508340,
+      "community_item_class": 14,
+      "community_item_type": 1,
+      "name": "Mint Frame",
+      "title": "Mint Frame",
+      "description": "",
+      "point_cost": "2000",
+      "quantity": "1",
+      "active": true,
+      "animated": true,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/60fc3eb1bd628f818cf450c5090c2bd783b70a77.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/aaba41cc590295acbbdfeab51d7059407cdf0d99.png",
+      "image_small": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/60fc3eb1bd628f818cf450c5090c2bd783b70a77.png",
+      "image_large": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/aaba41cc590295acbbdfeab51d7059407cdf0d99.png",
+      "timestamp_created": 1783580522,
+      "timestamp_updated": 1783923860,
       "timestamp_available": 0,
       "timestamp_available_end": 0
     }
