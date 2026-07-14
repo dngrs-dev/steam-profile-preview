@@ -278,10 +278,8 @@ async function sppGetCatalogFromDatabase(db) {
 }
 
 async function sppGetCatalogStateFromDatabase(db, extra = {}) {
-  const [metadata, countData] = await Promise.all([
-    sppGetMetadata(db),
-    sppCatalogCounts(db),
-  ]);
+  const metadata = extra.metadata || await sppGetMetadata(db);
+  const countData = await sppCatalogCounts(db);
 
   return {
     ...countData,
@@ -372,12 +370,38 @@ async function sppEnsureCatalogState(options = {}) {
 
   try {
     const metadata = await sppGetMetadata(db);
-    const state = await sppGetCatalogStateFromDatabase(db);
-    const loadedCount = Object.values(state.counts).reduce((total, count) => total + count, 0);
+    if (!options.force && sppCachedCatalogIsFresh(metadata)) {
+      const state = await sppGetCatalogStateFromDatabase(db, { metadata });
+      const loadedCount = Object.values(state.counts).reduce((total, count) => total + count, 0);
 
-    if (loadedCount && !options.force && sppCachedCatalogIsFresh(metadata)) {
+      if (loadedCount) {
+        return {
+          ...state,
+          fromCache: true,
+        };
+      }
+    }
+
+    const refreshed = await sppFetchAndUpdateCatalog(db);
+    return {
+      ...refreshed,
+      fromCache: false,
+    };
+  } finally {
+    db.close();
+  }
+}
+
+async function sppPreloadCatalogState(options = {}) {
+  const db = await sppOpenDatabase();
+
+  try {
+    const metadata = await sppGetMetadata(db);
+
+    if (!options.force && sppCachedCatalogIsFresh(metadata)) {
       return {
-        ...state,
+        errors: metadata.errors || [],
+        loadedAt: metadata.loadedAt,
         fromCache: true,
       };
     }
@@ -437,7 +461,7 @@ function sppStartStateRequest(options = {}) {
 
 function sppStartCatalogPreload(reason) {
   if (!sppPreloadRequest) {
-    sppPreloadRequest = sppStartStateRequest()
+    sppPreloadRequest = sppPreloadCatalogState()
       .then((state) => {
         console.info("Steam Profile Preview: catalog preloaded.", {
           reason,
