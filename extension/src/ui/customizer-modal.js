@@ -4,13 +4,11 @@ const SPP_TABS = [
   { key: "backgrounds", label: "Backgrounds" },
   { key: "avatars", label: "Avatars" },
   { key: "frames", label: "Frames" },
-  { key: "miniProfiles", label: "Mini Profiles" },
 ];
 const SPP_RESET_LABELS = {
   backgrounds: "Reset background",
   avatars: "Reset avatar",
   frames: "Reset frame",
-  miniProfiles: "Reset mini-profile",
 };
 const SPP_BACKGROUND_SOURCES = [
   { key: "all", label: "All", source: "" },
@@ -42,7 +40,6 @@ const sppSelected = {
   backgrounds: "",
   avatars: "",
   frames: "",
-  miniProfiles: "",
 };
 
 function sppEscapeHtml(value) {
@@ -422,9 +419,6 @@ function sppApplyItem(item) {
     applied = globalThis.SteamProfilePreview.applyAvatar(item);
   } else if (item.type === "frames") {
     applied = globalThis.SteamProfilePreview.applyFrame(item);
-  } else if (item.type === "miniProfiles") {
-    sppSetStatus("Mini-profile backgrounds are loaded, but applying them is not implemented yet.");
-    return;
   }
 
   if (!applied) {
@@ -445,9 +439,6 @@ function sppResetActiveTab() {
     reset = globalThis.SteamProfilePreview.resetAvatar();
   } else if (sppActiveTab === "frames") {
     reset = globalThis.SteamProfilePreview.resetFrame();
-  } else if (sppActiveTab === "miniProfiles") {
-    sppSetStatus("Mini-profile reset is not implemented yet.");
-    return;
   }
 
   if (!reset) {
@@ -482,7 +473,7 @@ function sppRender() {
   backgroundSources.innerHTML = SPP_BACKGROUND_SOURCES.map(sppBackgroundSourceButtonHtml).join("");
   backgroundSources.hidden = sppActiveTab !== "backgrounds";
   reset.textContent = SPP_RESET_LABELS[sppActiveTab];
-  reset.disabled = !sppSelected[sppActiveTab] || sppActiveTab === "miniProfiles";
+  reset.disabled = !sppSelected[sppActiveTab];
   summary.innerHTML = sppSummaryHtml();
 
   if (!sppCatalog) {
