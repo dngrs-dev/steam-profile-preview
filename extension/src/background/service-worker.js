@@ -1,7 +1,7 @@
 importScripts("../shared/constants.js", "../data/normalize.js");
 
 const SPP_DB_NAME = "steam-profile-preview-catalog";
-const SPP_DB_VERSION = 1;
+const SPP_DB_VERSION = 2;
 const SPP_ITEMS_STORE = "items";
 const SPP_META_STORE = "metadata";
 const SPP_CATALOG_META_KEY = "catalog";
@@ -9,6 +9,7 @@ const SPP_WRITE_CHUNK_SIZE = 1000;
 
 let sppCatalogRequest = null;
 let sppPreloadRequest = null;
+let sppStateRequest = null;
 
 function sppRequest(request) {
   return new Promise((resolve, reject) => {
@@ -32,11 +33,35 @@ function sppOpenDatabase() {
     request.onupgradeneeded = () => {
       const db = request.result;
 
+      let items = null;
       if (!db.objectStoreNames.contains(SPP_ITEMS_STORE)) {
-        const items = db.createObjectStore(SPP_ITEMS_STORE, { keyPath: "id" });
+        items = db.createObjectStore(SPP_ITEMS_STORE, { keyPath: "id" });
+      } else {
+        items = request.transaction.objectStore(SPP_ITEMS_STORE);
+      }
+
+      if (!items.indexNames.contains("type")) {
         items.createIndex("type", "type", { unique: false });
+      }
+
+      if (!items.indexNames.contains("source")) {
         items.createIndex("source", "source", { unique: false });
+      }
+
+      if (!items.indexNames.contains("typeSource")) {
         items.createIndex("typeSource", ["type", "source"], { unique: false });
+      }
+
+      if (!items.indexNames.contains("typeOrder")) {
+        items.createIndex("typeOrder", ["type", "sourceOrder", "itemOrder"], { unique: false });
+      }
+
+      if (!items.indexNames.contains("typeSourceOrder")) {
+        items.createIndex(
+          "typeSourceOrder",
+          ["type", "source", "sourceOrder", "itemOrder"],
+          { unique: false }
+        );
       }
 
       if (!db.objectStoreNames.contains(SPP_META_STORE)) {
@@ -66,6 +91,95 @@ async function sppSetMetadata(db, metadata) {
 async function sppGetAllItems(db) {
   const transaction = db.transaction(SPP_ITEMS_STORE, "readonly");
   return sppRequest(transaction.objectStore(SPP_ITEMS_STORE).getAll());
+}
+
+async function sppCountIndex(db, indexName, query) {
+  const transaction = db.transaction(SPP_ITEMS_STORE, "readonly");
+  const index = transaction.objectStore(SPP_ITEMS_STORE).index(indexName);
+  return sppRequest(index.count(query));
+}
+
+function sppGetIndexItems(index, range, offset, limit) {
+  if (!Number.isFinite(limit)) {
+    return sppRequest(index.getAll(range));
+  }
+
+  return new Promise((resolve, reject) => {
+    const request = index.openCursor(range);
+    const items = [];
+    let advanced = offset <= 0;
+
+    request.onerror = () => reject(request.error);
+    request.onsuccess = () => {
+      const cursor = request.result;
+      if (!cursor || items.length >= limit) {
+        resolve(items);
+        return;
+      }
+
+      if (!advanced) {
+        advanced = true;
+        cursor.advance(offset);
+        return;
+      }
+
+      items.push(cursor.value);
+      cursor.continue();
+    };
+  });
+}
+
+function sppSourceByKey(sourceKey) {
+  if (sourceKey === "points") {
+    return "Points Shop";
+  }
+
+  if (sourceKey === "market") {
+    return "Community Market";
+  }
+
+  return "";
+}
+
+function sppItemRange(type, source) {
+  const max = Number.MAX_SAFE_INTEGER;
+  if (source) {
+    return {
+      indexName: "typeSourceOrder",
+      range: IDBKeyRange.bound([type, source, 0, 0], [type, source, max, max]),
+    };
+  }
+
+  return {
+    indexName: "typeOrder",
+    range: IDBKeyRange.bound([type, 0, 0], [type, max, max]),
+  };
+}
+
+async function sppCatalogCounts(db) {
+  const [backgrounds, avatars, frames, miniProfiles, backgroundPoints, backgroundMarket] =
+    await Promise.all([
+      sppCountIndex(db, "type", "backgrounds"),
+      sppCountIndex(db, "type", "avatars"),
+      sppCountIndex(db, "type", "frames"),
+      sppCountIndex(db, "type", "miniProfiles"),
+      sppCountIndex(db, "typeSource", ["backgrounds", "Points Shop"]),
+      sppCountIndex(db, "typeSource", ["backgrounds", "Community Market"]),
+    ]);
+
+  return {
+    counts: {
+      backgrounds,
+      avatars,
+      frames,
+      miniProfiles,
+    },
+    backgroundSourceCounts: {
+      all: backgrounds,
+      points: backgroundPoints,
+      market: backgroundMarket,
+    },
+  };
 }
 
 async function sppGetSourceItemKeys(db, source) {
@@ -163,6 +277,19 @@ async function sppGetCatalogFromDatabase(db) {
   return sppCatalogFromItems(items, metadata || {});
 }
 
+async function sppGetCatalogStateFromDatabase(db, extra = {}) {
+  const [metadata, countData] = await Promise.all([
+    sppGetMetadata(db),
+    sppCatalogCounts(db),
+  ]);
+
+  return {
+    ...countData,
+    errors: extra.errors || metadata?.errors || [],
+    loadedAt: extra.loadedAt || metadata?.loadedAt || "",
+  };
+}
+
 async function sppFetchJson(source) {
   const response = await fetch(source.url, {
     cache: "no-store",
@@ -221,10 +348,8 @@ async function sppFetchAndUpdateCatalog(db) {
     await sppPutItems(db, result.items);
   }
 
-  const catalog = await sppGetCatalogFromDatabase(db);
-  const loadedCount = catalog
-    ? Object.values(catalog.items).reduce((total, list) => total + list.length, 0)
-    : 0;
+  const countData = await sppCatalogCounts(db);
+  const loadedCount = Object.values(countData.counts).reduce((total, count) => total + count, 0);
 
   if (!loadedCount) {
     throw new Error("Could not load any Steam Profile Preview catalog data.");
@@ -237,21 +362,22 @@ async function sppFetchAndUpdateCatalog(db) {
 
   await sppSetMetadata(db, metadata);
   return {
-    ...catalog,
+    ...countData,
     ...metadata,
   };
 }
 
-async function sppLoadCatalogFromIndexedDb(options = {}) {
+async function sppEnsureCatalogState(options = {}) {
   const db = await sppOpenDatabase();
 
   try {
     const metadata = await sppGetMetadata(db);
-    const cached = await sppGetCatalogFromDatabase(db);
+    const state = await sppGetCatalogStateFromDatabase(db);
+    const loadedCount = Object.values(state.counts).reduce((total, count) => total + count, 0);
 
-    if (cached && !options.force && sppCachedCatalogIsFresh(metadata)) {
+    if (loadedCount && !options.force && sppCachedCatalogIsFresh(metadata)) {
       return {
-        ...cached,
+        ...state,
         fromCache: true,
       };
     }
@@ -260,6 +386,27 @@ async function sppLoadCatalogFromIndexedDb(options = {}) {
     return {
       ...refreshed,
       fromCache: false,
+    };
+  } finally {
+    db.close();
+  }
+}
+
+async function sppLoadCatalogFromIndexedDb(options = {}) {
+  const db = await sppOpenDatabase();
+
+  try {
+    const state = await sppEnsureCatalogState(options);
+    const catalog = await sppGetCatalogFromDatabase(db);
+    if (!catalog) {
+      throw new Error("Could not read Steam Profile Preview catalog from IndexedDB.");
+    }
+
+    return {
+      ...catalog,
+      errors: state.errors,
+      loadedAt: state.loadedAt,
+      fromCache: state.fromCache,
     };
   } finally {
     db.close();
@@ -277,13 +424,24 @@ function sppStartCatalogRequest(options = {}) {
   return sppCatalogRequest;
 }
 
+function sppStartStateRequest(options = {}) {
+  if (!sppStateRequest || options.force) {
+    sppStateRequest = sppEnsureCatalogState({ force: Boolean(options.force) })
+      .finally(() => {
+        sppStateRequest = null;
+      });
+  }
+
+  return sppStateRequest;
+}
+
 function sppStartCatalogPreload(reason) {
   if (!sppPreloadRequest) {
-    sppPreloadRequest = sppStartCatalogRequest()
-      .then((catalog) => {
+    sppPreloadRequest = sppStartStateRequest()
+      .then((state) => {
         console.info("Steam Profile Preview: catalog preloaded.", {
           reason,
-          fromCache: catalog.fromCache,
+          fromCache: state.fromCache,
         });
       })
       .catch((error) => {
@@ -300,6 +458,51 @@ function sppStartCatalogPreload(reason) {
   return sppPreloadRequest;
 }
 
+async function sppGetItemsFromDatabase(params = {}) {
+  const db = await sppOpenDatabase();
+
+  try {
+    if (params.ensure !== false) {
+      await sppEnsureCatalogState();
+    }
+
+    const type = params.type || "backgrounds";
+    const source = sppSourceByKey(params.sourceKey);
+    const offset = Math.max(0, Number.parseInt(params.offset, 10) || 0);
+    const parsedLimit = Number.parseInt(params.limit, 10);
+    const limit = Number.isFinite(parsedLimit) && parsedLimit > 0 ? parsedLimit : Infinity;
+    const { indexName, range } = sppItemRange(type, source);
+    const transaction = db.transaction(SPP_ITEMS_STORE, "readonly");
+    const index = transaction.objectStore(SPP_ITEMS_STORE).index(indexName);
+    const [total, items] = await Promise.all([
+      sppRequest(index.count(range)),
+      sppGetIndexItems(index, range, offset, limit),
+    ]);
+
+    return {
+      items,
+      total,
+      offset,
+      limit,
+    };
+  } finally {
+    db.close();
+  }
+}
+
+async function sppGetItemFromDatabase(id) {
+  const db = await sppOpenDatabase();
+
+  try {
+    await sppEnsureCatalogState();
+    const transaction = db.transaction(SPP_ITEMS_STORE, "readonly");
+    const item = await sppRequest(transaction.objectStore(SPP_ITEMS_STORE).get(id));
+    return item || null;
+  } finally {
+    db.close();
+  }
+}
+
 chrome.runtime.onInstalled.addListener(() => {
   sppStartCatalogPreload("install");
 });
@@ -313,6 +516,54 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
     sppStartCatalogPreload("profile-page")
       .then(() => {
         sendResponse({ ok: true });
+      })
+      .catch((error) => {
+        sendResponse({
+          ok: false,
+          error: {
+            message: error.message || String(error),
+          },
+        });
+      });
+    return true;
+  }
+
+  if (message?.type === "SPP_GET_CATALOG_STATE") {
+    sppStartStateRequest({ force: Boolean(message.force) })
+      .then((state) => {
+        sendResponse({ ok: true, state });
+      })
+      .catch((error) => {
+        sendResponse({
+          ok: false,
+          error: {
+            message: error.message || String(error),
+          },
+        });
+      });
+    return true;
+  }
+
+  if (message?.type === "SPP_GET_ITEMS") {
+    sppGetItemsFromDatabase(message.params)
+      .then((page) => {
+        sendResponse({ ok: true, page });
+      })
+      .catch((error) => {
+        sendResponse({
+          ok: false,
+          error: {
+            message: error.message || String(error),
+          },
+        });
+      });
+    return true;
+  }
+
+  if (message?.type === "SPP_GET_ITEM") {
+    sppGetItemFromDatabase(message.id)
+      .then((item) => {
+        sendResponse({ ok: true, item });
       })
       .catch((error) => {
         sendResponse({

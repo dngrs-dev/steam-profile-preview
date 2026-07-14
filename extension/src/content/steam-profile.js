@@ -24,15 +24,15 @@ function createCustomizeButton() {
 
     try {
       if (!catalogLoadPromise) {
-        catalogLoadPromise = globalThis.SteamProfilePreview.loadCatalog();
+        catalogLoadPromise = globalThis.SteamProfilePreview.loadCatalogState();
       }
 
       const catalog = await catalogLoadPromise;
       const counts = {
-        backgrounds: catalog.items.backgrounds.length,
-        avatars: catalog.items.avatars.length,
-        frames: catalog.items.frames.length,
-        miniProfiles: catalog.items.miniProfiles.length,
+        backgrounds: catalog.counts.backgrounds,
+        avatars: catalog.counts.avatars,
+        frames: catalog.counts.frames,
+        miniProfiles: catalog.counts.miniProfiles,
         fromCache: catalog.fromCache,
         errors: catalog.errors.length,
       };

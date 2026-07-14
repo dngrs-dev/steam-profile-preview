@@ -2,34 +2,60 @@ globalThis.SteamProfilePreview = globalThis.SteamProfilePreview || {};
 
 let steamProfilePreviewCatalogRequest = null;
 
-function steamProfilePreviewRuntimeLoadCatalog(options = {}) {
+function steamProfilePreviewSendRuntimeMessage(message) {
   return new Promise((resolve, reject) => {
     if (!globalThis.chrome?.runtime?.sendMessage) {
       reject(new Error("Extension runtime messaging is unavailable."));
       return;
     }
 
-    chrome.runtime.sendMessage(
-      {
-        type: "SPP_LOAD_CATALOG",
-        force: Boolean(options.force),
-      },
-      (response) => {
-        const runtimeError = chrome.runtime.lastError;
-        if (runtimeError) {
-          reject(new Error(runtimeError.message));
-          return;
-        }
-
-        if (!response?.ok) {
-          reject(new Error(response?.error?.message || "Catalog request failed."));
-          return;
-        }
-
-        resolve(response.catalog);
+    chrome.runtime.sendMessage(message, (response) => {
+      const runtimeError = chrome.runtime.lastError;
+      if (runtimeError) {
+        reject(new Error(runtimeError.message));
+        return;
       }
-    );
+
+      if (!response?.ok) {
+        reject(new Error(response?.error?.message || "Catalog request failed."));
+        return;
+      }
+
+      resolve(response);
+    });
   });
+}
+
+async function steamProfilePreviewRuntimeLoadCatalog(options = {}) {
+  const response = await steamProfilePreviewSendRuntimeMessage({
+    type: "SPP_LOAD_CATALOG",
+    force: Boolean(options.force),
+  });
+  return response.catalog;
+}
+
+async function steamProfilePreviewLoadCatalogState(options = {}) {
+  const response = await steamProfilePreviewSendRuntimeMessage({
+    type: "SPP_GET_CATALOG_STATE",
+    force: Boolean(options.force),
+  });
+  return response.state;
+}
+
+async function steamProfilePreviewGetCatalogItems(params = {}) {
+  const response = await steamProfilePreviewSendRuntimeMessage({
+    type: "SPP_GET_ITEMS",
+    params,
+  });
+  return response.page;
+}
+
+async function steamProfilePreviewGetCatalogItem(id) {
+  const response = await steamProfilePreviewSendRuntimeMessage({
+    type: "SPP_GET_ITEM",
+    id,
+  });
+  return response.item;
 }
 
 function steamProfilePreviewRuntimePreloadCatalog() {
@@ -121,4 +147,7 @@ async function steamProfilePreviewLoadCatalog(options = {}) {
 
 globalThis.SteamProfilePreview.fetchCatalog = steamProfilePreviewFetchCatalog;
 globalThis.SteamProfilePreview.loadCatalog = steamProfilePreviewLoadCatalog;
+globalThis.SteamProfilePreview.loadCatalogState = steamProfilePreviewLoadCatalogState;
+globalThis.SteamProfilePreview.getCatalogItems = steamProfilePreviewGetCatalogItems;
+globalThis.SteamProfilePreview.getCatalogItem = steamProfilePreviewGetCatalogItem;
 globalThis.SteamProfilePreview.preloadCatalog = steamProfilePreviewRuntimePreloadCatalog;
