@@ -2,6 +2,49 @@ globalThis.SteamProfilePreview = globalThis.SteamProfilePreview || {};
 
 let steamProfilePreviewCatalogRequest = null;
 
+function steamProfilePreviewRuntimeLoadCatalog(options = {}) {
+  return new Promise((resolve, reject) => {
+    if (!globalThis.chrome?.runtime?.sendMessage) {
+      reject(new Error("Extension runtime messaging is unavailable."));
+      return;
+    }
+
+    chrome.runtime.sendMessage(
+      {
+        type: "SPP_LOAD_CATALOG",
+        force: Boolean(options.force),
+      },
+      (response) => {
+        const runtimeError = chrome.runtime.lastError;
+        if (runtimeError) {
+          reject(new Error(runtimeError.message));
+          return;
+        }
+
+        if (!response?.ok) {
+          reject(new Error(response?.error?.message || "Catalog request failed."));
+          return;
+        }
+
+        resolve(response.catalog);
+      }
+    );
+  });
+}
+
+function steamProfilePreviewRuntimePreloadCatalog() {
+  if (!globalThis.chrome?.runtime?.sendMessage) {
+    return;
+  }
+
+  chrome.runtime.sendMessage({ type: "SPP_PRELOAD_CATALOG" }, () => {
+    const runtimeError = chrome.runtime.lastError;
+    if (runtimeError) {
+      console.warn("Steam Profile Preview: catalog preload request failed.", runtimeError.message);
+    }
+  });
+}
+
 async function steamProfilePreviewFetchJson(source) {
   const response = await fetch(source.url, {
     cache: "no-store",
@@ -55,18 +98,27 @@ async function steamProfilePreviewLoadCatalog(options = {}) {
   }
 
   if (!steamProfilePreviewCatalogRequest || options.force) {
-    steamProfilePreviewCatalogRequest = steamProfilePreviewFetchCatalog()
+    steamProfilePreviewCatalogRequest = steamProfilePreviewRuntimeLoadCatalog(options)
+      .catch((error) => {
+        console.warn(
+          "Steam Profile Preview: IndexedDB catalog request failed, falling back to direct fetch.",
+          error
+        );
+        return steamProfilePreviewFetchCatalog();
+      })
       .finally(() => {
         steamProfilePreviewCatalogRequest = null;
       });
   }
 
   const catalog = await steamProfilePreviewCatalogRequest;
+  await globalThis.SteamProfilePreview.setCachedCatalog(catalog);
   return {
     ...catalog,
-    fromCache: false,
+    fromCache: Boolean(catalog.fromCache),
   };
 }
 
 globalThis.SteamProfilePreview.fetchCatalog = steamProfilePreviewFetchCatalog;
 globalThis.SteamProfilePreview.loadCatalog = steamProfilePreviewLoadCatalog;
+globalThis.SteamProfilePreview.preloadCatalog = steamProfilePreviewRuntimePreloadCatalog;

@@ -2,6 +2,8 @@ const CUSTOMIZE_BUTTON_ID = "steam-profile-preview-customize";
 
 let catalogLoadPromise = null;
 
+globalThis.SteamProfilePreview.preloadCatalog?.();
+
 function profileActionsContainer() {
   return document.querySelector(".profile_header_actions");
 }
