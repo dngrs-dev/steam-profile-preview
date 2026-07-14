@@ -1,7 +1,7 @@
 importScripts("../shared/constants.js", "../data/normalize.js");
 
 const SPP_DB_NAME = "steam-profile-preview-catalog";
-const SPP_DB_VERSION = 2;
+const SPP_DB_VERSION = 3;
 const SPP_ITEMS_STORE = "items";
 const SPP_META_STORE = "metadata";
 const SPP_CATALOG_META_KEY = "catalog";
@@ -62,6 +62,19 @@ function sppOpenDatabase() {
           ["type", "source", "sourceOrder", "itemOrder"],
           { unique: false }
         );
+      }
+
+      if (request.oldVersion < 3 && items.indexNames.contains("type")) {
+        const cursorRequest = items.index("type").openCursor(IDBKeyRange.only("miniProfiles"));
+        cursorRequest.onsuccess = () => {
+          const cursor = cursorRequest.result;
+          if (!cursor) {
+            return;
+          }
+
+          cursor.delete();
+          cursor.continue();
+        };
       }
 
       if (!db.objectStoreNames.contains(SPP_META_STORE)) {
@@ -157,12 +170,11 @@ function sppItemRange(type, source) {
 }
 
 async function sppCatalogCounts(db) {
-  const [backgrounds, avatars, frames, miniProfiles, backgroundPoints, backgroundMarket] =
+  const [backgrounds, avatars, frames, backgroundPoints, backgroundMarket] =
     await Promise.all([
       sppCountIndex(db, "type", "backgrounds"),
       sppCountIndex(db, "type", "avatars"),
       sppCountIndex(db, "type", "frames"),
-      sppCountIndex(db, "type", "miniProfiles"),
       sppCountIndex(db, "typeSource", ["backgrounds", "Points Shop"]),
       sppCountIndex(db, "typeSource", ["backgrounds", "Community Market"]),
     ]);
@@ -172,7 +184,6 @@ async function sppCatalogCounts(db) {
       backgrounds,
       avatars,
       frames,
-      miniProfiles,
     },
     backgroundSourceCounts: {
       all: backgrounds,

@@ -32,7 +32,6 @@ function createCustomizeButton() {
         backgrounds: catalog.counts.backgrounds,
         avatars: catalog.counts.avatars,
         frames: catalog.counts.frames,
-        miniProfiles: catalog.counts.miniProfiles,
         fromCache: catalog.fromCache,
         errors: catalog.errors.length,
       };

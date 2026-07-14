@@ -55,7 +55,6 @@ function steamProfilePreviewEmptyCatalog() {
     backgrounds: [],
     avatars: [],
     frames: [],
-    miniProfiles: [],
   };
 }
 

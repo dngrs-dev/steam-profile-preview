@@ -25,12 +25,6 @@ globalThis.SteamProfilePreview.DATA_SOURCES = [
     url: "https://dngrs-dev.github.io/steam-profile-preview/data/frames/points.json",
     key: "frames",
   },
-  {
-    type: "miniProfiles",
-    source: "Points Shop",
-    url: "https://dngrs-dev.github.io/steam-profile-preview/data/mini-profile/points.json",
-    key: "mini_profile_backgrounds",
-  },
 ];
 
 globalThis.SteamProfilePreview.CATALOG_CACHE_KEY = "steamProfilePreviewCatalog";
