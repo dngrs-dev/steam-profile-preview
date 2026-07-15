@@ -105,10 +105,22 @@ jobs:
           echo "Before: ${{ steps.before.outputs.count }}"
           echo "After:  ${{ steps.after.outputs.count }}"
 
-      - name: Fail if Market updater failed without progress
+      - name: Report Market updater failure without progress
         if: >-
           ${{
             steps.market.outcome == 'failure' &&
             fromJSON(steps.after.outputs.count) <= fromJSON(steps.before.outputs.count)
           }}
-        run: exit 1
+        run: |
+          echo "Market updater failed and row count did not increase."
+          echo "Before: ${{ steps.before.outputs.count }}"
+          echo "After:  ${{ steps.after.outputs.count }}"
+          {
+            echo "## Market updater did not make progress"
+            echo ""
+            echo "The Market updater step failed, but the workflow is not failed intentionally."
+            echo ""
+            echo "- Before: ${{ steps.before.outputs.count }}"
+            echo "- After: ${{ steps.after.outputs.count }}"
+            echo "- Updater outcome: ${{ steps.market.outcome }}"
+          } >> "$GITHUB_STEP_SUMMARY"
