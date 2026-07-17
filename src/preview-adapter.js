@@ -1,14 +1,8 @@
 (function () {
   const SPP = globalThis.SteamProfilePreview = globalThis.SteamProfilePreview || {};
-
-  if (SPP.createRawCatalogClient) {
-    Object.assign(SPP, SPP.createRawCatalogClient());
-  }
-
   const DEFAULT_AVATAR = "assets/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg";
 
   const elements = {
-    openButton: document.querySelector("[data-open-customizer]"),
     profileBackground: document.querySelector("[data-preview-background]"),
     backgroundVideoLayer: document.querySelector("[data-preview-background-video]"),
     backgroundVideo: document.querySelector("[data-preview-background-video-player]"),
@@ -171,10 +165,4 @@
   SPP.resetFrame = resetFrame;
   SPP.applyMiniProfile = applyMiniProfile;
   SPP.resetMiniProfile = resetMiniProfile;
-
-  SPP.installCustomizerModal?.();
-
-  elements.openButton?.addEventListener("click", () => {
-    SPP.openModal?.();
-  });
 })();
