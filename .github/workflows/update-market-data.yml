@@ -31,7 +31,7 @@ jobs:
 
       - name: Count existing Market rows
         id: before
-        run: python .github/scripts/count-market-rows.py data/bg/market.json
+        run: python scripts/validation/count-market-rows.py data/bg/market.json
 
       - name: Update Market backgrounds
         id: market
@@ -41,7 +41,7 @@ jobs:
       - name: Count updated Market rows
         id: after
         if: always()
-        run: python .github/scripts/count-market-rows.py data/bg/market.json
+        run: python scripts/validation/count-market-rows.py data/bg/market.json
 
       - name: Commit Market data if row count increased
         if: >-

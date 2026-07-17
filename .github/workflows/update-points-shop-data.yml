@@ -51,7 +51,7 @@ jobs:
 
       - name: Keep only files with more items
         if: always()
-        run: python .github/scripts/keep-points-growth-only.py
+        run: python scripts/validation/keep-points-growth-only.py
 
       - name: Commit changed data
         if: always()
