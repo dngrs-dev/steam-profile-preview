@@ -134,7 +134,7 @@ def normalize_background(result: dict[str, Any]) -> dict[str, Any] | None:
         "sell_listings": result.get("sell_listings") or result.get("cSellOrders"),
         "min_sell_price": result.get("sell_price_text") or result.get("strMinSellSubtotal") or "",
         "sale_price": result.get("sale_price_text") or "",
-        "thumnail_url": economy_image_url(icon_url, "96fx96f"),
+        "thumbnail_url": economy_image_url(icon_url, "96fx96f"),
         "preview_url": economy_image_url(icon_url, "1920x1080f"),
         "market_url": market_listing_url(market_hash_name),
     }
