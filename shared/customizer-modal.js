@@ -5,11 +5,13 @@
     { key: "backgrounds", label: "Backgrounds" },
     { key: "avatars", label: "Avatars" },
     { key: "frames", label: "Frames" },
+    { key: "miniProfiles", label: "Mini Profiles" },
   ];
   const RESET_LABELS = {
     backgrounds: "Reset background",
     avatars: "Reset avatar",
     frames: "Reset frame",
+    miniProfiles: "Reset mini-profile",
   };
   const BACKGROUND_SOURCES = [
     { key: "all", label: "All", source: "" },
@@ -20,6 +22,7 @@
     { key: "backgrounds", label: "Background" },
     { key: "avatars", label: "Avatar" },
     { key: "frames", label: "Frame" },
+    { key: "miniProfiles", label: "Mini Profile" },
   ];
 
   const VIRTUAL_COLUMN_MIN_WIDTH = 180;
@@ -48,11 +51,13 @@
     backgrounds: "",
     avatars: "",
     frames: "",
+    miniProfiles: "",
   };
   const selectedItemsByType = {
     backgrounds: null,
     avatars: null,
     frames: null,
+    miniProfiles: null,
   };
 
   function escapeHtml(value) {
@@ -571,6 +576,8 @@
       applied = SPP.applyAvatar?.(item);
     } else if (item.type === "frames") {
       applied = SPP.applyFrame?.(item);
+    } else if (item.type === "miniProfiles") {
+      applied = SPP.applyMiniProfile ? SPP.applyMiniProfile(item) : true;
     }
 
     if (!applied) {
@@ -592,6 +599,8 @@
       reset = SPP.resetAvatar?.();
     } else if (activeTab === "frames") {
       reset = SPP.resetFrame?.();
+    } else if (activeTab === "miniProfiles") {
+      reset = SPP.resetMiniProfile ? SPP.resetMiniProfile() : true;
     }
 
     if (!reset) {

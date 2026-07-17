@@ -30,6 +30,13 @@
       url: "https://dngrs-dev.github.io/steam-profile-preview/data/frames/points.json",
       key: "frames",
     },
+    {
+      type: "miniProfiles",
+      source: "Points Shop",
+      sourceKey: "points",
+      url: "https://dngrs-dev.github.io/steam-profile-preview/data/mini-profile/points.json",
+      key: "mini_profile_backgrounds",
+    },
   ];
 
   const BACKGROUND_SOURCE_BY_KEY = {
@@ -43,6 +50,7 @@
       backgrounds: [],
       avatars: [],
       frames: [],
+      miniProfiles: [],
     };
   }
 
@@ -121,6 +129,7 @@
         backgrounds: items.backgrounds.length,
         avatars: items.avatars.length,
         frames: items.frames.length,
+        miniProfiles: items.miniProfiles.length,
       },
       backgroundSourceCounts: {
         all: items.backgrounds.length,

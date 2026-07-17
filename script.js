@@ -155,12 +155,22 @@
     return true;
   }
 
+  function applyMiniProfile() {
+    return true;
+  }
+
+  function resetMiniProfile() {
+    return true;
+  }
+
   SPP.applyBackground = applyBackground;
   SPP.resetBackground = resetBackground;
   SPP.applyAvatar = applyAvatar;
   SPP.resetAvatar = resetAvatar;
   SPP.applyFrame = applyFrame;
   SPP.resetFrame = resetFrame;
+  SPP.applyMiniProfile = applyMiniProfile;
+  SPP.resetMiniProfile = resetMiniProfile;
 
   SPP.installCustomizerModal?.();
 
