@@ -5,7 +5,7 @@
     Object.assign(SPP, SPP.createRawCatalogClient());
   }
 
-  const DEFAULT_AVATAR = "fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg";
+  const DEFAULT_AVATAR = "assets/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg";
 
   const elements = {
     openButton: document.querySelector("[data-open-customizer]"),
