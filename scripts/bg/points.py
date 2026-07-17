@@ -210,6 +210,7 @@ def save_points_shop_json(
         "backgrounds": backgrounds,
     }
     
+    path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="\n") as file:
         json.dump(payload, file, ensure_ascii=False, indent=2)
         file.write("\n")
