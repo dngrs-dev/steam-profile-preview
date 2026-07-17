@@ -17,6 +17,7 @@
   <link href="https://community.fastly.steamstatic.com/public/shared/css/shared_responsive.css?v=G6uS9kBT7364&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css">
   <link href="https://community.fastly.steamstatic.com/public/css/skin_1/header.css?v=EM4kCu67DNda&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="shared/customizer-modal.css">
 </head>
 <body class="flat_page profile_page DefaultTheme responsive_page">
   <div class="responsive_page_frame with_header">
@@ -202,45 +203,8 @@
     </div>
   </div>
 
-  <div class="customizer-modal" data-customizer-modal aria-hidden="true">
-    <div class="customizer-backdrop" data-close-customizer></div>
-    <div class="customizer-dialog" role="dialog" aria-modal="true" aria-labelledby="customizer-title">
-      <div class="customizer-header">
-        <div>
-          <div class="customizer-kicker">Profile preview</div>
-          <h2 id="customizer-title">Customize Profile</h2>
-        </div>
-        <button type="button" class="customizer-close" data-close-customizer aria-label="Close">X</button>
-      </div>
-
-      <div class="customizer-toolbar">
-        <div class="customizer-tabs" role="tablist" aria-label="Customization category">
-          <button type="button" class="customizer-tab is-active" data-customizer-tab="backgrounds" role="tab" aria-selected="true">Backgrounds</button>
-          <button type="button" class="customizer-tab" data-customizer-tab="avatars" role="tab" aria-selected="false">Avatars</button>
-          <button type="button" class="customizer-tab" data-customizer-tab="frames" role="tab" aria-selected="false">Frames</button>
-        </div>
-
-        <div class="customizer-source-tabs" data-background-source-tabs role="tablist" aria-label="Background source">
-          <button type="button" class="customizer-source-tab" data-background-source="all" role="tab" aria-selected="false">All</button>
-          <button type="button" class="customizer-source-tab is-active" data-background-source="points" role="tab" aria-selected="true">Points Shop</button>
-          <button type="button" class="customizer-source-tab" data-background-source="market" role="tab" aria-selected="false">Market</button>
-        </div>
-
-        <div class="customizer-tools">
-          <button type="button" class="customizer-reset" data-customizer-reset disabled>Reset background</button>
-          <label class="customizer-search">
-            <span class="customizer-search-icon" aria-hidden="true"></span>
-            <input type="search" data-customizer-search placeholder="Search backgrounds" autocomplete="off">
-          </label>
-        </div>
-      </div>
-
-      <div class="customizer-status" data-customizer-status>Loading items...</div>
-      <div class="customizer-receipt" data-customizer-receipt></div>
-      <div class="customizer-grid" data-customizer-grid></div>
-    </div>
-  </div>
-
+  <script src="shared/catalog-client.js"></script>
+  <script src="shared/customizer-modal.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
