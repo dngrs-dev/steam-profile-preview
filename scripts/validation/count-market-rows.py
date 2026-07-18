@@ -30,8 +30,8 @@ def main() -> int:
     parser.add_argument(
         "path",
         nargs="?",
-        default="data/bg/market.json",
-        help="Path to data/bg/market.json.",
+        default="data/raw/market/backgrounds.json",
+        help="Path to data/raw/market/backgrounds.json.",
     )
     args = parser.parse_args()
 

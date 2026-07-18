@@ -27,27 +27,12 @@ jobs:
           python-version: "3.11"
 
       - name: Prepare data directories
-        run: mkdir -p data/bg data/avatar data/frames data/mini-profile
+        run: mkdir -p data/raw/points-shop
 
-      - name: Update profile backgrounds
-        id: bg_points
+      - name: Update Points Shop items
+        id: points_shop
         continue-on-error: true
-        run: python scripts/bg/points.py --delay 2 --retry-delay 120 --max-retries 8
-
-      - name: Update animated avatars
-        id: avatar_points
-        continue-on-error: true
-        run: python scripts/avatar/points.py --delay 2 --retry-delay 120 --max-retries 8
-
-      - name: Update avatar frames
-        id: frame_points
-        continue-on-error: true
-        run: python scripts/frames/points.py --delay 2 --retry-delay 120 --max-retries 8
-
-      - name: Update mini-profile backgrounds
-        id: mini_profile_points
-        continue-on-error: true
-        run: python scripts/mini-profile/points.py --delay 2 --retry-delay 120 --max-retries 8
+        run: python scripts/steam/points_shop.py --delay 2 --retry-delay 120 --max-retries 8
 
       - name: Keep only files with more items
         if: always()
@@ -58,7 +43,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f data/bg/points.json data/avatar/points.json data/frames/points.json data/mini-profile/points.json
+          git add -f data/raw/points-shop/backgrounds.json data/raw/points-shop/avatars.json data/raw/points-shop/frames.json data/raw/points-shop/mini-profiles.json
           if git diff --cached --quiet; then
             echo "No Points Shop data changes to commit."
           else
@@ -67,11 +52,5 @@ jobs:
           fi
 
       - name: Fail if any updater failed
-        if: >-
-          ${{
-            steps.bg_points.outcome == 'failure' ||
-            steps.avatar_points.outcome == 'failure' ||
-            steps.frame_points.outcome == 'failure' ||
-            steps.mini_profile_points.outcome == 'failure'
-          }}
+        if: ${{ steps.points_shop.outcome == 'failure' }}
         run: exit 1

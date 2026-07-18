@@ -4,10 +4,10 @@ from pathlib import Path
 
 
 POINTS_FILES = [
-    ("data/bg/points.json", "backgrounds"),
-    ("data/avatar/points.json", "avatars"),
-    ("data/frames/points.json", "frames"),
-    ("data/mini-profile/points.json", "mini_profile_backgrounds"),
+    ("data/raw/points-shop/backgrounds.json", "backgrounds"),
+    ("data/raw/points-shop/avatars.json", "avatars"),
+    ("data/raw/points-shop/frames.json", "frames"),
+    ("data/raw/points-shop/mini-profiles.json", "mini_profile_backgrounds"),
 ]
 
 
