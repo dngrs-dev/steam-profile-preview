@@ -5,15 +5,15 @@
     "api_source": "https://api.steampowered.com/ILoyaltyRewardsService/QueryRewardItems/v1/",
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62511,
-    "target_count": 62511,
-    "saved_count": 62374,
+    "total_count": 62514,
+    "target_count": 62514,
+    "saved_count": 62377,
     "animated_count": 1530,
     "page_size": 100,
     "next_cursor": "AoJw7Y3A1L4CVKMn",
     "language": "english",
     "status": "partial",
-    "last_updated": "2026-07-18T16:09:06.109443+00:00",
+    "last_updated": "2026-07-19T06:55:09.772203+00:00",
     "tiled_count": 67
   },
   "backgrounds": [
@@ -2231978,6 +2231978,111 @@
       "timestamp_created": 1368634978,
       "timestamp_updated": 1775160146,
       "timestamp_available": 0,
+      "timestamp_available_end": 0,
+      "tiled": false
+    },
+    {
+      "id": "3728652",
+      "defid": 3728652,
+      "appid": 1085040,
+      "community_item_class": 3,
+      "community_item_type": 18,
+      "name": "Bus",
+      "title": "Bus",
+      "description": "",
+      "point_cost": "500",
+      "quantity": "1",
+      "active": true,
+      "animated": false,
+      "steam_animated": false,
+      "assets": {
+        "static_image": {
+          "url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1085040/0db616bbad59648c3d2239ccd9873b02f1502976.jpg",
+          "kind": "image",
+          "source_field": "item_image_large",
+          "animated": false,
+          "role": "static_preview",
+          "format": "jpg"
+        }
+      },
+      "preferred_asset_keys": {
+        "thumbnail": "static_image",
+        "static_preview": "static_image",
+        "animated_preview": null
+      },
+      "timestamp_created": 1784053137,
+      "timestamp_updated": 1784398686,
+      "timestamp_available": 1784332800,
+      "timestamp_available_end": 0,
+      "tiled": false
+    },
+    {
+      "id": "3728651",
+      "defid": 3728651,
+      "appid": 1085040,
+      "community_item_class": 3,
+      "community_item_type": 17,
+      "name": "Ruins",
+      "title": "Ruins",
+      "description": "",
+      "point_cost": "500",
+      "quantity": "1",
+      "active": true,
+      "animated": false,
+      "steam_animated": false,
+      "assets": {
+        "static_image": {
+          "url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1085040/e045dc668b3a96a6b35ee7ddc6109f037b8f3bd8.jpg",
+          "kind": "image",
+          "source_field": "item_image_large",
+          "animated": false,
+          "role": "static_preview",
+          "format": "jpg"
+        }
+      },
+      "preferred_asset_keys": {
+        "thumbnail": "static_image",
+        "static_preview": "static_image",
+        "animated_preview": null
+      },
+      "timestamp_created": 1784052770,
+      "timestamp_updated": 1784398686,
+      "timestamp_available": 1784332800,
+      "timestamp_available_end": 0,
+      "tiled": false
+    },
+    {
+      "id": "3728653",
+      "defid": 3728653,
+      "appid": 1085040,
+      "community_item_class": 3,
+      "community_item_type": 19,
+      "name": "Stickers",
+      "title": "Stickers",
+      "description": "",
+      "point_cost": "500",
+      "quantity": "1",
+      "active": true,
+      "animated": false,
+      "steam_animated": false,
+      "assets": {
+        "static_image": {
+          "url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1085040/819d17cf2feabc73ddbbbbe297cd17f308da1f99.jpg",
+          "kind": "image",
+          "source_field": "item_image_large",
+          "animated": false,
+          "role": "static_preview",
+          "format": "jpg"
+        }
+      },
+      "preferred_asset_keys": {
+        "thumbnail": "static_image",
+        "static_preview": "static_image",
+        "animated_preview": null
+      },
+      "timestamp_created": 1784052346,
+      "timestamp_updated": 1784398686,
+      "timestamp_available": 1784332800,
       "timestamp_available_end": 0,
       "tiled": false
     }
