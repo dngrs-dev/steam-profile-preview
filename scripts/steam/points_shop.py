@@ -9,14 +9,11 @@ from urllib.parse import urlencode
 
 from common import (
     DATA_RAW_DIR,
-    DATA_SCHEMA_VERSION,
     DEFAULT_DELAY,
     DEFAULT_MAX_RETRIES,
     DEFAULT_RETRY_DELAY,
     fetch_json,
-    image_url_can_animate,
     load_json_object,
-    media_asset,
     now_iso,
     response_body,
     safe_int,
@@ -27,100 +24,61 @@ from common import (
 POINTS_SHOP_API_URL = "https://api.steampowered.com/ILoyaltyRewardsService/QueryRewardItems/v1/"
 COMMUNITY_ASSET_BASE_URL = "https://shared.fastly.steamstatic.com/community_assets/images/items"
 DEFAULT_OUTPUT_DIR = DATA_RAW_DIR / "points-shop"
-DEFAULT_PAGE_SIZE = 100
-SOURCE_ASSET_FIELDS = {
-    "item_image_small": {
-        "kind": "image",
-        "role": "thumbnail",
-        "legacy_fields": ("image_small", "thumbnail_url"),
-    },
-    "item_image_large": {
-        "kind": "image",
-        "role": "static_preview",
-        "legacy_fields": ("image_large", "preview_url"),
-    },
-    "item_movie_webm": {
-        "kind": "video",
-        "role": "animated_preview",
-        "legacy_fields": ("movie_webm",),
-    },
-    "item_movie_mp4": {
-        "kind": "video",
-        "role": "animated_preview",
-        "legacy_fields": ("movie_mp4",),
-    },
-    "item_movie_webm_small": {
-        "kind": "video",
-        "role": "animated_thumbnail",
-        "legacy_fields": ("movie_webm_small",),
-    },
-    "item_movie_mp4_small": {
-        "kind": "video",
-        "role": "animated_thumbnail",
-        "legacy_fields": ("movie_mp4_small",),
-    },
-}
+DEFAULT_PAGE_SIZE = 500
+CHECKPOINT_EVERY_PAGES = 25
+DATA_KEY = "data"
+
+ANIMATED_IMAGE_EXTENSIONS = (".apng", ".gif", ".webp")
 
 
 @dataclass(frozen=True)
 class PointsShopCategory:
     name: str
     filename: str
-    item_key: str
-    title: str
-    source_url: str
-    metadata_category: str
     community_item_class: int
     aliases: tuple[str, ...] = ()
+    legacy_keys: tuple[str, ...] = ()
     include_tiled: bool = False
-    animated_image_field: str | None = None
 
 
 CATEGORIES = (
     PointsShopCategory(
         name="backgrounds",
         filename="backgrounds.json",
-        item_key="backgrounds",
-        title="Points Shop backgrounds",
-        source_url="https://store.steampowered.com/points/shop/c/backgrounds/cluster/0",
-        metadata_category="backgrounds",
         community_item_class=3,
         aliases=("bg", "profile-backgrounds"),
+        legacy_keys=("backgrounds",),
         include_tiled=True,
     ),
     PointsShopCategory(
         name="avatars",
         filename="avatars.json",
-        item_key="avatars",
-        title="Points Shop animated avatars",
-        source_url="https://store.steampowered.com/points/shop/c/avatar/cluster/0",
-        metadata_category="animated_avatars",
         community_item_class=15,
         aliases=("avatar", "animated-avatars"),
-        animated_image_field="item_image_small",
+        legacy_keys=("avatars",),
     ),
     PointsShopCategory(
         name="frames",
         filename="frames.json",
-        item_key="frames",
-        title="Points Shop avatar frames",
-        source_url="https://store.steampowered.com/points/shop/c/avatar",
-        metadata_category="avatar_frames",
         community_item_class=14,
         aliases=("frame", "avatar-frames"),
-        animated_image_field="item_image_small",
+        legacy_keys=("frames",),
     ),
     PointsShopCategory(
         name="mini-profiles",
         filename="mini-profiles.json",
-        item_key="mini_profile_backgrounds",
-        title="Points Shop mini-profile backgrounds",
-        source_url="https://store.steampowered.com/points/shop/c/backgrounds/cluster/2",
-        metadata_category="animated_mini_profile_backgrounds",
         community_item_class=13,
-        aliases=("mini-profile", "mini_profiles", "mini-profile-backgrounds", "mini_profile_backgrounds", "miniprofiles"),
+        aliases=(
+            "mini-profile",
+            "mini_profiles",
+            "mini-profile-backgrounds",
+            "mini_profile_backgrounds",
+            "miniprofiles",
+        ),
+        legacy_keys=("mini_profile_backgrounds",),
     ),
 )
+
 
 def build_points_shop_url(community_item_class: int, count: int, cursor: str | None, language: str) -> str:
     request_body: dict[str, Any] = {
@@ -136,219 +94,214 @@ def build_points_shop_url(community_item_class: int, count: int, cursor: str | N
     return f"{POINTS_SHOP_API_URL}?{query}"
 
 
-def community_asset_url(appid: int, filename: str | None) -> str:
+def community_asset_url(appid: int, filename: Any) -> str:
     if not filename:
         return ""
-    if filename.startswith("http"):
-        return filename
-    return f"{COMMUNITY_ASSET_BASE_URL}/{appid}/{filename}"
+
+    text = str(filename)
+    if text.startswith("http"):
+        return text
+    return f"{COMMUNITY_ASSET_BASE_URL}/{appid}/{text}"
 
 
-def first_asset_key(assets: dict[str, dict[str, Any]], keys: tuple[str, ...]) -> str | None:
-    return next((key for key in keys if key in assets), None)
+def first_text(mapping: dict[str, Any], *keys: str) -> str:
+    for key in keys:
+        value = mapping.get(key)
+        if value not in (None, ""):
+            return str(value)
+    return ""
 
 
-def first_static_image_key(assets: dict[str, dict[str, Any]]) -> str | None:
-    for key in ("static_image", "thumbnail_image", "animated_image"):
-        asset = assets.get(key)
-        if asset and not asset.get("animated"):
-            return key
+def optional_int(value: Any) -> int | None:
+    if value in (None, ""):
+        return None
 
-    return first_asset_key(assets, ("static_image", "thumbnail_image", "animated_image"))
-
-
-def first_animated_asset_key(assets: dict[str, dict[str, Any]]) -> str | None:
-    movie_key = first_asset_key(
-        assets,
-        (
-            "animated_video_webm",
-            "animated_video_mp4",
-            "animated_thumbnail_webm",
-            "animated_thumbnail_mp4",
-        ),
-    )
-    if movie_key:
-        return movie_key
-
-    for key in ("animated_image", "thumbnail_image", "static_image"):
-        asset = assets.get(key)
-        if asset and asset.get("animated"):
-            return key
-
-    return None
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return None
 
 
-def semantic_asset_key(source_field: str, category: PointsShopCategory) -> str:
-    if source_field == category.animated_image_field:
-        return "animated_image"
-    if source_field == "item_image_small":
-        return "thumbnail_image"
-    if source_field == "item_image_large":
-        return "static_image"
-    if source_field == "item_movie_webm":
-        return "animated_video_webm"
-    if source_field == "item_movie_mp4":
-        return "animated_video_mp4"
-    if source_field == "item_movie_webm_small":
-        return "animated_thumbnail_webm"
-    if source_field == "item_movie_mp4_small":
-        return "animated_thumbnail_mp4"
-
-    return source_field
+def is_animated_image_url(url: str) -> bool:
+    path = url.split("?", 1)[0].lower()
+    return path.endswith(ANIMATED_IMAGE_EXTENSIONS)
 
 
-def asset_role(source_field: str, category: PointsShopCategory) -> str:
-    if source_field == category.animated_image_field:
-        return "animated_preview"
-
-    source = SOURCE_ASSET_FIELDS[source_field]
-    return str(source["role"])
+def compact_item(item: dict[str, Any]) -> dict[str, Any]:
+    return {key: value for key, value in item.items() if value not in (None, "")}
 
 
-def build_assets_from_urls(
-    urls: dict[str, str],
-    category: PointsShopCategory,
-    steam_animated: bool,
-) -> dict[str, dict[str, Any]]:
-    assets: dict[str, dict[str, Any]] = {}
+def asset_url_from_assets(
+    item: dict[str, Any],
+    source_fields: tuple[str, ...],
+    asset_keys: tuple[str, ...],
+) -> str:
+    assets = item.get("assets")
+    if not isinstance(assets, dict):
+        return ""
 
-    for source_field, source in SOURCE_ASSET_FIELDS.items():
-        url = urls.get(source_field, "")
-        kind = str(source["kind"])
-        if kind == "video":
-            animated = True
-        else:
-            animated = (
-                source_field == category.animated_image_field
-                and steam_animated
-            ) or image_url_can_animate(url)
+    for asset_key in asset_keys:
+        asset = assets.get(asset_key)
+        if isinstance(asset, dict) and asset.get("url"):
+            return str(asset["url"])
 
-        asset = media_asset(url, kind, source_field, animated, asset_role(source_field, category))
-        if asset:
-            assets[semantic_asset_key(source_field, category)] = asset
-
-    return assets
-
-
-def build_assets(appid: int, item_data: dict[str, Any], category: PointsShopCategory) -> dict[str, dict[str, Any]]:
-    urls = {
-        source_field: community_asset_url(appid, item_data.get(source_field))
-        for source_field in SOURCE_ASSET_FIELDS
-    }
-    return build_assets_from_urls(urls, category, bool(item_data.get("animated")))
-
-
-def preferred_asset_keys(assets: dict[str, dict[str, Any]]) -> dict[str, str | None]:
-    return {
-        "thumbnail": first_asset_key(assets, ("animated_image", "thumbnail_image", "static_image")),
-        "static_preview": first_static_image_key(assets),
-        "animated_preview": first_animated_asset_key(assets),
-    }
-
-
-def legacy_asset_url(item: dict[str, Any], source_field: str, category: PointsShopCategory) -> str:
-    assets = item.get("assets", {})
-    if isinstance(assets, dict):
-        semantic_key = semantic_asset_key(source_field, category)
-        for asset_key in (semantic_key, source_field):
-            asset = assets.get(asset_key, {})
-            if isinstance(asset, dict) and asset.get("source_field") == source_field and asset.get("url"):
-                return str(asset["url"])
-
-        for asset in assets.values():
-            if isinstance(asset, dict) and asset.get("source_field") == source_field and asset.get("url"):
-                return str(asset["url"])
-
-    for legacy_field in SOURCE_ASSET_FIELDS[source_field]["legacy_fields"]:
-        if item.get(legacy_field):
-            return str(item[legacy_field])
+    for asset in assets.values():
+        if (
+            isinstance(asset, dict)
+            and asset.get("source_field") in source_fields
+            and asset.get("url")
+        ):
+            return str(asset["url"])
 
     return ""
 
 
-def normalize_stored_item(item: dict[str, Any], category: PointsShopCategory) -> dict[str, Any]:
-    steam_animated = bool(item.get("steam_animated", item.get("animated")))
-    assets = build_assets_from_urls(
-        {source_field: legacy_asset_url(item, source_field, category) for source_field in SOURCE_ASSET_FIELDS},
-        category,
-        steam_animated,
+def stored_items(payload: dict[str, Any], category: PointsShopCategory) -> list[Any]:
+    for key in (DATA_KEY, *category.legacy_keys):
+        items = payload.get(key)
+        if isinstance(items, list):
+            return items
+    return []
+
+
+def existing_url(
+    item: dict[str, Any],
+    direct_keys: tuple[str, ...],
+    source_fields: tuple[str, ...],
+    asset_keys: tuple[str, ...],
+) -> str:
+    direct = first_text(item, *direct_keys)
+    if direct:
+        return direct
+    return asset_url_from_assets(item, source_fields, asset_keys)
+
+
+def normalize_stored_item(item: dict[str, Any], category: PointsShopCategory) -> dict[str, Any] | None:
+    item_id = first_text(item, "id", "defid")
+    if not item_id:
+        return None
+    name = first_text(item, "name", "title", "market_hash_name", "type") or f"Item {item_id}"
+
+    preview_url = existing_url(
+        item,
+        ("preview_url", "image_large"),
+        ("item_image_large",),
+        ("static_image",),
     )
-    removed_fields = {
-        "thumbnail_url",
-        "preview_url",
-        "image_small",
-        "image_large",
-        "movie_webm",
-        "movie_mp4",
-        "movie_webm_small",
-        "movie_mp4_small",
+    thumbnail_url = existing_url(
+        item,
+        ("thumbnail_url", "thumnail_url", "image_small"),
+        ("item_image_small",),
+        ("animated_image", "thumbnail_image"),
+    )
+    movie_webm = existing_url(
+        item,
+        ("movie_webm", "movie_webm_small"),
+        ("item_movie_webm", "item_movie_webm_small"),
+        ("animated_video_webm", "animated_thumbnail_webm"),
+    )
+    movie_mp4 = existing_url(
+        item,
+        ("movie_mp4", "movie_mp4_small"),
+        ("item_movie_mp4", "item_movie_mp4_small"),
+        ("animated_video_mp4", "animated_thumbnail_mp4"),
+    )
+
+    preview_url = preview_url or thumbnail_url
+    thumbnail_url = thumbnail_url if thumbnail_url and thumbnail_url != preview_url else ""
+    animated = bool(
+        item.get("animated")
+        or item.get("steam_animated")
+        or movie_webm
+        or movie_mp4
+        or is_animated_image_url(thumbnail_url)
+        or is_animated_image_url(preview_url)
+    )
+
+    normalized: dict[str, Any] = {
+        "id": item_id,
+        "appid": optional_int(item.get("appid")),
+        "name": name,
+        "description": first_text(item, "description"),
+        "point_cost": optional_int(item.get("point_cost")),
+        "thumbnail_url": thumbnail_url,
+        "preview_url": preview_url,
+        "movie_webm": movie_webm,
+        "movie_mp4": movie_mp4,
+        "animated": True if animated else None,
     }
-    normalized = {key: value for key, value in item.items() if key not in removed_fields}
-    normalized["animated"] = steam_animated or any(asset.get("animated") for asset in assets.values())
-    normalized["steam_animated"] = steam_animated
-    normalized["assets"] = assets
-    normalized["preferred_asset_keys"] = preferred_asset_keys(assets)
-    return normalized
+
+    if category.include_tiled and item.get("tiled"):
+        normalized["tiled"] = True
+
+    return compact_item(normalized)
 
 
 def normalize_points_shop_item(definition: dict[str, Any], category: PointsShopCategory) -> dict[str, Any] | None:
-    if safe_int(definition.get("community_item_class")) != category.community_item_class:
+    if safe_int(definition.get("community_item_class"), -1) != category.community_item_class:
+        return None
+    if definition.get("active") is False:
         return None
 
-    item_data = definition.get("community_item_data", {})
+    item_data = definition.get("community_item_data")
     if not isinstance(item_data, dict):
         return None
 
     appid = safe_int(definition.get("appid"))
     defid = definition.get("defid")
-    item_type = definition.get("community_item_type")
-    if not appid or defid is None or item_type is None:
+    if not appid or defid is None:
         return None
 
-    assets = build_assets(appid, item_data, category)
-    steam_animated = bool(item_data.get("animated"))
-    item = {
+    name = first_text(item_data, "item_name", "item_title") or first_text(definition, "internal_description") or f"Item {defid}"
+
+    image_small = community_asset_url(appid, item_data.get("item_image_small"))
+    image_large = community_asset_url(appid, item_data.get("item_image_large"))
+    movie_webm = community_asset_url(appid, item_data.get("item_movie_webm") or item_data.get("item_movie_webm_small"))
+    movie_mp4 = community_asset_url(appid, item_data.get("item_movie_mp4") or item_data.get("item_movie_mp4_small"))
+
+    preview_url = image_large or image_small
+    thumbnail_url = image_small if image_small and image_small != preview_url else ""
+    animated = bool(
+        item_data.get("animated")
+        or movie_webm
+        or movie_mp4
+        or is_animated_image_url(thumbnail_url)
+        or is_animated_image_url(preview_url)
+    )
+
+    item: dict[str, Any] = {
         "id": str(defid),
-        "defid": defid,
         "appid": appid,
-        "community_item_class": definition.get("community_item_class"),
-        "community_item_type": item_type,
-        "name": item_data.get("item_name") or definition.get("internal_description") or "",
-        "title": item_data.get("item_title") or item_data.get("item_name") or "",
-        "description": item_data.get("item_description") or "",
-        "point_cost": definition.get("point_cost") or "",
-        "quantity": definition.get("quantity") or "",
-        "active": bool(definition.get("active")),
-        "animated": steam_animated or any(asset.get("animated") for asset in assets.values()),
-        "steam_animated": steam_animated,
-        "assets": assets,
-        "preferred_asset_keys": preferred_asset_keys(assets),
-        "timestamp_created": definition.get("timestamp_created"),
-        "timestamp_updated": definition.get("timestamp_updated"),
-        "timestamp_available": definition.get("timestamp_available"),
-        "timestamp_available_end": definition.get("timestamp_available_end"),
+        "name": name,
+        "description": first_text(item_data, "item_description"),
+        "point_cost": optional_int(definition.get("point_cost")),
+        "thumbnail_url": thumbnail_url,
+        "preview_url": preview_url,
+        "movie_webm": movie_webm,
+        "movie_mp4": movie_mp4,
+        "animated": True if animated else None,
     }
 
-    if category.include_tiled:
-        item["tiled"] = bool(item_data.get("tiled"))
+    if category.include_tiled and item_data.get("tiled"):
+        item["tiled"] = True
 
-    return item
+    return compact_item(item)
 
 
-def existing_is_complete(existing: dict[str, Any] | None, category: PointsShopCategory, total_count: int) -> bool:
-    if not existing:
-        return False
+def target_count_for(total_count: int, limit: int | None) -> int:
+    if limit is not None:
+        return min(total_count, limit)
+    return total_count
 
-    metadata = existing.get("metadata", {})
-    items = existing.get(category.item_key)
 
-    return (
-        metadata.get("schema_version") == DATA_SCHEMA_VERSION
-        and metadata.get("total_count") == total_count
-        and metadata.get("status") == "complete"
-        and isinstance(items, list)
-        and len(items) >= total_count
-    )
+def normalized_existing_items(existing: dict[str, Any], category: PointsShopCategory) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    for item in stored_items(existing, category):
+        if isinstance(item, dict):
+            normalized = normalize_stored_item(item, category)
+            if normalized:
+                items.append(normalized)
+    return items
 
 
 def save_points_shop_json(
@@ -365,36 +318,60 @@ def save_points_shop_json(
     error: str | None = None,
 ) -> None:
     metadata: dict[str, Any] = {
-        "schema_version": DATA_SCHEMA_VERSION,
-        "source": category.source_url,
-        "api_source": POINTS_SHOP_API_URL,
-        "category": category.metadata_category,
+        "category": category.name,
         "community_item_class": category.community_item_class,
         "total_count": total_count,
-        "target_count": target_count,
         "saved_count": len(items),
-        "animated_count": sum(1 for item in items if item.get("animated")),
         "page_size": page_size,
-        "next_cursor": next_cursor,
         "language": language,
         "status": status,
-        "last_updated": now_iso(),
+        "updated_at": now_iso(),
     }
 
-    if category.include_tiled:
-        metadata["tiled_count"] = sum(1 for item in items if item.get("tiled"))
-    if failed_cursor is not None:
+    if target_count != total_count:
+        metadata["target_count"] = target_count
+    if next_cursor:
+        metadata["next_cursor"] = next_cursor
+    if failed_cursor:
         metadata["failed_cursor"] = failed_cursor
     if error:
         metadata["last_error"] = error
 
-    write_json_object(
-        path,
-        {
-            "metadata": metadata,
-            category.item_key: items,
-        },
+    write_json_object(path, {"metadata": metadata, DATA_KEY: items})
+
+
+def save_existing_normalized(
+    output: Path,
+    category: PointsShopCategory,
+    existing: dict[str, Any],
+    page_size: int,
+    language: str,
+    limit: int | None,
+) -> None:
+    metadata = existing.get("metadata", {})
+    metadata = metadata if isinstance(metadata, dict) else {}
+    items = normalized_existing_items(existing, category)
+    total_count = safe_int(metadata.get("total_count"), len(items)) or len(items)
+    target_count = target_count_for(total_count, limit)
+    items = items[:target_count]
+    status = "complete" if len(items) >= target_count else "partial"
+    next_cursor = str(metadata.get("next_cursor") or "") or None
+
+    if status == "complete":
+        next_cursor = None
+
+    save_points_shop_json(
+        output,
+        category,
+        total_count,
+        page_size,
+        items,
+        target_count,
+        status,
+        next_cursor,
+        str(metadata.get("language") or language),
     )
+    print(f"Normalized {len(items)} {category.name} in {output}")
 
 
 def download_category(
@@ -408,60 +385,52 @@ def download_category(
     retry_delay: float,
     language: str,
 ) -> None:
-    print(f"Fetching first page for {category.name}...")
-    first_page = response_body(
-        fetch_json(
-            build_points_shop_url(category.community_item_class, page_size, None, language),
-            max_retries,
-            retry_delay,
-        )
-    )
-    total_count = safe_int(first_page.get("total_count"))
+    existing = {} if force else load_json_object(output) or {}
+    metadata = existing.get("metadata", {}) if isinstance(existing.get("metadata"), dict) else {}
+    existing_items = [] if force else normalized_existing_items(existing, category)
+    by_id = {item["id"]: item for item in existing_items if item.get("id")}
+    existing_order = [item["id"] for item in existing_items if item.get("id")]
+    download_order: list[str] = []
 
-    if total_count <= 0:
-        raise RuntimeError(f"{category.name}: returned total count is zero or invalid.")
+    total_count = safe_int(metadata.get("total_count"))
+    target_count = target_count_for(total_count, limit) if total_count else (limit or 0)
 
-    print(f"Trying to load {total_count} {category.title}.")
-
-    existing = load_json_object(output) or {}
-    if not force and existing_is_complete(existing, category, total_count):
-        saved_count = len(existing.get(category.item_key, []))
-        print(f"{output} already contains {saved_count}/{total_count} {category.name}; skipping download.")
+    if limit is not None and target_count and len(by_id) >= target_count:
+        items = ordered_items(by_id, existing_order, target_count)
+        save_points_shop_json(output, category, total_count, page_size, items, target_count, "complete", None, language)
+        print(f"{output} already contains {len(items)}/{target_count} {category.name}; normalized without requests.")
         return
 
-    target_count = min(total_count, limit) if limit else total_count
-    by_id: dict[str, dict[str, Any]] = {}
-    metadata = existing.get("metadata", {}) if not force and isinstance(existing, dict) else {}
-    same_total_count = metadata.get("total_count") == total_count
-
-    if not force:
-        for item in existing.get(category.item_key, []):
-            if isinstance(item, dict) and item.get("id"):
-                by_id[item["id"]] = normalize_stored_item(item, category)
-
-        if by_id:
-            print(f"Loaded existing items: {len(by_id)}/{target_count}")
-
-    def add_page(page: dict[str, Any]) -> None:
-        for definition in page.get("definitions", []):
-            item = normalize_points_shop_item(definition, category)
-            if item:
-                by_id[item["id"]] = item
-
-    add_page(first_page)
-    print(f"Saved in memory: {len(by_id)}/{target_count}")
-
-    next_cursor = first_page.get("next_cursor")
+    next_cursor = str(metadata.get("next_cursor") or "") or None
     can_resume = (
-        not force
-        and same_total_count
-        and metadata.get("page_size") == page_size
-        and metadata.get("language") == language
+        bool(by_id)
+        and bool(next_cursor)
+        and total_count > 0
+        and metadata.get("status") == "partial"
+        and str(metadata.get("language") or language) == language
     )
-    if can_resume and metadata.get("next_cursor"):
-        next_cursor = metadata.get("next_cursor")
-        print("Resuming from saved cursor.")
 
+    if can_resume:
+        print(f"Resuming {category.name} from saved cursor with {len(by_id)}/{target_count} items.")
+    else:
+        print(f"Fetching first page for {category.name}...")
+        first_page = response_body(
+            fetch_json(
+                build_points_shop_url(category.community_item_class, page_size, None, language),
+                max_retries,
+                retry_delay,
+            )
+        )
+        total_count = safe_int(first_page.get("total_count"))
+        if total_count <= 0:
+            raise RuntimeError(f"{category.name}: returned total count is zero or invalid.")
+
+        target_count = target_count_for(total_count, limit)
+        next_cursor = first_page.get("next_cursor")
+        add_page_items(first_page, category, by_id, download_order)
+        print(f"Loaded {len(by_id)}/{target_count} {category.name}.")
+
+    pages_since_checkpoint = 0
     while next_cursor and len(by_id) < target_count:
         time.sleep(delay)
         print(f"Fetching {category.name} after cursor; saved {len(by_id)}/{target_count}...")
@@ -475,16 +444,17 @@ def download_category(
                 )
             )
         except Exception as error:
+            items = items_for_save(by_id, existing_order, download_order, can_resume, target_count)
             save_points_shop_json(
                 output,
                 category,
                 total_count,
                 page_size,
-                list(by_id.values()),
+                items,
                 target_count,
-                status="partial",
-                next_cursor=next_cursor,
-                language=language,
+                "partial",
+                next_cursor,
+                language,
                 failed_cursor=next_cursor,
                 error=str(error),
             )
@@ -494,30 +464,82 @@ def download_category(
         definitions = page.get("definitions", [])
         if not definitions:
             print("No more definitions returned; stopping.")
+            next_cursor = None
             break
 
-        add_page(page)
+        add_page_items(page, category, by_id, existing_order if can_resume else download_order)
         next_cursor = page.get("next_cursor")
-        print(f"Saved in memory: {len(by_id)}/{target_count}")
-        save_points_shop_json(
-            output,
-            category,
-            total_count,
-            page_size,
-            list(by_id.values()),
-            target_count,
-            "partial",
-            next_cursor,
-            language,
-        )
+        pages_since_checkpoint += 1
+        print(f"Loaded {len(by_id)}/{target_count} {category.name}.")
 
-    items = list(by_id.values())[:target_count]
+        if pages_since_checkpoint >= CHECKPOINT_EVERY_PAGES:
+            items = items_for_save(by_id, existing_order, download_order, can_resume, target_count)
+            save_points_shop_json(output, category, total_count, page_size, items, target_count, "partial", next_cursor, language)
+            pages_since_checkpoint = 0
+
+    items = items_for_save(by_id, existing_order, download_order, can_resume, target_count)
     status = "complete" if len(items) >= target_count or not next_cursor else "partial"
     save_points_shop_json(output, category, total_count, page_size, items, target_count, status, next_cursor, language)
     print(f"Wrote {len(items)} {category.name} to {output}")
 
     if len(items) < target_count:
         print(f"Warning: only {len(items)} {category.name} were saved, but {target_count} were expected.", file=sys.stderr)
+
+
+def add_page_items(
+    page: dict[str, Any],
+    category: PointsShopCategory,
+    by_id: dict[str, dict[str, Any]],
+    ordered_ids: list[str],
+) -> None:
+    definitions = page.get("definitions", [])
+    if not isinstance(definitions, list):
+        return
+
+    ordered_seen = set(ordered_ids)
+    for definition in definitions:
+        if not isinstance(definition, dict):
+            continue
+        item = normalize_points_shop_item(definition, category)
+        if item:
+            if item["id"] not in ordered_seen:
+                ordered_ids.append(item["id"])
+                ordered_seen.add(item["id"])
+            by_id[item["id"]] = item
+
+
+def ordered_items(
+    by_id: dict[str, dict[str, Any]],
+    ordered_ids: list[str],
+    target_count: int,
+) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    for item_id in ordered_ids:
+        item = by_id.get(item_id)
+        if item and item_id not in seen:
+            items.append(item)
+            seen.add(item_id)
+
+    for item_id, item in by_id.items():
+        if item_id not in seen:
+            items.append(item)
+            seen.add(item_id)
+
+    return items[:target_count]
+
+
+def items_for_save(
+    by_id: dict[str, dict[str, Any]],
+    existing_order: list[str],
+    download_order: list[str],
+    resumed: bool,
+    target_count: int,
+) -> list[dict[str, Any]]:
+    if resumed:
+        return ordered_items(by_id, existing_order, target_count)
+    return ordered_items(by_id, [*download_order, *existing_order], target_count)
 
 
 def category_help() -> str:
@@ -571,6 +593,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--retry-delay", type=float, default=DEFAULT_RETRY_DELAY, help="Base delay in seconds after HTTP 429.")
     parser.add_argument("--max-retries", type=int, default=DEFAULT_MAX_RETRIES, help="Maximum retries for each request.")
     parser.add_argument("--language", default="english", help="Steam localization language.")
+    parser.add_argument("--normalize-existing", action="store_true", help="Rewrite existing files to the current schema without network requests.")
     parser.add_argument("-f", "--force", action="store_true", default=False, help="Force re-download.")
     parser.add_argument("-l", "--limit", type=int, help="Limit the number of items per category for testing.")
     parser.add_argument("--list-categories", action="store_true", help="Print supported categories and exit.")
@@ -598,6 +621,14 @@ def main() -> int:
     for category in categories:
         output = args.output if args.output else args.output_dir / category.filename
         try:
+            if args.normalize_existing:
+                existing = load_json_object(output)
+                if not existing:
+                    print(f"{output} does not exist or is not a JSON object; skipping.")
+                    continue
+                save_existing_normalized(output, category, existing, args.page_size, args.language, args.limit)
+                continue
+
             download_category(
                 category=category,
                 output=output,

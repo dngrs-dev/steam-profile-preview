@@ -5,13 +5,11 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DATA_RAW_DIR = PROJECT_ROOT / "data" / "raw"
-DATA_SCHEMA_VERSION = 3
 
 DEFAULT_DELAY = 2.0
 DEFAULT_RETRY_DELAY = 60.0
@@ -23,9 +21,6 @@ USER_AGENT = (
     "Chrome/125.0 Safari/537.36"
 )
 
-ANIMATED_IMAGE_FORMATS = {"apng", "gif", "webp"}
-
-
 def now_iso() -> str:
     return datetime.now(timezone.utc).isoformat()
 
@@ -35,45 +30,6 @@ def safe_int(value: Any, default: int = 0) -> int:
         return int(value)
     except (TypeError, ValueError):
         return default
-
-
-def url_format(url: str) -> str:
-    if not url:
-        return ""
-
-    path = urlparse(url).path
-    suffix = Path(path).suffix.lower().lstrip(".")
-    return suffix
-
-
-def image_url_can_animate(url: str) -> bool:
-    return url_format(url) in ANIMATED_IMAGE_FORMATS
-
-
-def media_asset(
-    url: str,
-    kind: str,
-    source_field: str,
-    animated: bool,
-    role: str = "",
-) -> dict[str, Any] | None:
-    if not url:
-        return None
-
-    asset: dict[str, Any] = {
-        "url": url,
-        "kind": kind,
-        "source_field": source_field,
-        "animated": animated,
-    }
-    if role:
-        asset["role"] = role
-
-    file_format = url_format(url)
-    if file_format:
-        asset["format"] = file_format
-
-    return asset
 
 
 def retry_after_seconds(error: HTTPError) -> float | None:

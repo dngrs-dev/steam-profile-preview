@@ -107,6 +107,20 @@
     };
   }
 
+  function rawItemsForSource(data, source) {
+    const preferred = data?.[source.key];
+    if (Array.isArray(preferred)) {
+      return preferred;
+    }
+
+    const normalized = data?.data;
+    if (Array.isArray(normalized)) {
+      return normalized;
+    }
+
+    throw new Error(`Missing array "${source.key}".`);
+  }
+
   async function fetchJson(source) {
     const response = await fetch(source.url, {
       cache: "no-store",
@@ -172,10 +186,7 @@
           sources.map(async (source, sourceOrder) => {
             try {
               const data = await fetchJson(source);
-              const rawItems = data?.[source.key];
-              if (!Array.isArray(rawItems)) {
-                throw new Error(`Missing array "${source.key}".`);
-              }
+              const rawItems = rawItemsForSource(data, source);
 
               return {
                 source,
