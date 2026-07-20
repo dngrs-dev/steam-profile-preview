@@ -4,10 +4,10 @@ from pathlib import Path
 
 
 POINTS_FILES = [
-    ("data/raw/points-shop/backgrounds.json", ("data", "backgrounds")),
-    ("data/raw/points-shop/avatars.json", ("data", "avatars")),
-    ("data/raw/points-shop/frames.json", ("data", "frames")),
-    ("data/raw/points-shop/mini-profiles.json", ("data", "mini_profile_backgrounds")),
+    "data/raw/points-shop/backgrounds.json",
+    "data/raw/points-shop/avatars.json",
+    "data/raw/points-shop/frames.json",
+    "data/raw/points-shop/mini-profiles.json",
 ]
 
 
@@ -29,20 +29,12 @@ def load_head(path: str) -> dict | None:
     return json.loads(content)
 
 
-def item_count(data: dict, item_keys: tuple[str, ...]) -> int:
+def item_count(data: dict) -> int:
     if not isinstance(data, dict):
         return 0
 
-    for item_key in item_keys:
-        items = data.get(item_key)
-        if isinstance(items, list):
-            return len(items)
-
-    return 0
-
-
-def has_normalized_data_key(data: dict) -> bool:
-    return isinstance(data, dict) and isinstance(data.get("data"), list)
+    items = data.get("data")
+    return len(items) if isinstance(items, list) else 0
 
 
 def restore_from_head(path: str) -> None:
@@ -53,12 +45,12 @@ def main() -> int:
     restored = []
     kept = []
 
-    for path, item_keys in POINTS_FILES:
+    for path in POINTS_FILES:
         if not Path(path).exists():
             continue
 
         current = load_current(path)
-        current_count = item_count(current, item_keys)
+        current_count = item_count(current)
         previous = load_head(path)
 
         if previous is None:
@@ -67,14 +59,9 @@ def main() -> int:
                 kept.append(path)
             continue
 
-        previous_count = item_count(previous, item_keys)
+        previous_count = item_count(previous)
         if current_count > previous_count:
             print(f"{path}: item count increased {previous_count}->{current_count}; keeping.")
-            kept.append(path)
-            continue
-
-        if has_normalized_data_key(current) and not has_normalized_data_key(previous):
-            print(f"{path}: normalized data key added; keeping.")
             kept.append(path)
             continue
 
