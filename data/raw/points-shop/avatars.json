@@ -2,12 +2,12 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3026,
-    "saved_count": 3023,
+    "total_count": 3027,
+    "saved_count": 3024,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-20T17:01:59.584064+00:00"
+    "updated_at": "2026-07-21T06:13:26.088829+00:00"
   },
   "data": [
     {
@@ -62,6 +62,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/a4bc841d02dfe5ca0d7a96e17a6534c84cca0faa.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/098a8492bed02f7fe22cd67d04d0b18f30fbb71e.jpg",
+      "animated": true
+    },
+    {
+      "id": "3792365",
+      "appid": 4197750,
+      "name": "Chug Along",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197750/6c606f8e248deeef62630e5643c0441a5103c55b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197750/1e27fce2c75b05cb5e744f9670e7956581f869c0.jpg",
       "animated": true
     },
     {

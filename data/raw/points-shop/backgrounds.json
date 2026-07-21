@@ -2,14 +2,35 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62514,
-    "saved_count": 62377,
+    "total_count": 62520,
+    "saved_count": 62383,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-20T17:01:56.706594+00:00"
+    "updated_at": "2026-07-21T06:13:08.658474+00:00"
   },
   "data": [
+    {
+      "id": "3793878",
+      "appid": 1249130,
+      "name": "Town house",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1249130/3daed1d73fdf24a91a5c7dbb852ad61a4c941524.jpg"
+    },
+    {
+      "id": "3793877",
+      "appid": 1249130,
+      "name": "Settlement house",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1249130/9b26189c4821add65abb0e8204112f922753b1af.jpg"
+    },
+    {
+      "id": "3793871",
+      "appid": 1249130,
+      "name": "Woodcutter's hut",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1249130/7d18c54242efa4db78bf37653f1b062b4b49d4d4.jpg"
+    },
     {
       "id": "3707047",
       "appid": 4368350,
@@ -131,6 +152,27 @@
       "name": "Linguine Background",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/307efcbc0cad9772f31221346be5a3eef0da552c.jpg"
+    },
+    {
+      "id": "3728652",
+      "appid": 1085040,
+      "name": "Bus",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1085040/0db616bbad59648c3d2239ccd9873b02f1502976.jpg"
+    },
+    {
+      "id": "3728651",
+      "appid": 1085040,
+      "name": "Ruins",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1085040/e045dc668b3a96a6b35ee7ddc6109f037b8f3bd8.jpg"
+    },
+    {
+      "id": "3728653",
+      "appid": 1085040,
+      "name": "Stickers",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1085040/819d17cf2feabc73ddbbbbe297cd17f308da1f99.jpg"
     },
     {
       "id": "3662438",
@@ -8221,6 +8263,29 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1637320/98d5bd25f944fc9dfc78420a0e58fbcda72b4b96.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1637320/33947a96b88ae806d80e6fb5f66e6103b98e569f.mp4",
       "animated": true
+    },
+    {
+      "id": "3787616",
+      "appid": 3574760,
+      "name": "Sky",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3574760/25e73fbe21e01baf40572be60377d5d487286168.jpg"
+    },
+    {
+      "id": "3787615",
+      "appid": 3574760,
+      "name": "Racoon & Kiwi",
+      "description": "Cute animals in your background!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3574760/18d6680fabfe3ca9d4f7a8ea27a5092f195383ec.jpg"
+    },
+    {
+      "id": "3787614",
+      "appid": 3574760,
+      "name": "Jiraffe & Alpaca",
+      "description": "Cute animals in your background!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3574760/f7612ad5e6506a7264c891b882b4ca36a0c34a0a.jpg"
     },
     {
       "id": "1192132",
@@ -473350,27 +473415,6 @@
       "name": "Smallbirds",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/219740/7439be4f1046a90b567a55a44e973d663f195884.png"
-    },
-    {
-      "id": "3728652",
-      "appid": 1085040,
-      "name": "Bus",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1085040/0db616bbad59648c3d2239ccd9873b02f1502976.jpg"
-    },
-    {
-      "id": "3728651",
-      "appid": 1085040,
-      "name": "Ruins",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1085040/e045dc668b3a96a6b35ee7ddc6109f037b8f3bd8.jpg"
-    },
-    {
-      "id": "3728653",
-      "appid": 1085040,
-      "name": "Stickers",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1085040/819d17cf2feabc73ddbbbbe297cd17f308da1f99.jpg"
     }
   ]
 }

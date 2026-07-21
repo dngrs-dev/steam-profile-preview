@@ -2,12 +2,12 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 1996,
-    "saved_count": 1994,
+    "total_count": 1997,
+    "saved_count": 1995,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-20T17:02:01.892648+00:00"
+    "updated_at": "2026-07-21T06:13:34.876880+00:00"
   },
   "data": [
     {
@@ -53,6 +53,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2096260/cdb2a88f9256b86d767f876f8cf2462721ec0d0f.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2096260/a760ae2ac53738ec2707c3fee25901124505a685.png",
+      "animated": true
+    },
+    {
+      "id": "3792364",
+      "appid": 4197750,
+      "name": "Full Steam",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197750/3d15874ba49dcf62eaee71c120ca8cf26b2c05aa.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197750/88a6b422d052137eb1fbf9a160338a5821b55fa2.png",
       "animated": true
     },
     {
