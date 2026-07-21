@@ -14,6 +14,7 @@ DATA_RAW_DIR = PROJECT_ROOT / "data" / "raw"
 DEFAULT_DELAY = 2.0
 DEFAULT_RETRY_DELAY = 60.0
 DEFAULT_MAX_RETRIES = 5
+DATA_KEY = "data"
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -30,6 +31,33 @@ def safe_int(value: Any, default: int = 0) -> int:
         return int(value)
     except (TypeError, ValueError):
         return default
+
+
+def first_text(mapping: dict[str, Any], *keys: str) -> str:
+    for key in keys:
+        value = mapping.get(key)
+        if value not in (None, ""):
+            return str(value)
+    return ""
+
+
+def optional_int(value: Any) -> int | None:
+    if value in (None, ""):
+        return None
+
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return None
+
+
+def compact_item(item: dict[str, Any]) -> dict[str, Any]:
+    return {key: value for key, value in item.items() if value not in (None, "")}
+
+
+def stored_items(payload: dict[str, Any], key: str = DATA_KEY) -> list[Any]:
+    items = payload.get(key)
+    return items if isinstance(items, list) else []
 
 
 def retry_after_seconds(error: HTTPError) -> float | None:

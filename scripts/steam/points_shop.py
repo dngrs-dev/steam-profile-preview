@@ -8,15 +8,20 @@ from typing import Any
 from urllib.parse import urlencode
 
 from common import (
+    DATA_KEY,
     DATA_RAW_DIR,
     DEFAULT_DELAY,
     DEFAULT_MAX_RETRIES,
     DEFAULT_RETRY_DELAY,
+    compact_item,
     fetch_json,
+    first_text,
     load_json_object,
     now_iso,
+    optional_int,
     response_body,
     safe_int,
+    stored_items,
     write_json_object,
 )
 
@@ -26,7 +31,6 @@ COMMUNITY_ASSET_BASE_URL = "https://shared.fastly.steamstatic.com/community_asse
 DEFAULT_OUTPUT_DIR = DATA_RAW_DIR / "points-shop"
 DEFAULT_PAGE_SIZE = 500
 CHECKPOINT_EVERY_PAGES = 25
-DATA_KEY = "data"
 
 ANIMATED_IMAGE_EXTENSIONS = (".apng", ".gif", ".webp")
 
@@ -98,36 +102,9 @@ def community_asset_url(appid: int, filename: Any) -> str:
     return f"{COMMUNITY_ASSET_BASE_URL}/{appid}/{text}"
 
 
-def first_text(mapping: dict[str, Any], *keys: str) -> str:
-    for key in keys:
-        value = mapping.get(key)
-        if value not in (None, ""):
-            return str(value)
-    return ""
-
-
-def optional_int(value: Any) -> int | None:
-    if value in (None, ""):
-        return None
-
-    try:
-        return int(value)
-    except (TypeError, ValueError):
-        return None
-
-
 def is_animated_image_url(url: str) -> bool:
     path = url.split("?", 1)[0].lower()
     return path.endswith(ANIMATED_IMAGE_EXTENSIONS)
-
-
-def compact_item(item: dict[str, Any]) -> dict[str, Any]:
-    return {key: value for key, value in item.items() if value not in (None, "")}
-
-
-def stored_items(payload: dict[str, Any]) -> list[Any]:
-    items = payload.get(DATA_KEY)
-    return items if isinstance(items, list) else []
 
 
 def normalize_saved_item(item: dict[str, Any], category: PointsShopCategory) -> dict[str, Any] | None:
