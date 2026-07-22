@@ -3,13 +3,34 @@
     "category": "backgrounds",
     "community_item_class": 3,
     "total_count": 62520,
-    "saved_count": 62383,
+    "saved_count": 62386,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-21T06:13:08.658474+00:00"
+    "updated_at": "2026-07-22T06:12:11.857225+00:00"
   },
   "data": [
+    {
+      "id": "3822506",
+      "appid": 1693650,
+      "name": "Redman",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1693650/bb0577f534d4e2674fc618175d0d7d19ad24a300.jpg"
+    },
+    {
+      "id": "3822505",
+      "appid": 1693650,
+      "name": "Proud Monsters",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1693650/c4da05c0cfe153909351b83ebdab628cdaf60fe3.jpg"
+    },
+    {
+      "id": "3822504",
+      "appid": 1693650,
+      "name": "Silly Problems",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1693650/8e64db888b6f99fce73a7c2f4c22141f1b3d7dc4.jpg"
+    },
     {
       "id": "3793878",
       "appid": 1249130,
@@ -187078,22 +187099,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/896750/71be975720e5ce3e2a413b333308b2f3635c4775.jpg"
     },
     {
-      "id": "75072",
-      "appid": 663670,
-      "name": "Pod",
-      "description": "Battle for the Hive!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/663670/ded1caa41341adc6e1665f79dc46c8669b4fee55.jpg"
-    },
-    {
-      "id": "75104",
-      "appid": 663670,
-      "name": "The Tally Fields",
-      "description": "Floating remnants of hives litter the battlefield",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/663670/06eadbd7cdfeb7d3f8fc827baf32416a179d8e7b.jpg"
-    },
-    {
       "id": "95320",
       "appid": 1016720,
       "name": "New Kandinski",
@@ -192717,14 +192722,6 @@
       "description": "Ballos may be an ancient evil sorcerer, but interior design is his real passion.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/447700/5e43c0b6e07199c88f6002e34e564a2eb3c16e22.jpg"
-    },
-    {
-      "id": "75034",
-      "appid": 663670,
-      "name": "Fortress",
-      "description": "The Black Queens Keep",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/663670/66108e28943106c63e221eecf351674d393587ef.jpg"
     },
     {
       "id": "68501",
@@ -473415,6 +473412,30 @@
       "name": "Smallbirds",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/219740/7439be4f1046a90b567a55a44e973d663f195884.png"
+    },
+    {
+      "id": "75072",
+      "appid": 663670,
+      "name": "Pod",
+      "description": "Battle for the Hive!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/663670/ded1caa41341adc6e1665f79dc46c8669b4fee55.jpg"
+    },
+    {
+      "id": "75104",
+      "appid": 663670,
+      "name": "The Tally Fields",
+      "description": "Floating remnants of hives litter the battlefield",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/663670/06eadbd7cdfeb7d3f8fc827baf32416a179d8e7b.jpg"
+    },
+    {
+      "id": "75034",
+      "appid": 663670,
+      "name": "Fortress",
+      "description": "The Black Queens Keep",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/663670/66108e28943106c63e221eecf351674d393587ef.jpg"
     }
   ]
 }
