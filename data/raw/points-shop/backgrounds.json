@@ -2,14 +2,21 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62520,
-    "saved_count": 62386,
+    "total_count": 62518,
+    "saved_count": 62404,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-22T06:12:11.857225+00:00"
+    "updated_at": "2026-07-23T06:17:57.531335+00:00"
   },
   "data": [
+    {
+      "id": "3851526",
+      "appid": 3200290,
+      "name": "Lilah and Ray",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3200290/19f983c3859895a26858ccc25b394957b3cf45d0.jpg"
+    },
     {
       "id": "3822506",
       "appid": 1693650,
@@ -51,6 +58,34 @@
       "name": "Woodcutter's hut",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1249130/7d18c54242efa4db78bf37653f1b062b4b49d4d4.jpg"
+    },
+    {
+      "id": "3851530",
+      "appid": 3200290,
+      "name": "Bridge",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3200290/dcdd8cb01e4d643d9d541aecdf27cdd616af6f2c.jpg"
+    },
+    {
+      "id": "3851529",
+      "appid": 3200290,
+      "name": "Runaways",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3200290/83f91d1b30ab11dfce3852a2aa6cd87b5251fdcc.jpg"
+    },
+    {
+      "id": "3851528",
+      "appid": 3200290,
+      "name": "Wando and Candy",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3200290/8438868892117c2977e0de7a70d1889b5fd98d3f.jpg"
+    },
+    {
+      "id": "3851527",
+      "appid": 3200290,
+      "name": "Rooftop",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3200290/d3381eabc9937fb1c81e8b39e05d67e98bc76308.jpg"
     },
     {
       "id": "3707047",
@@ -194,6 +229,24 @@
       "name": "Stickers",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1085040/819d17cf2feabc73ddbbbbe297cd17f308da1f99.jpg"
+    },
+    {
+      "id": "3848829",
+      "appid": 270880,
+      "name": "Late Night Gas Station",
+      "description": "A lonely gas station glows beneath the night sky, standing as a beacon in an undefined stretch of open road. \r\n\r\nTwo powerful American trucks roll in from the darkness, their headlights cutting through the silence as chrome and steel reflect the neon lights",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/270880/16cf31b79f33d036b6d357b4ced65b7f04eb4508.jpg"
+    },
+    {
+      "id": "3847458",
+      "appid": 1601570,
+      "name": "Last Variable",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1601570/4ebd248ded38a5f06dc8176f3166be9cd10bb971.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1601570/98635293c9cea7302f3b941f6dd6020cfba6e298.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1601570/05dfb8ce0ccc356b4f5ff0af24343264f14689d2.mp4",
+      "animated": true
     },
     {
       "id": "3662438",
@@ -613,6 +666,16 @@
       "name": "Burning Street",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/412050/dd4a1593772466eaebf393b5087015c3739ebba3.jpg"
+    },
+    {
+      "id": "3845998",
+      "appid": 1190970,
+      "name": "Sakura Background Profile",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1190970/ae38f3c64ffef927b086510bbc2e4913c246c6ab.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1190970/058894d6ff88823f4fd38895065a9027d9d5b0e2.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1190970/5cd1c735079533a3635fc712214f1ec44d72e9b7.mp4",
+      "animated": true
     },
     {
       "id": "3289697",
@@ -3079,6 +3142,62 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3936530/17be7ca5d591f36e47fc9f311bf4c4adc6485e7b.jpg"
     },
     {
+      "id": "3856402",
+      "appid": 2647680,
+      "name": "Nuclear Blast",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2647680/1378240aed92d95a317b62eea71482e0f6c99960.jpg"
+    },
+    {
+      "id": "3856399",
+      "appid": 2647680,
+      "name": "Carrier Ops",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2647680/cd36862123bf6e1eb0f31f1c5d19da18234aed97.jpg"
+    },
+    {
+      "id": "3856398",
+      "appid": 2647680,
+      "name": "Calm Before the Storm",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2647680/3d02d512a782b48d14d0129368a88b4926f0cda8.jpg"
+    },
+    {
+      "id": "3856401",
+      "appid": 2647680,
+      "name": "Nuclear Winter",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2647680/98964d9e997cc167e7aba7bfa868cd73f43416a9.jpg"
+    },
+    {
+      "id": "3856400",
+      "appid": 2647680,
+      "name": "Blasted Ruins",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2647680/2474b54829d3d65d39c8bb758946bca2a3a40197.jpg"
+    },
+    {
+      "id": "3856397",
+      "appid": 2647680,
+      "name": "Supersonic Bomber",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2647680/b4cd82419dc3e4c1398a2aadb7449b9390172b07.jpg"
+    },
+    {
+      "id": "3856396",
+      "appid": 2647680,
+      "name": "Mobile Launcher",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2647680/a2c0c9e681de952dc2009358a5d9dafcc1880714.jpg"
+    },
+    {
+      "id": "3856395",
+      "appid": 2647680,
+      "name": "Ground Combat",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2647680/578cebed7fc7a3310cbfa24da5c53f876c198e20.jpg"
+    },
+    {
       "id": "2857886",
       "appid": 4144990,
       "name": "Atoms Background",
@@ -3964,6 +4083,14 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2899680/96fdc8868d6f8516213ec7e60aa0fe7f08d7bcc6.jpg"
     },
     {
+      "id": "3848832",
+      "appid": 270880,
+      "name": "Busy Highway",
+      "description": "For some, a highway is just a road connecting two points.\r\n\r\nFor us, truck drivers, it’s where life happens — mile after mile, it feels like home.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/270880/7c1c330a37830f14a2731021880c3b33cc093385.jpg"
+    },
+    {
       "id": "2100578",
       "appid": 4276980,
       "name": "Trees",
@@ -4258,6 +4385,14 @@
       "name": "BG_03",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4157170/f53604228195c4346dcf6a4d8d09c3c5bcdbf7f0.jpg"
+    },
+    {
+      "id": "3848833",
+      "appid": 270880,
+      "name": "Rainy Night Delivery",
+      "description": "No matter the rain, no matter the destination. The delivery has to be made in time and perfect condition!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/270880/e8cd416c68023d93d118457477621e27bc27d927.jpg"
     },
     {
       "id": "2002661",
@@ -128666,62 +128801,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1792250/4e762157e98987e0ca8c9ca430f9d9f25a1fb542.jpg"
     },
     {
-      "id": "159280",
-      "appid": 1802860,
-      "name": "ZiJing Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/6f8ef4273b4e7bb52b4dc754a9541098496ebb72.jpg"
-    },
-    {
-      "id": "159276",
-      "appid": 1802860,
-      "name": "ZhaiMengXi Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/a48f7e8731dbb8d7523c5d7945a9250853b9756c.jpg"
-    },
-    {
-      "id": "159277",
-      "appid": 1802860,
-      "name": "XueMei Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/23a43bea35bf5c68c5bf62ef72c8cfdb290bccbc.jpg"
-    },
-    {
-      "id": "159281",
-      "appid": 1802860,
-      "name": "Ponytail ZiJing Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/47bd36abd0a1033b3cbf7e0c1454f21656a4b313.jpg"
-    },
-    {
-      "id": "159279",
-      "appid": 1802860,
-      "name": "Landlady Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/0737ddb333d1e2eb3ae90af8bd8bb6673958b4f9.jpg"
-    },
-    {
-      "id": "159283",
-      "appid": 1802860,
-      "name": "FangRan Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/09126f4fc10c1fe972f58b2f7da3e8cd4c0911ed.jpg"
-    },
-    {
-      "id": "159278",
-      "appid": 1802860,
-      "name": "Celili Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/05eab5c68424fc3fb8a01187fde938f9be96e7c3.jpg"
-    },
-    {
-      "id": "159282",
-      "appid": 1802860,
-      "name": "CaiZhaoYan Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/97feb35c533f9d6fe01a12b0a55f99521992e9ea.jpg"
-    },
-    {
       "id": "156709",
       "appid": 1358530,
       "name": "The Saborens",
@@ -151218,70 +151297,6 @@
       "description": "American malaise at its finest.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/284160/8ebfba5fa4a40211c292fe30a475e778653dc512.jpg"
-    },
-    {
-      "id": "111836",
-      "appid": 1349120,
-      "name": "Dear nurse background",
-      "description": "Medical world.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/e880efc1a9ffac647258b263d04e18daba748dd7.jpg"
-    },
-    {
-      "id": "111838",
-      "appid": 1349120,
-      "name": "Her background in the park",
-      "description": "That day, I ran into her in a wedding dress.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/a5aab19066faecbb6d94e655ecd5b057c4a44711.jpg"
-    },
-    {
-      "id": "111839",
-      "appid": 1349120,
-      "name": "Tang Li  background",
-      "description": "She was entangled with ribbon.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/cd47cd4d4cb19f0fce1665ba51635225000d078c.jpg"
-    },
-    {
-      "id": "111829",
-      "appid": 1349120,
-      "name": "Ruan Ruan background",
-      "description": "She's not a stalker.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/c899c71247a644d7ea167c60005626f7773efafc.jpg"
-    },
-    {
-      "id": "111834",
-      "appid": 1349120,
-      "name": "Su Man Man background",
-      "description": "School idol.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/64985e61238c490b71dd8f214e6c88ea719e701d.jpg"
-    },
-    {
-      "id": "111837",
-      "appid": 1349120,
-      "name": "Shen Xing Chen background",
-      "description": "Stars are like me",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/49c154c1858bbb0ff8abe374ad627bdacf7be0a0.jpg"
-    },
-    {
-      "id": "111840",
-      "appid": 1349120,
-      "name": "corridor background",
-      "description": "Ruan Ruan is in the corridor.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/2c2ec71d069035e72400e821ef28b56679035832.jpg"
-    },
-    {
-      "id": "111835",
-      "appid": 1349120,
-      "name": "Ying Qian Qian background",
-      "description": "Wait for me after class.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/432e6a63d2eb75c4f6f259c758e962fb406d15d3.jpg"
     },
     {
       "id": "110752",
@@ -179301,38 +179316,6 @@
       "description": "One of the many hideouts of the Bellycutters' thieves' guild.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/665030/2289486ca762a88b2df76ef161eac53ebb1c3451.jpg"
-    },
-    {
-      "id": "92857",
-      "appid": 1215260,
-      "name": "Wang Yiran",
-      "description": "How can I become more confident?",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1215260/c92769d81efe316dd3d8f293b26fd182a06e754b.jpg"
-    },
-    {
-      "id": "92849",
-      "appid": 1215260,
-      "name": "Liu Yue",
-      "description": "Maybe I can perform better?",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1215260/8bec1bedb4e9523dad77a011fb0b57b94641f179.jpg"
-    },
-    {
-      "id": "92879",
-      "appid": 1215260,
-      "name": "Flower married girl",
-      "description": "Don't ignore your existence.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1215260/d567ff33bf29c47af8d9235b4278fb004d2ff544.jpg"
-    },
-    {
-      "id": "92869",
-      "appid": 1215260,
-      "name": "He and his1VS1",
-      "description": "Do you have an idea for a showdown?",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1215260/7a5762e942ecb540e847e354e5827b52b2bcda47.jpg"
     },
     {
       "id": "70640",
@@ -473412,6 +473395,158 @@
       "name": "Smallbirds",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/219740/7439be4f1046a90b567a55a44e973d663f195884.png"
+    },
+    {
+      "id": "159280",
+      "appid": 1802860,
+      "name": "ZiJing Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/6f8ef4273b4e7bb52b4dc754a9541098496ebb72.jpg"
+    },
+    {
+      "id": "159276",
+      "appid": 1802860,
+      "name": "ZhaiMengXi Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/a48f7e8731dbb8d7523c5d7945a9250853b9756c.jpg"
+    },
+    {
+      "id": "159277",
+      "appid": 1802860,
+      "name": "XueMei Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/23a43bea35bf5c68c5bf62ef72c8cfdb290bccbc.jpg"
+    },
+    {
+      "id": "159281",
+      "appid": 1802860,
+      "name": "Ponytail ZiJing Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/47bd36abd0a1033b3cbf7e0c1454f21656a4b313.jpg"
+    },
+    {
+      "id": "159279",
+      "appid": 1802860,
+      "name": "Landlady Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/0737ddb333d1e2eb3ae90af8bd8bb6673958b4f9.jpg"
+    },
+    {
+      "id": "159283",
+      "appid": 1802860,
+      "name": "FangRan Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/09126f4fc10c1fe972f58b2f7da3e8cd4c0911ed.jpg"
+    },
+    {
+      "id": "159278",
+      "appid": 1802860,
+      "name": "Celili Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/05eab5c68424fc3fb8a01187fde938f9be96e7c3.jpg"
+    },
+    {
+      "id": "159282",
+      "appid": 1802860,
+      "name": "CaiZhaoYan Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/97feb35c533f9d6fe01a12b0a55f99521992e9ea.jpg"
+    },
+    {
+      "id": "111836",
+      "appid": 1349120,
+      "name": "Dear nurse background",
+      "description": "Medical world.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/e880efc1a9ffac647258b263d04e18daba748dd7.jpg"
+    },
+    {
+      "id": "111838",
+      "appid": 1349120,
+      "name": "Her background in the park",
+      "description": "That day, I ran into her in a wedding dress.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/a5aab19066faecbb6d94e655ecd5b057c4a44711.jpg"
+    },
+    {
+      "id": "111839",
+      "appid": 1349120,
+      "name": "Tang Li  background",
+      "description": "She was entangled with ribbon.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/cd47cd4d4cb19f0fce1665ba51635225000d078c.jpg"
+    },
+    {
+      "id": "111829",
+      "appid": 1349120,
+      "name": "Ruan Ruan background",
+      "description": "She's not a stalker.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/c899c71247a644d7ea167c60005626f7773efafc.jpg"
+    },
+    {
+      "id": "111834",
+      "appid": 1349120,
+      "name": "Su Man Man background",
+      "description": "School idol.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/64985e61238c490b71dd8f214e6c88ea719e701d.jpg"
+    },
+    {
+      "id": "111837",
+      "appid": 1349120,
+      "name": "Shen Xing Chen background",
+      "description": "Stars are like me",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/49c154c1858bbb0ff8abe374ad627bdacf7be0a0.jpg"
+    },
+    {
+      "id": "111840",
+      "appid": 1349120,
+      "name": "corridor background",
+      "description": "Ruan Ruan is in the corridor.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/2c2ec71d069035e72400e821ef28b56679035832.jpg"
+    },
+    {
+      "id": "111835",
+      "appid": 1349120,
+      "name": "Ying Qian Qian background",
+      "description": "Wait for me after class.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/432e6a63d2eb75c4f6f259c758e962fb406d15d3.jpg"
+    },
+    {
+      "id": "92857",
+      "appid": 1215260,
+      "name": "Wang Yiran",
+      "description": "How can I become more confident?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1215260/c92769d81efe316dd3d8f293b26fd182a06e754b.jpg"
+    },
+    {
+      "id": "92849",
+      "appid": 1215260,
+      "name": "Liu Yue",
+      "description": "Maybe I can perform better?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1215260/8bec1bedb4e9523dad77a011fb0b57b94641f179.jpg"
+    },
+    {
+      "id": "92879",
+      "appid": 1215260,
+      "name": "Flower married girl",
+      "description": "Don't ignore your existence.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1215260/d567ff33bf29c47af8d9235b4278fb004d2ff544.jpg"
+    },
+    {
+      "id": "92869",
+      "appid": 1215260,
+      "name": "He and his1VS1",
+      "description": "Do you have an idea for a showdown?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1215260/7a5762e942ecb540e847e354e5827b52b2bcda47.jpg"
     },
     {
       "id": "75072",

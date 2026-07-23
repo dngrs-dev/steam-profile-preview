@@ -2,14 +2,24 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1224,
-    "saved_count": 1222,
+    "total_count": 1226,
+    "saved_count": 1224,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-20T17:02:04.076882+00:00"
+    "updated_at": "2026-07-23T06:18:30.634797+00:00"
   },
   "data": [
+    {
+      "id": "3847459",
+      "appid": 1601570,
+      "name": "Last Variable",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1601570/edf4ed15030ebe33ea9473a1c9e6600a0da8f19f.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1601570/31dd8894cedc06ba074f2538b973f4b334dc8fcb.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1601570/44b9284f242df2fa350256c913e75c574ad95482.mp4",
+      "animated": true
+    },
     {
       "id": "3570586",
       "appid": 4508340,
@@ -48,6 +58,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3684710/c6f701491cf9efe07f1ec86e1e9622395bd65b5f.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3684710/4ace86ba850647dc5a00eb077220edc6f272be86.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3684710/49c19da2c8b70bb0fd266b39337a24c220c94729.mp4",
+      "animated": true
+    },
+    {
+      "id": "3845999",
+      "appid": 1190970,
+      "name": "Sakura miniprofile",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1190970/df3856af55f762b95c97429cc04e100cd3c37eb8.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1190970/e6c315c8c9a9679271f0351975adc4334123b67b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1190970/d8abebb76ed00ddddad098db2f2969d71fda5dab.mp4",
       "animated": true
     },
     {

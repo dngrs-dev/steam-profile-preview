@@ -2,12 +2,12 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3027,
-    "saved_count": 3024,
+    "total_count": 3029,
+    "saved_count": 3026,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-21T06:13:26.088829+00:00"
+    "updated_at": "2026-07-23T06:18:13.589420+00:00"
   },
   "data": [
     {
@@ -17,6 +17,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/2e4095519dc2295cbe335d489bf29241785ea139.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/5e62e1727d2a00c08291bccf2693162206a28642.jpg",
+      "animated": true
+    },
+    {
+      "id": "3847457",
+      "appid": 1601570,
+      "name": "Jan Scientist",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1601570/ed6b69ba5fd80bfcbdc094f0043c1d2ce9daede4.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1601570/ecb0412cf3aa122e6021a5119265178d59a8fb18.jpg",
       "animated": true
     },
     {
@@ -351,6 +360,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/0e2d24564f0afdf66dbb08939f6a749159df3e0e.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/9a59c1ee518fe85756dc3bac5c239aca322ace13.jpg",
+      "animated": true
+    },
+    {
+      "id": "3845996",
+      "appid": 1190970,
+      "name": "Bessie Sakura Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1190970/bfd9724e3f32a59bd447abdb1141f4d622da5ba6.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1190970/37e76ece921d901b7898b4aded750747efa9ed94.jpg",
       "animated": true
     },
     {

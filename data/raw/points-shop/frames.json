@@ -2,12 +2,12 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 1997,
-    "saved_count": 1995,
+    "total_count": 1998,
+    "saved_count": 1996,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-21T06:13:34.876880+00:00"
+    "updated_at": "2026-07-23T06:18:22.777897+00:00"
   },
   "data": [
     {
@@ -179,6 +179,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2015270/4fd7a32936cb02091db0f7d833d55bafef75c5bb.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2015270/aca67394702df2abd3c2543b2ff1c0d5c384fb5d.png",
+      "animated": true
+    },
+    {
+      "id": "3845997",
+      "appid": 1190970,
+      "name": "Sakura frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1190970/cafcfa191ce2d32dffa357064e5b56d726991308.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1190970/1af6dd7a540bfddcad71230fa8ed35b5aab2ead0.png",
       "animated": true
     },
     {
