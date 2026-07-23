@@ -523,8 +523,10 @@ def add_page_items(
     rows: list[Any],
     by_id: dict[str, dict[str, Any]],
     ordered_ids: list[str],
-) -> int:
-    added = 0
+    loaded_ids: set[str],
+) -> tuple[int, int]:
+    added_to_catalog = 0
+    added_to_page = 0
     for row in rows:
         if not isinstance(row, dict):
             continue
@@ -534,12 +536,16 @@ def add_page_items(
             continue
 
         listing_id = item["listing_id"]
+        if listing_id not in loaded_ids:
+            loaded_ids.add(listing_id)
+            added_to_page += 1
+
         if listing_id not in by_id:
             ordered_ids.append(listing_id)
-            added += 1
+            added_to_catalog += 1
         by_id[listing_id] = item
 
-    return added
+    return added_to_catalog, added_to_page
 
 
 def random_sleep(min_seconds: float, max_seconds: float) -> None:
@@ -574,6 +580,7 @@ def scrape_market_backgrounds(args: argparse.Namespace) -> int:
 
     scrolls_scraped = 0
     stable_scrolls = 0
+    loaded_ids: set[str] = set()
 
     with sync_playwright() as playwright:
         context = playwright.chromium.launch_persistent_context(
@@ -626,11 +633,12 @@ def scrape_market_backgrounds(args: argparse.Namespace) -> int:
                 total_count = max(total_count, parsed_total_count)
                 target_count = target_count_for(total_count, args.limit)
 
-                added = add_page_items(rows, by_id, ordered_ids)
+                added_to_catalog, added_to_page = add_page_items(rows, by_id, ordered_ids, loaded_ids)
                 items = ordered_items(by_id, ordered_ids, target_count)
-                stable_scrolls = stable_scrolls + 1 if added == 0 else 0
+                stable_scrolls = stable_scrolls + 1 if added_to_page == 0 else 0
                 print(
-                    f"Scroll {scrolls_scraped}: {len(rows)} visible cards, {added} new, "
+                    f"Scroll {scrolls_scraped}: {len(rows)} visible cards, "
+                    f"{added_to_page} newly loaded, {added_to_catalog} new to file, "
                     f"{len(items)}/{target_count or '?'} saved, stable={stable_scrolls}/{args.stable_scrolls}."
                 )
 
@@ -742,7 +750,7 @@ def parse_args() -> argparse.Namespace:
         "--stable-scrolls",
         type=int,
         default=DEFAULT_STABLE_SCROLLS,
-        help="Stop after this many consecutive scrolls add no new items.",
+        help="Stop after this many consecutive scrolls load no new visible listing ids.",
     )
     parser.add_argument(
         "--checkpoint-every-scrolls",
