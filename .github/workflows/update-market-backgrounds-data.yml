@@ -50,6 +50,7 @@ jobs:
           if [ -n "${{ inputs.max_scrolls }}" ]; then args+=(--max-scrolls "${{ inputs.max_scrolls }}"); fi
 
           python scripts/steam/browser_scrapers/market_backgrounds_playwright.py \
+            --headless \
             --timeout 180 \
             --delay-min 12 \
             --delay-max 25 \
