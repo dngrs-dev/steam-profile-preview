@@ -2,20 +2,137 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62518,
-    "saved_count": 62404,
+    "total_count": 62544,
+    "saved_count": 62430,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-23T06:17:57.531335+00:00"
+    "updated_at": "2026-07-24T06:11:28.310637+00:00"
   },
   "data": [
+    {
+      "id": "3895164",
+      "appid": 3534790,
+      "name": "Haze",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/bdf8e3e12eaaf9fb959ff450e5b319414b5ae3a0.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/57068d3a456ac6d8e2d214a38a7a458aec754de8.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/b225849e926edb2d5419c1a9062ca859bf6245a5.mp4",
+      "animated": true
+    },
+    {
+      "id": "3895153",
+      "appid": 3534790,
+      "name": "Kitchen",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/e01a8856fa3e8d1fa3a75c6dea968cf27d47a832.jpg"
+    },
+    {
+      "id": "3895157",
+      "appid": 3534790,
+      "name": "Spooky",
+      "description": "That was Mesmer, apparently.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/2cebcb194b40161ce2fb2fd6e8dc7fe097cad16b.jpg"
+    },
+    {
+      "id": "3895158",
+      "appid": 3534790,
+      "name": "Stacks of empty cages",
+      "description": "She would spend a lot of time in this room working on the hurt creatures who'd wind up in her care. Not a single cage would ever be used twice for different animals.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/26910190a9e2264e9603f6b8b8a861a89df87a7d.jpg"
+    },
+    {
+      "id": "3891740",
+      "appid": 4243690,
+      "name": "Embrace The Challange",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4243690/5ba48ec23de28eb2fccb1e7431c9f8b917a06d0a.jpg"
+    },
+    {
+      "id": "3891739",
+      "appid": 4243690,
+      "name": "Narrow Pass",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4243690/cd33674feec8f86eefeee35b826b2c79942c6c4e.jpg"
+    },
+    {
+      "id": "3891738",
+      "appid": 4243690,
+      "name": "BFF - Best Friend Forever",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4243690/884e1fe42181126c8da921917c6ea4570c753246.jpg"
+    },
+    {
+      "id": "3891737",
+      "appid": 4243690,
+      "name": "Dark Forest",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4243690/43146638430e4c376f0f0f6a9e02dcc23f94e07f.jpg"
+    },
+    {
+      "id": "3891736",
+      "appid": 4243690,
+      "name": "Long Way Home",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4243690/3a394f48a39247493e5c73701a83a9efc624a0f2.jpg"
+    },
+    {
+      "id": "3882895",
+      "appid": 3426430,
+      "name": "Heart Cascade",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/26f8357ab7161bf6c48988172eae8025f8c06c6c.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/f7313740608f8ba42c88504f65c8a3235727078a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/6ef922790797ba72b5b16051afabb25affea1b1e.mp4",
+      "animated": true
+    },
+    {
+      "id": "3882894",
+      "appid": 3426430,
+      "name": "Floating Hearts",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/2c99d103f6cdfb2ac4209b658f6a17d1802c3bab.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/f530a11b3c50e9a978d469bb23761495a5a65b61.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/42e4a7674ec617915f2cdd140e167524f5a59b8a.mp4",
+      "animated": true
+    },
+    {
+      "id": "3882888",
+      "appid": 3426430,
+      "name": "Secret Paradise",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/a8bdc691288206eaf7a89ee162b6eb93791bed85.jpg"
+    },
+    {
+      "id": "3882887",
+      "appid": 3426430,
+      "name": "Neon Dreams",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/70aa400164d58c174b0cacc9f51ec40bd99b9764.jpg"
+    },
+    {
+      "id": "3882886",
+      "appid": 3426430,
+      "name": "Velvet Nights",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/e8e11ce0e1ecc6086e39ff43bab585d6d7369e78.jpg"
+    },
     {
       "id": "3851526",
       "appid": 3200290,
       "name": "Lilah and Ray",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3200290/19f983c3859895a26858ccc25b394957b3cf45d0.jpg"
+    },
+    {
+      "id": "3895159",
+      "appid": 3534790,
+      "name": "Attic",
+      "description": "Artefacts, oddities, and prizes that the coven amassed over the years, and even many items from before their time in the house, all tucked away upstairs. None of them wanted to keep the taxidermy downstairs, but it would've been such a waste to throw it away.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/17762003176fbf7f76020656c1bb405fdeaaf72a.jpg"
     },
     {
       "id": "3822506",
@@ -131,6 +248,48 @@
       "name": "Dragonfly in the forest.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1575510/68b838501fdc5799eabdc3e23fb3057d9a7d660a.jpg"
+    },
+    {
+      "id": "3895162",
+      "appid": 3534790,
+      "name": "The awesome key art",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/5080d96c48be59351af9b71a4173dc1991d4af66.jpg"
+    },
+    {
+      "id": "3895154",
+      "appid": 3534790,
+      "name": "Stitches",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/98cd8ac5a0575dc0cc03d0b0af334ce541c01c02.jpg"
+    },
+    {
+      "id": "3895160",
+      "appid": 3534790,
+      "name": "Long, long, Mesmer",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/2a68208c6e88316bc53d52237da904160c74d292.jpg"
+    },
+    {
+      "id": "3895155",
+      "appid": 3534790,
+      "name": "Let's all love Mesmer,,,!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/b90c37da879e45a103de9a57e333858f788c3a00.jpg"
+    },
+    {
+      "id": "3895156",
+      "appid": 3534790,
+      "name": "Forest",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/faade0938785d9616543f177929da67551b2aee4.jpg"
+    },
+    {
+      "id": "3895161",
+      "appid": 3534790,
+      "name": ", Malady, & Mirphie",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/4c963d280a9cd6947058eaf5d8d44b54bd431702.jpg"
     },
     {
       "id": "3668626",
@@ -3732,6 +3891,41 @@
       "description": "Free-style jumping at an old factory",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2608630/32cc96be2b6279891c36caba28e832e9fcedaf94.jpg"
+    },
+    {
+      "id": "3887395",
+      "appid": 4402250,
+      "name": "Rozala & Granute",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4402250/cbf37199cc1b35756f905fc94af100a3dea23f3f.jpg"
+    },
+    {
+      "id": "3887394",
+      "appid": 4402250,
+      "name": "Kory & Rock Andy",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4402250/9891065210654550f99f319db112b58c6acb82e3.jpg"
+    },
+    {
+      "id": "3887393",
+      "appid": 4402250,
+      "name": "Rise N. Cane & John-Zuck",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4402250/c261ebd9b03e89fa92524e1a21c4a1bd64595092.jpg"
+    },
+    {
+      "id": "3887392",
+      "appid": 4402250,
+      "name": "Tichelle",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4402250/fc9391fd2121085a724ec21641e019472bfc32dc.jpg"
+    },
+    {
+      "id": "3887391",
+      "appid": 4402250,
+      "name": "N.A.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4402250/9250729d462d4b41ec4ba247ef43e83695dceeeb.jpg"
     },
     {
       "id": "2441762",

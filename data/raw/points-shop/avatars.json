@@ -2,14 +2,34 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3029,
-    "saved_count": 3026,
+    "total_count": 3031,
+    "saved_count": 3028,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-23T06:18:13.589420+00:00"
+    "updated_at": "2026-07-24T06:11:44.184773+00:00"
   },
   "data": [
+    {
+      "id": "3895140",
+      "appid": 3534790,
+      "name": "Mesmer spin",
+      "description": "The iconic Mesmers Pin from Mesmalie",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/6e754fdc1c3b41b14a2c13f872845114887213b2.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/aac870c326e497b8f163a98d044084076f83ae63.jpg",
+      "animated": true
+    },
+    {
+      "id": "3895141",
+      "appid": 3534790,
+      "name": "Mesmer spooky",
+      "description": "ooooogh she dont look too happy",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/b03a71777154aef2f51e1ee98701f26fbe3b12b1.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/076a37b698345ac3472c7956d2210134084d20a2.jpg",
+      "animated": true
+    },
     {
       "id": "3707050",
       "appid": 4368350,

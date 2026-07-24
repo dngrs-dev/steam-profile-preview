@@ -2,14 +2,51 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 1998,
-    "saved_count": 1996,
+    "total_count": 2002,
+    "saved_count": 2000,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-23T06:18:22.777897+00:00"
+    "updated_at": "2026-07-24T06:11:55.140331+00:00"
   },
   "data": [
+    {
+      "id": "3895139",
+      "appid": 3534790,
+      "name": "Mirror frame",
+      "description": "The mirror, from the hallway, from Mesmer's house, from Mesmalie. Not covered up by any taped pictures!",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/2d4a1ce9bc9dbf280ac92d6731d099979f4e856e.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/53967353e7f6c7e7f95b369cc99878969331d310.png",
+      "animated": true
+    },
+    {
+      "id": "3895163",
+      "appid": 3534790,
+      "name": "Dolls'-eyes",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/1f8befd34e6fd09e6f6e64e309921cf484a4da8e.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/50bba60c7c99da17a4f8281b896c5ccc6fda9f77.png",
+      "animated": true
+    },
+    {
+      "id": "3882899",
+      "appid": 3426430,
+      "name": "Love Pulse",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/aa547c3c090fbdd3461d88936a0d3d06f0def81b.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/505bc3e49cfd085f2ac87f44d93a005df7c9ab05.png",
+      "animated": true
+    },
+    {
+      "id": "3882898",
+      "appid": 3426430,
+      "name": "Heartbeat Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/4ab619750edd1dc0286013e645e1c3ac09ee5742.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/cf2c8883f3c0c5d2bba05182df5bcb9415cbfb1f.png",
+      "animated": true
+    },
     {
       "id": "3707049",
       "appid": 4368350,

@@ -2,14 +2,34 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1226,
-    "saved_count": 1224,
+    "total_count": 1228,
+    "saved_count": 1226,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-23T06:18:30.634797+00:00"
+    "updated_at": "2026-07-24T06:12:02.782614+00:00"
   },
   "data": [
+    {
+      "id": "3882897",
+      "appid": 3426430,
+      "name": "Floating Hearts mini",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/c10f4b7863b2cfde72c7b71e62d5c5082fe6abc2.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/03d8fbe6b1a57fc414097b3972191ef43c5cc072.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/8522f643a4d12ce0ecce79e59819409f3f5f978f.mp4",
+      "animated": true
+    },
+    {
+      "id": "3882896",
+      "appid": 3426430,
+      "name": "Heart Cascade mini",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/d6f7a1146cb234e8c5d7fafcecaa7085bd6804ca.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/b861e97e6c43713531229747376e514c5017d7d3.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/a5facbb90b87826ff840d1b0bd7dde52b3ac0173.mp4",
+      "animated": true
+    },
     {
       "id": "3847459",
       "appid": 1601570,
