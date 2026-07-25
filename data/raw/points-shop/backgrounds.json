@@ -2,14 +2,35 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62544,
-    "saved_count": 62430,
+    "total_count": 62546,
+    "saved_count": 62440,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-24T06:11:28.310637+00:00"
+    "updated_at": "2026-07-25T06:03:30.315537+00:00"
   },
   "data": [
+    {
+      "id": "3932276",
+      "appid": 4169820,
+      "name": "lap pillow",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4169820/413d09ab66559e763d523050f6011289df47c80f.jpg"
+    },
+    {
+      "id": "3932278",
+      "appid": 4169820,
+      "name": "fireworks",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4169820/913266f72a7d0a0780b7b0147faf39178cd9a329.jpg"
+    },
+    {
+      "id": "3932277",
+      "appid": 4169820,
+      "name": "Rooftop",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4169820/9a187149af655591b58d908764d8c519d499e2c6.jpg"
+    },
     {
       "id": "3895164",
       "appid": 3534790,
@@ -127,12 +148,40 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3200290/19f983c3859895a26858ccc25b394957b3cf45d0.jpg"
     },
     {
+      "id": "3932273",
+      "appid": 4169820,
+      "name": "Xingmi's usual clothes",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4169820/b00a2b9fc788f2de2cd17747de76fe1d1ccc99bc.jpg"
+    },
+    {
       "id": "3895159",
       "appid": 3534790,
       "name": "Attic",
       "description": "Artefacts, oddities, and prizes that the coven amassed over the years, and even many items from before their time in the house, all tucked away upstairs. None of them wanted to keep the taxidermy downstairs, but it would've been such a waste to throw it away.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/17762003176fbf7f76020656c1bb405fdeaaf72a.jpg"
+    },
+    {
+      "id": "3932275",
+      "appid": 4169820,
+      "name": "Casual everyday wear",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4169820/8cfa0a1fc56e2c5aa179eab639122d4faaf9dc0a.jpg"
+    },
+    {
+      "id": "3932274",
+      "appid": 4169820,
+      "name": "fashion suit",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4169820/f2722af0fb0208913380c2f767a3d8b677bf3aa0.jpg"
+    },
+    {
+      "id": "3932272",
+      "appid": 4169820,
+      "name": "Hoshimi witch outfit",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4169820/c39fe67bb302a0e4c97fd2171857cc065d8e1899.jpg"
     },
     {
       "id": "3822506",
@@ -474,6 +523,13 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3593520/3240cee1f6e552e7de46471e3ef6a250a12137b9.jpg"
     },
     {
+      "id": "3906358",
+      "appid": 1041840,
+      "name": "Background-Knockback",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/f351ef74da4bed497ebf930817caac892a2975c2.jpg"
+    },
+    {
       "id": "3570587",
       "appid": 4508340,
       "name": "Mint Profile",
@@ -482,6 +538,13 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/69b9efc556d6901fdee243de9dbd02a2b1e70a34.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/0f8be528566756f9232295a35ffe0a1562f0a65d.mp4",
       "animated": true
+    },
+    {
+      "id": "3906357",
+      "appid": 1041840,
+      "name": "Background-Dance",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/b15a479174b7d6635e9b941b1d6b270541a63b16.jpg"
     },
     {
       "id": "3478333",
@@ -1006,6 +1069,13 @@
       "name": "ArcanaB1",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3837620/338928fd144ddd2d654944724ad73e1f98590666.jpg"
+    },
+    {
+      "id": "3906356",
+      "appid": 1041840,
+      "name": "Background-RainNight",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/08f986336899d64076a39ef0fcecf76599402e46.jpg"
     },
     {
       "id": "3280356",
@@ -311726,46 +311796,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/521300/3e5996231504f88db9f10057e21938228582e7d4.jpg"
     },
     {
-      "id": "49843",
-      "appid": 533010,
-      "name": "Ronnie Shanks",
-      "description": "Out for revenge on his ex-pal Harry Carter.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/533010/dc72408fcb9075efb8d7f59c7900559da728ce02.jpg"
-    },
-    {
-      "id": "49808",
-      "appid": 533010,
-      "name": "Jeni",
-      "description": "Hired by Ronnie to get all of his gear back.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/533010/dc52573b8f8b587f0ab52a09e4ddeee229ddeff2.jpg"
-    },
-    {
-      "id": "49714",
-      "appid": 533010,
-      "name": "Palmer",
-      "description": "Hired by Ronnie to get all of his gear back.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/533010/26e901d16222a54ed704ace0489f9d3990e23b3b.jpg"
-    },
-    {
-      "id": "49661",
-      "appid": 533010,
-      "name": "Alysa",
-      "description": "Hired by Ronnie to get all of his gear back.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/533010/43b8e65543885893beb47f8731b96e2e12ec0340.jpg"
-    },
-    {
-      "id": "49615",
-      "appid": 533010,
-      "name": "Solomon",
-      "description": "Hired by Ronnie to get all of his gear back.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/533010/b3d1824786a797e675428ea072a65bfe892a8fa3.jpg"
-    },
-    {
       "id": "66941",
       "appid": 519990,
       "name": "Momiji Maple Tree",
@@ -402684,27 +402714,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/371300/94276906a3e4fbe7a727320fd2316f8cf6a2bf0e.jpg"
     },
     {
-      "id": "48844",
-      "appid": 378480,
-      "name": "Badland Bandits - Workshop",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/378480/ca9142dc4c9aa2cea809299ec926ccfa05fc9d73.jpg"
-    },
-    {
-      "id": "49316",
-      "appid": 378480,
-      "name": "Badland Bandits - Cerberus",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/378480/2c60e5b62e857cb2097ec4936625ad88c36f5301.jpg"
-    },
-    {
-      "id": "49336",
-      "appid": 378480,
-      "name": "Badland Bandits - Assassin",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/378480/cf3ec91dbfae4ddf30bdc196d11307734e8d3eaf.jpg"
-    },
-    {
       "id": "19526",
       "appid": 294040,
       "name": "Bosses 3",
@@ -473589,6 +473598,67 @@
       "name": "Smallbirds",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/219740/7439be4f1046a90b567a55a44e973d663f195884.png"
+    },
+    {
+      "id": "49843",
+      "appid": 533010,
+      "name": "Ronnie Shanks",
+      "description": "Out for revenge on his ex-pal Harry Carter.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/533010/dc72408fcb9075efb8d7f59c7900559da728ce02.jpg"
+    },
+    {
+      "id": "49808",
+      "appid": 533010,
+      "name": "Jeni",
+      "description": "Hired by Ronnie to get all of his gear back.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/533010/dc52573b8f8b587f0ab52a09e4ddeee229ddeff2.jpg"
+    },
+    {
+      "id": "49714",
+      "appid": 533010,
+      "name": "Palmer",
+      "description": "Hired by Ronnie to get all of his gear back.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/533010/26e901d16222a54ed704ace0489f9d3990e23b3b.jpg"
+    },
+    {
+      "id": "49661",
+      "appid": 533010,
+      "name": "Alysa",
+      "description": "Hired by Ronnie to get all of his gear back.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/533010/43b8e65543885893beb47f8731b96e2e12ec0340.jpg"
+    },
+    {
+      "id": "49615",
+      "appid": 533010,
+      "name": "Solomon",
+      "description": "Hired by Ronnie to get all of his gear back.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/533010/b3d1824786a797e675428ea072a65bfe892a8fa3.jpg"
+    },
+    {
+      "id": "48844",
+      "appid": 378480,
+      "name": "Badland Bandits - Workshop",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/378480/ca9142dc4c9aa2cea809299ec926ccfa05fc9d73.jpg"
+    },
+    {
+      "id": "49316",
+      "appid": 378480,
+      "name": "Badland Bandits - Cerberus",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/378480/2c60e5b62e857cb2097ec4936625ad88c36f5301.jpg"
+    },
+    {
+      "id": "49336",
+      "appid": 378480,
+      "name": "Badland Bandits - Assassin",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/378480/cf3ec91dbfae4ddf30bdc196d11307734e8d3eaf.jpg"
     },
     {
       "id": "159280",

@@ -2,14 +2,50 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3031,
-    "saved_count": 3028,
+    "total_count": 3035,
+    "saved_count": 3032,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-24T06:11:44.184773+00:00"
+    "updated_at": "2026-07-25T06:03:46.517047+00:00"
   },
   "data": [
+    {
+      "id": "3906367",
+      "appid": 1041840,
+      "name": "Avatar-Yulia",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/4a3b3ca6573b48d817b0ada2b0c402a24051756d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/3f709125ce0182f62401b25640eadb3710caef44.jpg",
+      "animated": true
+    },
+    {
+      "id": "3906366",
+      "appid": 1041840,
+      "name": "Avatar-Sugar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/1c6fe024b07cf4926fc05272684ac0f9c31daf48.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/c906e43f9844fd9e8375a467ee89894bebb62c22.jpg",
+      "animated": true
+    },
+    {
+      "id": "3906365",
+      "appid": 1041840,
+      "name": "Avatar-Una",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/951937a38bc30f0c59fa9dea8e27ad5734eb0ca1.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/aa810ebf5f32a569191d595d31c36bbb27abe786.jpg",
+      "animated": true
+    },
+    {
+      "id": "3906364",
+      "appid": 1041840,
+      "name": "Avatar-Yukina",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/135f9dbc40e6405a5d7ea1ff4e05c6e888187a72.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/38b7c087dd2fc5defe80bab227491265bc38c45e.jpg",
+      "animated": true
+    },
     {
       "id": "3895140",
       "appid": 3534790,
