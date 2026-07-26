@@ -2,12 +2,12 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62546,
-    "saved_count": 62440,
+    "total_count": 62556,
+    "saved_count": 62450,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-25T06:03:30.315537+00:00"
+    "updated_at": "2026-07-26T06:22:46.357210+00:00"
   },
   "data": [
     {
@@ -734,6 +734,80 @@
       "name": "Dungeon",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3429890/8acfd52bc86937962fc9616426fe40dc66eed599.jpg"
+    },
+    {
+      "id": "3953249",
+      "appid": 1386630,
+      "name": "Yamato Jingu 2",
+      "description": "The innards of Yamato Jingu",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1386630/ffbfee7f1408025942fa2b32112f155187071222.jpg"
+    },
+    {
+      "id": "3953248",
+      "appid": 1386630,
+      "name": "Yamato Jingu 1",
+      "description": "The outside of Yamato Jingu",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1386630/af8440f45cef4c7c9c676091a9833de4dd797c0e.jpg"
+    },
+    {
+      "id": "3953251",
+      "appid": 1386630,
+      "name": "Swimsuit",
+      "description": "Fun on the beach!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1386630/05420f3ec599dec0fbb591a71f69afe05e96c20d.jpg"
+    },
+    {
+      "id": "3953243",
+      "appid": 1386630,
+      "name": "Natsuame no Kodou",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1386630/f388bcc24467fadb8ce8d86c1ee0d2895285390e.jpg"
+    },
+    {
+      "id": "3953245",
+      "appid": 1386630,
+      "name": "Moku Jinja",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1386630/f84013a45445a8c2c774c0f5097fcf299d68b101.jpg"
+    },
+    {
+      "id": "3953247",
+      "appid": 1386630,
+      "name": "Matsuyamajou",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1386630/689d83730e15c1d936859ac3d582f37e2fe870ab.jpg"
+    },
+    {
+      "id": "3953244",
+      "appid": 1386630,
+      "name": "Kouya",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1386630/00678bb0830daa1dee25b913fcfbcec1c087485b.jpg"
+    },
+    {
+      "id": "3953250",
+      "appid": 1386630,
+      "name": "Kinjitou",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1386630/55ed350180b6d27235463e66daa5023be0f1fb19.jpg"
+    },
+    {
+      "id": "3953246",
+      "appid": 1386630,
+      "name": "Genya Kaikou",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1386630/697e9a352ef174c2900241127fa70a209e478c55.jpg"
+    },
+    {
+      "id": "3953252",
+      "appid": 1386630,
+      "name": "Akuma",
+      "description": "Two partners appear... in special fits!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1386630/9a8ea032c3b958a7642e66b754990c8d13b215ae.jpg"
     },
     {
       "id": "3325125",
