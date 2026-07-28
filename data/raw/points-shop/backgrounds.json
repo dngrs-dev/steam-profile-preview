@@ -2,12 +2,12 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62556,
-    "saved_count": 62450,
+    "total_count": 62574,
+    "saved_count": 62479,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-26T06:22:46.357210+00:00"
+    "updated_at": "2026-07-28T06:11:09.603437+00:00"
   },
   "data": [
     {
@@ -32,6 +32,92 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4169820/9a187149af655591b58d908764d8c519d499e2c6.jpg"
     },
     {
+      "id": "4018610",
+      "appid": 1934680,
+      "name": "The Gauntlet",
+      "description": "Battle your way through a Labyrinth of increasingly difficult skirmish matches with randomized settings",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1934680/d9d1b70fb3357b873fb3da52850c5324502b8ec5.jpg"
+    },
+    {
+      "id": "4018605",
+      "appid": 1934680,
+      "name": "The Arena",
+      "description": "Experience the story of Kastor, son of Arkantos, as he faces his greatest challenge yet",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1934680/abba19b242904e4ee8ba359490b819235db8b07a.jpg"
+    },
+    {
+      "id": "4021900",
+      "appid": 2805850,
+      "name": "Men and Erol background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2805850/bbd3088b34b605332bfaa7c2a32a559973e2fbd4.jpg"
+    },
+    {
+      "id": "4021887",
+      "appid": 2805850,
+      "name": "Men_background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2805850/2b97fb015a42054226f4f0829d6276832e8904b3.jpg"
+    },
+    {
+      "id": "4021904",
+      "appid": 2805850,
+      "name": "Men background 2",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2805850/e7ed01672c91fd8369a5211b4ea4bdec14d5d0bc.jpg"
+    },
+    {
+      "id": "4021897",
+      "appid": 2805850,
+      "name": "Wud background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2805850/79234c20ed4dc8b1eb7bc0fbd744de475b730653.jpg"
+    },
+    {
+      "id": "4021902",
+      "appid": 2805850,
+      "name": "Wud background 2",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2805850/12992eff8cba76da44e5c4ff062810a5d3aa88f7.jpg"
+    },
+    {
+      "id": "4021901",
+      "appid": 2805850,
+      "name": "Haad and Men background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2805850/0c3d3f809acaafbe4f3fb9c9efadd6404631c141.jpg"
+    },
+    {
+      "id": "4021898",
+      "appid": 2805850,
+      "name": "Haad background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2805850/762e08b499c0c45e6ccfb2230cf6f3454607a178.jpg"
+    },
+    {
+      "id": "4021899",
+      "appid": 2805850,
+      "name": "Haad and Wud background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2805850/a6294f96b18ffb3a056b2a03756242e48596a705.jpg"
+    },
+    {
+      "id": "4021903",
+      "appid": 2805850,
+      "name": "Erol background 2",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2805850/5a1303c08741877a4e34ed590e7a49657e716bbb.jpg"
+    },
+    {
+      "id": "4021896",
+      "appid": 2805850,
+      "name": "Erol background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2805850/e40282de1cf0e74cf56953f9b9cf0199bad698fd.jpg"
+    },
+    {
       "id": "3895164",
       "appid": 3534790,
       "name": "Haze",
@@ -40,6 +126,69 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/57068d3a456ac6d8e2d214a38a7a458aec754de8.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/b225849e926edb2d5419c1a9062ca859bf6245a5.mp4",
       "animated": true
+    },
+    {
+      "id": "4020401",
+      "appid": 3417490,
+      "name": "Harper+Kate",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3417490/d04515501e3a077bec91f46128600d8b11d11da9.jpg"
+    },
+    {
+      "id": "4020400",
+      "appid": 3417490,
+      "name": "Kate+Olivia",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3417490/5b856d99f693ebd9eb719dfceba4857d879a387e.jpg"
+    },
+    {
+      "id": "4020399",
+      "appid": 3417490,
+      "name": "Barbara+Harper",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3417490/687b274ba5d7c789ea544c656fc6e27e4abc7334.jpg"
+    },
+    {
+      "id": "4019970",
+      "appid": 1641960,
+      "name": "Mantis Attack",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1641960/9a7055db660ddab51c1641f11d26db1e92f2940a.jpg"
+    },
+    {
+      "id": "4019969",
+      "appid": 1641960,
+      "name": "Horizon",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1641960/f1483095c7b0c19db004fb616637d25bb73313f2.jpg"
+    },
+    {
+      "id": "4019968",
+      "appid": 1641960,
+      "name": "Companions",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1641960/f159246498f3bf0af9c9e80ce4dcd975067fc4c8.jpg"
+    },
+    {
+      "id": "4031970",
+      "appid": 4366330,
+      "name": "bestiary",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4366330/e79a732a8c88e8ea9b58f2efcaf901d8fcdfe87d.jpg"
+    },
+    {
+      "id": "4031971",
+      "appid": 4366330,
+      "name": "realm",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4366330/1a505ccc517378c41457d8bc4772f85348d60113.jpg"
+    },
+    {
+      "id": "4031969",
+      "appid": 4366330,
+      "name": "victory",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4366330/7fdcdfd0f09383a9f959318ae05783c054cd803d.jpg"
     },
     {
       "id": "3895153",
@@ -646,6 +795,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2569760/5523ba26e121287e6209f93e8eb0194d8ff48b89.jpg"
     },
     {
+      "id": "3477807",
+      "appid": 2237320,
+      "name": "Jordy Anime",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2237320/4e7592017c84511cc0fefdda2479ececfd444a7e.jpg"
+    },
+    {
+      "id": "3477805",
+      "appid": 2237320,
+      "name": "Jordy Minecart",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2237320/98dc7f998bb110175f46eecaf33d97f07f138ed4.jpg"
+    },
+    {
+      "id": "3477808",
+      "appid": 2237320,
+      "name": "Quarters",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2237320/a8296f9c583156c6d6b29ff7385949887135eedb.jpg"
+    },
+    {
       "id": "3268240",
       "appid": 2209900,
       "name": "A Magical Town",
@@ -962,6 +1132,22 @@
       "name": "Burning Street",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/412050/dd4a1593772466eaebf393b5087015c3739ebba3.jpg"
+    },
+    {
+      "id": "4018604",
+      "appid": 1934680,
+      "name": "The Fall of the Trident",
+      "description": "Follow the story of Arkantos, the Atlantean hero in the titular campaign",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1934680/c72073022c573a4d714bcfaecc5a33cc0c126968.jpg"
+    },
+    {
+      "id": "4018603",
+      "appid": 1934680,
+      "name": "The Celestial Challenge",
+      "description": "Reset every day, the Celestial Challenge calls the most dedicated and skilled warriors",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1934680/f1a8a299aa146108a95fa851522647250df2b2b1.jpg"
     },
     {
       "id": "3845998",
@@ -6712,6 +6898,30 @@
       "name": "Final Message",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/726980/25c81f951ee18c0cb1a73b4752fef63a54cfa416.jpg"
+    },
+    {
+      "id": "4021819",
+      "appid": 3642000,
+      "name": "Short That Baby",
+      "description": "Children are our future--and we have to take advantage of them, before it's too late!!!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3642000/72b8225faab855785ceb2ac1b29a1a26ca033d60.jpg"
+    },
+    {
+      "id": "4021818",
+      "appid": 3642000,
+      "name": "The FutureSee Terminal",
+      "description": "In 3478, FutureSee terminals arrived at locations across the galaxy. It provided the masses with a limited window into major future events... and changed everything.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3642000/4ca472249ec7f427ed219ce48e82245669f7c905.jpg"
+    },
+    {
+      "id": "4021820",
+      "appid": 3642000,
+      "name": "Fix... Everything",
+      "description": "We could make everything better...",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3642000/9aec7191a4380ca0979668752be93a67b9d069b1.jpg"
     },
     {
       "id": "2003462",
@@ -91332,16 +91542,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1556790/5896c99dd2d78520bb2afbecc2a187eb36fa9113.jpg"
     },
     {
-      "id": "234266",
-      "appid": 2287220,
-      "name": "F1® Manager 2023 Animated Background",
-      "point_cost": 2000,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/b994a8040392cae5f944543095bba723266ac476.jpg",
-      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/965ef2f9ef5d2c47ba08bcb9acb30485c0f7a812.webm",
-      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/b49d071fbebd35c1ccd5cd7aa3de491beab3e7a1.mp4",
-      "animated": true
-    },
-    {
       "id": "331908",
       "appid": 874450,
       "name": "Lunacy Background #3",
@@ -91519,55 +91719,6 @@
       "name": "LuloKart",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1415140/9f6b3c57adb2b5eff1b2331378123421f9769eb3.jpg"
-    },
-    {
-      "id": "234254",
-      "appid": 2287220,
-      "name": "Haas",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/6828cd47195b166ff4596ff3842b77dd56282dba.jpg"
-    },
-    {
-      "id": "234253",
-      "appid": 2287220,
-      "name": "Ferrari",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/5ccb0663205a43d049e7e0a44697e203278a5b53.jpg"
-    },
-    {
-      "id": "234252",
-      "appid": 2287220,
-      "name": "Aston Martin",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/fe88e5cde190ada3b3580779fa6ea7722544231f.jpg"
-    },
-    {
-      "id": "234251",
-      "appid": 2287220,
-      "name": "Alpine",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/e6de89a85d347c42f643aad6a59f32f49bcdaea0.jpg"
-    },
-    {
-      "id": "234250",
-      "appid": 2287220,
-      "name": "Alphatauri",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/fd8dd9a9d38a4cbb6b5c326926c1a69c480418c0.jpg"
-    },
-    {
-      "id": "234249",
-      "appid": 2287220,
-      "name": "Alfa Romeo",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/e5c6e67482994e51a59dc59e9d525c781b602611.jpg"
-    },
-    {
-      "id": "234257",
-      "appid": 2287220,
-      "name": "Red Bull Racing",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/210786172bfdb56e68ef272bbe9cd8b7da5b1ae0.jpg"
     },
     {
       "id": "236150",
@@ -91779,27 +91930,6 @@
       "name": "Nuriel Background",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1649740/0592cf9142776525ac0b1d758e520dd52cf33635.jpg"
-    },
-    {
-      "id": "234258",
-      "appid": 2287220,
-      "name": "Williams",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/8ede9300a337182dd86dd5d1b994aef57dd2d7b8.jpg"
-    },
-    {
-      "id": "234256",
-      "appid": 2287220,
-      "name": "Mercedes",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/aa7700629861791b5be100d0cf51e23de9dae340.jpg"
-    },
-    {
-      "id": "234255",
-      "appid": 2287220,
-      "name": "Mclaren",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/35adbd06ab7b9b3fe8dd112baf9674c352e5521d.jpg"
     },
     {
       "id": "232161",
@@ -473672,6 +473802,86 @@
       "name": "Smallbirds",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/219740/7439be4f1046a90b567a55a44e973d663f195884.png"
+    },
+    {
+      "id": "234266",
+      "appid": 2287220,
+      "name": "F1® Manager 2023 Animated Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/b994a8040392cae5f944543095bba723266ac476.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/965ef2f9ef5d2c47ba08bcb9acb30485c0f7a812.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/b49d071fbebd35c1ccd5cd7aa3de491beab3e7a1.mp4",
+      "animated": true
+    },
+    {
+      "id": "234254",
+      "appid": 2287220,
+      "name": "Haas",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/6828cd47195b166ff4596ff3842b77dd56282dba.jpg"
+    },
+    {
+      "id": "234253",
+      "appid": 2287220,
+      "name": "Ferrari",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/5ccb0663205a43d049e7e0a44697e203278a5b53.jpg"
+    },
+    {
+      "id": "234252",
+      "appid": 2287220,
+      "name": "Aston Martin",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/fe88e5cde190ada3b3580779fa6ea7722544231f.jpg"
+    },
+    {
+      "id": "234251",
+      "appid": 2287220,
+      "name": "Alpine",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/e6de89a85d347c42f643aad6a59f32f49bcdaea0.jpg"
+    },
+    {
+      "id": "234250",
+      "appid": 2287220,
+      "name": "Alphatauri",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/fd8dd9a9d38a4cbb6b5c326926c1a69c480418c0.jpg"
+    },
+    {
+      "id": "234249",
+      "appid": 2287220,
+      "name": "Alfa Romeo",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/e5c6e67482994e51a59dc59e9d525c781b602611.jpg"
+    },
+    {
+      "id": "234257",
+      "appid": 2287220,
+      "name": "Red Bull Racing",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/210786172bfdb56e68ef272bbe9cd8b7da5b1ae0.jpg"
+    },
+    {
+      "id": "234258",
+      "appid": 2287220,
+      "name": "Williams",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/8ede9300a337182dd86dd5d1b994aef57dd2d7b8.jpg"
+    },
+    {
+      "id": "234256",
+      "appid": 2287220,
+      "name": "Mercedes",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/aa7700629861791b5be100d0cf51e23de9dae340.jpg"
+    },
+    {
+      "id": "234255",
+      "appid": 2287220,
+      "name": "Mclaren",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/35adbd06ab7b9b3fe8dd112baf9674c352e5521d.jpg"
     },
     {
       "id": "49843",

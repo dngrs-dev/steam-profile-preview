@@ -2,12 +2,12 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2002,
-    "saved_count": 2000,
+    "total_count": 2005,
+    "saved_count": 2004,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-24T06:11:55.140331+00:00"
+    "updated_at": "2026-07-28T06:11:40.995415+00:00"
   },
   "data": [
     {
@@ -63,6 +63,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/60fc3eb1bd628f818cf450c5090c2bd783b70a77.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/aaba41cc590295acbbdfeab51d7059407cdf0d99.png",
+      "animated": true
+    },
+    {
+      "id": "3477803",
+      "appid": 2237320,
+      "name": "Stoic Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2237320/df29fe9631af5911a00772dba320ed4cd9bea459.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2237320/19b69036c71c66c15921ffd78d09c442469ffc03.png",
       "animated": true
     },
     {
@@ -460,6 +469,33 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3902520/62e9da6d5893fa6cb82bc9f8a5d59fa27c9a610e.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3902520/ff96c1ec8aa4a974e2852ed68a8d69d7288fe6f1.png",
+      "animated": true
+    },
+    {
+      "id": "4035183",
+      "appid": 3389200,
+      "name": "Guinea Pig",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3389200/b16d0938348d65fb4c854718ddb6d05708641257.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3389200/dc0842bf6ad8a5e964733c2e7a4c387744ac8ae8.png",
+      "animated": true
+    },
+    {
+      "id": "4035181",
+      "appid": 3389200,
+      "name": "Dumbo Octopus",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3389200/d69f9d3c13f0a3927061cc31ce6326e0e4924fd1.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3389200/6a6274555414038d61dede54480f6fcadddd77a4.png",
+      "animated": true
+    },
+    {
+      "id": "4035182",
+      "appid": 3389200,
+      "name": "Little Pink Bear",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3389200/8fd849a721de81917a9b441a7944e014b257c01f.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3389200/15620e8c4d6660f6ab9ac64a92d7a6d9a1be31e6.png",
       "animated": true
     },
     {
@@ -11102,14 +11138,6 @@
       "animated": true
     },
     {
-      "id": "234264",
-      "appid": 2287220,
-      "name": "F1® Manager 2023 Avatar Frame",
-      "point_cost": 2000,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/3fd29027095cc20276452c666a82ddd66e705f77.png",
-      "animated": true
-    },
-    {
       "id": "236156",
       "appid": 2421780,
       "name": "OS_Frame_4",
@@ -18407,6 +18435,14 @@
       "appid": 683320,
       "name": "test",
       "point_cost": 500
+    },
+    {
+      "id": "234264",
+      "appid": 2287220,
+      "name": "F1® Manager 2023 Avatar Frame",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/3fd29027095cc20276452c666a82ddd66e705f77.png",
+      "animated": true
     }
   ]
 }

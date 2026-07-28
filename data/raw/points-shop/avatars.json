@@ -2,12 +2,12 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3035,
-    "saved_count": 3032,
+    "total_count": 3039,
+    "saved_count": 3037,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-25T06:03:46.517047+00:00"
+    "updated_at": "2026-07-28T06:11:28.409137+00:00"
   },
   "data": [
     {
@@ -109,6 +109,24 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197730/5b8f8e07f429550b6e0759df2efad8f9080834ce.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197730/53ba41d22847329d5b7cdcdebce5f33c7ca223b3.jpg",
+      "animated": true
+    },
+    {
+      "id": "3477817",
+      "appid": 2237320,
+      "name": "Jordy Mining",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2237320/6a4761d2aec95bac196a9e62617c8447f229c2df.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2237320/01accdda8244eecc1ee8cc9d6713d3a8117315f9.jpg",
+      "animated": true
+    },
+    {
+      "id": "3477816",
+      "appid": 2237320,
+      "name": "Jordy Glimmer",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2237320/6f1a2109b4ec5e03a461c074a8e20518a5fb83fb.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2237320/0309af8a75683d7db2b93c10e1bbe7f006b9235a.jpg",
       "animated": true
     },
     {
@@ -737,6 +755,33 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1422650/9fd37ae3a179f8cf1f6c66acac6d03b9f34161e8.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1422650/5d683920b81c3a51ca6fdc54bc32b44f964bf214.jpg",
+      "animated": true
+    },
+    {
+      "id": "4035184",
+      "appid": 3389200,
+      "name": "Gu Huai",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3389200/fc04de6eab8a4a19ee61f254a3d4ff48809c7fb7.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3389200/ad768486a6f3db4e7a4590d8421fe2a1a9da7b62.jpg",
+      "animated": true
+    },
+    {
+      "id": "4035186",
+      "appid": 3389200,
+      "name": "Yan He",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3389200/86a0c542a9edb6672fc88a522064edfee528c9b2.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3389200/d42567f3187dccc1c4e619a0f35b98a1d83e7451.jpg",
+      "animated": true
+    },
+    {
+      "id": "4035185",
+      "appid": 3389200,
+      "name": "Ye Zhuozhuo",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3389200/da00e2c17a36d3fc2378c01edfefe85be3a35a09.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3389200/ecc41191a2f0f5781652b7a676ff529547a8c28e.jpg",
       "animated": true
     },
     {
@@ -16276,15 +16321,6 @@
       "animated": true
     },
     {
-      "id": "234265",
-      "appid": 2287220,
-      "name": "F1® Manager 2023 Animated Avatar",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/74dc22271a36a501f339f359f566bddc78fe41c7.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/554cc4ea1674abf163e25d1811e55b9807aabf34.jpg",
-      "animated": true
-    },
-    {
       "id": "234319",
       "appid": 2258940,
       "name": "Kanade Icon",
@@ -28138,6 +28174,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/632360/0595eb3f6eec475794cc0bc756a879e74c7b69c8.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/632360/27569c5b3ed30144c8e665db23614d66c6d61725.png",
+      "animated": true
+    },
+    {
+      "id": "234265",
+      "appid": 2287220,
+      "name": "F1® Manager 2023 Animated Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/74dc22271a36a501f339f359f566bddc78fe41c7.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/554cc4ea1674abf163e25d1811e55b9807aabf34.jpg",
       "animated": true
     }
   ]
