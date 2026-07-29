@@ -2,12 +2,12 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2005,
-    "saved_count": 2004,
+    "total_count": 2006,
+    "saved_count": 2005,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-28T06:11:40.995415+00:00"
+    "updated_at": "2026-07-29T06:15:35.789796+00:00"
   },
   "data": [
     {
@@ -54,6 +54,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/ef9d5f90ba335b9c933c06cc615e8887fedd347e.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/c2254448957def42fff25167c791dcb431fe85e3.png",
+      "animated": true
+    },
+    {
+      "id": "4062569",
+      "appid": 4162040,
+      "name": "Eous",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/22d71a413d998fda213e484b30c2d53b4ffcb2ee.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/ee37dabd576d99f60dce15775b661642d33d8ee3.png",
       "animated": true
     },
     {

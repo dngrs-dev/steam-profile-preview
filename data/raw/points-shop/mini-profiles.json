@@ -2,12 +2,12 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1228,
-    "saved_count": 1226,
+    "total_count": 1229,
+    "saved_count": 1227,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-24T06:12:02.782614+00:00"
+    "updated_at": "2026-07-29T06:15:42.327333+00:00"
   },
   "data": [
     {
@@ -28,6 +28,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/d6f7a1146cb234e8c5d7fafcecaa7085bd6804ca.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/b861e97e6c43713531229747376e514c5017d7d3.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/a5facbb90b87826ff840d1b0bd7dde52b3ac0173.mp4",
+      "animated": true
+    },
+    {
+      "id": "4062575",
+      "appid": 4162040,
+      "name": "Coexisting With the Hollows",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/38bcc85b74c125751d221cb3d62344dbac5e872a.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/b7838a47c83551cd011f5b2a2beb2c63a7414e6e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/8df8a41a7b4e02890a33f8f61c0a5a8bd8feea30.mp4",
       "animated": true
     },
     {

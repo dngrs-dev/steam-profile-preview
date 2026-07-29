@@ -2,12 +2,12 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62574,
-    "saved_count": 62479,
+    "total_count": 62575,
+    "saved_count": 62480,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-28T06:11:09.603437+00:00"
+    "updated_at": "2026-07-29T06:15:09.309707+00:00"
   },
   "data": [
     {
@@ -670,6 +670,16 @@
       "name": "Arcanum - Noir",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3593520/3240cee1f6e552e7de46471e3ef6a250a12137b9.jpg"
+    },
+    {
+      "id": "4062574",
+      "appid": 4162040,
+      "name": "Random Play: Open for Business",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/df10f241a1d83c00881e8570e6656ba98ac5cb50.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/07d7b5e50b64bf24a802fbb64aef28c01b680713.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/61499bb06664a25e1919d142070f79628118d4ce.mp4",
+      "animated": true
     },
     {
       "id": "3906358",

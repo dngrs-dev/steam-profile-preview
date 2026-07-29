@@ -2,12 +2,12 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3039,
-    "saved_count": 3037,
+    "total_count": 3043,
+    "saved_count": 3041,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-28T06:11:28.409137+00:00"
+    "updated_at": "2026-07-29T06:15:24.981108+00:00"
   },
   "data": [
     {
@@ -91,6 +91,42 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1575510/b4e24b3db4469f2fec7304409e3f32770760e5ea.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1575510/20a3233c7ab5776f77241824c13b5c3d5336d4f5.jpg",
+      "animated": true
+    },
+    {
+      "id": "4062570",
+      "appid": 4162040,
+      "name": "Belle",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/ae853679337fcc262c18b4059f6ab6a06fbf0b95.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/3547f5f36e0ce524946c797baa1d19bbae7b85dd.jpg",
+      "animated": true
+    },
+    {
+      "id": "4062571",
+      "appid": 4162040,
+      "name": "Wise",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/448e2efede30b6136383f641c6aa45443948f25f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/daa1e918c7a5b9348a914d0e3de54b0e9fc13727.jpg",
+      "animated": true
+    },
+    {
+      "id": "4062572",
+      "appid": 4162040,
+      "name": "Eous",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/44c2da4e7850b09a816a2707e694a3e8e8fb389b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/5f88a4bf12cd99bffb4528c7bd8a3dc2c7fceecb.jpg",
+      "animated": true
+    },
+    {
+      "id": "4062573",
+      "appid": 4162040,
+      "name": "Fairy",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/a0295b0fc47e3ab1527e0d37bbe65f7ac8694477.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/5b7c0e00e70cc4e0192c84803b94456e6708e9eb.jpg",
       "animated": true
     },
     {
