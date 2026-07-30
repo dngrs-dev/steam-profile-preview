@@ -2,14 +2,24 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3043,
-    "saved_count": 3041,
+    "total_count": 3049,
+    "saved_count": 3047,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-29T06:15:24.981108+00:00"
+    "updated_at": "2026-07-30T06:07:22.087504+00:00"
   },
   "data": [
+    {
+      "id": "4062657",
+      "appid": 3186040,
+      "name": "DetectiveTaffy",
+      "description": "I'm watching!",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/2bbe8fd0274f80f3b093d450fe1b0e9ee6e0a4a6.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/60ddc5e2a6bfd26ef41acf02c4ac58ad4fd9ad79.jpg",
+      "animated": true
+    },
     {
       "id": "3906367",
       "appid": 1041840,
@@ -85,6 +95,24 @@
       "animated": true
     },
     {
+      "id": "4062664",
+      "appid": 3186040,
+      "name": "1883TaffyJump",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/90ce847fef147481b22ec1176254838143dbf383.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/06695ec5296b1c6f693f17697a0f34101998c9bc.jpg",
+      "animated": true
+    },
+    {
+      "id": "4062666",
+      "appid": 3186040,
+      "name": "DetectiveBlink",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/27ad3e07f828583fc41bbbb69b623f9718517388.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/f7239a894df47ea5c55ec9a8de218d3ebab2fc06.jpg",
+      "animated": true
+    },
+    {
       "id": "3682081",
       "appid": 1575510,
       "name": "Flight of the butterfly",
@@ -127,6 +155,35 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/a0295b0fc47e3ab1527e0d37bbe65f7ac8694477.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/5b7c0e00e70cc4e0192c84803b94456e6708e9eb.jpg",
+      "animated": true
+    },
+    {
+      "id": "4062659",
+      "appid": 3186040,
+      "name": "BunnyTaffy",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/055af74cfa610dcf79ab800a4f150ed227a2b7cd.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/c7cf26b9e19a4b061428853f012f7480b9970bbb.jpg",
+      "animated": true
+    },
+    {
+      "id": "4062658",
+      "appid": 3186040,
+      "name": "1883Taffy",
+      "description": "Old-Timer",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/d6fbae08b00702ec8623aca8e805e7ffa1be92ef.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/1125ec083142a559500e04e927c724438fdc2c0b.jpg",
+      "animated": true
+    },
+    {
+      "id": "4062660",
+      "appid": 3186040,
+      "name": "IdolTaffy",
+      "description": "Sparkling Idol!",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/1f74d3feb4ba76042b8ade3ebfd2d10480210527.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/19896ebf254c1824ba8298423f4aa139b2efa5d3.jpg",
       "animated": true
     },
     {

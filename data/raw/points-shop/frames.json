@@ -2,14 +2,24 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2006,
-    "saved_count": 2005,
+    "total_count": 2010,
+    "saved_count": 2009,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-29T06:15:35.789796+00:00"
+    "updated_at": "2026-07-30T06:07:33.028413+00:00"
   },
   "data": [
+    {
+      "id": "4062667",
+      "appid": 3186040,
+      "name": "TFC",
+      "description": "TFC Delivery Is on the Way",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/706afbbfd60595a04c2070c89451a52672a3210e.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/0e122bf0dbfbb1df19662839aba635fed29ecc3c.png",
+      "animated": true
+    },
     {
       "id": "3895139",
       "appid": 3534790,
@@ -66,12 +76,39 @@
       "animated": true
     },
     {
+      "id": "4062655",
+      "appid": 3186040,
+      "name": "Taffy’s Sunglasses and Cowlick",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/bf8ed2afd75c6f1a0f819bd45f8cfd85887f2ede.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/bcac3cee93007bab0b9c0a55985131fdd24b3f16.png",
+      "animated": true
+    },
+    {
       "id": "3570584",
       "appid": 4508340,
       "name": "Mint Frame",
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/60fc3eb1bd628f818cf450c5090c2bd783b70a77.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/aaba41cc590295acbbdfeab51d7059407cdf0d99.png",
+      "animated": true
+    },
+    {
+      "id": "4062663",
+      "appid": 3186040,
+      "name": "Taffy’s Sunglasses and Cowlick With Border",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/8346a4db6ae0050f6e4ddf6252131c2eb8ffea44.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/17d41b18abd873a5bc28261fc09442bb8b37ac99.png",
+      "animated": true
+    },
+    {
+      "id": "4062656",
+      "appid": 3186040,
+      "name": "TaffyBall",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/4b90253a66218759cd3b052386899c9ba9a74b9a.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/a7a524553a1a0ba740098c416baee61e869a8f4b.png",
       "animated": true
     },
     {

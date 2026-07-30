@@ -2,14 +2,59 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62575,
-    "saved_count": 62480,
+    "total_count": 62589,
+    "saved_count": 62494,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-29T06:15:09.309707+00:00"
+    "updated_at": "2026-07-30T06:07:05.861212+00:00"
   },
   "data": [
+    {
+      "id": "4062833",
+      "appid": 4453300,
+      "name": "Coffee Break",
+      "description": "A peaceful close-up of latte art, a slice of cake, and a quiet moment at the café counter.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4453300/41d303827d1ae9df89415969ec5971705e83c96e.jpg"
+    },
+    {
+      "id": "4062832",
+      "appid": 4453300,
+      "name": "The Perfect Pour",
+      "description": "A barista carefully finishes a latte as the morning sun streams through the café window.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4453300/73527e573311ac285bc80a8513353d8ca2227984.jpg"
+    },
+    {
+      "id": "4062831",
+      "appid": 4453300,
+      "name": "Golden Hour Café",
+      "description": "A warm café interior bathed in golden sunlight, with fresh coffee and cake waiting on the counter.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4453300/cd40b7d0f23d52d6dc5fa9bb52856dd7fdb2e2ff.jpg"
+    },
+    {
+      "id": "4062892",
+      "appid": 3883970,
+      "name": "Mia",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3883970/0f7958be8eb1064ae3f351189c0e2b48237d53e8.jpg"
+    },
+    {
+      "id": "4062891",
+      "appid": 3883970,
+      "name": "Jane",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3883970/84c42f5036601d4ef340f5a9b2b7fb2788a40afd.jpg"
+    },
+    {
+      "id": "4062890",
+      "appid": 3883970,
+      "name": "Lisa",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3883970/7fdcf497ecb0224b1cd4c90356b3ccab1dcfd9f5.jpg"
+    },
     {
       "id": "3932276",
       "appid": 4169820,
@@ -297,6 +342,29 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3200290/19f983c3859895a26858ccc25b394957b3cf45d0.jpg"
     },
     {
+      "id": "4062654",
+      "appid": 3186040,
+      "name": "French Fry Mountain",
+      "description": "We Love Fries",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/64bd7a2b2cb3a613805c0dc2a87d7eff786a2959.jpg"
+    },
+    {
+      "id": "4062653",
+      "appid": 3186040,
+      "name": "The Taffy Files",
+      "description": "I Want to Believe.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/08ce01c65e7e0ff9b7f2963918cb8fc560627654.jpg"
+    },
+    {
+      "id": "4062633",
+      "appid": 3186040,
+      "name": "Taffy's Town",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/3c486bc518822d47e64155ea94152925889eb937.jpg"
+    },
+    {
       "id": "3932273",
       "appid": 4169820,
       "name": "Xingmi's usual clothes",
@@ -352,6 +420,34 @@
       "name": "Silly Problems",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1693650/8e64db888b6f99fce73a7c2f4c22141f1b3d7dc4.jpg"
+    },
+    {
+      "id": "4062708",
+      "appid": 2524850,
+      "name": "Emi - Ramen Delivery Express",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2524850/286144fdd81a59ca76c57f27eabcfda2b4210a72.jpg"
+    },
+    {
+      "id": "4062709",
+      "appid": 2524850,
+      "name": "Fernando - You Don't Know About Denshattack!?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2524850/66a24374a7238f02c9820f8fd9f605f406844410.jpg"
+    },
+    {
+      "id": "4062710",
+      "appid": 2524850,
+      "name": "Emi - Master Denshattacker!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2524850/cac60ba9dc5d4ea1d91c42f8205e6e94670b5882.jpg"
+    },
+    {
+      "id": "4062707",
+      "appid": 2524850,
+      "name": "Emi - Hop on Board!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2524850/ac7c78942bcffc42ba59bec0b5c9b149f19cdee4.jpg"
     },
     {
       "id": "3793878",
@@ -687,6 +783,16 @@
       "name": "Background-Knockback",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/f351ef74da4bed497ebf930817caac892a2975c2.jpg"
+    },
+    {
+      "id": "4062661",
+      "appid": 3186040,
+      "name": "TaffyScroll",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/5cc14218eba1571bf1a9d2d4962efbb9f876578f.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/6388b891e459765531be4e36ddae89e4a7a71e1d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/8ed84240e91e25bba0ae036c3e85dacaa1256475.mp4",
+      "animated": true
     },
     {
       "id": "3570587",
