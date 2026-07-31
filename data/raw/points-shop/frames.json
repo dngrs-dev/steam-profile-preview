@@ -2,12 +2,12 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2010,
-    "saved_count": 2009,
+    "total_count": 2011,
+    "saved_count": 2010,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-30T06:07:33.028413+00:00"
+    "updated_at": "2026-07-31T06:32:17.793607+00:00"
   },
   "data": [
     {
@@ -55,6 +55,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/4ab619750edd1dc0286013e645e1c3ac09ee5742.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426430/cf2c8883f3c0c5d2bba05182df5bcb9415cbfb1f.png",
+      "animated": true
+    },
+    {
+      "id": "4063327",
+      "appid": 2091020,
+      "name": "Aran",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/6b9ef91fc9867134ee9f607929d53be971629ba6.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/9ee1c66c9428990801798507b12e067092a4c866.png",
       "animated": true
     },
     {

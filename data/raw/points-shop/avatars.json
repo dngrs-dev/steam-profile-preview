@@ -2,12 +2,12 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3049,
-    "saved_count": 3047,
+    "total_count": 3050,
+    "saved_count": 3048,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-30T06:07:22.087504+00:00"
+    "updated_at": "2026-07-31T06:32:06.106196+00:00"
   },
   "data": [
     {
@@ -247,6 +247,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197750/6c606f8e248deeef62630e5643c0441a5103c55b.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197750/1e27fce2c75b05cb5e744f9670e7956581f869c0.jpg",
+      "animated": true
+    },
+    {
+      "id": "4063326",
+      "appid": 2091020,
+      "name": "Aran",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/0fea5e483433274a43e7ad970b5172cde3eb509d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/a68ea6f1bd06e21a3a13502e61df6a217699cf17.jpg",
       "animated": true
     },
     {

@@ -2,14 +2,38 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62589,
-    "saved_count": 62494,
+    "total_count": 62623,
+    "saved_count": 62528,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-30T06:07:05.861212+00:00"
+    "updated_at": "2026-07-31T06:31:48.964065+00:00"
   },
   "data": [
+    {
+      "id": "4063421",
+      "appid": 4824420,
+      "name": "The Veiled Meridian",
+      "description": "A drowned gothic city waits beneath a violet eclipse while lanterns mark the road to its sealed gate.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4824420/4e83d39e1c6c917daa35e81adf7dd34bd4be3e3a.jpg"
+    },
+    {
+      "id": "4063420",
+      "appid": 4824420,
+      "name": "The Ember March",
+      "description": "A black-stone citadel burns beyond the final bridge while the road below disappears into ash.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4824420/dbff47f4da4030ace4d3a6fd63b681a8695818f4.jpg"
+    },
+    {
+      "id": "4063422",
+      "appid": 4824420,
+      "name": "Beyond the Last Bridge",
+      "description": "A shattered path climbs through the star-filled abyss toward a celestial gate that has never opened.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4824420/f1969ece873b2314d1124a1e6b263f86f247bd96.jpg"
+    },
     {
       "id": "4062833",
       "appid": 4453300,
@@ -35,6 +59,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4453300/cd40b7d0f23d52d6dc5fa9bb52856dd7fdb2e2ff.jpg"
     },
     {
+      "id": "4063286",
+      "appid": 2116510,
+      "name": "The Way Down",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2116510/746a9a9aad0964b1be17ff8291a4220119be20a6.jpg"
+    },
+    {
+      "id": "4063284",
+      "appid": 2116510,
+      "name": "The Titan",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2116510/2c1c06a127c45cf48c36422ccfdf15a32eb2ce99.jpg"
+    },
+    {
+      "id": "4063285",
+      "appid": 2116510,
+      "name": "The Void",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2116510/3b8ff66c2406dc66e672c78b4219083fd6ad47ed.jpg"
+    },
+    {
       "id": "4062892",
       "appid": 3883970,
       "name": "Mia",
@@ -54,6 +99,86 @@
       "name": "Lisa",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3883970/7fdcf497ecb0224b1cd4c90356b3ccab1dcfd9f5.jpg"
+    },
+    {
+      "id": "4063497",
+      "appid": 3203710,
+      "name": "Watcher",
+      "description": "She looks up from the paperwork, luminous eyes measuring you.\r\nSo you’re my last flyboy. I’m used to my fresh grads looking a little… fresher.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3203710/f063b5af433a79d6557ef1aba5edfec1230f35f8.jpg"
+    },
+    {
+      "id": "4063492",
+      "appid": 3203710,
+      "name": "cocker spaniel",
+      "description": "There are *nobles*, dear, and nobles. We are very much the second. She giggles, raising her glass in a toast.\r\nYou can walk across our lands on a good day, and most of it consists of slopes only a mountain goat could love. Generations of playing it safe has sadly not made us *great*, even by the rustic metrics of Navarre.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3203710/9b93fbbba0ab844f95451d3b4cf2b81549245856.jpg"
+    },
+    {
+      "id": "4063489",
+      "appid": 3203710,
+      "name": "Tigress",
+      "description": "I *am* a catgirl. Bespoke work from Shinsei Biotek. Nothing but the best for the Shogun’s son. \r\n\r\nMay Heaven curse his name.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3203710/155e8d3909c25a338047278b0465cf4ac559b24b.jpg"
+    },
+    {
+      "id": "4063488",
+      "appid": 3203710,
+      "name": "The Lioness",
+      "description": "There is a grace to her movements, though it's anyone's guess how much is instinct and how much is honed by etiquette teachers.\r\nA living work of art, somewhat out of place out here in the Dark.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3203710/f16b4d986485efa856fedddd5ee05f4cf975dd7f.jpg"
+    },
+    {
+      "id": "4063496",
+      "appid": 3203710,
+      "name": "Killer",
+      "description": "Rare that we live past 35. Mom made it to 42, but at some point even Imperial tech wasn't enough to make it *worth* living for her. Dad made it to 32, though it's anyone's guess if that was cancer or Kaiyaku. Probably a bit of both.\r\nAnd you?\r\nA couple of minor issues, so far; skin cancer, easily fixed. Eventually it'll catch up with me… it always does.\r\nThat sucks.\r\nWelcome to Shima, Lieutenant. Even when I manage to escape the place it will still, eventually, kill me.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3203710/f5401301dfef052f6f79fc47b017142444ecb8f8.jpg"
+    },
+    {
+      "id": "4063495",
+      "appid": 3203710,
+      "name": "Huntress",
+      "description": "The more corrupt the state, the more laws it makes.\r\nAin’t that the truth, Centurion. The question is what do *we* do about it?\r\nWe… change it, Sir.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3203710/dcdb026a2b223baefe1728c9442e2a4c455ab35e.jpg"
+    },
+    {
+      "id": "4063491",
+      "appid": 3203710,
+      "name": "Golden Retriever",
+      "description": "Yeah. I’m a total gym bunny. Have been since I was, like, five? If I don’t get at least a couple of hours of hard exercise every day I start bouncing off the walls.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3203710/4935028bf5937cecd6bb74fbddf1e1b3c52d02c9.jpg"
+    },
+    {
+      "id": "4063494",
+      "appid": 3203710,
+      "name": "Dove",
+      "description": "Hesitantly she gets up, moving closer to you.\r\nAn irresistible whisper telling me that either of us could be gone tomorrow, and all that would remain would be my regrets.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3203710/b4e0c143af2f5a270692c646c0f79c35b7b535f1.jpg"
+    },
+    {
+      "id": "4063493",
+      "appid": 3203710,
+      "name": "Dobermann",
+      "description": "Relaxed, draped against the counter of the bar, talking about her horses and her childhood, you catch a glimpse of the girl beneath the mask of the Noble. Still a predator, but one temporarily happy and sated.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3203710/c293c99237ce6cb488bb23b4afbb2933af9797aa.jpg"
+    },
+    {
+      "id": "4063490",
+      "appid": 3203710,
+      "name": "Kitten",
+      "description": "You examine her; bronze hair surrounding a heart-shaped face, with a cute button nose and big green eyes.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3203710/f79b9e41c5ce5c5b1b5a9ba57ab5b47693af6dda.jpg"
     },
     {
       "id": "3932276",
@@ -292,6 +417,16 @@
       "name": "Long Way Home",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4243690/3a394f48a39247493e5c73701a83a9efc624a0f2.jpg"
+    },
+    {
+      "id": "4063324",
+      "appid": 2091020,
+      "name": "Aran",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/23fb93f587a2d1f13d78a49e81a3b3b471afe35d.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/82e64877a7048350707c8589c539e212380b66f7.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/4ac47ae9b358b154f9f75982f01fd88d4e0ade6c.mp4",
+      "animated": true
     },
     {
       "id": "3882895",
@@ -812,6 +947,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/b15a479174b7d6635e9b941b1d6b270541a63b16.jpg"
     },
     {
+      "id": "4063385",
+      "appid": 2400510,
+      "name": "VIP Area",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2400510/cdde00460f71c92f2822f6c286f00fe073ea5fed.jpg"
+    },
+    {
+      "id": "4063384",
+      "appid": 2400510,
+      "name": "Casino",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2400510/b16fa01a71c0f267d056226bc8f2dd84c71d6878.jpg"
+    },
+    {
+      "id": "4063383",
+      "appid": 2400510,
+      "name": "Tavern",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2400510/b00c33e8d1fd982403d378f885252ed4ccb230c7.jpg"
+    },
+    {
       "id": "3478333",
       "appid": 4500270,
       "name": "War Room",
@@ -909,6 +1065,13 @@
       "description": "\"I have grown weary of taking lives in the name of distant lords who know nothing of our lives. I do not care about gold, but I care about the freedom it can bring me.\"",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2569760/5523ba26e121287e6209f93e8eb0194d8ff48b89.jpg"
+    },
+    {
+      "id": "4063312",
+      "appid": 2091020,
+      "name": "Blades of Fire Key Art",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/a79d81af3a7a9c1d008270cecb212c03807d072a.jpg"
     },
     {
       "id": "3477807",
@@ -1274,6 +1437,20 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1190970/058894d6ff88823f4fd38895065a9027d9d5b0e2.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1190970/5cd1c735079533a3635fc712214f1ec44d72e9b7.mp4",
       "animated": true
+    },
+    {
+      "id": "4063310",
+      "appid": 2091020,
+      "name": "Blades of Fire Environment",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/aa2ad23be92044d840762e9bffbd2fe2106a01ed.jpg"
+    },
+    {
+      "id": "4063311",
+      "appid": 2091020,
+      "name": "Aran and Adso",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/8c35901848f2bf8ea4c1c4882f8581ac588977ac.jpg"
     },
     {
       "id": "3289697",
@@ -2597,6 +2774,13 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3541590/c07faf2f80f76cf84b61ebce9d15ed8939984e0c.jpg"
     },
     {
+      "id": "4063115",
+      "appid": 2213700,
+      "name": "Lu",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2213700/ed2bee07e1262ffa3bf0b5b8eba69357c7bce40c.jpg"
+    },
+    {
       "id": "3125093",
       "appid": 3946810,
       "name": "So close yet tender",
@@ -3274,6 +3458,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4271160/ccbcc9a22d514d0e2c12daba0b3d9e17b9f8c05d.jpg"
     },
     {
+      "id": "4063295",
+      "appid": 3139570,
+      "name": "Faith and Hope",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3139570/6c0d983d6287a9f06b3e5988eb5adc65d8b65476.jpg"
+    },
+    {
+      "id": "4063294",
+      "appid": 3139570,
+      "name": "Rising from the Ocean",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3139570/32a610c973eb8cc18af47238f4ff7a55dc7e478d.jpg"
+    },
+    {
+      "id": "4063293",
+      "appid": 3139570,
+      "name": "Skulls",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3139570/11f301392415e4bf87d3df99ce71049f06e59ca7.jpg"
+    },
+    {
       "id": "2858537",
       "appid": 2169930,
       "name": "Boldo, the Bydo Cruiser",
@@ -3913,6 +4118,20 @@
       "name": "90s is King",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3552140/d009fd2fe99e88c386f8a3eb36cf9ce4a3f0e86b.jpg"
+    },
+    {
+      "id": "4063116",
+      "appid": 2213700,
+      "name": "Imployees",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2213700/e4f87bb16170c51fef800504eb354c8afc3cd262.jpg"
+    },
+    {
+      "id": "4063113",
+      "appid": 2213700,
+      "name": "Lili",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2213700/88b99151e1a3549b61f52b54f3a3977875666fea.jpg"
     },
     {
       "id": "2528135",
@@ -6289,6 +6508,41 @@
       "name": "It Had To Be Done",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3634520/47ff70e382d54025e1f3115bd330f16920740283.jpg"
+    },
+    {
+      "id": "4063224",
+      "appid": 4668890,
+      "name": "BackgroundGameStore",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4668890/3052c57b10ec3d0a7f048a43d8ab6a9c48cd8ce7.jpg"
+    },
+    {
+      "id": "4063223",
+      "appid": 4668890,
+      "name": "BackgroundTobacco",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4668890/2dd248c2deb25f2a8c552d55dafab5a5b638ec66.jpg"
+    },
+    {
+      "id": "4063222",
+      "appid": 4668890,
+      "name": "BackgroundComputer",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4668890/c0e9c220d9edabf672c30ea0c6ec78f8653f323c.jpg"
+    },
+    {
+      "id": "4063221",
+      "appid": 4668890,
+      "name": "BackgroundPlant",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4668890/9edbc6cad381c40eceb2ed2ef3b8d0a8a709612e.jpg"
+    },
+    {
+      "id": "4063220",
+      "appid": 4668890,
+      "name": "BackgroundSunglasses",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4668890/d24b9983ecb2947895d5bc31bc9deee1b45be15f.jpg"
     },
     {
       "id": "1785434",
