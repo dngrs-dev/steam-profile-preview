@@ -2,14 +2,68 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3050,
-    "saved_count": 3048,
+    "total_count": 3056,
+    "saved_count": 3054,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-31T06:32:06.106196+00:00"
+    "updated_at": "2026-08-01T06:16:52.543612+00:00"
   },
   "data": [
+    {
+      "id": "4063931",
+      "appid": 4643090,
+      "name": "SWEET LILITH",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/782247923946ef60c11f13855db13e8d4d3f38b8.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/5517312477e1f001f853f1aac93aff878917a386.jpeg",
+      "animated": true
+    },
+    {
+      "id": "4063933",
+      "appid": 4643090,
+      "name": "THINKING LILITH",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/fdcccbfbc766df3e032c72769f35831de438fd73.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/37ef511203d8752ccb5f8566a0dbc853eb334d3a.jpeg",
+      "animated": true
+    },
+    {
+      "id": "4063934",
+      "appid": 4643090,
+      "name": "SMILING LILITH",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/8c320621bca524cc0f862afa3ca5a89122661785.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/887b4e2393c9334ac2fef9b3e70c18cbb879e1a2.jpeg",
+      "animated": true
+    },
+    {
+      "id": "4063936",
+      "appid": 4643090,
+      "name": "GIGGLING LILITH",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/52725af9270a4a56d540f135bda33475ec3729ff.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/2076ee35112b6f7974e759422a85ab2b2e9f6c83.jpg",
+      "animated": true
+    },
+    {
+      "id": "4063932",
+      "appid": 4643090,
+      "name": "GAZING LILITH",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/00ec8acc76b5831d3c394e9431a6068b4390a7fe.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/78262cc8826c454526846a5aeb47984140db92ea.jpeg",
+      "animated": true
+    },
+    {
+      "id": "4063937",
+      "appid": 4643090,
+      "name": "DROWSY LILITH",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/23183fd9f854453575f4a3aec2e4f44bd0e0ced5.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/2a250f78f99c74cda08a67d09e35a74238155aad.jpeg",
+      "animated": true
+    },
     {
       "id": "4062657",
       "appid": 3186040,

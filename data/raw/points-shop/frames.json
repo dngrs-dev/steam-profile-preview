@@ -2,12 +2,12 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2011,
-    "saved_count": 2010,
+    "total_count": 2014,
+    "saved_count": 2013,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-31T06:32:17.793607+00:00"
+    "updated_at": "2026-08-01T06:17:03.530273+00:00"
   },
   "data": [
     {
@@ -18,6 +18,33 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/706afbbfd60595a04c2070c89451a52672a3210e.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/0e122bf0dbfbb1df19662839aba635fed29ecc3c.png",
+      "animated": true
+    },
+    {
+      "id": "4063945",
+      "appid": 4643090,
+      "name": "Winter Snow",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/a295f9601b77ac2251d0bf7cb1525d59c65061f8.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/6a4721ebb4e6e09d8b43634e227f122ca7150568.png",
+      "animated": true
+    },
+    {
+      "id": "4063946",
+      "appid": 4643090,
+      "name": "Strawberry Ice-cream",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/5cfdcd53eca1325d7e9dfec7c1d8d05acb688924.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/f4f13ef9b0248d68cd4cc87909ae924cadc951fc.png",
+      "animated": true
+    },
+    {
+      "id": "4063947",
+      "appid": 4643090,
+      "name": "Cloud Cotton Candy",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/8fe7be4cc81b441ea90578c3fa675e819d9b362b.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/31e8a31992faea377d91b100cbd48d861348e3a6.png",
       "animated": true
     },
     {

@@ -2,14 +2,34 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1231,
-    "saved_count": 1229,
+    "total_count": 1233,
+    "saved_count": 1231,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-31T06:32:25.161558+00:00"
+    "updated_at": "2026-08-01T06:17:10.248865+00:00"
   },
   "data": [
+    {
+      "id": "4063943",
+      "appid": 4643090,
+      "name": "My room",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/59a44c860a1a38997fd4edb86e708930afff9206.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/b96169b9d100b5f73045709d0c62cf67df33a97e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/79680df06d43ae743cb036095b0d306a580022d3.mp4",
+      "animated": true
+    },
+    {
+      "id": "4063944",
+      "appid": 4643090,
+      "name": "Lilith & Courtyard",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/8e0d891cc878ef26cecf5c1d08f07dd8e86b41d4.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/f28c50713c80c357c5584844adf54e5e5682c44a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/a10758919b26c7a4b1d2ff71eddc4d3b7b6e2d0a.mp4",
+      "animated": true
+    },
     {
       "id": "3882897",
       "appid": 3426430,

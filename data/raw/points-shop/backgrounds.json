@@ -2,14 +2,46 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62623,
-    "saved_count": 62528,
+    "total_count": 62646,
+    "saved_count": 62551,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-07-31T06:31:48.964065+00:00"
+    "updated_at": "2026-08-01T06:16:36.713711+00:00"
   },
   "data": [
+    {
+      "id": "4063930",
+      "appid": 4643090,
+      "name": "Your room",
+      "description": "It's your room and Lilith live in there.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/04ab5d1a698193448c17c905d6a45e4eac539099.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/04657c1ae9aed95972b91d3ab6f0f3f27d9278dd.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/5a35c66ea58b78d9f463b466eaa3d126b38ae78f.mp4",
+      "animated": true
+    },
+    {
+      "id": "4063948",
+      "appid": 4643090,
+      "name": "Night Sky",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/bd24e725ac410f667b742fb87968a90029be9485.jpg"
+    },
+    {
+      "id": "4063950",
+      "appid": 4643090,
+      "name": "My Lilith",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/04ab5d1a698193448c17c905d6a45e4eac539099.jpg"
+    },
+    {
+      "id": "4063949",
+      "appid": 4643090,
+      "name": "Afternoon Tea in the Courtyard",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/140f0cf328610cf36da19ddcb019a94e52a2995f.jpg"
+    },
     {
       "id": "4063421",
       "appid": 4824420,
@@ -33,6 +65,35 @@
       "description": "A shattered path climbs through the star-filled abyss toward a celestial gate that has never opened.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4824420/f1969ece873b2314d1124a1e6b263f86f247bd96.jpg"
+    },
+    {
+      "id": "4064014",
+      "appid": 312220,
+      "name": "Ancient Aqueduct",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/312220/dedf5c58fa12de019ccbbcb7368fa85eac3232a2.jpg"
+    },
+    {
+      "id": "4064013",
+      "appid": 312220,
+      "name": "Underground Sanctuary",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/312220/a024dbba7a702f6b43d26701f08b2ffd91f47efe.jpg"
+    },
+    {
+      "id": "4064012",
+      "appid": 312220,
+      "name": "Ancient Floating Ruins",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/312220/0b76341504c44efa1ed2ad4699a94bda44d16b02.jpg"
+    },
+    {
+      "id": "4064028",
+      "appid": 1699710,
+      "name": "Who am I？",
+      "description": "There is no longer a “you” or an “I.”",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1699710/ad259b466658b559fb46e24960d0ed3d089f8e86.jpg"
     },
     {
       "id": "4062833",
@@ -361,6 +422,22 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4366330/7fdcdfd0f09383a9f959318ae05783c054cd803d.jpg"
     },
     {
+      "id": "4064030",
+      "appid": 1699710,
+      "name": "God Says",
+      "description": "You can hear them.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1699710/aa54bf9d6786d93e844b697a8c1914ceac76c923.jpg"
+    },
+    {
+      "id": "4064029",
+      "appid": 1699710,
+      "name": "Observation Chamber",
+      "description": "The Light Copper Observation Chamber where people experience stories that aren't their own.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1699710/8dcce2c4755e48b5fd910e53db86b4e944de97b7.jpg"
+    },
+    {
       "id": "3895153",
       "appid": 3534790,
       "name": "Kitchen",
@@ -606,6 +683,86 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1249130/7d18c54242efa4db78bf37653f1b062b4b49d4d4.jpg"
     },
     {
+      "id": "4063909",
+      "appid": 3047510,
+      "name": "Whol Wheet Profile Background",
+      "description": "If you slide him a drink he'll catch it, and if he doesn't his shadow will.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3047510/b0ee1975540a72452ebe3e1a567512b4f11e8156.jpg"
+    },
+    {
+      "id": "4063904",
+      "appid": 3047510,
+      "name": "Tortino Profile Background",
+      "description": "Teorija Tortino, who likes to find scary figures in video footage.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3047510/1adc711d2f928ac8ebd344fb9dc21a0ab3abbf21.jpg"
+    },
+    {
+      "id": "4063905",
+      "appid": 3047510,
+      "name": "Pekarović Profile Background",
+      "description": "We like to call him Peka. He finds various uncreative ways to make money.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3047510/f5ba3b8bc339a9776fe9b993189ae16fa9731011.jpg"
+    },
+    {
+      "id": "4063907",
+      "appid": 3047510,
+      "name": "Palanta Profile Background",
+      "description": "He'll gladly improve your steam profile!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3047510/6ce17e243045f750442883212cb511c6688537ab.jpg"
+    },
+    {
+      "id": "4063910",
+      "appid": 3047510,
+      "name": "Mezel Profile Background",
+      "description": "Big guy with strong arms.\r\nArm so Blocky.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3047510/4fc5674f767bf11feae18cb520d6df672d0bcd0c.jpg"
+    },
+    {
+      "id": "4063908",
+      "appid": 3047510,
+      "name": "Kaygano Background",
+      "description": "She's the most bug-like of all the Super Myths.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3047510/5d6e8e5cb17c2a0adfe1cf290aafbfa91c09bc26.jpg"
+    },
+    {
+      "id": "4063912",
+      "appid": 3047510,
+      "name": "Hlevlings Profile Background",
+      "description": "Just the ten of us.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3047510/8bd40a25391ca4e2c89b49a7f0a7c6100db78258.jpg"
+    },
+    {
+      "id": "4063903",
+      "appid": 3047510,
+      "name": "Hlev Profile Background",
+      "description": "Hlev looking cool in the background of the best case.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3047510/cf34cad25550557b80576adaf23b5317655145d2.jpg"
+    },
+    {
+      "id": "4063906",
+      "appid": 3047510,
+      "name": "Engine No. 9 Profile Background",
+      "description": "Everyone's favorite machine myth.\r\nWe didn't ask it to pose like that.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3047510/63ed3db60046d6426ee949ebc461a65a04405bcc.jpg"
+    },
+    {
+      "id": "4063911",
+      "appid": 3047510,
+      "name": "Blues Profile Background",
+      "description": "∩  ∩\r\n(O . O)\r\nAren't you lucky!\r\nWell, I'll take a nap on your profile, now.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3047510/13680ea08af2f488a5d51ad395d6f01e5b4a8349.jpg"
+    },
+    {
       "id": "3851530",
       "appid": 3200290,
       "name": "Bridge",
@@ -817,6 +974,27 @@
       "name": "Stickers",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1085040/819d17cf2feabc73ddbbbbe297cd17f308da1f99.jpg"
+    },
+    {
+      "id": "4063767",
+      "appid": 1368140,
+      "name": "Pirate Band",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1368140/a8b4c9ebd9dfd6ff5ab8c605a8e09a056b48aa1d.jpg"
+    },
+    {
+      "id": "4063768",
+      "appid": 1368140,
+      "name": "Wrecked",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1368140/666ba8f4ab17fc7cadc75aaba6b1302e066f5615.jpg"
+    },
+    {
+      "id": "4063769",
+      "appid": 1368140,
+      "name": "There Be Monsters",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1368140/283c9400fd4b3c5d7a6ef280beb09087f5a4a4f1.jpg"
     },
     {
       "id": "3848829",
