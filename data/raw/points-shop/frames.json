@@ -2,12 +2,12 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2014,
-    "saved_count": 2013,
+    "total_count": 2018,
+    "saved_count": 2017,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-01T06:17:03.530273+00:00"
+    "updated_at": "2026-08-02T06:20:21.694422+00:00"
   },
   "data": [
     {
@@ -85,6 +85,33 @@
       "animated": true
     },
     {
+      "id": "4064098",
+      "appid": 4182030,
+      "name": "Jukai Maze Ryoushi Dance Double Version",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/f58bf75efbf4b6f6935d5340962ad345aac9b2ef.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/65072c7b51c73f91560cffc9003c97d79760a216.png",
+      "animated": true
+    },
+    {
+      "id": "4064072",
+      "appid": 4182030,
+      "name": "Jukai Maze Shimotsuki Dance",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/0f5b39a13f7909b1d17a599613d2517be08343b3.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/9f269e0f275b91bf68c81238fd28d5dbef72699e.png",
+      "animated": true
+    },
+    {
+      "id": "4064071",
+      "appid": 4182030,
+      "name": "Jukai Maze Ryoushi Dance",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/76c4e5836f8c89aa0a126b0bd1d9942520feef42.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/7553ce30632e9377dfc71076cdd1aaf9439a530d.png",
+      "animated": true
+    },
+    {
       "id": "4063327",
       "appid": 2091020,
       "name": "Aran",
@@ -145,6 +172,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/4b90253a66218759cd3b052386899c9ba9a74b9a.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/a7a524553a1a0ba740098c416baee61e869a8f4b.png",
+      "animated": true
+    },
+    {
+      "id": "4064133",
+      "appid": 3675470,
+      "name": "Jellyfish",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/f41fecfdb568be16488c58199479ceee1f49d873.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/49e3ae7da4dac4c9467eb9c26ebd8db29bc14961.png",
       "animated": true
     },
     {

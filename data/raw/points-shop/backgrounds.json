@@ -2,14 +2,70 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62646,
-    "saved_count": 62551,
+    "total_count": 62675,
+    "saved_count": 62580,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-01T06:16:36.713711+00:00"
+    "updated_at": "2026-08-02T06:19:54.795316+00:00"
   },
   "data": [
+    {
+      "id": "4064239",
+      "appid": 701040,
+      "name": "All Your Friends Are Back!",
+      "description": "...Sort of!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/701040/c1fd4abe23e4a2e3a23367933100d1373ec49fd4.jpg"
+    },
+    {
+      "id": "4064241",
+      "appid": 701040,
+      "name": "Heart of The Station",
+      "description": "Sees through your tough exterior to the weakness within.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/701040/b33a1aaff1cbfa2af770255cecd3c81c034de634.jpg"
+    },
+    {
+      "id": "4064240",
+      "appid": 701040,
+      "name": "Defense Buddies",
+      "description": "Does a reasonably good job keeping invaders OUT of the station heart.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/701040/37de13cd852fe75b4edbce8d0fb92f2c1544b4fb.jpg"
+    },
+    {
+      "id": "4064238",
+      "appid": 701040,
+      "name": "Egg-Poaching Thugs and Buddies",
+      "description": "Considering how many there are around, you wouldn't expect these weird dragon eggs to be terribly valuable.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/701040/738430ab58d63c86213473f41eb658779cc30f8f.jpg"
+    },
+    {
+      "id": "4064237",
+      "appid": 701040,
+      "name": "Liyx Soldiers and Buddies",
+      "description": "They said you can't have the core in the negotiations! Stop blowing up their stuff!!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/701040/4d8ad4c0625cdcfe84cbd35f51f4472c723b82f3.jpg"
+    },
+    {
+      "id": "4064236",
+      "appid": 701040,
+      "name": "Plant Buddies",
+      "description": "Royal Beetles on all sides!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/701040/11b60a35a9c9680e79c315babcf2622ff1a7a979.jpg"
+    },
+    {
+      "id": "4064235",
+      "appid": 701040,
+      "name": "Ocean Buddies",
+      "description": "A collection of swim-friends and swim-enemies. Mostly enemies, though.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/701040/1d225dfda2339b5906b08bbd797f9490c2866f3c.jpg"
+    },
     {
       "id": "4063930",
       "appid": 4643090,
@@ -461,6 +517,76 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/26910190a9e2264e9603f6b8b8a861a89df87a7d.jpg"
     },
     {
+      "id": "4064090",
+      "appid": 4182030,
+      "name": "Ryoushi is here",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/e5a7dcd41327a8486955f58b366b880c4bc2689b.jpg"
+    },
+    {
+      "id": "4064089",
+      "appid": 4182030,
+      "name": "Ryoushi&Shimotsuki",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/bb1e48a6892b6f251ca8527d296c6c8e39114134.jpg"
+    },
+    {
+      "id": "4064088",
+      "appid": 4182030,
+      "name": "Kisugi",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/25941990cf2fedde1e832e3df0346515bdebd7f2.jpg"
+    },
+    {
+      "id": "4064087",
+      "appid": 4182030,
+      "name": "Spring",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/5d1dade19b0ba85920b27d9309086b657460b15b.jpg"
+    },
+    {
+      "id": "4064086",
+      "appid": 4182030,
+      "name": "New Life",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/54e8a1f2b307537ad22f8b83281214a78408e60a.jpg"
+    },
+    {
+      "id": "4064085",
+      "appid": 4182030,
+      "name": "Maple",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/a4322ef0b8ce409db1d3953190e452255884b6c8.jpg"
+    },
+    {
+      "id": "4064084",
+      "appid": 4182030,
+      "name": "June",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/a6d54158c1beccd1112e94103bd0049957c43131.jpg"
+    },
+    {
+      "id": "4064083",
+      "appid": 4182030,
+      "name": "Harvest Time",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/3f47c51ab9d77f6cb5e69745f8b0236e77fd28d6.jpg"
+    },
+    {
+      "id": "4064082",
+      "appid": 4182030,
+      "name": "Valentine",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/8bef58b6bb0035be22d95a6881192a38e882a4dd.jpg"
+    },
+    {
+      "id": "4064081",
+      "appid": 4182030,
+      "name": "Torii",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/5e421362df1a16274434e9fe753ba56afd610922.jpg"
+    },
+    {
       "id": "3891740",
       "appid": 4243690,
       "name": "Embrace The Challange",
@@ -836,6 +962,17 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1575510/68b838501fdc5799eabdc3e23fb3057d9a7d660a.jpg"
     },
     {
+      "id": "4064134",
+      "appid": 3675470,
+      "name": "Suzu_AnimationBG",
+      "description": "If your display scaling is set to 100% or higher, the left and right edges of the profile background may be cropped.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/c10a1373c83fc5d02b290ab1470cf79214c4e095.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/8d4dd66cfd6200819717d4ac76d5222676eab985.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/68e1d3c60240c994ff45d28cddba7edcec762218.mp4",
+      "animated": true
+    },
+    {
       "id": "3895162",
       "appid": 3534790,
       "name": "The awesome key art",
@@ -976,6 +1113,41 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1085040/819d17cf2feabc73ddbbbbe297cd17f308da1f99.jpg"
     },
     {
+      "id": "4064311",
+      "appid": 3167280,
+      "name": "Ikarus Parkour - Aero",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3167280/b0c2844388f6e9ffdef752f9a2e6ed3a832a16e5.jpg"
+    },
+    {
+      "id": "4064309",
+      "appid": 3167280,
+      "name": "Ikarus Parkour - 250M",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3167280/6ab24f87f314abd11bebccccfaa4894ee34f9428.jpg"
+    },
+    {
+      "id": "4064310",
+      "appid": 3167280,
+      "name": "Ikarus Parkour - Clouds",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3167280/d041e650d997e8a722f3fa433b6aa0aef223d8fc.jpg"
+    },
+    {
+      "id": "4064313",
+      "appid": 3167280,
+      "name": "Ikarus Parkour - Next step",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3167280/aa475d0e7f583873ea6fa221ce628d2cf3841ff0.jpg"
+    },
+    {
+      "id": "4064308",
+      "appid": 3167280,
+      "name": "Ikarus Parkour - Ground",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3167280/09e133e0367e7a98d107372adf60c9b495b2013a.jpg"
+    },
+    {
       "id": "4063767",
       "appid": 1368140,
       "name": "Pirate Band",
@@ -1020,6 +1192,48 @@
       "name": "Necronomicon",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2009860/a06202e412952c93f9c07aec3441b39f3abbe2f8.jpg"
+    },
+    {
+      "id": "4064122",
+      "appid": 3675470,
+      "name": "Tory",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/31d38f0ebdec859aa0a978b101a156f95371b3b2.jpg"
+    },
+    {
+      "id": "4064121",
+      "appid": 3675470,
+      "name": "Chrissy",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/561d648f6b89fbd92378fdecfb4406bf43ef88b2.jpg"
+    },
+    {
+      "id": "4064120",
+      "appid": 3675470,
+      "name": "Kitty",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/e43587635483d49aa932beaa3f5462b69835196d.jpg"
+    },
+    {
+      "id": "4064119",
+      "appid": 3675470,
+      "name": "Lulu",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/3c5a6f1d5c08d31379a5f8fb19b37a1a3f37ea73.jpg"
+    },
+    {
+      "id": "4064118",
+      "appid": 3675470,
+      "name": "Retro",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/97e586e39d60209a6fbda28963cba5beaf79cad7.jpg"
+    },
+    {
+      "id": "4064117",
+      "appid": 3675470,
+      "name": "Suze",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/5f8f3ecf64fd30c1f007053a3ce31dcfb1ba3a6e.jpg"
     },
     {
       "id": "3680255",

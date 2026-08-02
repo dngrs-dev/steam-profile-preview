@@ -2,12 +2,12 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1233,
-    "saved_count": 1231,
+    "total_count": 1235,
+    "saved_count": 1233,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-01T06:17:10.248865+00:00"
+    "updated_at": "2026-08-02T06:20:28.367505+00:00"
   },
   "data": [
     {
@@ -28,6 +28,26 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/8e0d891cc878ef26cecf5c1d08f07dd8e86b41d4.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/f28c50713c80c357c5584844adf54e5e5682c44a.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/a10758919b26c7a4b1d2ff71eddc4d3b7b6e2d0a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4064099",
+      "appid": 4182030,
+      "name": "Campfire",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/2212f5f82a7e5aa2de5f0318f82fa04f50501fdb.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/97d0a53ef6e22a5d208afb997d93615d066f9506.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/6e10e14eb6ff4989643a1587c6098860b15e0bbe.mp4",
+      "animated": true
+    },
+    {
+      "id": "4064097",
+      "appid": 4182030,
+      "name": "Tree shadow",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/64c5596976c0db0867cbbb2cb39bf0f51e471d98.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/da292ece56a1953f7eba743bc7b5524e569b8340.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/fee226cf8b092781a8438530501d3395829ef7dd.mp4",
       "animated": true
     },
     {

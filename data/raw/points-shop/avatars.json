@@ -2,12 +2,12 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3056,
-    "saved_count": 3054,
+    "total_count": 3063,
+    "saved_count": 3061,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-01T06:16:52.543612+00:00"
+    "updated_at": "2026-08-02T06:20:10.714008+00:00"
   },
   "data": [
     {
@@ -128,6 +128,24 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/b03a71777154aef2f51e1ee98701f26fbe3b12b1.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/076a37b698345ac3472c7956d2210134084d20a2.jpg",
+      "animated": true
+    },
+    {
+      "id": "4064095",
+      "appid": 4182030,
+      "name": "Jukai Maze Shimotsuki Dance",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/103fc40c2431986c39e4caff6622ad7a74246343.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/3e7553afb3a0d9535c152359e489ac4e46cab9bb.jpg",
+      "animated": true
+    },
+    {
+      "id": "4064094",
+      "appid": 4182030,
+      "name": "Jukai Maze Ryoushi Dance",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/5e86438ee9c2ff55cf7ae333f76b6a4754a5c503.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4182030/9a6ee8aaa34d3ddf973686f7f9623680a1cbaae8.jpg",
       "animated": true
     },
     {
@@ -292,6 +310,51 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/a4bc841d02dfe5ca0d7a96e17a6534c84cca0faa.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/098a8492bed02f7fe22cd67d04d0b18f30fbb71e.jpg",
+      "animated": true
+    },
+    {
+      "id": "4064132",
+      "appid": 3675470,
+      "name": "Chrissy",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/febb872e3d1c58e3d4ea03525139655d5946a804.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/18751a6a26050ced2e8775681d464b2266997b7d.jpg",
+      "animated": true
+    },
+    {
+      "id": "4064131",
+      "appid": 3675470,
+      "name": "Kitty",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/876836a044cd503686dedf3a799c97d384fa08bd.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/03cb95b44a494e4293780e424f767b61e4e9bb43.jpg",
+      "animated": true
+    },
+    {
+      "id": "4064130",
+      "appid": 3675470,
+      "name": "Lulu",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/12d159111edf81ae7d0d4f26369add7edd5322cf.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/f8ee619a43aaccd4aa7be29819d1d973965f8665.jpg",
+      "animated": true
+    },
+    {
+      "id": "4064129",
+      "appid": 3675470,
+      "name": "Retro",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/7ba2e737d1826ae3f2e8718ad6212fdf18dff056.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/27311ab8771310ce19795ff9065b639e2d0efac6.jpg",
+      "animated": true
+    },
+    {
+      "id": "4064128",
+      "appid": 3675470,
+      "name": "Suze",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/c91d1d84253334e0d84534191a7ee2f43c9f6b94.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/ea224dfb63c99c74ae90991cee12bcdff4673e9d.jpg",
       "animated": true
     },
     {
