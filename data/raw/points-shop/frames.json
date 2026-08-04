@@ -2,14 +2,54 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2018,
-    "saved_count": 2017,
+    "total_count": 2023,
+    "saved_count": 2022,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-02T06:20:21.694422+00:00"
+    "updated_at": "2026-08-04T06:12:46.677132+00:00"
   },
   "data": [
+    {
+      "id": "4065116",
+      "appid": 4500270,
+      "name": "Obsidian",
+      "description": "Cooled from something that used to be catastrophic.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/b129be7e5f573916b20796744be5f7a72119d909.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/d89259316627c0dfc9c7b252a37e7bf8a60b6b77.png",
+      "animated": true
+    },
+    {
+      "id": "4065115",
+      "appid": 4500270,
+      "name": "Naval Brass",
+      "description": "Polished by six generations of steady hands.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/8868d37ba1ee17a013f83c8b97aaaf947575c51f.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/23d433ad095f0baf0428d5586ca754575d704019.png",
+      "animated": true
+    },
+    {
+      "id": "4065114",
+      "appid": 4500270,
+      "name": "Carbon Weave",
+      "description": "Light, black, and stronger than it looks.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/ae437146a5ce247ecd48445e4f5fbf8868be0e3a.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/6f10020b6c60311a3bfdc6c8543fbc1a42309404.png",
+      "animated": true
+    },
+    {
+      "id": "4065113",
+      "appid": 4500270,
+      "name": "Global Hegemon",
+      "description": "Awarded by no one. Taken.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/41000b391a83b8713ee7814a655af5b585ac0080.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/5ad6971eb7823c93457a07aa064cb522e4537798.png",
+      "animated": true
+    },
     {
       "id": "4062667",
       "appid": 3186040,
@@ -18,6 +58,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/706afbbfd60595a04c2070c89451a52672a3210e.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/0e122bf0dbfbb1df19662839aba635fed29ecc3c.png",
+      "animated": true
+    },
+    {
+      "id": "4064879",
+      "appid": 4197790,
+      "name": "System Interface",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197790/2edcf4b0c797cfdeedf985fdb7a6b6540bc45a9e.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197790/c989ca8bf148ce9fa56db4994b9c55b1bb804c88.png",
       "animated": true
     },
     {

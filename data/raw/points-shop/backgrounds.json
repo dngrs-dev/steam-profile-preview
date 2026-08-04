@@ -2,14 +2,76 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62675,
-    "saved_count": 62580,
+    "total_count": 62698,
+    "saved_count": 62603,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-02T06:19:54.795316+00:00"
+    "updated_at": "2026-08-04T06:12:19.606594+00:00"
   },
   "data": [
+    {
+      "id": "4065023",
+      "appid": 1883840,
+      "name": "个人资料背景2",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1883840/9e058a05ce334aad86e9ef7241357e6a4e6ec9e7.jpg"
+    },
+    {
+      "id": "4065022",
+      "appid": 1883840,
+      "name": "个人资料背景1",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1883840/394505fcdefca7a080687cf6d0ff9500649ed0b2.jpg"
+    },
+    {
+      "id": "4065021",
+      "appid": 1883840,
+      "name": "个人资料背景",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1883840/95be38986a6e1dd902321cdd1d044439d5e499f3.jpg"
+    },
+    {
+      "id": "4065103",
+      "appid": 4147690,
+      "name": "Mazet",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4147690/add7d2624476d24434e2d05cb5f74fa0d22bde3d.jpg"
+    },
+    {
+      "id": "4065102",
+      "appid": 4147690,
+      "name": "Aengbo & Seno",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4147690/e8d5da6fd3e0608581838921711dec0a8891d616.jpg"
+    },
+    {
+      "id": "4065101",
+      "appid": 4147690,
+      "name": "Moa & Hajiyu",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4147690/0cf7e00d72e08c46b1f1a72a2a9ff6b7525c28fc.jpg"
+    },
+    {
+      "id": "4065047",
+      "appid": 3371260,
+      "name": "Night (Animated)",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/ad5accd15345d8eac222018bb5f9cd378fbbc551.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/ed451e6c8ca40a9d60fe7b1676e519fcf72b968e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/7244189192b6ab3b00e8cc4a367b8726804966ec.mp4",
+      "animated": true
+    },
+    {
+      "id": "4065048",
+      "appid": 3371260,
+      "name": "Day (Animated)",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/5ba83b96fd44e245c381a53a54d1409685aa0efc.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/48df27638c7b43306677bcb8b19b123c036307f0.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/7eb693f6fe3adbaa30cdf4d3a167c0725904bf51.mp4",
+      "animated": true
+    },
     {
       "id": "4064239",
       "appid": 701040,
@@ -121,6 +183,58 @@
       "description": "A shattered path climbs through the star-filled abyss toward a celestial gate that has never opened.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4824420/f1969ece873b2314d1124a1e6b263f86f247bd96.jpg"
+    },
+    {
+      "id": "4065000",
+      "appid": 604030,
+      "name": "Stary Eyes",
+      "description": "A space in the universe for us",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/604030/23cc12eb427f88656877492ec369aa38b765c712.jpg"
+    },
+    {
+      "id": "4065001",
+      "appid": 604030,
+      "name": "Neon Streets",
+      "description": "The bustling neon streets of a Warped Reality",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/604030/34a9999c59cd56a9da50cab365daec7559e5a451.jpg"
+    },
+    {
+      "id": "4065002",
+      "appid": 604030,
+      "name": "Cyberspace",
+      "description": "The reality that had yet to become warped",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/604030/09dadcf9ea8fb5ecd2c648ef70bb0c1b44ea816d.jpg"
+    },
+    {
+      "id": "4065037",
+      "appid": 3371260,
+      "name": "Day",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/69c5e94c16f12a717fa52e2a87d4a12263ba9902.jpg"
+    },
+    {
+      "id": "4065035",
+      "appid": 3371260,
+      "name": "Day (With Characters)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/bcf08de95e6c01bb58e322a24137ee255745e628.jpg"
+    },
+    {
+      "id": "4065036",
+      "appid": 3371260,
+      "name": "Night (With Character)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/563fa9a4fce2c120707ef226c34f357831c1418b.jpg"
+    },
+    {
+      "id": "4065038",
+      "appid": 3371260,
+      "name": "Night",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/f2950398b0b613cb57e3d6ca96df9258bb4689a6.jpg"
     },
     {
       "id": "4064014",
@@ -415,6 +529,46 @@
       "animated": true
     },
     {
+      "id": "4064918",
+      "appid": 784080,
+      "name": "MechWarrior Cockpit",
+      "description": "Everything is under control.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/784080/15eb439358b2e13960839cb24254e8f33454a905.jpg"
+    },
+    {
+      "id": "4064917",
+      "appid": 784080,
+      "name": "Atlas vs Shadow Hawk Background",
+      "description": "Death from Above. Meet Death from Below.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/784080/46687a18f3e7d855098060ec9047503af9e17662.jpg"
+    },
+    {
+      "id": "4064916",
+      "appid": 784080,
+      "name": "Atlas King Crab Background",
+      "description": "One Punch declawed the King!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/784080/eb1a79e898f6dd0849143be8ab8a4713294b6f7e.jpg"
+    },
+    {
+      "id": "4064915",
+      "appid": 784080,
+      "name": "Atlas Destruction Background",
+      "description": "We did it Atlas, We saved the city!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/784080/b5b8561e79a86680fb62f66c178074066e9843d9.jpg"
+    },
+    {
+      "id": "4064914",
+      "appid": 784080,
+      "name": "Atlas Key Art Background",
+      "description": "Every MechWarrior has a story.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/784080/707bc91220f51f829e13861a732785cf0cc9e8f2.jpg"
+    },
+    {
       "id": "4020401",
       "appid": 3417490,
       "name": "Harper+Kate",
@@ -678,6 +832,27 @@
       "name": "Lilah and Ray",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3200290/19f983c3859895a26858ccc25b394957b3cf45d0.jpg"
+    },
+    {
+      "id": "4064891",
+      "appid": 3100370,
+      "name": "Burn",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3100370/7bacb5479604a7580d99c2c7fbbee44ac06d16a1.jpg"
+    },
+    {
+      "id": "4064892",
+      "appid": 3100370,
+      "name": "Awaken",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3100370/d93bfe4b9e1049fe55093a186c2e5cb339ef546c.jpg"
+    },
+    {
+      "id": "4064890",
+      "appid": 3100370,
+      "name": "Artifact",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3100370/1bfb9d1611818bbda1deacd683574273e389626d.jpg"
     },
     {
       "id": "4062654",

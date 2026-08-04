@@ -2,14 +2,63 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3063,
-    "saved_count": 3061,
+    "total_count": 3068,
+    "saved_count": 3066,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-02T06:20:10.714008+00:00"
+    "updated_at": "2026-08-04T06:12:35.540788+00:00"
   },
   "data": [
+    {
+      "id": "4065120",
+      "appid": 4500270,
+      "name": "Night Operator",
+      "description": "Darkness stopped being an obstacle years ago.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/c803c2b8a862f16727d31ae1f0049f358f37e227.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/06e01d261cbeadd17b08285a79ca28b19af54af8.jpg",
+      "animated": true
+    },
+    {
+      "id": "4065119",
+      "appid": 4500270,
+      "name": "Steel Vanguard",
+      "description": "Forty tonnes of foreign policy.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/0dda37a4005707217c40122fbca7888dff8859f3.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/00701d905de80059181680b44db991d76a9e5493.jpg",
+      "animated": true
+    },
+    {
+      "id": "4065118",
+      "appid": 4500270,
+      "name": "The Shadow Operator",
+      "description": "No file. No flag. No fingerprints.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/d6bfb583602c9eb19057137735c499ff2bf09341.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/0d8a9f73106b36fcf4aa694a741b377ec75674a2.jpg",
+      "animated": true
+    },
+    {
+      "id": "4065117",
+      "appid": 4500270,
+      "name": "Orbital Command",
+      "description": "Every light down there answers to someone.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/2ba2ef23875c2d5ac92fce3ef696ed99b01d9c6b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/3f40db3fe84b8e1e1c77cb27248b2dc45647d7af.jpg",
+      "animated": true
+    },
+    {
+      "id": "4064878",
+      "appid": 4197790,
+      "name": "Display Dude",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197790/a3f15c06d7201004173420f38bac09de261f8341.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197790/793cbf8a3ccdbfe04961e81faa18f0671f708721.jpg",
+      "animated": true
+    },
     {
       "id": "4063931",
       "appid": 4643090,
