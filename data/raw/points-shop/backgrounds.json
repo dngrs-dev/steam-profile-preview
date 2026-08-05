@@ -2,12 +2,12 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62698,
-    "saved_count": 62603,
+    "total_count": 62707,
+    "saved_count": 62612,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-04T06:12:19.606594+00:00"
+    "updated_at": "2026-08-05T06:08:35.801805+00:00"
   },
   "data": [
     {
@@ -30,6 +30,29 @@
       "name": "个人资料背景",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1883840/95be38986a6e1dd902321cdd1d044439d5e499f3.jpg"
+    },
+    {
+      "id": "4065616",
+      "appid": 1478970,
+      "name": "Arena",
+      "description": "What was your score?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1478970/a354c9adb62f40de23a953d5f35e0f1da02ee949.jpg"
+    },
+    {
+      "id": "4065615",
+      "appid": 1478970,
+      "name": "RLS",
+      "description": "Radiotower.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1478970/fa7527abb413c11dd895dcfd7b84bdbeae975780.jpg"
+    },
+    {
+      "id": "4065614",
+      "appid": 1478970,
+      "name": "Cathedral",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1478970/a72e64fcbe8505e3a3b9fe45f91fc5c613d6b4b4.jpg"
     },
     {
       "id": "4065103",
@@ -71,6 +94,27 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/48df27638c7b43306677bcb8b19b123c036307f0.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/7eb693f6fe3adbaa30cdf4d3a167c0725904bf51.mp4",
       "animated": true
+    },
+    {
+      "id": "4065462",
+      "appid": 2980270,
+      "name": "Cyberface",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2980270/728791c0a5ffc35a7bb4d1430b4e26d2db15779f.jpg"
+    },
+    {
+      "id": "4065461",
+      "appid": 2980270,
+      "name": "Hoodie",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2980270/10bdf1f50ff1960d4745ae94e78e7f1a2049ca26.jpg"
+    },
+    {
+      "id": "4065460",
+      "appid": 2980270,
+      "name": "Mask",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2980270/3790f2d249711c4355546d221f5a7da5413a3158.jpg"
     },
     {
       "id": "4064239",
@@ -4778,6 +4822,14 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3583210/ecc2d8d8b3d829bb6a6341ed88a037a74ae8466d.jpg"
     },
     {
+      "id": "4065310",
+      "appid": 3925760,
+      "name": "bigflip",
+      "description": "The coin hates you. That's okay, though.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3925760/05011f06aa908ca1eaa967ae60210adaa6604638.jpg"
+    },
+    {
       "id": "2460671",
       "appid": 4384260,
       "name": "Casino Back",
@@ -7110,6 +7162,22 @@
       "name": "BackgroundSunglasses",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4668890/d24b9983ecb2947895d5bc31bc9deee1b45be15f.jpg"
+    },
+    {
+      "id": "4065309",
+      "appid": 3925760,
+      "name": "HEADS. HEADS. HEADS.",
+      "description": "Good luck!!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3925760/9ea0e8f8cb26e122fd0e2cb81b71b7f0556f59cb.jpg"
+    },
+    {
+      "id": "4065308",
+      "appid": 3925760,
+      "name": "TAILS. TAILS. TAILS.",
+      "description": "Bad luck!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3925760/6bb82ef8dba9ad7585aa83f47c599247deb00b44.jpg"
     },
     {
       "id": "1785434",
