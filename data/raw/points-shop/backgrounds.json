@@ -2,14 +2,49 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62707,
-    "saved_count": 62612,
+    "total_count": 62725,
+    "saved_count": 62630,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-05T06:08:35.801805+00:00"
+    "updated_at": "2026-08-06T06:12:33.581530+00:00"
   },
   "data": [
+    {
+      "id": "4066025",
+      "appid": 2111550,
+      "name": "Catface Logo",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2111550/0abaf7ab8674262907a3e5f95df7de53a054db99.jpg"
+    },
+    {
+      "id": "4066024",
+      "appid": 2111550,
+      "name": "Document Characters",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2111550/9b764bbcf25000993461f06c8e609764d261bcda.jpg"
+    },
+    {
+      "id": "4066018",
+      "appid": 2111550,
+      "name": "Our Heroes",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2111550/3d8c93cb7e3ec83338f9d3525b0a83516b803b37.jpg"
+    },
+    {
+      "id": "4065898",
+      "appid": 3642010,
+      "name": "Carissa",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3642010/66a8bb75df43099d12ba0ecf3e48c9115bb3a004.jpg"
+    },
+    {
+      "id": "4065900",
+      "appid": 3642010,
+      "name": "The Driver",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3642010/d49b2bc3b3fdddf6725623f527d0a4944e53ec92.jpg"
+    },
     {
       "id": "4065023",
       "appid": 1883840,
@@ -376,6 +411,50 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3883970/7fdcf497ecb0224b1cd4c90356b3ccab1dcfd9f5.jpg"
     },
     {
+      "id": "4065899",
+      "appid": 3642010,
+      "name": "Worldwide Truck-kun",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3642010/964211789dbd2de5f865c4473406505218c01863.jpg"
+    },
+    {
+      "id": "4065697",
+      "appid": 3723750,
+      "name": "Plarbo & Astute Ooze",
+      "description": "Plarbo's on the hunt!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3723750/fc667ae2045d9c8bc1e55bde543b0518e42af18a.jpg"
+    },
+    {
+      "id": "4065698",
+      "appid": 3723750,
+      "name": "TCI Ending",
+      "description": "Which path will you choose?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3723750/4558af1cf363c39eb785980db3023ebfa8576672.jpg"
+    },
+    {
+      "id": "4065706",
+      "appid": 4518040,
+      "name": "Mystic Forest Trail",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4518040/21c077c77c7092d6a4a5eb4fd2e0287e6941a70c.jpg"
+    },
+    {
+      "id": "4065705",
+      "appid": 4518040,
+      "name": "Royal Chambers Mishap",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4518040/f6d2c10c175902bc5637481642274a4b5bacbc28.jpg"
+    },
+    {
+      "id": "4065704",
+      "appid": 4518040,
+      "name": "Goblin Camp at Dusk",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4518040/b45d9c8a3b43902c18995c00e84d9960f62af65f.jpg"
+    },
+    {
       "id": "4063497",
       "appid": 3203710,
       "name": "Watcher",
@@ -561,6 +640,30 @@
       "name": "Erol background",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2805850/e40282de1cf0e74cf56953f9b9cf0199bad698fd.jpg"
+    },
+    {
+      "id": "4065696",
+      "appid": 3723750,
+      "name": "Card Field",
+      "description": "A calming sea of digital dots, surrounded by stylized Habubis Trading Cards.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3723750/6b10be5702b83a745ccfbae9777b8154a454beef.jpg"
+    },
+    {
+      "id": "4065695",
+      "appid": 3723750,
+      "name": "Card Grid",
+      "description": "A grid of Habubis Trading Cards, all lined up nice and neat.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3723750/a0e6264d3b33938ff8956f5912c27f3a65f2bdfd.jpg"
+    },
+    {
+      "id": "4065694",
+      "appid": 3723750,
+      "name": "Wave",
+      "description": "An Inspector favourite, don't leave the office without it!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3723750/c7ded8ae4fe1302a79eef9bba83e8e1b82544ac0.jpg"
     },
     {
       "id": "3895164",
@@ -11086,6 +11189,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3784030/0f1efe178c791ea7265edb24cd11d72382a7764a.jpg"
     },
     {
+      "id": "4065860",
+      "appid": 247970,
+      "name": "Air Battle",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/247970/a306ab0ee0e35f3e35d38d6e68e796867a39777c.jpg"
+    },
+    {
+      "id": "4065849",
+      "appid": 247970,
+      "name": "Thunderjet",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/247970/d593c1f691b0268a506f5c381702646499aa9517.jpg"
+    },
+    {
+      "id": "4065847",
+      "appid": 247970,
+      "name": "Frontline",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/247970/55dc3fec57a0d2b9ec2abec0c6ca9545f042a093.jpg"
+    },
+    {
       "id": "460595",
       "appid": 2655080,
       "name": "The Ring",
@@ -13209,6 +13333,13 @@
       "name": "QuadroFonCat",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3268080/40b105a2d9984307bee13991742754f476a55a5a.jpg"
+    },
+    {
+      "id": "4065848",
+      "appid": 247970,
+      "name": "La-11",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/247970/759398cddfd3581a465a4c8be61413f3b6929c56.jpg"
     },
     {
       "id": "455435",
