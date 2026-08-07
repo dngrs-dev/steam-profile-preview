@@ -2,12 +2,12 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62725,
-    "saved_count": 62630,
+    "total_count": 62733,
+    "saved_count": 62638,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-06T06:12:33.581530+00:00"
+    "updated_at": "2026-08-07T05:12:47.339073+00:00"
   },
   "data": [
     {
@@ -30,6 +30,27 @@
       "name": "Our Heroes",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2111550/3d8c93cb7e3ec83338f9d3525b0a83516b803b37.jpg"
+    },
+    {
+      "id": "4066529",
+      "appid": 432540,
+      "name": "Devil’s Presence",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/432540/a71c1835b47494d18b8a29850f840bec59827195.jpg"
+    },
+    {
+      "id": "4066528",
+      "appid": 432540,
+      "name": "Cosmic Sealing Array",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/432540/90629dc42c53ff9aae7309fa59a92a2c32e16a77.jpg"
+    },
+    {
+      "id": "4066527",
+      "appid": 432540,
+      "name": "Sealing Chamber",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/432540/51e777f5b3116ee9c9a939e5cf545281061e85eb.jpg"
     },
     {
       "id": "4065898",
@@ -1509,6 +1530,13 @@
       "animated": true
     },
     {
+      "id": "4066493",
+      "appid": 3470550,
+      "name": "Fireside Guesswork",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/23d0e94b21d472c4f2155d1017fe1acb834dd6a9.jpg"
+    },
+    {
       "id": "3662438",
       "appid": 2009860,
       "name": "Necronomicon",
@@ -1680,6 +1708,37 @@
       "name": "Tavern",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2400510/b00c33e8d1fd982403d378f885252ed4ccb230c7.jpg"
+    },
+    {
+      "id": "4066499",
+      "appid": 3470550,
+      "name": "We, Junk Artists",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/947408b62dad5068e01ac52d4705bad5655f1e26.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/d9ffb129289f6eb7045ca00b4a546a0451c66464.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/0948aac0ba152fd1617c03a629507c55e8cd4287.mp4",
+      "animated": true
+    },
+    {
+      "id": "4066492",
+      "appid": 3470550,
+      "name": "Junk Backdrop",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/30b20fd810a1d1477e4fc7c185199b5b2ea3204a.jpg"
+    },
+    {
+      "id": "4066491",
+      "appid": 3470550,
+      "name": "Junk Pile",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/3f05ef87878f5d675904e5956685db93f35195b7.jpg"
+    },
+    {
+      "id": "4066490",
+      "appid": 3470550,
+      "name": "Gathered Around",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/20a49c983a557e80eaff08ae280016562bfda84e.jpg"
     },
     {
       "id": "3478333",

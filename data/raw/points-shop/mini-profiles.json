@@ -2,12 +2,12 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1235,
-    "saved_count": 1233,
+    "total_count": 1236,
+    "saved_count": 1234,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-02T06:20:28.367505+00:00"
+    "updated_at": "2026-08-07T05:13:21.368775+00:00"
   },
   "data": [
     {
@@ -108,6 +108,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/a00c52a0f36c225eecde99ce27733ada084f34f4.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/bf9279749205eeee498b153e9f642d25bdef3773.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/405a74e6047f5e8c02f6c0abaa0d3ca5fc6c3b58.mp4",
+      "animated": true
+    },
+    {
+      "id": "4066500",
+      "appid": 3470550,
+      "name": "We, Junk Artists",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/dce3abfef7d1613706aefacf913d234081fcb1d8.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/7c3e10c81fe1fe432fc8ae9a4ec07a67649d711d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/60a517364675e24fee934f7ec6095f462d3616fe.mp4",
       "animated": true
     },
     {

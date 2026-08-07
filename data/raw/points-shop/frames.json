@@ -2,12 +2,12 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2023,
-    "saved_count": 2022,
+    "total_count": 2025,
+    "saved_count": 2024,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-04T06:12:46.677132+00:00"
+    "updated_at": "2026-08-07T05:13:14.521218+00:00"
   },
   "data": [
     {
@@ -203,6 +203,24 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/60fc3eb1bd628f818cf450c5090c2bd783b70a77.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/aaba41cc590295acbbdfeab51d7059407cdf0d99.png",
+      "animated": true
+    },
+    {
+      "id": "4066497",
+      "appid": 3470550,
+      "name": "Junk Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/1b1ee1260bbe6ad05856bb0ed5f5f00252d28fbe.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/ad8f43bbcf0117016ca172e8f69ca233f816b3b5.png",
+      "animated": true
+    },
+    {
+      "id": "4066498",
+      "appid": 3470550,
+      "name": "Theme Farm",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/9da4ed9149c706cc917f9e55e6bc90ba17d6eb5d.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/b15e994b6c3472f59e304f1e5ad2b289454d117d.png",
       "animated": true
     },
     {

@@ -2,12 +2,12 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3068,
-    "saved_count": 3066,
+    "total_count": 3071,
+    "saved_count": 3069,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-04T06:12:35.540788+00:00"
+    "updated_at": "2026-08-07T05:13:03.268816+00:00"
   },
   "data": [
     {
@@ -276,6 +276,33 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/a0295b0fc47e3ab1527e0d37bbe65f7ac8694477.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/5b7c0e00e70cc4e0192c84803b94456e6708e9eb.jpg",
+      "animated": true
+    },
+    {
+      "id": "4066494",
+      "appid": 3470550,
+      "name": "Rectangular Bulb",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/abfe962fecb683bdbf2fb4fc639ac9ab70e20f26.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/54448f4daf6ec4b7f976c5ac52034927488a8319.jpg",
+      "animated": true
+    },
+    {
+      "id": "4066495",
+      "appid": 3470550,
+      "name": "Pointy Bulb",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/78efda0ba1378215a5c16a74d0fcaf7dfb0abf13.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/8985361449b5d169b5091d637feb958244cef693.jpg",
+      "animated": true
+    },
+    {
+      "id": "4066496",
+      "appid": 3470550,
+      "name": "Round Bulb",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/cabd6da91ffe6ec2888bf82683e8c9154655071e.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/81cf51365ad62281c3e386e21e5628123f009581.jpg",
       "animated": true
     },
     {
