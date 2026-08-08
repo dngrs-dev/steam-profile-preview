@@ -2,12 +2,12 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2025,
-    "saved_count": 2024,
+    "total_count": 2027,
+    "saved_count": 2026,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-07T05:13:14.521218+00:00"
+    "updated_at": "2026-08-08T04:36:54.083539+00:00"
   },
   "data": [
     {
@@ -48,6 +48,24 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/41000b391a83b8713ee7814a655af5b585ac0080.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/5ad6971eb7823c93457a07aa064cb522e4537798.png",
+      "animated": true
+    },
+    {
+      "id": "4066705",
+      "appid": 4272270,
+      "name": "Cyan fire frame [It's Chopping Time!]",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/2acffd48391c9f447a320a0b402b93e1a817897f.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/837fb5ab68acbeb175d642e69dbaf28e54fe1a39.png",
+      "animated": true
+    },
+    {
+      "id": "4066704",
+      "appid": 4272270,
+      "name": "Cyan lightning strike frame [It's Chopping Time!]",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/256bd8136e5bc0dbb00c3077cddc947a50d1dc5a.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/1e8ae1d4db736abab4d6823c19f12b0870cb9c44.png",
       "animated": true
     },
     {

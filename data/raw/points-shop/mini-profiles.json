@@ -2,14 +2,36 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1236,
-    "saved_count": 1234,
+    "total_count": 1238,
+    "saved_count": 1236,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-07T05:13:21.368775+00:00"
+    "updated_at": "2026-08-08T04:37:00.703288+00:00"
   },
   "data": [
+    {
+      "id": "4066703",
+      "appid": 4272270,
+      "name": "Gentle wave mini profil anim [It's Chopping Time!]",
+      "description": "The gentle wave mini profil from It's Chopping Time!",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/1e12fbf7fb2842f33d10b989145ecd494ec79b66.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/cac650566ade8a8edd638041c29e471087fbf699.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/956bf28c084db59acf07e2d4e1853c7936fe157d.mp4",
+      "animated": true
+    },
+    {
+      "id": "4066702",
+      "appid": 4272270,
+      "name": "Normal wave mini profil anim [It's Chopping Time!]",
+      "description": "The normal wave mini profil from It's Chopping Time!",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/0bcaebef81358aa98404eff9a6346521d872f4a9.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/e8b385e652f8c28fcf249f779a3fccd0988675d0.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/8e4d74fe8c9b19d2d28a47cce374030e074b8ce1.mp4",
+      "animated": true
+    },
     {
       "id": "4063943",
       "appid": 4643090,

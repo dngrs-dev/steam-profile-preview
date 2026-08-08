@@ -2,14 +2,58 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62733,
-    "saved_count": 62638,
+    "total_count": 62745,
+    "saved_count": 62656,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-07T05:12:47.339073+00:00"
+    "updated_at": "2026-08-08T04:36:26.902232+00:00"
   },
   "data": [
+    {
+      "id": "4066922",
+      "appid": 4518170,
+      "name": "Wolf Girl Background",
+      "description": "Wolf girl featured as the game logo in Furry Aim Trainer 2!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4518170/4558ef039f5b1e20e3661c6c54b8f90b75c26af7.jpg"
+    },
+    {
+      "id": "4066921",
+      "appid": 4518170,
+      "name": "Fox Girl Background",
+      "description": "Fox girl featured as a target in Furry Aim Trainer 2!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4518170/fa0f68edc00315233ec9ec77c747f68f1e321c5a.jpg"
+    },
+    {
+      "id": "4066684",
+      "appid": 3812600,
+      "name": "Repair Shop",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/118134430ae438ab3b5c50a571a1f99cb7d4c0fb.jpg"
+    },
+    {
+      "id": "4066693",
+      "appid": 3812600,
+      "name": "Night Akihabara",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/0f94565d4dd3cb5787fa943ec4fc88538a5ecd73.jpg"
+    },
+    {
+      "id": "4066683",
+      "appid": 3812600,
+      "name": "Akihabara",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/ffdbb531c479e08815b2aa801d66222544b8e0bd.jpg"
+    },
+    {
+      "id": "4066685",
+      "appid": 3812600,
+      "name": "Table",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/e678b034aa2d5b43b9c1bb33ba3e99ae92080a92.jpg"
+    },
     {
       "id": "4066025",
       "appid": 2111550,
@@ -30,6 +74,14 @@
       "name": "Our Heroes",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2111550/3d8c93cb7e3ec83338f9d3525b0a83516b803b37.jpg"
+    },
+    {
+      "id": "4066923",
+      "appid": 4518170,
+      "name": "Raccoon Girl Background",
+      "description": "Raccoon girl featured as a target in Furry Aim Trainer 2!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4518170/e34d3ab15c8b670893220347ed9dc5c21a12ba76.jpg"
     },
     {
       "id": "4066529",
@@ -65,6 +117,27 @@
       "name": "The Driver",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3642010/d49b2bc3b3fdddf6725623f527d0a4944e53ec92.jpg"
+    },
+    {
+      "id": "4066640",
+      "appid": 3310950,
+      "name": "Grim Reaper Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3310950/4002749dfb63813d08b13ea583888c7b07cf30d7.jpg"
+    },
+    {
+      "id": "4066639",
+      "appid": 3310950,
+      "name": "Creepy Puppet Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3310950/a4a82cd933abc0a74ee3215825b5129d77b26322.jpg"
+    },
+    {
+      "id": "4066638",
+      "appid": 3310950,
+      "name": "Gnawer Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3310950/4808eafa21b1803db7c91b004e725499d54efa22.jpg"
     },
     {
       "id": "4065023",
@@ -111,6 +184,54 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1478970/a72e64fcbe8505e3a3b9fe45f91fc5c613d6b4b4.jpg"
     },
     {
+      "id": "4066709",
+      "appid": 4272270,
+      "name": "Thunderstorm [It's Chopping Time!]",
+      "description": "\"The storm after the calm...\"",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/46c919d705822ea8ffd3c4dbd5ec290461f631c9.jpg"
+    },
+    {
+      "id": "4066708",
+      "appid": 4272270,
+      "name": "Gentle Thunder [It's Chopping Time!]",
+      "description": "\"The calm before the storm...\"",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/691be736adb983bc8ed928a84088f76f6a9d0d97.jpg"
+    },
+    {
+      "id": "4066707",
+      "appid": 4272270,
+      "name": "Storm o' ice [It's Chopping Time!]",
+      "description": "\"Is this a storm... or the ice inside your fridge? Mhh... I can't tell.\"",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/c552b92be3f073e2e1bbe3f20a0b0c0b50000562.jpg"
+    },
+    {
+      "id": "4066710",
+      "appid": 4272270,
+      "name": "Normal wave [It's Chopping Time!]",
+      "description": "\"The sea is awaken!\"",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/da62a50d99eb76a2a4f7074ff5ff668a2fb66301.jpg"
+    },
+    {
+      "id": "4066706",
+      "appid": 4272270,
+      "name": "No wave [It's Chopping Time!]",
+      "description": "\"Is that just a mosaic in your bathroom? No! It's the sea! Calm and flat!\"",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/29f79ef937ce6d3c827dce3b561f6d3df2af04d6.jpg"
+    },
+    {
+      "id": "4066711",
+      "appid": 4272270,
+      "name": "Gentle wave [It's Chopping Time!]",
+      "description": "\"The sea is calm and peaceful.\"",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/208072ca6d06371247f80682f60cefcee67f0b3e.jpg"
+    },
+    {
       "id": "4065103",
       "appid": 4147690,
       "name": "Mazet",
@@ -149,6 +270,28 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/5ba83b96fd44e245c381a53a54d1409685aa0efc.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/48df27638c7b43306677bcb8b19b123c036307f0.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/7eb693f6fe3adbaa30cdf4d3a167c0725904bf51.mp4",
+      "animated": true
+    },
+    {
+      "id": "4066700",
+      "appid": 4272270,
+      "name": "Gentle wave anim [It's Chopping Time!]",
+      "description": "The gentle wave background profil from It's Chopping Time!",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/ae956863fd42c3ed95455f9579428ccf75cb0eaf.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/e1ea2bf1d2427fea8aa08ea0bb3f17ed81c31164.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/5540a80c25830b504f76d6af798e8a0d3840e0f0.mp4",
+      "animated": true
+    },
+    {
+      "id": "4066701",
+      "appid": 4272270,
+      "name": "Normal wave anim [It's Chopping Time!]",
+      "description": "The normal wave background profil from It's Chopping Time!",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/7cba5a1c06a71c7e8aadb3800d0790003344ba98.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/8f5c897e08b7a7851d75a644ce4ecd2f9ee28b06.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/e4b56cf87866fc5bc99729eb352c0b89fa64248d.mp4",
       "animated": true
     },
     {
@@ -340215,14 +340358,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/497470/34357390bc458edb9fe0cea159b970cd40e3b3ba.jpg"
     },
     {
-      "id": "22088",
-      "appid": 385270,
-      "name": "Jetfire original",
-      "description": "it looks at you.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/bf5a7b210ddac0ed55bd88fcc33c52f4626736b3.jpg"
-    },
-    {
       "id": "89465",
       "appid": 466160,
       "name": "Pharj and Lleana",
@@ -340345,46 +340480,6 @@
       "description": "Mind the ice!",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/471730/1bb030fad8da028688acf685a43ea4ea7a65df40.jpg"
-    },
-    {
-      "id": "22076",
-      "appid": 385270,
-      "name": "The tunnel",
-      "description": "Underground view from cockpit.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/97117acfcb5a7107b58fdaf735b6afba89370f1b.jpg"
-    },
-    {
-      "id": "22063",
-      "appid": 385270,
-      "name": "Enemies",
-      "description": "The collage of enemies",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/91e685ac2a329f0ff584c226b06a050c47c467d1.jpg"
-    },
-    {
-      "id": "22055",
-      "appid": 385270,
-      "name": "Vehicles",
-      "description": "The collage of prototypes",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/4b715a63b81b7d4a79daf5bc318e6aeb843e72a7.jpg"
-    },
-    {
-      "id": "22030",
-      "appid": 385270,
-      "name": "Parts set",
-      "description": "Engines, boosters, wheels.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/0eb624a8187bb40b7b21800cec607e474658bca3.jpg"
-    },
-    {
-      "id": "22009",
-      "appid": 385270,
-      "name": "The trails",
-      "description": "The trails of the jet monsters.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/5f5bee02c67ba25588c6cd493cbba0ccec541022.jpg"
     },
     {
       "id": "34654",
@@ -474997,6 +475092,54 @@
       "name": "Smallbirds",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/219740/7439be4f1046a90b567a55a44e973d663f195884.png"
+    },
+    {
+      "id": "22088",
+      "appid": 385270,
+      "name": "Jetfire original",
+      "description": "it looks at you.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/bf5a7b210ddac0ed55bd88fcc33c52f4626736b3.jpg"
+    },
+    {
+      "id": "22076",
+      "appid": 385270,
+      "name": "The tunnel",
+      "description": "Underground view from cockpit.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/97117acfcb5a7107b58fdaf735b6afba89370f1b.jpg"
+    },
+    {
+      "id": "22063",
+      "appid": 385270,
+      "name": "Enemies",
+      "description": "The collage of enemies",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/91e685ac2a329f0ff584c226b06a050c47c467d1.jpg"
+    },
+    {
+      "id": "22055",
+      "appid": 385270,
+      "name": "Vehicles",
+      "description": "The collage of prototypes",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/4b715a63b81b7d4a79daf5bc318e6aeb843e72a7.jpg"
+    },
+    {
+      "id": "22030",
+      "appid": 385270,
+      "name": "Parts set",
+      "description": "Engines, boosters, wheels.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/0eb624a8187bb40b7b21800cec607e474658bca3.jpg"
+    },
+    {
+      "id": "22009",
+      "appid": 385270,
+      "name": "The trails",
+      "description": "The trails of the jet monsters.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/5f5bee02c67ba25588c6cd493cbba0ccec541022.jpg"
     },
     {
       "id": "234266",
