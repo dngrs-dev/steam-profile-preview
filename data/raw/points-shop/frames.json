@@ -2,14 +2,32 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2027,
-    "saved_count": 2026,
+    "total_count": 2031,
+    "saved_count": 2030,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-08T04:36:54.083539+00:00"
+    "updated_at": "2026-08-11T04:49:22.046764+00:00"
   },
   "data": [
+    {
+      "id": "4067995",
+      "appid": 3396290,
+      "name": "Fairy Frame 2",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/617bd7b8216bd3577a75577b23d0143db7e98e15.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/d95cd63f37793dc837a97d5434d56be111bca575.png",
+      "animated": true
+    },
+    {
+      "id": "4067994",
+      "appid": 3396290,
+      "name": "Fairy Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/02c69b7e9cde5d292e7afba813bbae09762ef480.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/86f82fc747ba704c163c58a8b2e1fab9ca02db96.png",
+      "animated": true
+    },
     {
       "id": "4065116",
       "appid": 4500270,
@@ -66,6 +84,24 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/256bd8136e5bc0dbb00c3077cddc947a50d1dc5a.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/1e8ae1d4db736abab4d6823c19f12b0870cb9c44.png",
+      "animated": true
+    },
+    {
+      "id": "4068103",
+      "appid": 2496920,
+      "name": "Avatar frame: Lightning",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/fa436a2fe1eed769337795b27e30c4581627a36b.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/ceccc583660914efa1bd705e087ed864e69b13a8.png",
+      "animated": true
+    },
+    {
+      "id": "4068095",
+      "appid": 2496920,
+      "name": "Avatar frame: Fire",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/119ef06f2e7bbb3a3e8c528e0365e4112987422f.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/b6ed0e5a4aca21a6c565bc7cb7be12ce76aa18c9.png",
       "animated": true
     },
     {

@@ -2,12 +2,12 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62745,
-    "saved_count": 62656,
+    "total_count": 62760,
+    "saved_count": 62671,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-08T04:36:26.902232+00:00"
+    "updated_at": "2026-08-11T04:48:53.657785+00:00"
   },
   "data": [
     {
@@ -182,6 +182,16 @@
       "name": "Cathedral",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1478970/a72e64fcbe8505e3a3b9fe45f91fc5c613d6b4b4.jpg"
+    },
+    {
+      "id": "4068094",
+      "appid": 2496920,
+      "name": "Animation background: White Tiger",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/a1c452b27eb2e7d5f89c78be3a9b76a7686b9410.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/3586d47a6ce574f4db900d929dd2270402c19217.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/1917df0e14c176c11641df15d2085094e8bc04c3.mp4",
+      "animated": true
     },
     {
       "id": "4066709",
@@ -509,6 +519,88 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1699710/ad259b466658b559fb46e24960d0ed3d089f8e86.jpg"
     },
     {
+      "id": "4068108",
+      "appid": 2496920,
+      "name": "Background information: Black Dragon",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/dd39ebab8ccd4cc580d45ad1040b69d2fa3e04d5.jpg"
+    },
+    {
+      "id": "4068107",
+      "appid": 2496920,
+      "name": "Background information: Xuanwu",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/944cbd38ecd6280f4a1de99935263af615cd56b6.jpg"
+    },
+    {
+      "id": "4068106",
+      "appid": 2496920,
+      "name": "Background information: Zhuque",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/942e0c6edc7ed0cb0c01a16a214abee362d2a821.jpg"
+    },
+    {
+      "id": "4068105",
+      "appid": 2496920,
+      "name": "Background information: White Tiger",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/dc32f27ba4294d66e75c9a0eab7724421e65723d.jpg"
+    },
+    {
+      "id": "4068104",
+      "appid": 2496920,
+      "name": "Background information: Zulong",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/09153d4636eb3ee03fa4fc729c5cc4775b0b46b0.jpg"
+    },
+    {
+      "id": "4068102",
+      "appid": 2496920,
+      "name": "Background information: Qinglong",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/1322da7fa3b26577b62410819a207ff49a5ab1db.jpg"
+    },
+    {
+      "id": "4067778",
+      "appid": 1674830,
+      "name": "Scharnhorst",
+      "description": "Fast, heavily armed and notoriously elusive, Scharnhorst became one of Germany’s most feared warships during World War II. From Atlantic raids to Arctic convoy battles, she earned a reputation for aggressive action before her final battle at the North Cape in 1943.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1674830/b6ba0f1afe474cb76397da4bfe6cec7965bbc0a4.jpg"
+    },
+    {
+      "id": "4067779",
+      "appid": 1674830,
+      "name": "Sauro",
+      "description": "Swift and aggressive, the Sauro-class destroyers served the Regia Marina across the Mediterranean during World War II. Designed for high-speed attacks and escort duties, they became a constant threat in the fierce naval battles that dominated the region.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1674830/c82c814ebb7407e548cc013d3db716934ee489fb.jpg"
+    },
+    {
+      "id": "4067780",
+      "appid": 1674830,
+      "name": "Richelieu",
+      "description": "One of the most powerful battleships ever built by France, Richelieu combined heavy firepower, speed and advanced design in a sleek modern warship. Serving across the Atlantic and Indian Oceans during World War II, she became a symbol of the reborn French Navy.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1674830/b8961dc44b03ecd75022482ca742be44562c12e9.jpg"
+    },
+    {
+      "id": "4067777",
+      "appid": 1674830,
+      "name": "Queen Elizabeth (Warspite)",
+      "description": "One of the most decorated battleships in Royal Navy history, HMS Warspite fought across the Atlantic, Mediterranean and Pacific during World War II. Renowned for her resilience and devastating firepower, she earned a legendary reputation after surviving heavy damage and returning repeatedly to the front line.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1674830/eedc86483b8077b96390afd97fad2835fab93bbe.jpg"
+    },
+    {
+      "id": "4067781",
+      "appid": 1674830,
+      "name": "Nevada",
+      "description": "A veteran of two world wars, USS Nevada survived the attack on Pearl Harbor before returning to fight across the Pacific. Tough, heavily armed and famously resilient, she became one of the most enduring battleships in United States Navy history.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1674830/e85a53ec6d45b0023780e7e78395c491ab365992.jpg"
+    },
+    {
       "id": "4062833",
       "appid": 4453300,
       "name": "Coffee Break",
@@ -828,6 +920,27 @@
       "description": "An Inspector favourite, don't leave the office without it!",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3723750/c7ded8ae4fe1302a79eef9bba83e8e1b82544ac0.jpg"
+    },
+    {
+      "id": "4067954",
+      "appid": 3080560,
+      "name": "TheEndBG",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3080560/de642135d20b1cfa358518d0e2d706970a082e4c.jpg"
+    },
+    {
+      "id": "4067953",
+      "appid": 3080560,
+      "name": "ScribeBG",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3080560/f4721c40900e6fbbbb048d3ab4112c230d7263b4.jpg"
+    },
+    {
+      "id": "4067952",
+      "appid": 3080560,
+      "name": "Camp",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3080560/b3710ae2d32a003dbcb734d48059145e30ec405c.jpg"
     },
     {
       "id": "3895164",

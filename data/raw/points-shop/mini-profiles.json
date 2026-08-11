@@ -2,14 +2,24 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1238,
-    "saved_count": 1236,
+    "total_count": 1239,
+    "saved_count": 1237,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-08T04:37:00.703288+00:00"
+    "updated_at": "2026-08-11T04:49:29.151914+00:00"
   },
   "data": [
+    {
+      "id": "4067829",
+      "appid": 4169820,
+      "name": "Starry sky",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4169820/fa582206df0819d14aef526f99674af591f34337.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4169820/979df7ebea30b9adeaa22ca4553b68e15b4854e3.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4169820/0489f47fd1d440aa2a7a22f048c928e4b26a2310.mp4",
+      "animated": true
+    },
     {
       "id": "4066703",
       "appid": 4272270,

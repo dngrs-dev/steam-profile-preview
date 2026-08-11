@@ -2,14 +2,50 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3071,
-    "saved_count": 3069,
+    "total_count": 3075,
+    "saved_count": 3073,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-07T05:13:03.268816+00:00"
+    "updated_at": "2026-08-11T04:49:10.205295+00:00"
   },
   "data": [
+    {
+      "id": "4067997",
+      "appid": 3396290,
+      "name": "Fairy Animated Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/141ad22151d0538487b39665131f53d221332dd2.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/34f54ac5003e011524f6154b056dec43f1c4dfc7.png",
+      "animated": true
+    },
+    {
+      "id": "4068109",
+      "appid": 2496920,
+      "name": "Dynamic Avatar: White Tiger",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/3f2c42ca888ddb4c6ef4e45ba461fa36a8dfe866.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/5d4312eecbdfcb51db4d0aa4e453490e6fae2779.jpg",
+      "animated": true
+    },
+    {
+      "id": "4068093",
+      "appid": 2496920,
+      "name": "Start an egg：Azure Dragon",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/65da92f5f8236753459292855e3f2a9fd9e6ea71.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/7b5273a431757ab8d2849cc406b66d0f1b7e7da1.jpg",
+      "animated": true
+    },
+    {
+      "id": "4068092",
+      "appid": 2496920,
+      "name": "Start an egg：White Tiger",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/175a3d58762ce63918f3cb9016fa00d0e818ffbe.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2496920/ed6e17c8bd6d553abbabae30f48aa20b77585b6a.jpg",
+      "animated": true
+    },
     {
       "id": "4065120",
       "appid": 4500270,
