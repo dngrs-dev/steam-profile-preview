@@ -2,14 +2,35 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62760,
-    "saved_count": 62671,
+    "total_count": 62766,
+    "saved_count": 62677,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-11T04:48:53.657785+00:00"
+    "updated_at": "2026-08-12T05:14:39.409058+00:00"
   },
   "data": [
+    {
+      "id": "4068485",
+      "appid": 1189100,
+      "name": "Fengtian vs Zhili",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1189100/71c06570e2130b6b73ad5ac175efc007af8d4fe7.jpg"
+    },
+    {
+      "id": "4068483",
+      "appid": 1189100,
+      "name": "MaoChiang",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1189100/014e1af4d93c223c72982e6c19ff6e952852b622.jpg"
+    },
+    {
+      "id": "4068473",
+      "appid": 1189100,
+      "name": "Beyang vs GMD",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1189100/fe0e91b795dffe1f3aaecc07a07b36d36593d161.jpg"
+    },
     {
       "id": "4066922",
       "appid": 4518170,
@@ -4508,6 +4529,13 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3139570/11f301392415e4bf87d3df99ce71049f06e59ca7.jpg"
     },
     {
+      "id": "4068452",
+      "appid": 3372090,
+      "name": "Dead End",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3372090/6d42df7409a0d06819195e5ca1fa92dd1350d9d9.jpg"
+    },
+    {
       "id": "2858537",
       "appid": 2169930,
       "name": "Boldo, the Bydo Cruiser",
@@ -4916,6 +4944,20 @@
       "description": "Dorian and Slottie's secret spot. This is where you get the best view of the city.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3496890/d330bdbf37e0e62d559f6b7d6e21a1a8c57978ec.jpg"
+    },
+    {
+      "id": "4068451",
+      "appid": 3372090,
+      "name": "The Corridors of Cengona",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3372090/ee2221597d44ef2b72f92bf2e933dfffb0e2df61.jpg"
+    },
+    {
+      "id": "4068450",
+      "appid": 3372090,
+      "name": "Specimen Storage",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3372090/e25ca7f1f676fd0c62ce1e55e2190b733b6f0871.jpg"
     },
     {
       "id": "3050612",
