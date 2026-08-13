@@ -2,14 +2,46 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62766,
-    "saved_count": 62677,
+    "total_count": 62769,
+    "saved_count": 62680,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-12T05:14:39.409058+00:00"
+    "updated_at": "2026-08-13T05:17:55.522292+00:00"
   },
   "data": [
+    {
+      "id": "4066685",
+      "appid": 3812600,
+      "name": "Table",
+      "description": "Updated August 12 2026",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/73f447c9b7772e716c63684ac09a8b614dedf690.jpg"
+    },
+    {
+      "id": "4066684",
+      "appid": 3812600,
+      "name": "Repair Shop",
+      "description": "Updated August 12 2026",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/f1ccad3232c8862e716c40851724c244ba30bf6d.jpg"
+    },
+    {
+      "id": "4066693",
+      "appid": 3812600,
+      "name": "Night Akihabara",
+      "description": "Updated August 12 2026",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/40a905ceb65907fa59880e9d8cfbf2ac40b6fe22.jpg"
+    },
+    {
+      "id": "4066683",
+      "appid": 3812600,
+      "name": "Akihabara",
+      "description": "Updated August 12 2026",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/dcecc34378737da8b66aee4d54a370f05cb4769f.jpg"
+    },
     {
       "id": "4068485",
       "appid": 1189100,
@@ -48,32 +80,28 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4518170/fa0f68edc00315233ec9ec77c747f68f1e321c5a.jpg"
     },
     {
-      "id": "4066684",
-      "appid": 3812600,
-      "name": "Repair Shop",
+      "id": "4068779",
+      "appid": 4156580,
+      "name": "Paper Trail",
+      "description": "Every transaction tells a story. Follow the receipts, track the numbers, and stay in control of every sale.",
       "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/118134430ae438ab3b5c50a571a1f99cb7d4c0fb.jpg"
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4156580/5a91ea5f60be72114c6e09138101f3d96e6b3bb3.jpg"
     },
     {
-      "id": "4066693",
-      "appid": 3812600,
-      "name": "Night Akihabara",
+      "id": "4068782",
+      "appid": 4156580,
+      "name": "Golden Profits",
+      "description": "Success is measured one coin at a time. Build your fortune, expand your store, and turn steady income into something legendary.",
       "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/0f94565d4dd3cb5787fa943ec4fc88538a5ecd73.jpg"
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4156580/76f0f7b1c2d3172327ac61c5fcc1475e19ff61eb.jpg"
     },
     {
-      "id": "4066683",
-      "appid": 3812600,
-      "name": "Akihabara",
+      "id": "4068781",
+      "appid": 4156580,
+      "name": "Cash Flow",
+      "description": "Money moves fast when business is booming. Keep the sales rolling and let every deal fuel your growing empire.",
       "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/ffdbb531c479e08815b2aa801d66222544b8e0bd.jpg"
-    },
-    {
-      "id": "4066685",
-      "appid": 3812600,
-      "name": "Table",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/e678b034aa2d5b43b9c1bb33ba3e99ae92080a92.jpg"
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4156580/3c32af9432b99e71ed4c737708ce24ffa8e6c175.jpg"
     },
     {
       "id": "4066025",
