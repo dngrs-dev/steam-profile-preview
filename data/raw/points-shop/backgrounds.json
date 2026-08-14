@@ -2,12 +2,12 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 62769,
-    "saved_count": 62680,
+    "total_count": 62786,
+    "saved_count": 62697,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-13T05:17:55.522292+00:00"
+    "updated_at": "2026-08-14T05:15:23.507838+00:00"
   },
   "data": [
     {
@@ -41,6 +41,69 @@
       "description": "Updated August 12 2026",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/dcecc34378737da8b66aee4d54a370f05cb4769f.jpg"
+    },
+    {
+      "id": "4069523",
+      "appid": 1198970,
+      "name": "The Good and Evil",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1198970/58f3d2735a4d7012b4dcdb0472dbc424593ba30c.jpg"
+    },
+    {
+      "id": "4069522",
+      "appid": 1198970,
+      "name": "The Scroll",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1198970/3685302dcefcc1ff38e9bf7b61a7df8ee20fdafc.jpg"
+    },
+    {
+      "id": "4069521",
+      "appid": 1198970,
+      "name": "The Gate",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1198970/4cc4e1c810897c0b8feef0154cf9a1e99a8cbb0c.jpg"
+    },
+    {
+      "id": "4069261",
+      "appid": 3559840,
+      "name": "Kaoto Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559840/09fc3eb758b8e251b322944b61d14e8f91e7b89e.jpg"
+    },
+    {
+      "id": "4069260",
+      "appid": 3559840,
+      "name": "Ayato Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559840/ba0cd3f6e8a101eddb212dae9ae9ec66545ab8db.jpg"
+    },
+    {
+      "id": "4069259",
+      "appid": 3559840,
+      "name": "Chika Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559840/98e0a36c7245159ae1954e3419a148c8c7d8373d.jpg"
+    },
+    {
+      "id": "4069503",
+      "appid": 3240310,
+      "name": "The Dream",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3240310/24a764bafc9456ebdb215276e061d97f82065b94.jpg"
+    },
+    {
+      "id": "4069504",
+      "appid": 3240310,
+      "name": "The Lair",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3240310/1184f85766e7471204d83728e0686f18fdc89cd0.jpg"
+    },
+    {
+      "id": "4069505",
+      "appid": 3240310,
+      "name": "The Watcher",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3240310/a77ed64413c1ed47e0ac48f4a7ac7b6dc00e357a.jpg"
     },
     {
       "id": "4068485",
@@ -80,12 +143,46 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4518170/fa0f68edc00315233ec9ec77c747f68f1e321c5a.jpg"
     },
     {
+      "id": "4069490",
+      "appid": 3618030,
+      "name": "Inventory",
+      "description": "Guys let's go find the rock pigeon, I got the whistle!!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3618030/50f9c8ee4010bee4e5c352bf02a513d1bf2851d4.jpg"
+    },
+    {
+      "id": "4069489",
+      "appid": 3618030,
+      "name": "Scrapbook",
+      "description": "POV your scrapbook is full of pictures of you, your friends, and your favourite birds.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3618030/ae7b9bd7d3e11c22db9d6a5410c7482d15bb1e71.jpg"
+    },
+    {
+      "id": "4069491",
+      "appid": 3618030,
+      "name": "Birding",
+      "description": "Let's go birding! ! !!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3618030/2aa98cf4f6eeeba533aa3817f600dfefe00a7c88.jpg"
+    },
+    {
       "id": "4068779",
       "appid": 4156580,
       "name": "Paper Trail",
       "description": "Every transaction tells a story. Follow the receipts, track the numbers, and stay in control of every sale.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4156580/5a91ea5f60be72114c6e09138101f3d96e6b3bb3.jpg"
+    },
+    {
+      "id": "4069272",
+      "appid": 3559840,
+      "name": "Chika & Ayato",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559840/66a0fb024eec2ad0a9aa56cd62d5bfb9ae9dc7d1.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559840/627e885bbe78d32be98eca18a98fefc6d22b167a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559840/ff4c5818cef63041f4b24fb1304d193c4e385852.mp4",
+      "animated": true
     },
     {
       "id": "4068782",
@@ -539,6 +636,13 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/f2950398b0b613cb57e3d6ca96df9258bb4689a6.jpg"
     },
     {
+      "id": "4069454",
+      "appid": 3505270,
+      "name": "Garadgi",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3505270/6586f288607f337eca4345826ef5b10f7817fe93.jpg"
+    },
+    {
       "id": "4064014",
       "appid": 312220,
       "name": "Ancient Aqueduct",
@@ -648,6 +752,27 @@
       "description": "A veteran of two world wars, USS Nevada survived the attack on Pearl Harbor before returning to fight across the Pacific. Tough, heavily armed and famously resilient, she became one of the most enduring battleships in United States Navy history.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1674830/e85a53ec6d45b0023780e7e78395c491ab365992.jpg"
+    },
+    {
+      "id": "4069453",
+      "appid": 3505270,
+      "name": "ZavodskaiaYlicha",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3505270/5e5a82a9acd017ef79cbccc34be5c89ac8d5fb11.jpg"
+    },
+    {
+      "id": "4069452",
+      "appid": 3505270,
+      "name": "Ylicha",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3505270/36dd122377dde33b5a599fc7b7b062a8261d2204.jpg"
+    },
+    {
+      "id": "4069455",
+      "appid": 3505270,
+      "name": "Strioka",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3505270/948c6ad3e2ee272105aa0835a6306499e9e44123.jpg"
     },
     {
       "id": "4062833",
