@@ -2,12 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1239,
-    "saved_count": 1237,
+    "total_count": 1240,
+    "saved_count": 1240,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-11T04:49:29.151914+00:00"
+    "updated_at": "2026-08-15T04:02:42.117449+00:00",
+    "next_cursor": "AoJwtKTgv5ADXZmRAQ=="
   },
   "data": [
     {
@@ -190,6 +191,36 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/e931dbba6ee20221d281fb1343f7633dff8dbf62.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/ee50b2901aa1f6dd99bca86fcb59bee05b3e7788.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/8c63626da702c6b6b2237ff17341730fabbd3cc6.mp4",
+      "animated": true
+    },
+    {
+      "id": "4009029",
+      "appid": 3749720,
+      "name": "Streets of New York",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/7fbdcd37a366363f33c78ae7a4caf23bb9f102d4.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/b1c3bec68aabc14d58c4a2194b20f277244f7a8a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/8564a8963503b2470a7a387e9ff08e52ed69486c.mp4",
+      "animated": true
+    },
+    {
+      "id": "4009028",
+      "appid": 3749720,
+      "name": "Going Rogue",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/544b6c5084a9a2c762f8ea42fd9d088e51a657b0.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/a9b54d1e9477c44db802eb48ca43c243b2d47227.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/b94a1cadaa46922c7950e2696fafdc3f3f0ea73c.mp4",
+      "animated": true
+    },
+    {
+      "id": "4009027",
+      "appid": 3749720,
+      "name": "Resurgence Phoenix",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/78347bc186281d97a27f86f034d00cb4a2614023.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/631aa716c1fb2a83a09f0dd1ce9b7ac788ee0f97.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/ac9ed14c54481310aedce31230acda35e94131c2.mp4",
       "animated": true
     },
     {

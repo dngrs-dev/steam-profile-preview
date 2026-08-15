@@ -2,12 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2031,
-    "saved_count": 2030,
+    "total_count": 2034,
+    "saved_count": 2034,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-11T04:49:22.046764+00:00"
+    "updated_at": "2026-08-15T04:02:41.843474+00:00",
+    "next_cursor": "AoJwytmMjpgDUpTDAQ=="
   },
   "data": [
     {
@@ -121,6 +122,33 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197790/2edcf4b0c797cfdeedf985fdb7a6b6540bc45a9e.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197790/c989ca8bf148ce9fa56db4994b9c55b1bb804c88.png",
+      "animated": true
+    },
+    {
+      "id": "4069953",
+      "appid": 4303040,
+      "name": "Bloody",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4303040/433fcd4d9ce62f524037c57e6c043336b458722d.apng",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4303040/28a01d20d931d513a3d88b5e5518af7f56ed89b6.png",
+      "animated": true
+    },
+    {
+      "id": "4069951",
+      "appid": 4303040,
+      "name": "Fire",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4303040/e580587fb8c86511cfe3241edd96769b359bbd80.apng",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4303040/9a8d4e6b711e7333006fa26a072fd73ef87795e4.png",
+      "animated": true
+    },
+    {
+      "id": "4069952",
+      "appid": 4303040,
+      "name": "Pyromania",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4303040/35a91d239099670266f5a62ac71d9b09369965b5.apng",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4303040/b8ee66b1f1504f23e187d4e48ffc80c2a596be66.png",
       "animated": true
     },
     {
@@ -347,6 +375,24 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197750/3d15874ba49dcf62eaee71c120ca8cf26b2c05aa.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197750/88a6b422d052137eb1fbf9a160338a5821b55fa2.png",
+      "animated": true
+    },
+    {
+      "id": "4009033",
+      "appid": 3749720,
+      "name": "SHD Glitched",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/3b409632ef93368dd4553b68ae55abf288eed306.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/24c6b9ab49d53806f8bdf2f188ac32b376f1bb9b.png",
+      "animated": true
+    },
+    {
+      "id": "4009032",
+      "appid": 3749720,
+      "name": "Going Rogue",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/20cb11efa0ac75e576715b162e834b86dc9cdf91.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/b37a7c0ba36f91a1e061f228bfff5994eb3ded64.png",
       "animated": true
     },
     {
@@ -18674,14 +18720,6 @@
       "appid": 683320,
       "name": "test",
       "point_cost": 500
-    },
-    {
-      "id": "234264",
-      "appid": 2287220,
-      "name": "F1® Manager 2023 Avatar Frame",
-      "point_cost": 2000,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/3fd29027095cc20276452c666a82ddd66e705f77.png",
-      "animated": true
     }
   ]
 }

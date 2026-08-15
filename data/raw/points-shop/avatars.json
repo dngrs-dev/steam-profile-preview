@@ -2,12 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3075,
-    "saved_count": 3073,
+    "total_count": 3078,
+    "saved_count": 3078,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-11T04:49:10.205295+00:00"
+    "updated_at": "2026-08-15T04:02:41.638016+00:00",
+    "next_cursor": "AoJ4zJvfrZoDUczQAQ=="
   },
   "data": [
     {
@@ -157,6 +158,24 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/2bbe8fd0274f80f3b093d450fe1b0e9ee6e0a4a6.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3186040/60ddc5e2a6bfd26ef41acf02c4ac58ad4fd9ad79.jpg",
+      "animated": true
+    },
+    {
+      "id": "4069950",
+      "appid": 4303040,
+      "name": "Pyromania",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4303040/3b77a9d2b64495894c9a45b3238263f01cde1115.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4303040/9b84a0c2f4b011299459a9eaa440d10f84c70a57.jpg",
+      "animated": true
+    },
+    {
+      "id": "4069949",
+      "appid": 4303040,
+      "name": "Nikolas",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4303040/361943d834fcf8f51dc3d1692f3325ebffa03739.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4303040/603c4e4e66d02c63213f902c142aa8fca85ca8d8.jpg",
       "animated": true
     },
     {
@@ -485,6 +504,42 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/0fea5e483433274a43e7ad970b5172cde3eb509d.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/a68ea6f1bd06e21a3a13502e61df6a217699cf17.jpg",
+      "animated": true
+    },
+    {
+      "id": "4009023",
+      "appid": 3749720,
+      "name": "Sarah Kelly",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/aeeb9a691c057208bd796c91fd964e6d8338d208.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/068ff431a4d77bdb4959dee911852ff2cde3a21b.jpg",
+      "animated": true
+    },
+    {
+      "id": "4009022",
+      "appid": 3749720,
+      "name": "Agent Draper",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/1f85d556d183c68b3bff85ad05361f1b303be57b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/d3774276c6a0d467cd6b4e1ef4a2ad1255a87b76.jpg",
+      "animated": true
+    },
+    {
+      "id": "4009021",
+      "appid": 3749720,
+      "name": "Tech Operator Agent",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/eedc903c2ef95a5726a4528e6946131bc12b34f3.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/51fbc11584cf023caedd6b061addeb1814f0854c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4009020",
+      "appid": 3749720,
+      "name": "Arthur King",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/b2eb10b598f64f96b97663c12a781649006bcc8f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749720/c7d1c35da9ac9ecb02b625a1cb514805e0dc09cf.jpg",
       "animated": true
     },
     {
@@ -28505,15 +28560,6 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/632360/0595eb3f6eec475794cc0bc756a879e74c7b69c8.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/632360/27569c5b3ed30144c8e665db23614d66c6d61725.png",
-      "animated": true
-    },
-    {
-      "id": "234265",
-      "appid": 2287220,
-      "name": "F1® Manager 2023 Animated Avatar",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/74dc22271a36a501f339f359f566bddc78fe41c7.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/554cc4ea1674abf163e25d1811e55b9807aabf34.jpg",
       "animated": true
     }
   ]
