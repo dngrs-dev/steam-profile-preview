@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63055,
-    "saved_count": 63055,
+    "total_count": 63101,
+    "saved_count": 63101,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-15T04:02:40.934419+00:00",
-    "next_cursor": "AoJ4773X4r8CWWI="
+    "updated_at": "2026-08-16T04:04:08.582186+00:00",
+    "next_cursor": "AoJw0JLW8ZsDW7LcAQ=="
   },
   "data": [
     {
@@ -63,6 +63,76 @@
       "name": "The Gate",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1198970/4cc4e1c810897c0b8feef0154cf9a1e99a8cbb0c.jpg"
+    },
+    {
+      "id": "4070433",
+      "appid": 3784760,
+      "name": "Relaxing Watermelon",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3784760/eb84d29a2c9e21985190992d615d7fa945457902.jpg"
+    },
+    {
+      "id": "4070432",
+      "appid": 3784760,
+      "name": "Silently Swimming",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3784760/12dce05f2dfa4d8a9b1754ac7de714b4469b8890.jpg"
+    },
+    {
+      "id": "4070431",
+      "appid": 3784760,
+      "name": "Fancy Swimsuit Galore",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3784760/69373e81d9d20133dae5289f26b6998cca1e09c1.jpg"
+    },
+    {
+      "id": "4070430",
+      "appid": 3784760,
+      "name": "Classic Swimsuit Galore",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3784760/549a3c5f905b3cde57de6fa59128e515640a478a.jpg"
+    },
+    {
+      "id": "4070418",
+      "appid": 3784760,
+      "name": "Back Home",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3784760/3e2a286fa83cf4782725d77f5d6022fe04a8911b.jpg"
+    },
+    {
+      "id": "4070387",
+      "appid": 3928030,
+      "name": "The Eclipse",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3928030/1852e75a96703b14441970ef7c979730f72cebc6.jpg"
+    },
+    {
+      "id": "4070390",
+      "appid": 3928030,
+      "name": "The Wall",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3928030/7577c32266d2e8fc378e85630736481e93d137ff.jpg"
+    },
+    {
+      "id": "4070388",
+      "appid": 3928030,
+      "name": "The Shrine",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3928030/9b56b5d33c6c694bf1a4b403eb9d06cb92fe8c48.jpg"
+    },
+    {
+      "id": "4070389",
+      "appid": 3928030,
+      "name": "The Cult",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3928030/47f7625e63878b30f5b774c704654decac1e5dde.jpg"
+    },
+    {
+      "id": "4070386",
+      "appid": 3928030,
+      "name": "The Cabin",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3928030/ec0aa67307d6ca95dd5d422f1fffbd66c05985fc.jpg"
     },
     {
       "id": "4068008",
@@ -147,6 +217,48 @@
       "name": "Beyang vs GMD",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1189100/fe0e91b795dffe1f3aaecc07a07b36d36593d161.jpg"
+    },
+    {
+      "id": "4068145",
+      "appid": 4246860,
+      "name": "Technomagic",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/f040aafbb29358c3e36ffeea8326dab208d34953.jpg"
+    },
+    {
+      "id": "4068144",
+      "appid": 4246860,
+      "name": "Fungus",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/ae6161522222925dd8e6e96f27c741946ef32419.jpg"
+    },
+    {
+      "id": "4068143",
+      "appid": 4246860,
+      "name": "Alien Tech",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/15c21c6e0e0b831063931aac29c9f178b0a08a29.jpg"
+    },
+    {
+      "id": "4068142",
+      "appid": 4246860,
+      "name": "Level 3",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/0474b2e6093f2261b9440bb4d45ac9ce50dbecc8.jpg"
+    },
+    {
+      "id": "4068141",
+      "appid": 4246860,
+      "name": "Level 2",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/d1b634bf9c7e8e1fc55be91e63a1aa852dd7dd7e.jpg"
+    },
+    {
+      "id": "4068140",
+      "appid": 4246860,
+      "name": "Level 1",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/77054b95ccedc48e1cd05742d25750bc91ecc3c7.jpg"
     },
     {
       "id": "4066922",
@@ -451,6 +563,27 @@
       "animated": true
     },
     {
+      "id": "4064888",
+      "appid": 1442520,
+      "name": "Akatori and Mako",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1442520/ed0b0e3b482b80cc04cd3230eeb3678d8630570a.jpg"
+    },
+    {
+      "id": "4064887",
+      "appid": 1442520,
+      "name": "Amber Forest",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1442520/62d2755797ce8046d731d35a5a4b26e83275b104.jpg"
+    },
+    {
+      "id": "4064886",
+      "appid": 1442520,
+      "name": "Amber Castle",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1442520/02caa5c9e9be13df70c61fca3cb209d8d4bc049b.jpg"
+    },
+    {
       "id": "4066700",
       "appid": 4272270,
       "name": "Gentle wave anim [It's Chopping Time!]",
@@ -658,6 +791,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3371260/f2950398b0b613cb57e3d6ca96df9258bb4689a6.jpg"
     },
     {
+      "id": "4063464",
+      "appid": 3141630,
+      "name": "Montabi Teamwork",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3141630/edc171a85db15e290f4b6e2956b621ee2a140b5c.jpg"
+    },
+    {
+      "id": "4063465",
+      "appid": 3141630,
+      "name": "Chef Trainer Blitz",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3141630/85234fec83c521160cdd3dafca5773084d92ccb7.jpg"
+    },
+    {
+      "id": "4063463",
+      "appid": 3141630,
+      "name": "Montabi Battlefield",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3141630/3122b52ffeafd77a17ac60176d696675c96447ac.jpg"
+    },
+    {
       "id": "4069454",
       "appid": 3505270,
       "name": "Garadgi",
@@ -774,6 +928,34 @@
       "description": "A veteran of two world wars, USS Nevada survived the attack on Pearl Harbor before returning to fight across the Pacific. Tough, heavily armed and famously resilient, she became one of the most enduring battleships in United States Navy history.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1674830/e85a53ec6d45b0023780e7e78395c491ab365992.jpg"
+    },
+    {
+      "id": "3414910",
+      "appid": 1921490,
+      "name": "Roe",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1921490/3035ad56214fe5e0d06d63ceb215eb80e59a3ed4.jpg"
+    },
+    {
+      "id": "3414909",
+      "appid": 1921490,
+      "name": "Thorne",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1921490/2a2f2c00889f5a6966a3a65e9fd827b61526fa5f.jpg"
+    },
+    {
+      "id": "3414908",
+      "appid": 1921490,
+      "name": "Chuck",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1921490/32373e158f3589a53b079b93db2e3227cbf6d17d.jpg"
+    },
+    {
+      "id": "3414907",
+      "appid": 1921490,
+      "name": "Bowie",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1921490/7f0f4cf6a5da8b1319a6e0aa957164de168aca0e.jpg"
     },
     {
       "id": "4069979",
@@ -1043,6 +1225,20 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4303040/d835ae57cba9efb7706fb589f7aaf7097f77658f.jpg"
     },
     {
+      "id": "4066622",
+      "appid": 4369130,
+      "name": "Axes",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4369130/6f6f7ccf315f29cc4f3f5e9848a7222bf493f660.jpg"
+    },
+    {
+      "id": "4066621",
+      "appid": 4369130,
+      "name": "Fish",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4369130/dcbadfbf99e60e38effd7c127919415a4467a2bd.jpg"
+    },
+    {
       "id": "4069935",
       "appid": 4303040,
       "name": "Nikolas",
@@ -1099,6 +1295,27 @@
       "name": "Alley",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4303040/43c49aeb264422f110ec5da9bbee1147a8d4da6e.jpg"
+    },
+    {
+      "id": "4066619",
+      "appid": 4369130,
+      "name": "Bober and Axe",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4369130/e4439100fbd1890cd43c16d080dad17612625b00.jpg"
+    },
+    {
+      "id": "4066620",
+      "appid": 4369130,
+      "name": "Gate and Swords",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4369130/5ea821866163224e11804fc10d4dd78e7133ddb4.jpg"
+    },
+    {
+      "id": "4066618",
+      "appid": 4369130,
+      "name": "Hamster Kids",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4369130/bbc163950f9d2689029a5ede79cdc639995e1c03.jpg"
     },
     {
       "id": "4021900",
@@ -1224,6 +1441,27 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/57068d3a456ac6d8e2d214a38a7a458aec754de8.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/b225849e926edb2d5419c1a9062ca859bf6245a5.mp4",
       "animated": true
+    },
+    {
+      "id": "4064908",
+      "appid": 2001760,
+      "name": "Violet",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2001760/80cf534e75be6d0026c197d2bd36c5a2f540f2ef.jpg"
+    },
+    {
+      "id": "4064907",
+      "appid": 2001760,
+      "name": "Koo",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2001760/3d011b8d41667d12da8ed7a76939df67ceb5302f.jpg"
+    },
+    {
+      "id": "4064906",
+      "appid": 2001760,
+      "name": "Emma",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2001760/f62975e6d622cb95fbd0c3203af7c58184592c21.jpg"
     },
     {
       "id": "4064918",
@@ -1366,6 +1604,30 @@
       "description": "She would spend a lot of time in this room working on the hurt creatures who'd wind up in her care. Not a single cage would ever be used twice for different animals.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/26910190a9e2264e9603f6b8b8a861a89df87a7d.jpg"
+    },
+    {
+      "id": "3888702",
+      "appid": 497320,
+      "name": "The Waking Stone",
+      "description": "A lone rune-carved stone, glowing faint in the dark.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/497320/0f2889eaea92b1be54a03a0a8892778e73b80d0d.jpg"
+    },
+    {
+      "id": "3888701",
+      "appid": 497320,
+      "name": "The Ring of Twelve",
+      "description": "The circle of standing stones on the headland, at deep night.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/497320/77d090a586573b69528fc1a61c1bc4ea6206b58d.jpg"
+    },
+    {
+      "id": "3888696",
+      "appid": 497320,
+      "name": "The Ruined Capital",
+      "description": "The broken spires of the fallen kingdom, against a smouldering dusk.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/497320/e216ae6f6a15ec344cbb88dcc4388f5c600fe3b7.jpg"
     },
     {
       "id": "4064090",
@@ -1585,6 +1847,27 @@
       "name": "Artifact",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3100370/1bfb9d1611818bbda1deacd683574273e389626d.jpg"
+    },
+    {
+      "id": "3842524",
+      "appid": 3882980,
+      "name": "Bea in Space",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882980/abbc63ca98aed5d65a999aeb44b07251e415dc93.jpg"
+    },
+    {
+      "id": "3842523",
+      "appid": 3882980,
+      "name": "Arrival",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882980/3f0e59afb883092e6076fa4e0290910ceaee7470.jpg"
+    },
+    {
+      "id": "3842522",
+      "appid": 3882980,
+      "name": "Deep Space",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882980/fd9914f65a3289716a3b12823e93fb0c72c01dfd.jpg"
     },
     {
       "id": "4062654",
@@ -7326,6 +7609,13 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2330110/fb01ed417b3ccfee0f694822df1e0eed5bbfe824.jpg"
     },
     {
+      "id": "3874364",
+      "appid": 3417140,
+      "name": "Zhao Yun",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3417140/4d2219db830f6f9784d2cf62849d83bbd4843289.jpg"
+    },
+    {
       "id": "1890285",
       "appid": 1820000,
       "name": "Ling Ling",
@@ -7460,6 +7750,20 @@
       "name": "The Double Tap",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3634520/b75c2c246baf1ed76dda49ba6ccdbfbe3e60de81.jpg"
+    },
+    {
+      "id": "3874362",
+      "appid": 3417140,
+      "name": "Arcade Collection",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3417140/23caf43d43aba9dc6d6c7e6df02ccd1173a65a30.jpg"
+    },
+    {
+      "id": "3874363",
+      "appid": 3417140,
+      "name": "Collection",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3417140/3161a5900a7adca067b7088f246e38dc2b90d3d2.jpg"
     },
     {
       "id": "3183941",
@@ -14700,6 +15004,30 @@
       "name": "Golden District",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2743080/b11682f21cac00bdf4c04bf6b945fa2c2322f0bd.jpg"
+    },
+    {
+      "id": "3661595",
+      "appid": 4240080,
+      "name": "The Forest",
+      "description": "You do not notice the moment when you find yourself deep within a forest — somber, unnaturally silent. The air is filled with the scent of rotting leaves, damp earth, and a strange, sickly sweetness you cannot identify. Light filters through a vast, tangled canopy of branches and vines, staining everything in poisonous greens and swampy hues. It does not illuminate; it only creates shifting, deceitful shadows.\r\n\r\nBeneath your feet lies a springy, living carpet of moss, fungi, and intertwined roots. Tree trunks are coated in a glossy, pearlescent film, like spun silk.\r\n\r\nFrom the darkness between two fused trees steps a gigantic insect. Its segmented body is encased in chitin, shimmering with oily rainbow stains, like gasoline floating on water.\r\n\r\nIts head is a triangular helm crowned with enormous compound eyes. They glint like rough diamonds, and within each of thousands of facets your own distorted, frozen face is reflected. Below them, motionless mandibles cross tightly, a single drop of clear, fragrant fluid gathering at their tips. The creature does not breathe. It vibrates.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4240080/5763ca0b6c7249b0c11239c1256dde2e94d7708f.jpg"
+    },
+    {
+      "id": "3661594",
+      "appid": 4240080,
+      "name": "The Shaman",
+      "description": "You cannot remember how you came to be in this dilapidated shack. The air is thick and stagnant, heavy with the smell of stove smoke, tobacco, and something metallic — like the air after a lightning strike. The only source of light is a dim, flickering bulb without a shade, dangling from the ceiling. It casts its glow on an old table smeared with soot and dark stains. On the tabletop lie a deck of worn cards, a pair of dice, and an empty glass.\r\n\r\nA wood-burning stove smolders in the corner, but its heat offers no warmth. Instead, it twists the air, bending it into trembling mirages.\r\n\r\nOpposite you sits the Old Man. His face is a map of lived lives, carved with deep wrinkles and blotches. His eyes are clouded, pale, yet somewhere deep within them sharp sparks of absolute, impartial cunning flicker. His long, bony fingers lazily shuffle the cards. From time to time, he taps a fingernail against the table, the sound echoing unnaturally. When he smiles, you glimpse an incomplete row of teeth, like old, yellowed domino tiles. He is not merely sitting there — he seems rooted to the chair, to the shack, to the very fabric of this place. A predator merged with its ambush.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4240080/5027075639f7a6e3d82c7f1182a111008c8c5527.jpg"
+    },
+    {
+      "id": "3661596",
+      "appid": 4240080,
+      "name": "The Baron",
+      "description": "You find yourself in the patio of a small adobe hacienda. The air is heavy, saturated with the scent of wilting ceanothus — its blue blossoms, blackened at the edges, hang from a wrought-iron grille above the entrance, exuding a cloying, honeyed sweetness. Beneath it lingers something smoldering: incense, perhaps, or cigar smoke.\r\n\r\nBefore you stands a round table, coated in dust and covered with a worn, embroidered leather mat. Upon it rests a calavera — a painted skull adorned with floral patterns — and a glass of wine, too dark, too thick. From deep within the house comes the quiet, monotonous plucking of guitar strings, though no one can be seen playing.\r\n\r\nA figure sits in an armchair. An elegant caramel-colored suit. A wide-brimmed hat. A red bow tie. But where a face should be — only a skull. White. Clean. Anatomically perfect. Its eye sockets are empty, yet you feel its gaze. Bony fingers cradle the wine glass. The jaw slowly, almost imperceptibly, parts in a soundless smile. With a gentle gesture, it invites you to the table.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4240080/5047991dd5a7edc42da425a935551b8b7665bfea.jpg"
     },
     {
       "id": "458323",
