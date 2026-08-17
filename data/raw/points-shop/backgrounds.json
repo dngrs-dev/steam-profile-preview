@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63101,
-    "saved_count": 63101,
+    "total_count": 63106,
+    "saved_count": 63106,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-16T04:04:08.582186+00:00",
-    "next_cursor": "AoJw0JLW8ZsDW7LcAQ=="
+    "updated_at": "2026-08-17T04:07:32.598868+00:00",
+    "next_cursor": "AoJwkeHLgZ8DUbGMDg=="
   },
   "data": [
     {
@@ -713,6 +713,41 @@
       "name": "Afternoon Tea in the Courtyard",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/140f0cf328610cf36da19ddcb019a94e52a2995f.jpg"
+    },
+    {
+      "id": "4070733",
+      "appid": 4934370,
+      "name": "Background5",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4934370/bd50a26b1844e60f509bee7fb9793d1aa4c7e4ed.jpg"
+    },
+    {
+      "id": "4070732",
+      "appid": 4934370,
+      "name": "Background4",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4934370/19b8fb2008f506761ed2f860b3fe9c98be9b960a.jpg"
+    },
+    {
+      "id": "4070731",
+      "appid": 4934370,
+      "name": "Background3",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4934370/3142134883975a047f38f4fc787dab7e0cc31afd.jpg"
+    },
+    {
+      "id": "4070730",
+      "appid": 4934370,
+      "name": "Background2",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4934370/a4fbd14c80a426790409a1071617201977c81a82.jpg"
+    },
+    {
+      "id": "4070729",
+      "appid": 4934370,
+      "name": "Background1",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4934370/05c62fc0ef5232f9fa3d9770db975ac6681c6b20.jpg"
     },
     {
       "id": "4063421",
