@@ -3,12 +3,12 @@
     "category": "backgrounds",
     "community_item_class": 3,
     "total_count": 0,
-    "saved_count": 181,
-    "page_size": 150,
+    "saved_count": 183,
+    "page_size": 60,
     "status": "complete",
-    "updated_at": "2026-07-25T14:32:28.266292+00:00",
+    "updated_at": "2026-08-17T15:48:09.760716+00:00",
     "search_url": "https://steamcommunity.com/market/search?category_item_class=item_class_3&appid=753&sort=1&dir=1",
-    "scrolls_scraped": 10,
+    "scrolls_scraped": 7,
     "stable_scrolls": 6
   },
   "data": [
@@ -20,8 +20,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/1119600-%22A%20morning%20in%20the%20camp%22",
       "description": "Help Will Come Tomorrow Profile Background",
       "game_name": "Help Will Come Tomorrow",
-      "sale_price": "$0.29",
-      "sell_listings": 7
+      "sale_price": "$0.27",
+      "sell_listings": 6
     },
     {
       "appid": 2168240,
@@ -31,8 +31,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/2168240-%22A.I.%20Party!%22%202018",
       "description": "Kizuna AI - Touch the Beat! Uncommon Profile Background",
       "game_name": "Kizuna AI - Touch the Beat!",
-      "sale_price": "$1.12",
-      "sell_listings": 4
+      "sale_price": "$2.00",
+      "sell_listings": 2
     },
     {
       "appid": 453910,
@@ -42,8 +42,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/453910-%22Ethical%22%20Labs%2C%20Inc.%20(Profile%20Background)",
       "description": "Love is Dead Uncommon Profile Background",
       "game_name": "Love is Dead",
-      "sale_price": "$1.16",
-      "sell_listings": 1
+      "sale_price": "$0.86",
+      "sell_listings": 3
     },
     {
       "appid": 436500,
@@ -64,8 +64,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/1323470-%22GetsuFumaDen%3A%20Undying%20Moon%22%20Key%20art%20(Profile%20Background)-53",
       "description": "GetsuFumaDen: Undying Moon Rare Profile Background",
       "game_name": "GetsuFumaDen: Undying Moon",
-      "sale_price": "$3.10",
-      "sell_listings": 3
+      "sale_price": "$8.18",
+      "sell_listings": 5
     },
     {
       "appid": 2168240,
@@ -75,7 +75,7 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/2168240-%22hello%2C%20world%22%202018",
       "description": "Kizuna AI - Touch the Beat! Profile Background",
       "game_name": "Kizuna AI - Touch the Beat!",
-      "sale_price": "$0.87",
+      "sale_price": "$0.88",
       "sell_listings": 2
     },
     {
@@ -86,7 +86,7 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/2168240-%22hello%2C%20world%22%202020",
       "description": "Kizuna AI - Touch the Beat! Profile Background",
       "game_name": "Kizuna AI - Touch the Beat!",
-      "sale_price": "$0.92",
+      "sale_price": "$1.78",
       "sell_listings": 2
     },
     {
@@ -98,7 +98,7 @@
       "description": "Serious Sam 3: BFE Uncommon Profile Background",
       "game_name": "Serious Sam 3: BFE",
       "sale_price": "$0.04",
-      "sell_listings": 27
+      "sell_listings": 31
     },
     {
       "appid": 546350,
@@ -108,8 +108,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/546350-%22Keista%20Ugnis%22%20Craft%20Beer",
       "description": "Craft Keep VR Rare Profile Background",
       "game_name": "Craft Keep VR",
-      "sale_price": "$42.12",
-      "sell_listings": 2
+      "sale_price": "$6.64",
+      "sell_listings": 3
     },
     {
       "appid": 1966070,
@@ -119,8 +119,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/1966070-%22Mom%22",
       "description": "～Daydream～When butterflies dance Rare Profile Background",
       "game_name": "～Daydream～When butterflies dance",
-      "sale_price": "$1.06",
-      "sell_listings": 9
+      "sale_price": "$1.00",
+      "sell_listings": 12
     },
     {
       "appid": 1119600,
@@ -141,8 +141,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/625370-%22Reborn%22%20Project%20(ASBU)",
       "description": "A SECOND BEFORE US Uncommon Profile Background",
       "game_name": "A SECOND BEFORE US",
-      "sale_price": "$0.19",
-      "sell_listings": 6
+      "sale_price": "$0.15",
+      "sell_listings": 8
     },
     {
       "appid": 220,
@@ -152,8 +152,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/220-%22Rise%20and%20shine%2C%20Mister%20Freeman%22",
       "description": "Half-Life 2 Rare Profile Background",
       "game_name": "Half-Life 2",
-      "sale_price": "$0.06",
-      "sell_listings": 75
+      "sale_price": "$0.81",
+      "sell_listings": 18
     },
     {
       "appid": 262470,
@@ -164,7 +164,7 @@
       "description": "Rollers of the Realm Profile Background",
       "game_name": "Rollers of the Realm",
       "sale_price": "$0.05",
-      "sell_listings": 4
+      "sell_listings": 5
     },
     {
       "appid": 262470,
@@ -219,7 +219,7 @@
       "description": "Rollers of the Realm Profile Background",
       "game_name": "Rollers of the Realm",
       "sale_price": "$0.04",
-      "sell_listings": 4
+      "sell_listings": 5
     },
     {
       "appid": 262470,
@@ -229,8 +229,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/262470-%22Rollers%22%20Skeleton%20Servants",
       "description": "Rollers of the Realm Rare Profile Background",
       "game_name": "Rollers of the Realm",
-      "sale_price": "$1.86",
-      "sell_listings": 4
+      "sale_price": "$1.64",
+      "sell_listings": 5
     },
     {
       "appid": 262470,
@@ -263,7 +263,7 @@
       "description": "Valkyria Chronicles 4 Complete Edition Uncommon Profile Background",
       "game_name": "Valkyria Chronicles 4 Complete Edition",
       "sale_price": "$0.08",
-      "sell_listings": 6
+      "sell_listings": 9
     },
     {
       "appid": 1119600,
@@ -273,8 +273,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/1119600-%22Survivors%22",
       "description": "Help Will Come Tomorrow Uncommon Profile Background",
       "game_name": "Help Will Come Tomorrow",
-      "sale_price": "$0.07",
-      "sell_listings": 2
+      "sale_price": "$0.05",
+      "sell_listings": 3
     },
     {
       "appid": 368710,
@@ -285,7 +285,7 @@
       "description": "Power of Love Rare Profile Background",
       "game_name": "Power of Love",
       "sale_price": "$0.03",
-      "sell_listings": 32
+      "sell_listings": 29
     },
     {
       "appid": 1672670,
@@ -295,7 +295,7 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/1672670-%22Those%20two%22",
       "description": "彷徨之街 The Street of Adrift Rare Profile Background",
       "game_name": "彷徨之街 The Street of Adrift",
-      "sale_price": "$1.01",
+      "sale_price": "$1.00",
       "sell_listings": 5
     },
     {
@@ -306,8 +306,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/388680-%22Unfinished%20-%20An%20Artist's%20Lament%22%20Sketch%20and%20Crumpled%20Paper",
       "description": "Unfinished - An Artist's Lament Profile Background",
       "game_name": "Unfinished - An Artist's Lament",
-      "sale_price": "$1.20",
-      "sell_listings": 7
+      "sale_price": "$1.18",
+      "sell_listings": 8
     },
     {
       "appid": 388680,
@@ -317,8 +317,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/388680-%22Unfinished%20-%20An%20Artist's%20Lament%22%20Sketch%20and%20Pencil",
       "description": "Unfinished - An Artist's Lament Uncommon Profile Background",
       "game_name": "Unfinished - An Artist's Lament",
-      "sale_price": "$0.21",
-      "sell_listings": 4
+      "sale_price": "$3.75",
+      "sell_listings": 2
     },
     {
       "appid": 311840,
@@ -339,8 +339,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/311840-%22Wildlife-Park-Tiger%22%20(Profile%20Background)",
       "description": "Wildlife Park Rare Profile Background",
       "game_name": "Wildlife Park",
-      "sale_price": "$5.72",
-      "sell_listings": 3
+      "sale_price": "$5.33",
+      "sell_listings": 2
     },
     {
       "appid": 303720,
@@ -351,7 +351,7 @@
       "description": "#KILLALLZOMBIES Profile Background",
       "game_name": "#KILLALLZOMBIES",
       "sale_price": "$0.03",
-      "sell_listings": 60
+      "sell_listings": 62
     },
     {
       "appid": 675630,
@@ -361,8 +361,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/675630-%23MAGA%20Oval%20Office",
       "description": "Super POTUS Trump Rare Profile Background",
       "game_name": "Super POTUS Trump",
-      "sale_price": "$1.29",
-      "sell_listings": 7
+      "sale_price": "$1.20",
+      "sell_listings": 15
     },
     {
       "appid": 505730,
@@ -373,7 +373,7 @@
       "description": "Holy Potatoes! We’re in Space?! Uncommon Profile Background",
       "game_name": "Holy Potatoes! We’re in Space?!",
       "sale_price": "$0.03",
-      "sell_listings": 12
+      "sell_listings": 11
     },
     {
       "appid": 386600,
@@ -383,7 +383,7 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/386600-%25username%25",
       "description": "Pixel Fodder Uncommon Profile Background",
       "game_name": "Pixel Fodder",
-      "sale_price": "$8.58",
+      "sale_price": "$8.20",
       "sell_listings": 2
     },
     {
@@ -395,7 +395,7 @@
       "description": "Perfect Profile Background",
       "game_name": "Perfect",
       "sale_price": "$0.06",
-      "sell_listings": 14
+      "sell_listings": 8
     },
     {
       "appid": 540740,
@@ -406,7 +406,7 @@
       "description": "Perfect Profile Background",
       "game_name": "Perfect",
       "sale_price": "$0.19",
-      "sell_listings": 18
+      "sell_listings": 15
     },
     {
       "appid": 485820,
@@ -416,8 +416,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/485820-'Big%20Boys%20Toys!'",
       "description": "e-River Cabin Journal Uncommon Profile Background",
       "game_name": "e-River Cabin Journal",
-      "sale_price": "$2.42",
-      "sell_listings": 2
+      "sale_price": "$2.56",
+      "sell_listings": 1
     },
     {
       "appid": 485820,
@@ -427,7 +427,7 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/485820-'Gold%20Fever!'",
       "description": "e-River Cabin Journal Profile Background",
       "game_name": "e-River Cabin Journal",
-      "sale_price": "$8.32",
+      "sale_price": "$7.72",
       "sell_listings": 1
     },
     {
@@ -438,7 +438,7 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/485820-'If%20you%20go%20down%20to%20the%20woods%20today...'",
       "description": "e-River Cabin Journal Profile Background",
       "game_name": "e-River Cabin Journal",
-      "sale_price": "$0.92",
+      "sale_price": "$0.83",
       "sell_listings": 2
     },
     {
@@ -449,7 +449,7 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/595770-'Iron%20Hand'%20Bomber%20(Profile%20Background)",
       "description": "AirMech Wastelands Uncommon Profile Background",
       "game_name": "AirMech Wastelands",
-      "sale_price": "$1.10",
+      "sale_price": "$1.12",
       "sell_listings": 1
     },
     {
@@ -460,8 +460,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/540740-'Northern%20Lights%20Day'",
       "description": "Perfect Rare Profile Background",
       "game_name": "Perfect",
-      "sale_price": "$5.33",
-      "sell_listings": 9
+      "sale_price": "$4.84",
+      "sell_listings": 7
     },
     {
       "appid": 2840190,
@@ -472,7 +472,7 @@
       "description": "Great God Grove Profile Background",
       "game_name": "Great God Grove",
       "sale_price": "$0.16",
-      "sell_listings": 10
+      "sell_listings": 12
     },
     {
       "appid": 485820,
@@ -482,7 +482,7 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/485820-'Spirit%20of%20Alaska'",
       "description": "e-River Cabin Journal Rare Profile Background",
       "game_name": "e-River Cabin Journal",
-      "sale_price": "$37.52",
+      "sale_price": "$24.29",
       "sell_listings": 1
     },
     {
@@ -493,7 +493,7 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/595770-'Striker'%20Wastelands%20Battle",
       "description": "AirMech Wastelands Profile Background",
       "game_name": "AirMech Wastelands",
-      "sale_price": "$0.99",
+      "sale_price": "$1.00",
       "sell_listings": 4
     },
     {
@@ -504,8 +504,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/540740-'Wilderness%20Day'%20(Profile%20Background)",
       "description": "Perfect Uncommon Profile Background",
       "game_name": "Perfect",
-      "sale_price": "$0.07",
-      "sell_listings": 9
+      "sale_price": "$0.06",
+      "sell_listings": 8
     },
     {
       "appid": 278640,
@@ -516,7 +516,7 @@
       "description": "Terrian Saga: KR-17 Profile Background",
       "game_name": "Terrian Saga: KR-17",
       "sale_price": "$0.03",
-      "sell_listings": 52
+      "sell_listings": 51
     },
     {
       "appid": 409070,
@@ -526,7 +526,7 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/409070-%20(Profile%20Background)",
       "description": "Fist Slash: Of Ultimate Fury Profile Background",
       "game_name": "Fist Slash: Of Ultimate Fury",
-      "sale_price": "$4.31",
+      "sale_price": "$4.06",
       "sell_listings": 37
     },
     {
@@ -537,7 +537,7 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/506540-%20(Profile%20Background)-8",
       "description": "Last Man Standing Rare Profile Background",
       "game_name": "Last Man Standing",
-      "sale_price": "$0.26",
+      "sale_price": "$0.24",
       "sell_listings": 9
     },
     {
@@ -548,8 +548,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/506540-%20(Profile%20Background)-9",
       "description": "Last Man Standing Uncommon Profile Background",
       "game_name": "Last Man Standing",
-      "sale_price": "$0.23",
-      "sell_listings": 7
+      "sale_price": "$0.21",
+      "sell_listings": 8
     },
     {
       "appid": 506540,
@@ -560,7 +560,7 @@
       "description": "Last Man Standing Profile Background",
       "game_name": "Last Man Standing",
       "sale_price": "$0.09",
-      "sell_listings": 18
+      "sell_listings": 22
     },
     {
       "appid": 252670,
@@ -570,8 +570,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/252670-%20(Profile%20Background)",
       "description": "Nihilumbra Profile Background",
       "game_name": "Nihilumbra",
-      "sale_price": "$3.71",
-      "sell_listings": 17
+      "sale_price": "$3.72",
+      "sell_listings": 15
     },
     {
       "appid": 506540,
@@ -582,7 +582,7 @@
       "description": "Last Man Standing Profile Background",
       "game_name": "Last Man Standing",
       "sale_price": "$0.07",
-      "sell_listings": 13
+      "sell_listings": 14
     },
     {
       "appid": 506540,
@@ -625,7 +625,7 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/339090-...In%20Space!",
       "description": "Pig Eat Ball Uncommon Profile Background",
       "game_name": "Pig Eat Ball",
-      "sale_price": "$3.91",
+      "sale_price": "$4.10",
       "sell_listings": 2
     },
     {
@@ -636,8 +636,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/96200-.50%20BMG",
       "description": "Steel Storm: Burning Retribution Rare Profile Background",
       "game_name": "Steel Storm: Burning Retribution",
-      "sale_price": "$0.58",
-      "sell_listings": 12
+      "sale_price": "$0.35",
+      "sell_listings": 19
     },
     {
       "appid": 635670,
@@ -647,8 +647,8 @@
       "listing_url": "https://steamcommunity.com/market/listings/753/635670-00",
       "description": "EMPORIUM Uncommon Profile Background",
       "game_name": "EMPORIUM",
-      "sale_price": "$1.16",
-      "sell_listings": 8
+      "sale_price": "$1.07",
+      "sell_listings": 6
     },
     {
       "appid": 429330,
@@ -2001,6 +2001,28 @@
       "description": "Old Skies Profile Background",
       "game_name": "Old Skies",
       "sale_price": "$3.93",
+      "sell_listings": 1
+    },
+    {
+      "appid": 388680,
+      "listing_id": "388680-\"Unfinished - An Artist's Lament\" Sketch and Unfinished Art",
+      "name": "\"Unfinished - An Artist's Lament\" Sketch and Unfinished Art",
+      "preview_url": "https://community.steamstatic.com/economy/image/a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMFfQyTW6ohvwVkiBwMyS6Pb525RfCW9Gn_8opVE6Dd4rLw2MO1-HAG2pZwPdgZJsut4_0WEf8S8w",
+      "listing_url": "https://steamcommunity.com/market/listings/753/388680-%22Unfinished%20-%20An%20Artist's%20Lament%22%20Sketch%20and%20Unfinished%20Art",
+      "description": "Unfinished - An Artist's Lament Rare Profile Background",
+      "game_name": "Unfinished - An Artist's Lament",
+      "sale_price": "$5.56",
+      "sell_listings": 1
+    },
+    {
+      "appid": 311840,
+      "listing_id": "311840-\"Wildlife-Park-Botanic\"",
+      "name": "\"Wildlife-Park-Botanic\"",
+      "preview_url": "https://community.steamstatic.com/economy/image/a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMFdAWdV6oh6lJj3BoCnCiPP525QqaQ9zOs-99TFqTZ5OCk3MPlrHFX2pQjZ4QbJ8ut4_1_iA5GOg",
+      "listing_url": "https://steamcommunity.com/market/listings/753/311840-%22Wildlife-Park-Botanic%22",
+      "description": "Wildlife Park Uncommon Profile Background",
+      "game_name": "Wildlife Park",
+      "sale_price": "$7.10",
       "sell_listings": 1
     }
   ]
