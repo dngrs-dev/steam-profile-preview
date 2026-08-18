@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3078,
-    "saved_count": 3078,
+    "total_count": 3079,
+    "saved_count": 3079,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-15T04:02:41.638016+00:00",
-    "next_cursor": "AoJ4zJvfrZoDUczQAQ=="
+    "updated_at": "2026-08-18T04:02:29.510776+00:00",
+    "next_cursor": "AoJ4lsOor5oDWpbTAQ=="
   },
   "data": [
     {
@@ -18,6 +18,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/141ad22151d0538487b39665131f53d221332dd2.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/34f54ac5003e011524f6154b056dec43f1c4dfc7.png",
+      "animated": true
+    },
+    {
+      "id": "4071114",
+      "appid": 4197810,
+      "name": "Bowling Buddies",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197810/89405588bf2457c9cba2c891703de827bd709747.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197810/3a2a6b249ca28e8f0053e1462e555ce5167e45a6.jpg",
       "animated": true
     },
     {

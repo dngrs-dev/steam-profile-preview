@@ -2,15 +2,22 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63106,
-    "saved_count": 63106,
+    "total_count": 63110,
+    "saved_count": 63110,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-17T04:07:32.598868+00:00",
-    "next_cursor": "AoJwkeHLgZ8DUbGMDg=="
+    "updated_at": "2026-08-18T04:02:28.852284+00:00",
+    "next_cursor": "AoJ435P/gZ8DU8fyDA=="
   },
   "data": [
+    {
+      "id": "4071192",
+      "appid": 1715590,
+      "name": "Chaos Portal",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1715590/6e38c265c503d52c8569e33ff73db22eff067776.jpg"
+    },
     {
       "id": "4066685",
       "appid": 3812600,
@@ -63,6 +70,27 @@
       "name": "The Gate",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1198970/4cc4e1c810897c0b8feef0154cf9a1e99a8cbb0c.jpg"
+    },
+    {
+      "id": "4071191",
+      "appid": 1715590,
+      "name": "Lord of Chaos",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1715590/7e7367505255e72c74b2d9ab44701bdac1330588.jpg"
+    },
+    {
+      "id": "4071193",
+      "appid": 1715590,
+      "name": "Winter in Terrabruma",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1715590/2a5ff857d0426a34306cfe7596f893d1d171e6cb.jpg"
+    },
+    {
+      "id": "4071190",
+      "appid": 1715590,
+      "name": "Wizordum",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1715590/0625606ec7143fe93e1dacce1f34a692c0afca05.jpg"
     },
     {
       "id": "4070433",

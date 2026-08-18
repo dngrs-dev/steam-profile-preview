@@ -2,15 +2,24 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2034,
-    "saved_count": 2034,
+    "total_count": 2035,
+    "saved_count": 2035,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-15T04:02:41.843474+00:00",
-    "next_cursor": "AoJwytmMjpgDUpTDAQ=="
+    "updated_at": "2026-08-18T04:02:29.848587+00:00",
+    "next_cursor": "AoJ4wPGMjpgDU5TDAQ=="
   },
   "data": [
+    {
+      "id": "4071113",
+      "appid": 4197810,
+      "name": "Pinball Playfield",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197810/76e8fbd2eb5d4017377eedbbde7422faa390be07.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197810/5b91eefff78e36be6cddf734afe91ea5ab8ad6c5.png",
+      "animated": true
+    },
     {
       "id": "4067995",
       "appid": 3396290,
