@@ -2,15 +2,58 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63110,
-    "saved_count": 63110,
+    "total_count": 63127,
+    "saved_count": 63127,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-18T04:02:28.852284+00:00",
-    "next_cursor": "AoJ435P/gZ8DU8fyDA=="
+    "updated_at": "2026-08-19T04:03:49.262599+00:00",
+    "next_cursor": "AoJwiJrvnJ4DXayuBw=="
   },
   "data": [
+    {
+      "id": "4071898",
+      "appid": 3683770,
+      "name": "Oreo Cheese Latte",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3683770/bce07bb6e86e57794a8d0da03d23d6e3ce3eb29c.jpg"
+    },
+    {
+      "id": "4071896",
+      "appid": 3683770,
+      "name": "Lemonade",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3683770/bbd49bcc78af7cc21b554f57988a788d20b5d5df.jpg"
+    },
+    {
+      "id": "4071897",
+      "appid": 3683770,
+      "name": "Bubble Tea",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3683770/d8bb45ff92508e0c4301e30c775cdcd93e100ffb.jpg"
+    },
+    {
+      "id": "4071639",
+      "appid": 1575990,
+      "name": "Twisted Tower Billboard",
+      "description": "The vintage billboard design from the Twisted Tower theme park!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1575990/97ce24e835039fa13cb2e7aba083fe61db8af083.jpg"
+    },
+    {
+      "id": "4071630",
+      "appid": 4033080,
+      "name": "Mine",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4033080/c72064e2bda4d4bb3b360071e44f27634b911572.jpg"
+    },
+    {
+      "id": "4071629",
+      "appid": 4033080,
+      "name": "Deep Mine",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4033080/ba5cd79a61147f1c6cc1edcf07c0ba9cb5ceae7f.jpg"
+    },
     {
       "id": "4071192",
       "appid": 1715590,
@@ -49,6 +92,13 @@
       "description": "Updated August 12 2026",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/dcecc34378737da8b66aee4d54a370f05cb4769f.jpg"
+    },
+    {
+      "id": "4071623",
+      "appid": 4033080,
+      "name": "Characters",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4033080/a52bea66fa4e4772fec143b9eb7a62b1e7e17b59.jpg"
     },
     {
       "id": "4069523",
@@ -91,6 +141,14 @@
       "name": "Wizordum",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1715590/0625606ec7143fe93e1dacce1f34a692c0afca05.jpg"
+    },
+    {
+      "id": "4071638",
+      "appid": 1575990,
+      "name": "Fairground Forest",
+      "description": "The Fairground Forest! It smells like burnt popcorn and sweaty costumes.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1575990/240459e4710d156e1cf3e16a480034b02185dec5.jpg"
     },
     {
       "id": "4070433",
@@ -161,6 +219,48 @@
       "name": "The Cabin",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3928030/ec0aa67307d6ca95dd5d422f1fffbd66c05985fc.jpg"
+    },
+    {
+      "id": "4070925",
+      "appid": 2825860,
+      "name": "No Way but Through",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2825860/25bfd50ae59c6da9a350a09e111bf2860886adf4.jpg"
+    },
+    {
+      "id": "4070926",
+      "appid": 2825860,
+      "name": "The Unmaking",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2825860/bfbf164adf176923a5aaa147c75f3d1610d4bf6d.jpg"
+    },
+    {
+      "id": "4070927",
+      "appid": 2825860,
+      "name": "No One Left to Heal",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2825860/137bff9353b2e71643860379fe1e2d338b1907c5.jpg"
+    },
+    {
+      "id": "4070928",
+      "appid": 2825860,
+      "name": "What Sleeps Below",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2825860/c98af11af308f74968cb7db861baa2f92838a53d.jpg"
+    },
+    {
+      "id": "4070929",
+      "appid": 2825860,
+      "name": "The Last Threshold",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2825860/f6c3f3ae091834f65ed3fdc0e13b1f9ca4a8cb43.jpg"
+    },
+    {
+      "id": "4070924",
+      "appid": 2825860,
+      "name": "The Timeless Dawn",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2825860/2a0a45955ba5caab22979bbc61576bcf0a4ef41c.jpg"
     },
     {
       "id": "4068008",
@@ -6162,6 +6262,30 @@
       "name": "Winter Window",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3226140/b73d9fb3b7727e0bf83823320677ee95d15f6401.jpg"
+    },
+    {
+      "id": "4071637",
+      "appid": 1575990,
+      "name": "Twisted Tower Lobby",
+      "description": "The warm and cozy Twisted Tower lobby.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1575990/b5e9954e9426814399201f8bd28f5327aacf7239.jpg"
+    },
+    {
+      "id": "4071636",
+      "appid": 1575990,
+      "name": "Clown Casino",
+      "description": "The home of Gigglin' Gary and Ticklin' Tom!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1575990/6f0ea6346ae050dd6a931e9ba64bdb43fe13942a.jpg"
+    },
+    {
+      "id": "4071635",
+      "appid": 1575990,
+      "name": "Twisted Tower Beach",
+      "description": "The relaxing Twisted Tower beach, where your wildest dreams begin!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1575990/2e98bfc34db7a5e7c6ae8938c5cdec9b58b9b432.jpg"
     },
     {
       "id": "2340996",
