@@ -2,15 +2,24 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2035,
-    "saved_count": 2035,
+    "total_count": 2036,
+    "saved_count": 2036,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-18T04:02:29.848587+00:00",
-    "next_cursor": "AoJ4wPGMjpgDU5TDAQ=="
+    "updated_at": "2026-08-20T04:03:21.852745+00:00",
+    "next_cursor": "AoJw/cWNjpgDU+TCAQ=="
   },
   "data": [
+    {
+      "id": "4072290",
+      "appid": 4914090,
+      "name": "2026 Steam China Showcase Avatar Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/abd17d0bde9a0beb3360badf98254464db64d7b2.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/5ceee77429abb64975db1444a16c20b516a3a1f0.png",
+      "animated": true
+    },
     {
       "id": "4071113",
       "appid": 4197810,

@@ -2,15 +2,32 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63127,
-    "saved_count": 63127,
+    "total_count": 63130,
+    "saved_count": 63130,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-19T04:03:49.262599+00:00",
-    "next_cursor": "AoJwiJrvnJ4DXayuBw=="
+    "updated_at": "2026-08-20T04:03:20.302094+00:00",
+    "next_cursor": "AoJwoKjEppoDW8PPAQ=="
   },
   "data": [
+    {
+      "id": "4072292",
+      "appid": 4914090,
+      "name": "2026 Steam China Showcase Profile Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/161e756110c0a444f63a0e0af02aa678f8d8ac07.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/675e3898294c6e1e747ccea24a861fcc1ebf6d01.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/c3617fcc2ca216c9957e03b933d6abff00260c6d.mp4",
+      "animated": true
+    },
+    {
+      "id": "4072571",
+      "appid": 4366330,
+      "name": "penulitimate",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4366330/c3c21cbf6e0d4bf24bcd79c3473b5d96aab28b60.jpg"
+    },
     {
       "id": "4071898",
       "appid": 3683770,
@@ -22830,6 +22847,13 @@
       "description": "smells like a used balloon\r\n\r\nillustrated by D-CELL visual artist Longiy",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2240620/93b03428dc18c52ff8e95e74e75a2213e0cece16.jpg"
+    },
+    {
+      "id": "4072214",
+      "appid": 3445490,
+      "name": "Game Weenie",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3445490/abb2859c54ff6c53063a01209059fe950bc87d25.jpg"
     },
     {
       "id": "434132",

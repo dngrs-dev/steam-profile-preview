@@ -2,15 +2,25 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1240,
-    "saved_count": 1240,
+    "total_count": 1241,
+    "saved_count": 1241,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-15T04:02:42.117449+00:00",
-    "next_cursor": "AoJwtKTgv5ADXZmRAQ=="
+    "updated_at": "2026-08-20T04:03:22.248530+00:00",
+    "next_cursor": "AoJwje/Ry5ADUrORAQ=="
   },
   "data": [
+    {
+      "id": "4072291",
+      "appid": 4914090,
+      "name": "2026 Steam China Showcase Mini Profile BGD",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/194bb03389bf66cfd80a3b138595a66b98c8bf3b.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/7958654500bdee7c5ff154a7c0bba44575166c5d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/f62db8178dc90fc98bbed98e59138c368a148802.mp4",
+      "animated": true
+    },
     {
       "id": "4067829",
       "appid": 4169820,
