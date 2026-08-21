@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2036,
-    "saved_count": 2036,
+    "total_count": 2041,
+    "saved_count": 2041,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-20T04:03:21.852745+00:00",
-    "next_cursor": "AoJw/cWNjpgDU+TCAQ=="
+    "updated_at": "2026-08-21T04:05:47.607443+00:00",
+    "next_cursor": "AoJwns3anJgDXrsm"
   },
   "data": [
     {
@@ -18,6 +18,33 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/abd17d0bde9a0beb3360badf98254464db64d7b2.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/5ceee77429abb64975db1444a16c20b516a3a1f0.png",
+      "animated": true
+    },
+    {
+      "id": "4072630",
+      "appid": 4508340,
+      "name": "Nanally - Avatar Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/35ffa8a3e4bb7014d257b20cde1c50fc2a4e344d.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/75894d571c645c78544e73c91ef3a6d93d736ece.png",
+      "animated": true
+    },
+    {
+      "id": "4073353",
+      "appid": 4855760,
+      "name": "The Temple",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/8744292f982300f57574cc229822fb1aa4203310.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/ce8cbda50b11fc886ac66a38e2ba6232c9a02608.png",
+      "animated": true
+    },
+    {
+      "id": "4073347",
+      "appid": 4855760,
+      "name": "Chud Circle",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/9e5b3f28269ba0015dc1151e65e9992c05322f22.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/637b4d67812e14e111d12981e1a6d64956c951f7.png",
       "animated": true
     },
     {
@@ -2705,6 +2732,16 @@
       "animated": true
     },
     {
+      "id": "4072756",
+      "appid": 3274580,
+      "name": "Meandros",
+      "description": "Twisting, turning, meandering.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3274580/7a70f9618ead98acb92480a98bb83b1d0053548e.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3274580/ecede711e3124810227d45512ce1a5b0aecaae0e.png",
+      "animated": true
+    },
+    {
       "id": "458947",
       "appid": 1812860,
       "name": "Neo-Talis Gothic : Gold",
@@ -3383,6 +3420,16 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3300210/153b6ade9bdd3162bc5e94ad2817e460ff1396ef.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3300210/f993de9a155f8c5e3fb60709859944f4a3b42635.png",
+      "animated": true
+    },
+    {
+      "id": "4072755",
+      "appid": 3274580,
+      "name": "Depict",
+      "description": "Framed in glory.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3274580/fa779497b9e6a50aee0a6c94562c114b87bc2652.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3274580/38775d424cf30c839f1638d9b865976ed102a148.png",
       "animated": true
     },
     {

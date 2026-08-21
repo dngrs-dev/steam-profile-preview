@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3080,
-    "saved_count": 3080,
+    "total_count": 3088,
+    "saved_count": 3088,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-20T04:03:21.310127+00:00",
-    "next_cursor": "AoJ44NSor5oDVJbTAQ=="
+    "updated_at": "2026-08-21T04:05:47.345854+00:00",
+    "next_cursor": "AoJwmM+GspoDWaTQAQ=="
   },
   "data": [
     {
@@ -21,12 +21,84 @@
       "animated": true
     },
     {
+      "id": "4073075",
+      "appid": 3872710,
+      "name": "基卡",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/6a2786923370382f45a3999abf5db850cf2fb845.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/605bc662fd42bf1c6e95deb74630bdc9e9bc67c7.jpg",
+      "animated": true
+    },
+    {
+      "id": "4073073",
+      "appid": 3872710,
+      "name": "你给我过来!",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/7ea9271ec42c44cafa5fcb0ccd67fee331a1bd10.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/32843e59bf4fb53be5b545827e4c52a00403a047.jpg",
+      "animated": true
+    },
+    {
+      "id": "4073074",
+      "appid": 3872710,
+      "name": "你谁啊?",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/ec3175163a9a704b4f2aa1ebedf474e64c877183.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/2dc4063e71ce5170f1777c137fbfce7af63d9cc5.jpg",
+      "animated": true
+    },
+    {
+      "id": "4072629",
+      "appid": 4508340,
+      "name": "Nanally - Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/cab93b31f8aac296c80d954db5f429068f9f3942.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/48dc4fea41555416d7dc30015723a6357952a2fe.jpg",
+      "animated": true
+    },
+    {
+      "id": "4073355",
+      "appid": 4855760,
+      "name": "Golden Tung",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/e35b9b66c87302353a68505b139849981702747c.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/899b428f591d6b71a86b9688f49ee1e7fdb44c26.jpg",
+      "animated": true
+    },
+    {
+      "id": "4073351",
+      "appid": 4855760,
+      "name": "Tungether",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/4f9a25e3b0368f1e2745f0e1e97db760c240e5a9.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/65671c6e2023b44252d5ef149105a226c493c158.jpg",
+      "animated": true
+    },
+    {
+      "id": "4073350",
+      "appid": 4855760,
+      "name": "Kneeling Tung",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/0beac205befaaf4bba34f107ac6d6c4aab54853a.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/1522f39d9ec24bcc5198a2954fab358a89266248.jpg",
+      "animated": true
+    },
+    {
       "id": "4067997",
       "appid": 3396290,
       "name": "Fairy Animated Avatar",
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/141ad22151d0538487b39665131f53d221332dd2.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/34f54ac5003e011524f6154b056dec43f1c4dfc7.png",
+      "animated": true
+    },
+    {
+      "id": "4073348",
+      "appid": 4855760,
+      "name": "Tung in the rain",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/dc8c69be42cf946c1609e94bb29a6f12fd88a015.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/d5a7dc2b6b06f4727910ad849493bdd3947f8bea.jpg",
       "animated": true
     },
     {

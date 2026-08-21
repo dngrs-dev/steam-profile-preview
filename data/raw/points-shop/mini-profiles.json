@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1241,
-    "saved_count": 1241,
+    "total_count": 1243,
+    "saved_count": 1243,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-20T04:03:22.248530+00:00",
-    "next_cursor": "AoJwje/Ry5ADUrORAQ=="
+    "updated_at": "2026-08-21T04:05:47.813132+00:00",
+    "next_cursor": "AoJwzZvYy5ADVv6RAQ=="
   },
   "data": [
     {
@@ -19,6 +19,26 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/194bb03389bf66cfd80a3b138595a66b98c8bf3b.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/7958654500bdee7c5ff154a7c0bba44575166c5d.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/f62db8178dc90fc98bbed98e59138c368a148802.mp4",
+      "animated": true
+    },
+    {
+      "id": "4072634",
+      "appid": 4508340,
+      "name": "Nanally - Mini Profile Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/02782c1a091ffe678bf9d9f538f056ca6bb83b14.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/34f0c9aab44ee4073272f9416d347192dc5af3fa.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/5fbb22bd6567da0124e2594afec956d856c61b1e.mp4",
+      "animated": true
+    },
+    {
+      "id": "4073352",
+      "appid": 4855760,
+      "name": "Tungether",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/8bd0cb7a810a1db242107873ad40a9e6f6cb639a.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/9731c43d28d7aad32f75e6d5a557a85b42b16521.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/2b83ca0257925f852aac17ccec33df98860e4df1.mp4",
       "animated": true
     },
     {

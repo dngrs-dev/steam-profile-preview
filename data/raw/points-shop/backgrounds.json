@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63130,
-    "saved_count": 63130,
+    "total_count": 63167,
+    "saved_count": 63167,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-20T04:03:20.302094+00:00",
-    "next_cursor": "AoJwoKjEppoDW8PPAQ=="
+    "updated_at": "2026-08-21T04:05:46.530486+00:00",
+    "next_cursor": "AoJwwJ+cjZ8DUsLSDA=="
   },
   "data": [
     {
@@ -20,6 +20,135 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/675e3898294c6e1e747ccea24a861fcc1ebf6d01.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/c3617fcc2ca216c9957e03b933d6abff00260c6d.mp4",
       "animated": true
+    },
+    {
+      "id": "4073349",
+      "appid": 4855760,
+      "name": "Tungether Forever",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/263377900f778643c34c78f17bb243e21e905a8a.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/485b7c692468fe123594df579e63d022b07e98e5.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/335981a60d56aff59f16ccd0ebe1ee5138a7a280.mp4",
+      "animated": true
+    },
+    {
+      "id": "4073343",
+      "appid": 4855760,
+      "name": "Little Sahur Island",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/298fd004498ba77a46cd7024190b3e2cf10b0235.jpg"
+    },
+    {
+      "id": "4073336",
+      "appid": 4855760,
+      "name": "Triple T Army",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/a9c57a15bf0627410a004e1a20324f2405aac7b8.jpg"
+    },
+    {
+      "id": "4073337",
+      "appid": 4855760,
+      "name": "Golden Triple T and Temple",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4855760/c58024a551193d9cda9c88234e81ce7f20c09ba3.jpg"
+    },
+    {
+      "id": "4073105",
+      "appid": 3558600,
+      "name": "Shopkeeper",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3558600/7301ee933a8fa6f31d5c61f06d48ddce3ae4dbdb.jpg"
+    },
+    {
+      "id": "4073104",
+      "appid": 3558600,
+      "name": "The Shop",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3558600/746ceebd64e6e0a8461168990d25da3a75dbba67.jpg"
+    },
+    {
+      "id": "4073106",
+      "appid": 3558600,
+      "name": "Plant Room",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3558600/46a557798a368116055b59645f80a02cbe21ef74.jpg"
+    },
+    {
+      "id": "4073107",
+      "appid": 3558600,
+      "name": "Leaves",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3558600/16338cf2f771770b1964eccb73f6923aa68b87ed.jpg"
+    },
+    {
+      "id": "4073201",
+      "appid": 3995190,
+      "name": "lucy-3",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3995190/2ba812331c3404891e89dda984b79f8ded3acbfb.jpg"
+    },
+    {
+      "id": "4073200",
+      "appid": 3995190,
+      "name": "lucy-2",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3995190/5ab25791a9e5d70327de155068689b9721658da6.jpg"
+    },
+    {
+      "id": "4073199",
+      "appid": 3995190,
+      "name": "lucy",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3995190/bef75e6dd8865d8a66f41aea650554d577e5b204.jpg"
+    },
+    {
+      "id": "4073066",
+      "appid": 3872710,
+      "name": "重逢",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/a13d3fdf3ad432709936288f120b1cf5da118e06.jpg"
+    },
+    {
+      "id": "4073071",
+      "appid": 3872710,
+      "name": "基卡 赌气",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/5f610abcd4e52bde60ac7735d0a33cb633232a3e.jpg"
+    },
+    {
+      "id": "4073072",
+      "appid": 3872710,
+      "name": "基卡 笑",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/8076b2f65d58b872f2abef53681708de3fa6378b.jpg"
+    },
+    {
+      "id": "4073070",
+      "appid": 3872710,
+      "name": "坠落",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/5a973b299fc33dd6d3480b877aa9865ed1452b15.jpg"
+    },
+    {
+      "id": "4073068",
+      "appid": 3872710,
+      "name": "你给我过来",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/8429c2a125cfb3152deee1a9e202897892c4a0ed.jpg"
+    },
+    {
+      "id": "4073067",
+      "appid": 3872710,
+      "name": "一抹奇幻色彩",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/afdd1e89bec5b32ecc1514ac8126c1fdd622ceb0.jpg"
+    },
+    {
+      "id": "4073069",
+      "appid": 3872710,
+      "name": "123跳",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/8fa0df4eb1c033acff5917872be46925e4650b6d.jpg"
     },
     {
       "id": "4072571",
@@ -77,6 +206,69 @@
       "name": "Chaos Portal",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1715590/6e38c265c503d52c8569e33ff73db22eff067776.jpg"
+    },
+    {
+      "id": "4072796",
+      "appid": 2163330,
+      "name": "Tank",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2163330/e6e2d889cf8212aeff5345e3dc060be82266ea11.jpg"
+    },
+    {
+      "id": "4072795",
+      "appid": 2163330,
+      "name": "SWAT",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2163330/590a3ca2513cafa341bfd9e8e13f18413d79e388.jpg"
+    },
+    {
+      "id": "4072803",
+      "appid": 2163330,
+      "name": "Ranger",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2163330/a51edeef27450b55b003cbbb9b73e6410a615982.jpg"
+    },
+    {
+      "id": "4072801",
+      "appid": 2163330,
+      "name": "Pyro",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2163330/7085a797d55fd1d6e77249cca7ff1f2fb4942ee0.jpg"
+    },
+    {
+      "id": "4072800",
+      "appid": 2163330,
+      "name": "Medic",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2163330/a0069dcdc1b9b89d41157d2e8f68e82b5108bd39.jpg"
+    },
+    {
+      "id": "4072802",
+      "appid": 2163330,
+      "name": "Mechanic",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2163330/8a97044da564fb7c32b99523a67b2ad9740b381a.jpg"
+    },
+    {
+      "id": "4072798",
+      "appid": 2163330,
+      "name": "Huntress",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2163330/f9c694f40116325d75d8f8c1b59f36022e254f09.jpg"
+    },
+    {
+      "id": "4072799",
+      "appid": 2163330,
+      "name": "Ghost",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2163330/0ad7d0549d946a7f65bb890d2befcaac89242859.jpg"
+    },
+    {
+      "id": "4072797",
+      "appid": 2163330,
+      "name": "Engineer",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2163330/6cc461ea7044b001f173df55f3f9f24dbcb2b78b.jpg"
     },
     {
       "id": "4066685",
@@ -168,6 +360,37 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1575990/240459e4710d156e1cf3e16a480034b02185dec5.jpg"
     },
     {
+      "id": "4072631",
+      "appid": 4508340,
+      "name": "Nanally - Profile Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/eaf46c9d830d2bb27a5cb0fa650647069e4a438d.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/b7a913b8d4ac2cd25bf3795ca522f7be36f8ef4e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/ff739c758df3046c78616bc65b6849ecc962ffde.mp4",
+      "animated": true
+    },
+    {
+      "id": "4073315",
+      "appid": 2377930,
+      "name": "Su & Mo",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2377930/7c295667338956f84ce5269469efa22bcf567f7d.jpg"
+    },
+    {
+      "id": "4073314",
+      "appid": 2377930,
+      "name": "Shen & Jiang",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2377930/c70129cc60dbe60864ca04ec5e98bfa448183f83.jpg"
+    },
+    {
+      "id": "4073313",
+      "appid": 2377930,
+      "name": "Seperated Ways",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2377930/d75da23afeefa1ff94ecbc6b8df10d4cb8e393de.jpg"
+    },
+    {
       "id": "4070433",
       "appid": 3784760,
       "name": "Relaxing Watermelon",
@@ -201,6 +424,27 @@
       "name": "Back Home",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3784760/3e2a286fa83cf4782725d77f5d6022fe04a8911b.jpg"
+    },
+    {
+      "id": "4072691",
+      "appid": 3816930,
+      "name": "Scorched Grounds",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3816930/4c7c3f5b3a6385dab4f14b369032cefe97b45299.jpg"
+    },
+    {
+      "id": "4072690",
+      "appid": 3816930,
+      "name": "Burned Forest",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3816930/728ac753930e01f191f2ad47d6ede4cbccea506d.jpg"
+    },
+    {
+      "id": "4072689",
+      "appid": 3816930,
+      "name": "Bastion",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3816930/dd3c1a106761c14d8ebc8513b4ffebdd7ba1d028.jpg"
     },
     {
       "id": "4070387",
@@ -2962,6 +3206,30 @@
       "name": "Ordinary Back",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3684710/27290da109b8f4b7901bdf5e2250797571691e44.jpg"
+    },
+    {
+      "id": "4072754",
+      "appid": 3274580,
+      "name": "Metropoleis",
+      "description": "A tale of two cities.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3274580/d61b2a2c0a91f7e78212c14873b1338def712275.jpg"
+    },
+    {
+      "id": "4072753",
+      "appid": 3274580,
+      "name": "Mare Nostrum",
+      "description": "This sea of ours.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3274580/8891ad899ff6ec88759f50af164287e55dc7af4e.jpg"
+    },
+    {
+      "id": "4072752",
+      "appid": 3274580,
+      "name": "Provinces",
+      "description": "Heart and hinterland.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3274580/417e61ab1da5e3578148a88a84c7ad47d557a813.jpg"
     },
     {
       "id": "3609381",
