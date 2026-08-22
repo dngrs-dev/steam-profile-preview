@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63167,
-    "saved_count": 63167,
+    "total_count": 63174,
+    "saved_count": 63174,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-21T04:05:46.530486+00:00",
-    "next_cursor": "AoJwwJ+cjZ8DUsLSDA=="
+    "updated_at": "2026-08-22T04:00:15.138280+00:00",
+    "next_cursor": "AoJw/uXcjp8DVMLSDA=="
   },
   "data": [
     {
@@ -102,6 +102,34 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3995190/bef75e6dd8865d8a66f41aea650554d577e5b204.jpg"
     },
     {
+      "id": "4073626",
+      "appid": 1692060,
+      "name": "Happy Teddy",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1692060/078a6f7dbf12699eb01a5fb1d7915798d97197a6.jpg"
+    },
+    {
+      "id": "4073628",
+      "appid": 1692060,
+      "name": "Bones",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1692060/a751eecd05dc98e0de2aebe3c87aa82d05119534.jpg"
+    },
+    {
+      "id": "4073627",
+      "appid": 1692060,
+      "name": "Fairies",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1692060/32853b3ec8865ff90d2391e3782274953e5658f8.jpg"
+    },
+    {
+      "id": "4073625",
+      "appid": 1692060,
+      "name": "Teddy",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1692060/09176466e5cf84741dbabcfa2400c3fd4e523d12.jpg"
+    },
+    {
       "id": "4073066",
       "appid": 3872710,
       "name": "重逢",
@@ -177,6 +205,27 @@
       "name": "Bubble Tea",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3683770/d8bb45ff92508e0c4301e30c775cdcd93e100ffb.jpg"
+    },
+    {
+      "id": "4073612",
+      "appid": 3934270,
+      "name": "Brawl",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3934270/2cef9a565de44537259628559015c905c5d442e3.jpg"
+    },
+    {
+      "id": "4073611",
+      "appid": 3934270,
+      "name": "Dude Pile",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3934270/e8fff07043a057e79174294dc19bd0da06e8bfd3.jpg"
+    },
+    {
+      "id": "4073613",
+      "appid": 3934270,
+      "name": "Monochrome Dudes",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3934270/799380f8858ec9435418652ca55dbd90b3e2c389.jpg"
     },
     {
       "id": "4071639",
@@ -772,6 +821,27 @@
       "name": "Sealing Chamber",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/432540/51e777f5b3116ee9c9a939e5cf545281061e85eb.jpg"
+    },
+    {
+      "id": "4073659",
+      "appid": 3293260,
+      "name": "Sunny",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3293260/652e7fa975d0194f8f48f4e369591a13408206a9.jpg"
+    },
+    {
+      "id": "4073660",
+      "appid": 3293260,
+      "name": "Sandy and Sunny",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3293260/eefa90333812138c4be368806c6d00939c22db63.jpg"
+    },
+    {
+      "id": "4073658",
+      "appid": 3293260,
+      "name": "Sandy",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3293260/9904b3d557e21bd78bd51251a396505c3163d855.jpg"
     },
     {
       "id": "4065898",
@@ -1408,6 +1478,27 @@
       "name": "Warden",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2413950/ce0d9cbb514c006f860fe620248c5a1a9cba754d.jpg"
+    },
+    {
+      "id": "4073568",
+      "appid": 1364690,
+      "name": "Drift",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1364690/cefd2556e601637020986786d183715c95b55b3e.jpg"
+    },
+    {
+      "id": "4073566",
+      "appid": 1364690,
+      "name": "Port",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1364690/9527d6e17815d03f1e1c73a9fe3a690a0b0daf05.jpg"
+    },
+    {
+      "id": "4073567",
+      "appid": 1364690,
+      "name": "Desert",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1364690/b2c4fb327f084bce87c0388a07afb9444cdd0780.jpg"
     },
     {
       "id": "4069453",
@@ -479274,51 +479365,6 @@
       "description": "The trails of the jet monsters.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/5f5bee02c67ba25588c6cd493cbba0ccec541022.jpg"
-    },
-    {
-      "id": "234266",
-      "appid": 2287220,
-      "name": "F1® Manager 2023 Animated Background",
-      "point_cost": 2000,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/b994a8040392cae5f944543095bba723266ac476.jpg",
-      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/965ef2f9ef5d2c47ba08bcb9acb30485c0f7a812.webm",
-      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/b49d071fbebd35c1ccd5cd7aa3de491beab3e7a1.mp4",
-      "animated": true
-    },
-    {
-      "id": "234254",
-      "appid": 2287220,
-      "name": "Haas",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/6828cd47195b166ff4596ff3842b77dd56282dba.jpg"
-    },
-    {
-      "id": "234253",
-      "appid": 2287220,
-      "name": "Ferrari",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/5ccb0663205a43d049e7e0a44697e203278a5b53.jpg"
-    },
-    {
-      "id": "234252",
-      "appid": 2287220,
-      "name": "Aston Martin",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/fe88e5cde190ada3b3580779fa6ea7722544231f.jpg"
-    },
-    {
-      "id": "234251",
-      "appid": 2287220,
-      "name": "Alpine",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/e6de89a85d347c42f643aad6a59f32f49bcdaea0.jpg"
-    },
-    {
-      "id": "234250",
-      "appid": 2287220,
-      "name": "Alphatauri",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2287220/fd8dd9a9d38a4cbb6b5c326926c1a69c480418c0.jpg"
     }
   ]
 }
