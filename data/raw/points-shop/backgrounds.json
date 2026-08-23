@@ -2,15 +2,31 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63174,
-    "saved_count": 63174,
+    "total_count": 63180,
+    "saved_count": 63180,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-22T04:00:15.138280+00:00",
-    "next_cursor": "AoJw/uXcjp8DVMLSDA=="
+    "updated_at": "2026-08-23T04:05:35.480136+00:00",
+    "next_cursor": "AoJ4nMfZj58DUKbGDA=="
   },
   "data": [
+    {
+      "id": "4074135",
+      "appid": 2960500,
+      "name": "Bowling Buddies",
+      "description": "Meet all my bowling buddies i've made playing Sparedevil!!!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2960500/59ab9a0c01be7d07ac2e3e17293e2e2df065a1db.jpg"
+    },
+    {
+      "id": "4074136",
+      "appid": 2960500,
+      "name": "Choose your champion!",
+      "description": "The many faces of a true bowler!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2960500/e617cb7bd988b787803a3bd5c0c7ed39af7e5e28.jpg"
+    },
     {
       "id": "4072292",
       "appid": 4914090,
@@ -226,6 +242,38 @@
       "name": "Monochrome Dudes",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3934270/799380f8858ec9435418652ca55dbd90b3e2c389.jpg"
+    },
+    {
+      "id": "4074140",
+      "appid": 2960500,
+      "name": "Hell's Alley",
+      "description": "Where bowlers are tested, and champions are forged...",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2960500/9a89d55e0ab5ac8b5f977aab7123790396cc53f9.jpg"
+    },
+    {
+      "id": "4074139",
+      "appid": 2960500,
+      "name": "Wheel Of Misfortune",
+      "description": "Take a spin if you're brave enough.. ON THE WHEEL OF MISFORTUNE!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2960500/b4d1f0ee568f619b13b7527ff4b5e0bcccbe0cd3.jpg"
+    },
+    {
+      "id": "4074138",
+      "appid": 2960500,
+      "name": "Split Pit",
+      "description": "The depths of bowling hell are no match for a true Sparedevil...",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2960500/20fc046f19b9ed434a89d3160ec8e5eb82310ecc.jpg"
+    },
+    {
+      "id": "4074137",
+      "appid": 2960500,
+      "name": "Risky Rings",
+      "description": "Not all gladiators are brave enough to take their balls to space...",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2960500/66e933f436cb85ce752262c5f84c604752db4fd7.jpg"
     },
     {
       "id": "4071639",
