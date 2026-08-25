@@ -2,15 +2,42 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3088,
-    "saved_count": 3088,
+    "total_count": 3094,
+    "saved_count": 3094,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-21T04:05:47.345854+00:00",
-    "next_cursor": "AoJwmM+GspoDWaTQAQ=="
+    "updated_at": "2026-08-25T04:05:27.049086+00:00",
+    "next_cursor": "AoJ4kcT8tfYCX+Qy"
   },
   "data": [
+    {
+      "id": "4075208",
+      "appid": 3872710,
+      "name": "对视",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/7ef8d5596d0d3bcb084e3517e1fa8d72752bdc97.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/606cdbff36bb5b214aef3b1a697bd4b9d2998443.jpg",
+      "animated": true
+    },
+    {
+      "id": "4075207",
+      "appid": 3872710,
+      "name": "许清北",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/84abfe9f2f84e6398cc692fface2ddfa891dad23.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/b6c06421cf2f1246450b933cf59240415cae05bf.jpg",
+      "animated": true
+    },
+    {
+      "id": "4075206",
+      "appid": 3872710,
+      "name": "奥罗拉",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/b9d5ce98aae463f65413c7b184ae906678cab4b3.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/5f82ef0e11c90312c696878e930ea3b6834786de.jpg",
+      "animated": true
+    },
     {
       "id": "4072289",
       "appid": 4914090,
@@ -175,6 +202,24 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/2ba2ef23875c2d5ac92fce3ef696ed99b01d9c6b.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/3f40db3fe84b8e1e1c77cb27248b2dc45647d7af.jpg",
+      "animated": true
+    },
+    {
+      "id": "4075319",
+      "appid": 1643320,
+      "name": "Zulu",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/e292d594eeb7d5d5d4fc7c6d7a7bae008e41a202.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/fdcd4b736a1282305511f08539eb827ddddd8a72.jpg",
+      "animated": true
+    },
+    {
+      "id": "4075318",
+      "appid": 1643320,
+      "name": "Mavka",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/658ff2866b4134ea377a28141cf56b23f3b94c2a.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/7a4a5ecca126ec33207aec8374643152f27565fc.jpg",
       "animated": true
     },
     {
@@ -24484,6 +24529,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/594650/19d6b831f424410acff07fd407ea95143c9d050b.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/594650/e7f6649cd1f7cef50c1958cdd9a91cf9caa0f76f.jpg",
+      "animated": true
+    },
+    {
+      "id": "119276",
+      "appid": 1643320,
+      "name": "S.T.A.L.K.E.R. 2 Animated Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/439340c80bd61fcac01df195069ca14aabe9f4b2.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/bfdfb1a9d16cf763101cb0262fef1debdbe4ebfe.jpg",
       "animated": true
     },
     {

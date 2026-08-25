@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2041,
-    "saved_count": 2041,
+    "total_count": 2043,
+    "saved_count": 2043,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-21T04:05:47.607443+00:00",
-    "next_cursor": "AoJwns3anJgDXrsm"
+    "updated_at": "2026-08-25T04:05:34.593459+00:00",
+    "next_cursor": "AoJ47Kv7vvYCVK8y"
   },
   "data": [
     {
@@ -18,6 +18,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/abd17d0bde9a0beb3360badf98254464db64d7b2.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/5ceee77429abb64975db1444a16c20b516a3a1f0.png",
+      "animated": true
+    },
+    {
+      "id": "4075321",
+      "appid": 1643320,
+      "name": "Signal Lost",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/6f3a18f735e2823bb0599823a58eefb97746a8dc.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/48e3f0415fa8bcfc100f3d51f00869f9dff96f2e.png",
       "animated": true
     },
     {
@@ -16773,6 +16782,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/803050/a013f1ab4e5fb0f8b49ef9f4cde7a5bf65bbecef.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/803050/a1041d90f58b5bd872df5b7f3de0656e620d9684.png",
+      "animated": true
+    },
+    {
+      "id": "118876",
+      "appid": 1643320,
+      "name": "S.T.A.L.K.E.R. 2 Campfire",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/d71cdd0ffb18ae88230b7d4986e27e1854525d8c.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/17aab94a68d65bcd8344002241d841f133226dfb.png",
       "animated": true
     },
     {

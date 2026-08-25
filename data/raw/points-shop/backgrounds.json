@@ -2,15 +2,29 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63180,
-    "saved_count": 63180,
+    "total_count": 63205,
+    "saved_count": 63205,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-23T04:05:35.480136+00:00",
-    "next_cursor": "AoJ4nMfZj58DUKbGDA=="
+    "updated_at": "2026-08-25T04:05:14.090709+00:00",
+    "next_cursor": "AoJwlJDcx5IDVb2jAQ=="
   },
   "data": [
+    {
+      "id": "4075380",
+      "appid": 3995190,
+      "name": "lucy-4",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3995190/22187d50ee4f21d4e369b855e64cbdfeb927d918.jpg"
+    },
+    {
+      "id": "4075381",
+      "appid": 3995190,
+      "name": "lucy-5",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3995190/82e2974fa70cfe3bcaec3e197f9b28880e4997ee.jpg"
+    },
     {
       "id": "4074135",
       "appid": 2960500,
@@ -35,6 +49,46 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/161e756110c0a444f63a0e0af02aa678f8d8ac07.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/675e3898294c6e1e747ccea24a861fcc1ebf6d01.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914090/c3617fcc2ca216c9957e03b933d6abff00260c6d.mp4",
+      "animated": true
+    },
+    {
+      "id": "4075325",
+      "appid": 1643320,
+      "name": "Voice of Freedom",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/16071d515e0dd42e6ef2c46ea1ce2571fd940ec8.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/728b3e0ba0a5173ce36d3859687d1caede3741dd.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/edaddc8ab60026698263840f1ba0863951aac13c.mp4",
+      "animated": true
+    },
+    {
+      "id": "4075327",
+      "appid": 1643320,
+      "name": "Veteran of Duty",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/4bdfcf66e02e724320d4955b95f6636799d0f53c.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/3139b8bccbf60225378292d6a09d672da164695b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/9080045bd49b1c6b0f868285fb3ea1bd9652addd.mp4",
+      "animated": true
+    },
+    {
+      "id": "4075323",
+      "appid": 1643320,
+      "name": "Defender of Freedom",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/ec0545ea990442114355bb0aa623c59e7e4ab700.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/770dc2b0ca38e47a60c8a767816723123cafda39.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/9147c330baf8d1519b86a6dc5c18dfeed6531bf1.mp4",
+      "animated": true
+    },
+    {
+      "id": "4075320",
+      "appid": 1643320,
+      "name": "Defender of Duty",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/83e78a5c31e2eb92f21f3966721a9f3516c0a36e.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/cbaeca15e6e19ed3bcc3c77482fa090bc36ccf3a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/7dfbf2d0251496667d9fe1f607ff46c935f17354.mp4",
       "animated": true
     },
     {
@@ -763,12 +817,60 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4518170/fa0f68edc00315233ec9ec77c747f68f1e321c5a.jpg"
     },
     {
+      "id": "4074927",
+      "appid": 2951690,
+      "name": "Space Colony ARK",
+      "description": "A profile background for Space Colony ARK featuring Sonic, Emerl and Shadow",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2951690/028b8c16cd58ee8eef1381224107a5402d862e9f.jpg"
+    },
+    {
+      "id": "4074926",
+      "appid": 2951690,
+      "name": "Lava Mountain",
+      "description": "A profile background for Lava Mountain featuring Knuckles, Shadow and Tails",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2951690/27af1cc419372012a90f45de39778de8c431626b.jpg"
+    },
+    {
+      "id": "4074925",
+      "appid": 2951690,
+      "name": "Starlight Carnival",
+      "description": "A profile background for Starlight Carnival featuring Amy and Rouge",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2951690/77728c73687f64383ce7791259ea5a29e5501fa8.jpg"
+    },
+    {
+      "id": "4074924",
+      "appid": 2951690,
+      "name": "Sweet Mountain",
+      "description": "A profile background for Sweet Mountain featuring Sonic, Tails and Big",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2951690/cd2f7adb3bc9ce7fc21b591a1bb96261891c23cc.jpg"
+    },
+    {
+      "id": "4074923",
+      "appid": 2951690,
+      "name": "Planet Wisp",
+      "description": "A profile background for Planet Wisp featuring Dr. Eggman, Rouge and Blaze",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2951690/769093d5e86aa6e8f038cd9571c2fe7d842f75a3.jpg"
+    },
+    {
       "id": "4069490",
       "appid": 3618030,
       "name": "Inventory",
       "description": "Guys let's go find the rock pigeon, I got the whistle!!",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3618030/50f9c8ee4010bee4e5c352bf02a513d1bf2851d4.jpg"
+    },
+    {
+      "id": "4074922",
+      "appid": 2951690,
+      "name": "Pinball Carnival",
+      "description": "A profile background for Pinball Carnival featuring Blaze and Jet",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2951690/2dca0ad88adfe6759bc130f12268836d7ffe858a.jpg"
     },
     {
       "id": "4069489",
@@ -779,12 +881,44 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3618030/ae7b9bd7d3e11c22db9d6a5410c7482d15bb1e71.jpg"
     },
     {
+      "id": "4074921",
+      "appid": 2951690,
+      "name": "Chemical Plant",
+      "description": "A profile background for Chemical Plant featuring Knuckles and Tails",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2951690/7e3c2297adf456c705fe1d3f38022db4d99bab3e.jpg"
+    },
+    {
       "id": "4069491",
       "appid": 3618030,
       "name": "Birding",
       "description": "Let's go birding! ! !!",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3618030/2aa98cf4f6eeeba533aa3817f600dfefe00a7c88.jpg"
+    },
+    {
+      "id": "4074920",
+      "appid": 2951690,
+      "name": "City Escape",
+      "description": "A profile background for City Escape featuring Sonic and Shadow",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2951690/f8cf493364ed1218701be571207c7eb98610a8ae.jpg"
+    },
+    {
+      "id": "4074919",
+      "appid": 2951690,
+      "name": "Silent Forest",
+      "description": "A profile background for Silent Forest featuring Shadow and Tails",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2951690/63626217857831b496074a1cc14c854364ffece7.jpg"
+    },
+    {
+      "id": "4074913",
+      "appid": 2951690,
+      "name": "Green Hill",
+      "description": "A profile background for Green Hill featuring Sonic and Tails",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2951690/dcf13529211e156b6913eddae929dc5c367411bc.jpg"
     },
     {
       "id": "4068779",
@@ -1188,6 +1322,41 @@
       "description": "A collection of swim-friends and swim-enemies. Mostly enemies, though.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/701040/1d225dfda2339b5906b08bbd797f9490c2866f3c.jpg"
+    },
+    {
+      "id": "4074971",
+      "appid": 4962010,
+      "name": "BackgroundSupermarket",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4962010/b3b949ba1c11df9ecefc47c4b2cfe1ab4ddc115a.jpg"
+    },
+    {
+      "id": "4074970",
+      "appid": 4962010,
+      "name": "BackgroundHat",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4962010/4bf10b702078d597110c5f67e2439a6307e12925.jpg"
+    },
+    {
+      "id": "4074969",
+      "appid": 4962010,
+      "name": "BackgroundGift",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4962010/fd0c0ca51db6a61d3fdff944c48bb09a62a77bba.jpg"
+    },
+    {
+      "id": "4074968",
+      "appid": 4962010,
+      "name": "BackgroundCosmetic",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4962010/72d1329fa652f7286dab293fb7a417bb266bd47c.jpg"
+    },
+    {
+      "id": "4074967",
+      "appid": 4962010,
+      "name": "BackgroundBookshop",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4962010/196a8a4a82c92056b065bf003254f9eabfaa5495.jpg"
     },
     {
       "id": "4063930",
@@ -58277,6 +58446,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2213120/3aba2edd94b91f6ac4fc1a39c983c3850680a432.jpg"
     },
     {
+      "id": "118874",
+      "appid": 1643320,
+      "name": "S.T.A.L.K.E.R. 2 Swamp",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/81a772fcd0a69419acbad237ad09847fb114793a.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/c13abdd16f9d3e9564a66710cde4d12a56bb8f57.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/049eba8e93105209980d45fad46bc2ec058313e6.mp4",
+      "animated": true
+    },
+    {
       "id": "335140",
       "appid": 1845910,
       "name": "Elven Ruins",
@@ -58453,6 +58632,30 @@
       "name": "Arlathan Forest",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1845910/fcdbbdd864ef94ff1e259c437d53330aa3ac4e33.jpg"
+    },
+    {
+      "id": "4075313",
+      "appid": 1643320,
+      "name": "The Zone is not letting go.",
+      "description": "The Zone is generous. However, the price of its gifts is sometimes too high.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/ca8786101869fb43c98e0df9dcfbcb03a0558c78.jpg"
+    },
+    {
+      "id": "4075312",
+      "appid": 1643320,
+      "name": "Beware the mutants.",
+      "description": "The Zone is keeping plenty of secrets. Once you uncover them, you will only know one of the many truths.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/6ba650bf8e4ee37b9f465361134ca1d6e0596ed8.jpg"
+    },
+    {
+      "id": "4075311",
+      "appid": 1643320,
+      "name": "Where did Strelok wander off to?",
+      "description": "The Zone is full of wonders. But be ready for anything when you encounter them.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/e661e7ba0928bc5d663f36eee9dd8864c91f2454.jpg"
     },
     {
       "id": "332909",
