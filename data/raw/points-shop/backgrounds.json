@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63205,
-    "saved_count": 63205,
+    "total_count": 63215,
+    "saved_count": 63215,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-25T04:05:14.090709+00:00",
-    "next_cursor": "AoJwlJDcx5IDVb2jAQ=="
+    "updated_at": "2026-08-26T04:06:46.168878+00:00",
+    "next_cursor": "AoJwyNX/lJ8DVMzXDA=="
   },
   "data": [
     {
@@ -420,6 +420,86 @@
       "name": "Engineer",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2163330/6cc461ea7044b001f173df55f3f9f24dbcb2b78b.jpg"
+    },
+    {
+      "id": "4075661",
+      "appid": 3413800,
+      "name": "Your little brother",
+      "description": "Just Veorr, just your next‑door cook.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3413800/deb649fdaf182a4f3920fc10b21e598fd0a94fcb.jpg"
+    },
+    {
+      "id": "4075664",
+      "appid": 3413800,
+      "name": "Then and now",
+      "description": "Fool... What a fool I am! I’ll never trust anyone again!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3413800/e61f14ea83f0514e656f38c0b99f8e6de5cdc0b6.jpg"
+    },
+    {
+      "id": "4075657",
+      "appid": 3413800,
+      "name": "The Ghost of Fortune",
+      "description": "Shake or not shake? Sailor, we don’t have such expensive booze here!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3413800/eaaf20822d8b6bc30816b8e9b0d59b1c3f9893a0.jpg"
+    },
+    {
+      "id": "4075665",
+      "appid": 3413800,
+      "name": "On Hunt",
+      "description": "Ha-ha... WEAK! What would the undead do to a real predator?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3413800/20a7b304707cd3cd340dfb6993a4dc8791ab20c3.jpg"
+    },
+    {
+      "id": "4075658",
+      "appid": 3413800,
+      "name": "Musical greeting",
+      "description": "I’m so glad to see you at our Hotel! I hope you’ll find what your soul longs for…",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3413800/b35df4841f9c870e2ec760003350d70f3dabc04f.jpg"
+    },
+    {
+      "id": "4075656",
+      "appid": 3413800,
+      "name": "Mara of the Hotel",
+      "description": "Don’t offend the Hotel... It has forgotten more than you’ve ever known, and it doesn’t always have the patience for the foolishness of mortals.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3413800/fc25d1f88650ac80c71378ed098eaf055c3ec7f5.jpg"
+    },
+    {
+      "id": "4075660",
+      "appid": 3413800,
+      "name": "Inanimate, animate",
+      "description": "If serving guests leads to additional cleaning, why even allow “guests” to be present?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3413800/d8b3fa0afdcc698245a1503a98aa159b97bdcd72.jpg"
+    },
+    {
+      "id": "4075659",
+      "appid": 3413800,
+      "name": "Hahaha, ha‑ha!",
+      "description": "Work? No way, I’m just lounging around and messing around with pranks! Suitcases are on you, I’m saving my claws!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3413800/1c51da5bb759b68b7bb9fa57bfc23d4452797c01.jpg"
+    },
+    {
+      "id": "4075663",
+      "appid": 3413800,
+      "name": "Genius with a backstory",
+      "description": "I’m quite comfortable here! I didn’t always have my own workshop!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3413800/7a45923d7c96ca1f10f6a5c73c1d469a7a2872e2.jpg"
+    },
+    {
+      "id": "4075662",
+      "appid": 3413800,
+      "name": "Cold Heart",
+      "description": "It’s so beautiful here… And we’re just running around, bustling about, not noticing. So, where was I? Oh, yes, someone will die today for the sake of another!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3413800/fd987d1ba46372bc5292d0142e3c40c0ac9b710a.jpg"
     },
     {
       "id": "4066685",
