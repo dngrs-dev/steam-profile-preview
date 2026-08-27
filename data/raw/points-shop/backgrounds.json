@@ -2,15 +2,138 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63215,
-    "saved_count": 63215,
+    "total_count": 63264,
+    "saved_count": 63264,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-26T04:06:46.168878+00:00",
-    "next_cursor": "AoJwyNX/lJ8DVMzXDA=="
+    "updated_at": "2026-08-27T14:20:34.592067+00:00",
+    "next_cursor": "AoJ496OUop8DWInADw=="
   },
   "data": [
+    {
+      "id": "4076157",
+      "appid": 2933200,
+      "name": "Under the Table",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2933200/7d3fe78a0b1fb6fcad78b5b23ffa12fae018f35a.jpg"
+    },
+    {
+      "id": "4076156",
+      "appid": 2933200,
+      "name": "Traveller's Artistic Station",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2933200/b2409a43052c5eb2a5902238159bd9b2317bdae3.jpg"
+    },
+    {
+      "id": "4076155",
+      "appid": 2933200,
+      "name": "Teapot House",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2933200/f47ec3c397e9311904ab37a153bd9ded63f7e1c0.jpg"
+    },
+    {
+      "id": "4076154",
+      "appid": 2933200,
+      "name": "SheBear's Garden",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2933200/251a32e9c8e285bcf5cfa18b264fb4256c80c571.jpg"
+    },
+    {
+      "id": "4076153",
+      "appid": 2933200,
+      "name": "Road to SheBear",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2933200/22cbe5845c33a20fc03bdd66b45f95bc327c01c7.jpg"
+    },
+    {
+      "id": "4076152",
+      "appid": 2933200,
+      "name": "Packaging Legends",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2933200/6908901dd8625aa9f2d501fa0e2bb24281a0ab95.jpg"
+    },
+    {
+      "id": "4076151",
+      "appid": 2933200,
+      "name": "Mushroom Time",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2933200/116ab091f53975094bbd02f84bafb070e5c26392.jpg"
+    },
+    {
+      "id": "4076149",
+      "appid": 2933200,
+      "name": "Groundhogs' Cabin",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2933200/55b876bad1d637f868fdcd5898c25129ac548e64.jpg"
+    },
+    {
+      "id": "4076148",
+      "appid": 2933200,
+      "name": "Grapevine Gates",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2933200/7fe74b2d1b8e1f8571a00ab612ab301e87cfbbfa.jpg"
+    },
+    {
+      "id": "4076147",
+      "appid": 2933200,
+      "name": "Badger's Home",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2933200/c8ee4c64bae48d92d65e44d9226bbc7fbdb7f117.jpg"
+    },
+    {
+      "id": "4076327",
+      "appid": 4173110,
+      "name": "The Myth of Cirno",
+      "description": "One must imagine Cirno happy.\r\n\r\nAnimated Version.\r\n\r\nAnimated Background by Ferdyslab.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/cba807e184cb9a5e1097b3a0cab23635da430c96.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/b4be3a5310bedfa28569829701185fa14a5fc406.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/98b7a2fe8136acc2578f4cd0d1db5d43947ba6ea.mp4",
+      "animated": true
+    },
+    {
+      "id": "4076324",
+      "appid": 4173110,
+      "name": "Cirno! Takes a Break",
+      "description": "Sometimes you should slow down and take a good look at the world that surrounds you.\r\n\r\nAnimated Version.\r\n\r\nAnimated Background by Ferdyslab with additional help from Sorasu.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/9fbb29371f4d613bbee2acdb32f500f45bd934aa.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/c783c9774962b00e7c722f7fbac87fb8e2a6f011.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/6f2b81f4b91450c89f2f2ef5e211eaa021031ae5.mp4",
+      "animated": true
+    },
+    {
+      "id": "4076347",
+      "appid": 4173110,
+      "name": "Cirno's Crayons",
+      "description": "That one's going on the fridge. Or on a wall at the Scarlet Devil Mansion. It depends on how brave I'm feeling today.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/bea042a0a09815857f06d5712df6421409e274ef.jpg"
+    },
+    {
+      "id": "4076329",
+      "appid": 4173110,
+      "name": "Cirno's Struggle",
+      "description": "One must imagine Cirno happy.\r\n\r\nStatic Version.\r\n\r\nBackground by Ferdyslab.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/4a3ef24236fc6f09b9d38af7a165b1584653f25a.jpg"
+    },
+    {
+      "id": "4076326",
+      "appid": 4173110,
+      "name": "Cirno's Break Time",
+      "description": "Sometimes you should slow down and take a good look at the world that surrounds you.\r\n\r\nStatic Version.\r\n\r\nBackground by Ferdyslab with additional help by Sorasu.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/f688c1649d3c53ad2f9406aa759070cc83cf093f.jpg"
+    },
+    {
+      "id": "4076670",
+      "appid": 1553260,
+      "name": "The archer",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1553260/b84cfcc4d7ae0c4fc36c42c9fae69d3024a87fe6.jpg"
+    },
     {
       "id": "4075380",
       "appid": 3995190,
@@ -24,6 +147,34 @@
       "name": "lucy-5",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3995190/82e2974fa70cfe3bcaec3e197f9b28880e4997ee.jpg"
+    },
+    {
+      "id": "4076671",
+      "appid": 1553260,
+      "name": "The worm",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1553260/3ec4ef8c4b81a346a8147fccb15b37251bc06b76.jpg"
+    },
+    {
+      "id": "4076669",
+      "appid": 1553260,
+      "name": "Ohnan",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1553260/02681523600a5a4c5d6acd9fc7b85f15abb83dbd.jpg"
+    },
+    {
+      "id": "4076668",
+      "appid": 1553260,
+      "name": "Flying horned lady",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1553260/833e52e70799f7830500ece041eedd8dc051153a.jpg"
+    },
+    {
+      "id": "4076667",
+      "appid": 1553260,
+      "name": "Horned lady",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1553260/a3fbe9898e0dcbfdae78230ad79e407577662adb.jpg"
     },
     {
       "id": "4074135",
@@ -90,6 +241,69 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/cbaeca15e6e19ed3bcc3c77482fa090bc36ccf3a.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/7dfbf2d0251496667d9fe1f607ff46c935f17354.mp4",
       "animated": true
+    },
+    {
+      "id": "4076294",
+      "appid": 3211430,
+      "name": "Type-F",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3211430/2173cc8dc646ebb91d23306bb076cf5c404dbae3.jpg"
+    },
+    {
+      "id": "4076293",
+      "appid": 3211430,
+      "name": "Zeilzarde",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3211430/498f69244c57dd00e9b6090d12ddd21b2e05ca25.jpg"
+    },
+    {
+      "id": "4076292",
+      "appid": 3211430,
+      "name": "Alicebell",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3211430/81579e82d7c810337606d27f9e919dd51c06c3ac.jpg"
+    },
+    {
+      "id": "4076291",
+      "appid": 3211430,
+      "name": "Zodii",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3211430/9fe06a61e3f2a863042ae1457baaa3412e9240c3.jpg"
+    },
+    {
+      "id": "4076290",
+      "appid": 3211430,
+      "name": "Chaossolus",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3211430/328afe8892ccd8834b828d11686c96732539152e.jpg"
+    },
+    {
+      "id": "4076289",
+      "appid": 3211430,
+      "name": "Garnet",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3211430/87421bfe511c6cd82b9a5403db525e9c5441ba0b.jpg"
+    },
+    {
+      "id": "4076288",
+      "appid": 3211430,
+      "name": "Weiss",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3211430/71fc29a2a56fd47a38c025c78293c627e29a3e24.jpg"
+    },
+    {
+      "id": "4076287",
+      "appid": 3211430,
+      "name": "Largo",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3211430/89ed8e8659b34082a9b48938e7d80a056bceb40e.jpg"
+    },
+    {
+      "id": "4076281",
+      "appid": 3211430,
+      "name": "Saya",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3211430/f108f565cedb83f44581ce9d791b41420a27c2ac.jpg"
     },
     {
       "id": "4073349",
@@ -1017,6 +1231,37 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559840/627e885bbe78d32be98eca18a98fefc6d22b167a.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559840/ff4c5818cef63041f4b24fb1304d193c4e385852.mp4",
       "animated": true
+    },
+    {
+      "id": "4076788",
+      "appid": 4533730,
+      "name": "Floating Sakura Animated Back",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4533730/11e8f82a0220f3fc8b95b970372e5582216283c9.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4533730/84bbd9e1ea136599bd5b640a32eaa793a2279975.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4533730/9b7f1427b7914170399f2af7013eee3ecb1fc109.mp4",
+      "animated": true
+    },
+    {
+      "id": "4076780",
+      "appid": 4533730,
+      "name": "Spirit Blossom",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4533730/b0fbaefb8f09c124a8fec7e5569d98a0b09d9668.jpg"
+    },
+    {
+      "id": "4076779",
+      "appid": 4533730,
+      "name": "Moonlit Shrine",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4533730/e91e38da38e3a9f842a94f433ea66286ee1806eb.jpg"
+    },
+    {
+      "id": "4076778",
+      "appid": 4533730,
+      "name": "Sakura Illusion",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4533730/6bfe1eb2777b367616be7ad644a45bafa0907013.jpg"
     },
     {
       "id": "4068782",
@@ -3346,6 +3591,118 @@
       "name": "Background-Dance",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/b15a479174b7d6635e9b941b1d6b270541a63b16.jpg"
+    },
+    {
+      "id": "3873436",
+      "appid": 2492660,
+      "name": "Background_8",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492660/83656891d7f970dd61c04167d39091a3bc19e04a.jpg"
+    },
+    {
+      "id": "3873435",
+      "appid": 2492660,
+      "name": "Background_7",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492660/9c9473cd6f75859052dfe42375f37b44d876d7f8.jpg"
+    },
+    {
+      "id": "3873434",
+      "appid": 2492660,
+      "name": "Background_6",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492660/f34aaf5a55295aca284c2116973b8b215724e364.jpg"
+    },
+    {
+      "id": "3873433",
+      "appid": 2492660,
+      "name": "Background_5",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492660/73d161357c12230bb33897ff47ab9f43081ea305.jpg"
+    },
+    {
+      "id": "3873432",
+      "appid": 2492660,
+      "name": "Background_4",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492660/2c03370a207844219cdf4be7351db40273769d00.jpg"
+    },
+    {
+      "id": "3873431",
+      "appid": 2492660,
+      "name": "Background_3",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492660/228a82e9e6302764d3dd94b49d0c09960ad92536.jpg"
+    },
+    {
+      "id": "3873430",
+      "appid": 2492660,
+      "name": "Background_2",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492660/b31b4be955eb448e41d161f6553bf7b65484b201.jpg"
+    },
+    {
+      "id": "3873429",
+      "appid": 2492660,
+      "name": "Background_1",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492660/b47ae58db5dab5c1dac9a9aebd80b861176ebb04.jpg"
+    },
+    {
+      "id": "3873424",
+      "appid": 2492670,
+      "name": "Background_8",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492670/49b6f64b03f59281085c0b1cbb00ee26716d0052.jpg"
+    },
+    {
+      "id": "3873423",
+      "appid": 2492670,
+      "name": "Background_7",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492670/b186c194a07ff721f12f1b543b956340511ecb7c.jpg"
+    },
+    {
+      "id": "3873422",
+      "appid": 2492670,
+      "name": "Background_6",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492670/f4fef6060bc91f9ec1c771aec398193d3f9ce949.jpg"
+    },
+    {
+      "id": "3873415",
+      "appid": 2492670,
+      "name": "Background_5",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492670/dc50144d50f78d5d887ca9b27b837cdbd534dfa8.jpg"
+    },
+    {
+      "id": "3873414",
+      "appid": 2492670,
+      "name": "Background_4",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492670/bf5b54393e1dab16e47d241dbde490e2a1d191c9.jpg"
+    },
+    {
+      "id": "3873413",
+      "appid": 2492670,
+      "name": "Background_3",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492670/b964f32c75f47d29e19d910e8c1869bf2d0f0b44.jpg"
+    },
+    {
+      "id": "3873412",
+      "appid": 2492670,
+      "name": "Background_2",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492670/285ba947675daaf5570ffa0bf975f569c66d9fe4.jpg"
+    },
+    {
+      "id": "3873411",
+      "appid": 2492670,
+      "name": "Background_1",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2492670/b7da9c2c782d9448ff85ea7bc1061e18faadb4f7.jpg"
     },
     {
       "id": "4063385",

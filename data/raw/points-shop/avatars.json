@@ -2,15 +2,35 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3094,
-    "saved_count": 3094,
+    "total_count": 3098,
+    "saved_count": 3098,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-25T04:05:27.049086+00:00",
-    "next_cursor": "AoJ4kcT8tfYCX+Qy"
+    "updated_at": "2026-08-27T14:20:35.392483+00:00",
+    "next_cursor": "AoJ4xNm3vZoDX5PSAQ=="
   },
   "data": [
+    {
+      "id": "4076332",
+      "appid": 4173110,
+      "name": "Cirno Wave",
+      "description": "it's like an automatic greeting to whoever visits your profile!\r\n\r\nAnimated Avatar by Ferdyslab.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/0832429f0435baa949f4f4f364438deac9fd7cba.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/5629ef8c32cb5a03e96c8a69439ccf0c907ac0c6.jpg",
+      "animated": true
+    },
+    {
+      "id": "4076331",
+      "appid": 4173110,
+      "name": "Cirno Hug",
+      "description": "A big hug!\r\n\r\nAnimated Avatar by Ferdyslab.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/6d988a52d24796cd88ec6acf2794f073b005aa59.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/8f318081e74f7abc5f34889e57e6cf5cb0623ec3.jpg",
+      "animated": true
+    },
     {
       "id": "4075208",
       "appid": 3872710,
@@ -36,6 +56,16 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/b9d5ce98aae463f65413c7b184ae906678cab4b3.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/5f82ef0e11c90312c696878e930ea3b6834786de.jpg",
+      "animated": true
+    },
+    {
+      "id": "4076333",
+      "appid": 4173110,
+      "name": "Cirno Smug",
+      "description": "Animation by Ferdyslab.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/e5dead0801e641a093383942982ce18d30fe8431.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/a44181478016029e3525bd8dd9f2f3ce30f9ed9a.jpg",
       "animated": true
     },
     {
@@ -837,6 +867,16 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2842800/e9ed41b9f31e054fb72371febc281ec55f668f9f.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2842800/a27aa49db27fa143f37b12d9956fc90817f6e707.jpg",
+      "animated": true
+    },
+    {
+      "id": "4076330",
+      "appid": 4173110,
+      "name": "Cirno Headpat",
+      "description": "Animated Avatar by Ferdyslab.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/259459478c317c759aac6b9bea3bdb9ea5159554.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/2f252d884a74f72a5d890a6d679fa32b4e8478d1.jpg",
       "animated": true
     },
     {

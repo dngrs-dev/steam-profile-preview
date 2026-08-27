@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1248,
-    "saved_count": 1248,
+    "total_count": 1251,
+    "saved_count": 1251,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-25T04:05:34.925150+00:00",
-    "next_cursor": "AoJ4//H+0ZADXa2YAQ=="
+    "updated_at": "2026-08-27T14:20:36.327144+00:00",
+    "next_cursor": "AoJ49Mj/0ZADU66YAQ=="
   },
   "data": [
     {
@@ -99,6 +99,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4169820/fa582206df0819d14aef526f99674af591f34337.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4169820/979df7ebea30b9adeaa22ca4553b68e15b4854e3.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4169820/0489f47fd1d440aa2a7a22f048c928e4b26a2310.mp4",
+      "animated": true
+    },
+    {
+      "id": "4076789",
+      "appid": 4533730,
+      "name": "Floating Sakura Animated Miniback",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4533730/47c6131b3b11e3d3b8221f279f744c3fb84b31d4.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4533730/059ded0d60f33175c3fe0b11449365c20391d8b0.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4533730/ac23355b2266c10d171a3bb33f9929770cdbb975.mp4",
       "animated": true
     },
     {
@@ -314,6 +324,17 @@
       "animated": true
     },
     {
+      "id": "4076325",
+      "appid": 4173110,
+      "name": "Mini Cirno! Takes a Break",
+      "description": "Taking a mini breather.\r\n\r\nAnimated Background by Ferdyslab with additional help by Sorasu.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/164ec63dd2a3389c9dcda55142a89f5fab976178.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/277437d55c5f7220677177aad0cb69cb6428c274.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/05e3b0dfecdd135dcd94a6f59753e303b68c371c.mp4",
+      "animated": true
+    },
+    {
       "id": "3024315",
       "appid": 1679010,
       "name": "PIXEL RAIN",
@@ -381,6 +402,17 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/221100/12c501d29c20364f1f2b155ab5325e2b574db9f3.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/221100/680ea156b985c87d4d50e011cdddcbdbbb47a34f.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/221100/b9d439ce271d09a4711bad288150e86635cdaa27.mp4",
+      "animated": true
+    },
+    {
+      "id": "4076328",
+      "appid": 4173110,
+      "name": "The Mini Myth of Cirno",
+      "description": "One must imagine Cirno happy. Even in Mini form.\r\n\r\nAnimated Background by Ferdyslab.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/1a9a862ebd81c8377b8f8e7412c0d0ed50530e22.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/38eeafa65d2676bcdaa739d13307e4bd1ed66ec9.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/8320b6537654406a7102eaf1f5637bdd4aae1c6a.mp4",
       "animated": true
     },
     {

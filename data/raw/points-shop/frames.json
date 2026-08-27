@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2043,
-    "saved_count": 2043,
+    "total_count": 2050,
+    "saved_count": 2050,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-25T04:05:34.593459+00:00",
-    "next_cursor": "AoJ47Kv7vvYCVK8y"
+    "updated_at": "2026-08-27T14:20:35.715016+00:00",
+    "next_cursor": "AoJ4uqefnpgDUJzDAQ=="
   },
   "data": [
     {
@@ -27,6 +27,56 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/6f3a18f735e2823bb0599823a58eefb97746a8dc.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/48e3f0415fa8bcfc100f3d51f00869f9dff96f2e.png",
+      "animated": true
+    },
+    {
+      "id": "4076349",
+      "appid": 4173110,
+      "name": "Yukari's Gap",
+      "description": "Always shows up in the most unexpected places.\r\n\r\nAnimated Avatar Profile Frame by mobcap.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/df49d63dd699c84fdca455b8f2601821f911eebb.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/4605566f465eb809b0ace13fd98e9e7331a03c4b.png",
+      "animated": true
+    },
+    {
+      "id": "4076352",
+      "appid": 4173110,
+      "name": "Cirno & Daiyousei",
+      "description": "A helping hand in times of need.\r\n\r\nAnimated Avatar Profile Frame by mobcap.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/94f45b1bc3c532ff245e2137e655c050a27f0a7e.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/0435377a380125bf04ad23cfbaeac3bf90fec7cb.png",
+      "animated": true
+    },
+    {
+      "id": "4076351",
+      "appid": 4173110,
+      "name": "Cirno's Imperfect Freeze",
+      "description": "Oops!\r\n\r\nAnimated Avatar Profile Frame by mobcap.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/746b9bd6799dd33bec13f59136a846646ac809eb.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/88f5c8b6db29d2aef9e5453d2a5f796420890361.png",
+      "animated": true
+    },
+    {
+      "id": "4076350",
+      "appid": 4173110,
+      "name": "Cirno's Slumber",
+      "description": "Do ice fairies dream of frozen sheep?\r\n\r\nAnimated Avatar Profile Frame by mobcap.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/0971ac7f119896d40028e11788f3dae9c12d9ae7.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/e5a8e7ee7ccc03094307b9514a2d9cda23140c34.png",
+      "animated": true
+    },
+    {
+      "id": "4076348",
+      "appid": 4173110,
+      "name": "Tsuchinoko's Stride",
+      "description": "What will it find on its journey's end?\r\n\r\nAnimated Avatar Profile Frame by mobcap.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/b16fcc7d663bb1c954f8235db4754327d9be5386.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/cc47a86ba258ea567e6e2cbae74818b1356ab6d1.png",
       "animated": true
     },
     {
@@ -81,6 +131,24 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/02c69b7e9cde5d292e7afba813bbae09762ef480.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3396290/86f82fc747ba704c163c58a8b2e1fab9ca02db96.png",
+      "animated": true
+    },
+    {
+      "id": "4076787",
+      "appid": 4533730,
+      "name": "Kasumi_Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4533730/1bbb4f524171a19112748386bdca0c4239b2f3ac.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4533730/8151498f65ae30488457129c7ec87a389498f326.png",
+      "animated": true
+    },
+    {
+      "id": "4076786",
+      "appid": 4533730,
+      "name": "Flower_Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4533730/56607ea017bd4d55c75ed9ac82e7e77e040b428c.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4533730/c8857f8e9e782cf80c56f30619f1af91dd759f95.png",
       "animated": true
     },
     {
