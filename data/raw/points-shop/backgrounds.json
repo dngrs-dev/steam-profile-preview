@@ -2,15 +2,130 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63264,
-    "saved_count": 63264,
+    "total_count": 63288,
+    "saved_count": 63288,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-27T14:20:34.592067+00:00",
-    "next_cursor": "AoJ496OUop8DWInADw=="
+    "updated_at": "2026-08-28T15:29:50.925462+00:00",
+    "next_cursor": "AoJwioz+qJ8DUICFDg=="
   },
   "data": [
+    {
+      "id": "4077313",
+      "appid": 3882350,
+      "name": "Raziel The Reminisce",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/ec28a2fbe854f7975f0fc24267338a99ffb080d2.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/1caaa7df61ff6da5226ba2055b98a94e77dd7671.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/cab9c29636f29c2fea5dc0f21e075ba5c3db4ee8.mp4",
+      "animated": true
+    },
+    {
+      "id": "4077113",
+      "appid": 4914830,
+      "name": "Cozy Night In Toy Store",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914830/fa30af2007aed1f48bcbccf0c69e330a26b10d7f.jpg"
+    },
+    {
+      "id": "4077112",
+      "appid": 4914830,
+      "name": "Wide Screen Plush Family",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914830/e8e1279102cce0b33f9884eb43ccdec5933314ba.jpg"
+    },
+    {
+      "id": "4077111",
+      "appid": 4914830,
+      "name": "Plush Mouse & Christmas",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4914830/6e2027d3613c8435176a35be243e26b58c50fe83.jpg"
+    },
+    {
+      "id": "4077071",
+      "appid": 3854420,
+      "name": "Callisto & Liora",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3854420/10974b4c896d9e66970bfcf1861300f9f0d4e563.jpg"
+    },
+    {
+      "id": "4077073",
+      "appid": 3854420,
+      "name": "Vaerynth",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3854420/0ab451cd99b9da08efbcea56d20ad5dbc76307c6.jpg"
+    },
+    {
+      "id": "4077072",
+      "appid": 3854420,
+      "name": "Akumi & Shayde",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3854420/b00f454dcab9e6d3dd8c7df0a0d9f43a9ffc6b9d.jpg"
+    },
+    {
+      "id": "4077070",
+      "appid": 3854420,
+      "name": "Jess",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3854420/ba626199f3219e5158a3f602f3fe5b0ef83781d2.jpg"
+    },
+    {
+      "id": "4077069",
+      "appid": 3854420,
+      "name": "Delphine",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3854420/f4609111658b31c1e9d1eaad2c3f4392868941d3.jpg"
+    },
+    {
+      "id": "4077260",
+      "appid": 4737180,
+      "name": "Arcane Institute",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4737180/f2440a7c65458bd6b8d7d42f82d5e9ba520e8b3d.jpg"
+    },
+    {
+      "id": "4077259",
+      "appid": 4737180,
+      "name": "Deadlands.jpg",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4737180/53e6bf6557e6c79c19d0937eac6e0f356ba53059.jpg"
+    },
+    {
+      "id": "4077258",
+      "appid": 4737180,
+      "name": "Crimson District",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4737180/4bcf1ca4187bb319fbaf0d7ecbf1ea9c0acd8729.jpg"
+    },
+    {
+      "id": "4077257",
+      "appid": 4737180,
+      "name": "Cyber Outpost",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4737180/c1751a59abe78396212d0298a267aee73a7b8832.jpg"
+    },
+    {
+      "id": "4077256",
+      "appid": 4737180,
+      "name": "Lust-Tec Facility",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4737180/12a2cfe753cfdc8e73cd147c70402956abc3658d.jpg"
+    },
+    {
+      "id": "4077255",
+      "appid": 4737180,
+      "name": "Quarantine Zone",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4737180/7d9f879b367bc5e2c1c9607b8ce6063683443a61.jpg"
+    },
+    {
+      "id": "4077254",
+      "appid": 4737180,
+      "name": "Restricted Sector",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4737180/c470f3e5d5bfd0cdf2fdaadb3e142c91b664836a.jpg"
+    },
     {
       "id": "4076157",
       "appid": 2933200,
@@ -128,6 +243,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/f688c1649d3c53ad2f9406aa759070cc83cf093f.jpg"
     },
     {
+      "id": "4077157",
+      "appid": 4478640,
+      "name": "assassin＆Ranger",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4478640/5bee737b1ccb6ddf2b29aa4f6c702e2765ec333f.jpg"
+    },
+    {
+      "id": "4077155",
+      "appid": 4478640,
+      "name": "adventurer＆priest",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4478640/d836f80037e45c042e3445fbf1afbe7ef0f2b884.jpg"
+    },
+    {
+      "id": "4077156",
+      "appid": 4478640,
+      "name": "BackpackKing",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4478640/801d6e126befe4b575950a647028a5aa3ad3b1f8.jpg"
+    },
+    {
       "id": "4076670",
       "appid": 1553260,
       "name": "The archer",
@@ -175,6 +311,16 @@
       "name": "Horned lady",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1553260/a3fbe9898e0dcbfdae78230ad79e407577662adb.jpg"
+    },
+    {
+      "id": "4077315",
+      "appid": 3882350,
+      "name": "Ushana",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/bc8afa5e54267b83d0282a31cc548429d86d854d.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/c70b251ff5ea2e51fbc36834e854da7526621e7a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/d82c362029e606218875a1bf4ef5d5e90f99c50e.mp4",
+      "animated": true
     },
     {
       "id": "4074135",
@@ -871,6 +1017,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3784760/3e2a286fa83cf4782725d77f5d6022fe04a8911b.jpg"
     },
     {
+      "id": "4076872",
+      "appid": 2075800,
+      "name": "Zero Company",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2075800/a98e7a23c50f9749f619613892b36f24fa3f8485.jpg"
+    },
+    {
+      "id": "4076871",
+      "appid": 2075800,
+      "name": "Luco and Trick",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2075800/93aebedcc08627cf65811b988a29b5356b076676.jpg"
+    },
+    {
+      "id": "4076870",
+      "appid": 2075800,
+      "name": "Caisson",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2075800/462289aed193927ede1d185764a1835a81ffc7c2.jpg"
+    },
+    {
       "id": "4072691",
       "appid": 3816930,
       "name": "Scorched Grounds",
@@ -1264,6 +1431,22 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4533730/6bfe1eb2777b367616be7ad644a45bafa0907013.jpg"
     },
     {
+      "id": "4076808",
+      "appid": 2713000,
+      "name": "The Island of the Minotaur",
+      "description": "Can you survive its trials?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/26beb94dd7abccddfb86caf4dcc56947fbbb9eeb.jpg"
+    },
+    {
+      "id": "4076804",
+      "appid": 2713000,
+      "name": "Unraveling the mystery",
+      "description": "Set sail to a mythical island, uncover ancient secrets, and discover the truth.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/1c6b43d1671ace82ecbefd7a96d0ad267003b7d5.jpg"
+    },
+    {
       "id": "4068782",
       "appid": 4156580,
       "name": "Golden Profits",
@@ -1363,6 +1546,38 @@
       "name": "The Driver",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3642010/d49b2bc3b3fdddf6725623f527d0a4944e53ec92.jpg"
+    },
+    {
+      "id": "4076807",
+      "appid": 2713000,
+      "name": "Into the depths",
+      "description": "Face the mysterious evil guarding the island’s secret",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/fd7e533c788ab217d8aee23db7402e25f58dd173.jpg"
+    },
+    {
+      "id": "4076806",
+      "appid": 2713000,
+      "name": "Infiltrating Venise",
+      "description": "When in Venise, do as the Venetians do",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/bf94a637ab6e625133fe7bc55238ba9052c68661.jpg"
+    },
+    {
+      "id": "4076805",
+      "appid": 2713000,
+      "name": "To new beginnings",
+      "description": "Uncover Sophia’s hidden ties to the island",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/1dce764fb5e3e7382b25ad447a249512721bea39.jpg"
+    },
+    {
+      "id": "4076803",
+      "appid": 2713000,
+      "name": "Irene’s Teaching",
+      "description": "The demanding journey to prove your worth",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/30f3afaa92751ec584b1ead9267a55a4de554865.jpg"
     },
     {
       "id": "4066640",
@@ -480013,46 +480228,6 @@
       "description": "it looks at you.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/bf5a7b210ddac0ed55bd88fcc33c52f4626736b3.jpg"
-    },
-    {
-      "id": "22076",
-      "appid": 385270,
-      "name": "The tunnel",
-      "description": "Underground view from cockpit.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/97117acfcb5a7107b58fdaf735b6afba89370f1b.jpg"
-    },
-    {
-      "id": "22063",
-      "appid": 385270,
-      "name": "Enemies",
-      "description": "The collage of enemies",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/91e685ac2a329f0ff584c226b06a050c47c467d1.jpg"
-    },
-    {
-      "id": "22055",
-      "appid": 385270,
-      "name": "Vehicles",
-      "description": "The collage of prototypes",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/4b715a63b81b7d4a79daf5bc318e6aeb843e72a7.jpg"
-    },
-    {
-      "id": "22030",
-      "appid": 385270,
-      "name": "Parts set",
-      "description": "Engines, boosters, wheels.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/0eb624a8187bb40b7b21800cec607e474658bca3.jpg"
-    },
-    {
-      "id": "22009",
-      "appid": 385270,
-      "name": "The trails",
-      "description": "The trails of the jet monsters.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/5f5bee02c67ba25588c6cd493cbba0ccec541022.jpg"
     }
   ]
 }

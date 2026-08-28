@@ -2,15 +2,25 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1251,
-    "saved_count": 1251,
+    "total_count": 1253,
+    "saved_count": 1253,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-27T14:20:36.327144+00:00",
-    "next_cursor": "AoJ49Mj/0ZADU66YAQ=="
+    "updated_at": "2026-08-28T15:29:52.804964+00:00",
+    "next_cursor": "AoJ4oOT/0ZADVa6YAQ=="
   },
   "data": [
+    {
+      "id": "4077316",
+      "appid": 3882350,
+      "name": "ushana",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/613e3790070534b5a13321c0073de3db2121c987.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/237e06debd5e220f340778330aef4edf372579d3.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/05d978acb87d72775aeacb60379f2e771d7d7b80.mp4",
+      "animated": true
+    },
     {
       "id": "4075205",
       "appid": 3872710,
@@ -69,6 +79,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/59f07cae16186d3ba8e154ee6d97b635f6700e2f.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/1eba0e1c2c29daf771bde68898e204d6383ad4ba.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1643320/27a37169385517f852ccbc161503458f95435bb5.mp4",
+      "animated": true
+    },
+    {
+      "id": "4077314",
+      "appid": 3882350,
+      "name": "Raziel The Reminisce",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/755fb39bb13963f96e3781520f0236c568d9b0ec.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/3b7db65d73cae43400ce4940c245972349dff8b2.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/781dc82dc9e32729772de1cf684d2600245058d1.mp4",
       "animated": true
     },
     {
