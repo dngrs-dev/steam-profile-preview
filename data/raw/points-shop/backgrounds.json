@@ -2,15 +2,85 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63288,
-    "saved_count": 63288,
+    "total_count": 63298,
+    "saved_count": 63298,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-28T15:29:50.925462+00:00",
-    "next_cursor": "AoJwioz+qJ8DUICFDg=="
+    "updated_at": "2026-08-29T10:13:40.982301+00:00",
+    "next_cursor": "AoJww7r9r58DUtLWDg=="
   },
   "data": [
+    {
+      "id": "4077705",
+      "appid": 1981560,
+      "name": "Zhong And Lin",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1981560/5cefc7082396e551f8bb808118e99ab560e7337a.jpg"
+    },
+    {
+      "id": "4077702",
+      "appid": 1981560,
+      "name": "Jiang And Xiao",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1981560/5be6d782b553be4d444b938a00c8d44c91886e9e.jpg"
+    },
+    {
+      "id": "4077703",
+      "appid": 1981560,
+      "name": "Song And Jiang",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1981560/8f1f9e23763f9c0b165455482d685dd11133a53f.jpg"
+    },
+    {
+      "id": "4077710",
+      "appid": 1981560,
+      "name": "Lin And Li",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1981560/dd075b88386b2ff18be85e307fabcf982413958b.jpg"
+    },
+    {
+      "id": "4077708",
+      "appid": 1981560,
+      "name": "Lin And Jiang",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1981560/69104007b4776def83423ea7a918eaf920655804.jpg"
+    },
+    {
+      "id": "4077701",
+      "appid": 1981560,
+      "name": "Jiang And Li",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1981560/21e82e18ffbe810c058a3cf5cc47638101fdb6bf.jpg"
+    },
+    {
+      "id": "4077706",
+      "appid": 1981560,
+      "name": "Song Minen",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1981560/7bc26dd695a7b50132e9c9f9eb71fa35ae561a91.jpg"
+    },
+    {
+      "id": "4077704",
+      "appid": 1981560,
+      "name": "LinFeifei",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1981560/9b904449aa28e171640a7ae7521b4560c610253d.jpg"
+    },
+    {
+      "id": "4077709",
+      "appid": 1981560,
+      "name": "Li Tian",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1981560/fe651bc251f58acad43ff2597b585440a4bf1047.jpg"
+    },
+    {
+      "id": "4077707",
+      "appid": 1981560,
+      "name": "Jiang Yuhan",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1981560/8e9b4d1d4bc01ef13b52bf7be7c20a06eed9257a.jpg"
+    },
     {
       "id": "4077313",
       "appid": 3882350,
