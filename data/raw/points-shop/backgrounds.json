@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63298,
-    "saved_count": 63298,
+    "total_count": 63305,
+    "saved_count": 63305,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-29T10:13:40.982301+00:00",
-    "next_cursor": "AoJww7r9r58DUtLWDg=="
+    "updated_at": "2026-08-31T09:54:37.460140+00:00",
+    "next_cursor": "AoJw9sybsJ8DVsPADw=="
   },
   "data": [
     {
@@ -146,6 +146,38 @@
       "name": "Delphine",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3854420/f4609111658b31c1e9d1eaad2c3f4392868941d3.jpg"
+    },
+    {
+      "id": "4078368",
+      "appid": 2191680,
+      "name": "Wheat Fields",
+      "description": "Both bad and good things happen on the fields of Mistwinter Bay. Perhaps you'll go on a date or two out here.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2191680/d3d7633a84725f4e5b54095e89c8f0fe1952d64e.jpg"
+    },
+    {
+      "id": "4078367",
+      "appid": 2191680,
+      "name": "Throne Room",
+      "description": "The throne room is where the sovereigns of Mistwinter Bay make most of their important decisions. A rich sovereign can invest in their villa to eventually turn it into a castle.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2191680/e4f8643986249d0ee9602b5b638b562bbbf9395e.jpg"
+    },
+    {
+      "id": "4078366",
+      "appid": 2191680,
+      "name": "Town",
+      "description": "The typically bustling streets of Mistwinter Bay become quiet during the night. There's no telling whom or what you might run into here.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2191680/bd21f69123259a79c26ca23b4a0d5d97a09a109a.jpg"
+    },
+    {
+      "id": "4078365",
+      "appid": 2191680,
+      "name": "The Void",
+      "description": "The Void is the cause of many vile and awful things – beings as well as events – that have made the people of Hruminus and Sefra as a whole suffer.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2191680/a1d99ac461c7f8310c8a4bc24cde94dbd70fc3b5.jpg"
     },
     {
       "id": "4077260",
@@ -2058,6 +2090,27 @@
       "description": "A shattered path climbs through the star-filled abyss toward a celestial gate that has never opened.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4824420/f1969ece873b2314d1124a1e6b263f86f247bd96.jpg"
+    },
+    {
+      "id": "4068271",
+      "appid": 4411600,
+      "name": "Rare Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4411600/12345ccc755c6c86d36d8989be3dc72e4a7cf94b.jpg"
+    },
+    {
+      "id": "4068270",
+      "appid": 4411600,
+      "name": "Uncommon Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4411600/fa88966ada1100080b9c6cc067227b5919d9d2c9.jpg"
+    },
+    {
+      "id": "4068269",
+      "appid": 4411600,
+      "name": "Ordinary Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4411600/1829a2725c7b27a234f7063bec9002ffec8cbafc.jpg"
     },
     {
       "id": "4065000",
