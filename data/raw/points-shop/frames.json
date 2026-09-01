@@ -2,15 +2,24 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2050,
-    "saved_count": 2050,
+    "total_count": 2051,
+    "saved_count": 2051,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-27T14:20:35.715016+00:00",
-    "next_cursor": "AoJ4uqefnpgDUJzDAQ=="
+    "updated_at": "2026-09-01T08:45:58.068176+00:00",
+    "next_cursor": "AoJwuryfnpgDUZzDAQ=="
   },
   "data": [
+    {
+      "id": "4078590",
+      "appid": 4197830,
+      "name": "PvE Perimeter",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197830/3ac33fc9016d86de1fb22f00f5adb0afe74647eb.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197830/a9483889d4a97aa04eb8a97170899f5ec81ff4df.png",
+      "animated": true
+    },
     {
       "id": "4072290",
       "appid": 4914090,

@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63305,
-    "saved_count": 63305,
+    "total_count": 63311,
+    "saved_count": 63311,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-31T09:54:37.460140+00:00",
-    "next_cursor": "AoJw9sybsJ8DVsPADw=="
+    "updated_at": "2026-09-01T08:45:57.164863+00:00",
+    "next_cursor": "AoJws7Geyp4DWojxCQ=="
   },
   "data": [
     {
@@ -327,6 +327,27 @@
       "description": "That one's going on the fridge. Or on a wall at the Scarlet Devil Mansion. It depends on how brave I'm feeling today.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/bea042a0a09815857f06d5712df6421409e274ef.jpg"
+    },
+    {
+      "id": "4078445",
+      "appid": 4588700,
+      "name": "Unique Back",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4588700/828f3eac5bf293e180ccd578cf0f226394ff6453.jpg"
+    },
+    {
+      "id": "4078444",
+      "appid": 4588700,
+      "name": "Unusual Back",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4588700/5bbccc7b986238ae94887f2b0e52859aebfd70f7.jpg"
+    },
+    {
+      "id": "4078443",
+      "appid": 4588700,
+      "name": "Usual Back",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4588700/6b03503faf9ec6e5888395aa935277de570420a5.jpg"
     },
     {
       "id": "4076329",
@@ -3696,6 +3717,27 @@
       "name": "Stickers",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1085040/819d17cf2feabc73ddbbbbe297cd17f308da1f99.jpg"
+    },
+    {
+      "id": "4078472",
+      "appid": 2425130,
+      "name": "The Streamer",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2425130/b8453aaff0a876f576a9b485dff3a48d81318ffd.jpg"
+    },
+    {
+      "id": "4078471",
+      "appid": 2425130,
+      "name": "The Laptop",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2425130/f589906549c30af54a93db376d9d5030693781db.jpg"
+    },
+    {
+      "id": "4078473",
+      "appid": 2425130,
+      "name": "The Suspects",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2425130/28250a12077d0f48d4dbef6ccda50dc68d1de13c.jpg"
     },
     {
       "id": "4064311",

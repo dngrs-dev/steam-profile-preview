@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3099,
-    "saved_count": 3099,
+    "total_count": 3100,
+    "saved_count": 3100,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-28T15:29:52.188683+00:00",
-    "next_cursor": "AoJ4puO3vZoDUJTSAQ=="
+    "updated_at": "2026-09-01T08:45:57.827788+00:00",
+    "next_cursor": "AoJ42+LmvpoDWLfRAQ=="
   },
   "data": [
     {
@@ -18,6 +18,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/bbb91f4f970f7f5632e71e1f1fa2d83fe6a14aaa.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/b6921c4bf06b971a26c6f14fd90e46ab25ecedd1.jpg",
+      "animated": true
+    },
+    {
+      "id": "4078589",
+      "appid": 4197830,
+      "name": "Who’s There?",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197830/316431a3e723f4edb57900d73461efffa7244d09.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197830/be1c07652b694ce5147426b846afb48e6c608311.jpg",
       "animated": true
     },
     {
