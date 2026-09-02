@@ -2,15 +2,64 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63311,
-    "saved_count": 63311,
+    "total_count": 63319,
+    "saved_count": 63319,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-01T08:45:57.164863+00:00",
-    "next_cursor": "AoJws7Geyp4DWojxCQ=="
+    "updated_at": "2026-09-02T07:59:44.795409+00:00",
+    "next_cursor": "AoJwvu/YsZ8DXI3cDQ=="
   },
   "data": [
+    {
+      "id": "4079203",
+      "appid": 2412960,
+      "name": "Man in space",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2412960/3e24af93379ce3cb57ab796db2537819e6951e48.jpg"
+    },
+    {
+      "id": "4079202",
+      "appid": 2412960,
+      "name": "Man with flag",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2412960/c0152c276266e4d67cd4ed5d8d20a9c2ffd22cec.jpg"
+    },
+    {
+      "id": "4079200",
+      "appid": 2412960,
+      "name": "Man and Babe",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2412960/b2077b547e4cf5a59b3f08b4cbc9df71bd47f7d4.jpg"
+    },
+    {
+      "id": "4079201",
+      "appid": 2412960,
+      "name": "Chicken",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2412960/1e002d7b6e0ebe2ef2c76cf618862f3e2f22ed94.jpg"
+    },
+    {
+      "id": "4079199",
+      "appid": 2412960,
+      "name": "Bolik and Lolik",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2412960/7fd8de73030de407e345881abc503a55807a025e.jpg"
+    },
+    {
+      "id": "4078967",
+      "appid": 4294490,
+      "name": "Dark Koticia",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4294490/c2016a9c502d05e455fe3e44e7bb48190356334c.jpg"
+    },
+    {
+      "id": "4078965",
+      "appid": 4294490,
+      "name": "Dark Sailor",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4294490/64ee9bffc43cbcfb17e3c4bf80597392df1740f9.jpg"
+    },
     {
       "id": "4077705",
       "appid": 1981560,
@@ -146,6 +195,13 @@
       "name": "Delphine",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3854420/f4609111658b31c1e9d1eaad2c3f4392868941d3.jpg"
+    },
+    {
+      "id": "4078966",
+      "appid": 4294490,
+      "name": "Dark Smokey",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4294490/92a7aa960952246759a7b8d555cf4484736afb22.jpg"
     },
     {
       "id": "4078368",
