@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63319,
-    "saved_count": 63319,
+    "total_count": 63335,
+    "saved_count": 63335,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-02T07:59:44.795409+00:00",
-    "next_cursor": "AoJwvu/YsZ8DXI3cDQ=="
+    "updated_at": "2026-09-03T08:09:44.567448+00:00",
+    "next_cursor": "AoJw/qbAy54DUsfRCw=="
   },
   "data": [
     {
@@ -462,6 +462,16 @@
       "name": "lucy-5",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3995190/82e2974fa70cfe3bcaec3e197f9b28880e4997ee.jpg"
+    },
+    {
+      "id": "4079432",
+      "appid": 1414910,
+      "name": "Silouhette of the Guide",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1414910/15c593746ead1262ff390b901d4fcfe9403dc40f.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1414910/ef0c5b40b5e5f1168e5d18397f46b7ae7f6c9e48.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1414910/74fb8bbe0a60a2dc818bbca65172dfc34797b901.mp4",
+      "animated": true
     },
     {
       "id": "4076671",
@@ -1128,6 +1138,79 @@
       "description": "The Fairground Forest! It smells like burnt popcorn and sweaty costumes.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1575990/240459e4710d156e1cf3e16a480034b02185dec5.jpg"
+    },
+    {
+      "id": "4079433",
+      "appid": 1414910,
+      "name": "Doroelle",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1414910/f85d2a6b5611e9d4265c3124bf01ccd7b8c42736.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1414910/d3646a774bc59e5c044c9eb6562a8e29079cb6c7.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1414910/f46dc5b7c8e48de4b207225106e796d70d44f97d.mp4",
+      "animated": true
+    },
+    {
+      "id": "4079735",
+      "appid": 3751260,
+      "name": "Xanthe",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3751260/132d4edb744b6b83a0899af1ef0421d8abc59a29.jpg"
+    },
+    {
+      "id": "4079728",
+      "appid": 3751260,
+      "name": "Lacra",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3751260/09947fa7ee5a9d2c3c575e685fcb95b2de1da53c.jpg"
+    },
+    {
+      "id": "4079724",
+      "appid": 3751260,
+      "name": "Crake",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3751260/009087b9348ef26476c26c37dc80e1d74ace4b79.jpg"
+    },
+    {
+      "id": "4079720",
+      "appid": 3751260,
+      "name": "Coen",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3751260/57bba7737b9b37ab6223be8d8810af8af9f2a211.jpg"
+    },
+    {
+      "id": "4079706",
+      "appid": 3751260,
+      "name": "Claw Ride",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3751260/a4cb0949d3b3128feefda89a6322a5ab0ff5adbf.jpg"
+    },
+    {
+      "id": "4079713",
+      "appid": 3751260,
+      "name": "Brencis",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3751260/a0ae62e4f7c16305050c2ebf22cc62493d73d654.jpg"
+    },
+    {
+      "id": "4079700",
+      "appid": 3751260,
+      "name": "Bakir",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3751260/ad7cd59ae69d6b7698e66cc1013920fa840337c2.jpg"
+    },
+    {
+      "id": "4079695",
+      "appid": 3751260,
+      "name": "Anca",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3751260/75163bc44a2755243af02148ad74f377d62dc5e0.jpg"
+    },
+    {
+      "id": "4079692",
+      "appid": 3751260,
+      "name": "Ambrus",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3751260/756a3b208d4dcce4a3841283d6c8f3488986425f.jpg"
     },
     {
       "id": "4072631",
@@ -1963,6 +2046,26 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/7cba5a1c06a71c7e8aadb3800d0790003344ba98.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/8f5c897e08b7a7851d75a644ce4ecd2f9ee28b06.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/e4b56cf87866fc5bc99729eb352c0b89fa64248d.mp4",
+      "animated": true
+    },
+    {
+      "id": "4079495",
+      "appid": 2350790,
+      "name": "The Peaceful Skies of Aeolia",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/dc9ee9c4e2e79cfe8f6989b43f3a5e0b1714d8c9.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/01337a843ce80b3e3738316a6d565fcdb1d6228f.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/599817f2beea54d43f963cad6d911e4737aadc12.mp4",
+      "animated": true
+    },
+    {
+      "id": "4079497",
+      "appid": 2350790,
+      "name": "The Majestic Horizons of Kalina",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/b03be8d7fa6a216a12695f568b7100b46f52cd12.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/a599717e5d8774f7caa959ba12215f6d6772f2e6.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/1743474e22b2ae79e29589985669c65eb9008317.mp4",
       "animated": true
     },
     {
@@ -3924,6 +4027,27 @@
       "name": "Suze",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3675470/5f8f3ecf64fd30c1f007053a3ce31dcfb1ba3a6e.jpg"
+    },
+    {
+      "id": "4079477",
+      "appid": 2350790,
+      "name": "Tresna",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/6c431909c8da18c3909027e76282df0429a65a32.jpg"
+    },
+    {
+      "id": "4079476",
+      "appid": 2350790,
+      "name": "Will",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/152ceb4504df4a9ad6693c0bf3b117fe0f7dbed7.jpg"
+    },
+    {
+      "id": "4079474",
+      "appid": 2350790,
+      "name": "Eris",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/4d5a9bb326619da2d0bd0193deec6528dcbd4e5f.jpg"
     },
     {
       "id": "3680255",

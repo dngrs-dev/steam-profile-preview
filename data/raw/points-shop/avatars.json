@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3100,
-    "saved_count": 3100,
+    "total_count": 3105,
+    "saved_count": 3105,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-01T08:45:57.827788+00:00",
-    "next_cursor": "AoJ42+LmvpoDWLfRAQ=="
+    "updated_at": "2026-09-03T08:09:45.370180+00:00",
+    "next_cursor": "AoJwtYb5wZoDXc7QAQ=="
   },
   "data": [
     {
@@ -250,6 +250,51 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/2ba2ef23875c2d5ac92fce3ef696ed99b01d9c6b.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4500270/3f40db3fe84b8e1e1c77cb27248b2dc45647d7af.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079490",
+      "appid": 2350790,
+      "name": "Puppet",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/2fa53a00c9830389b50e3a36b7ab3b4af70c6b72.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/6b52a6b4cd38df5c1dd088e42692f961a27b6ba2.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079494",
+      "appid": 2350790,
+      "name": "Will",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/d6e91e53b9c457fd9e3721a8187be31cd360a42e.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/90879557d3ad70785b8e0cb4cffdc2f2c5fcffd7.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079493",
+      "appid": 2350790,
+      "name": "Orb Puppet",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/ff1e8601987bfaaff49abc43b495352534d98b3f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/308ed1d368fa911e8d03c123e5601468034a782c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079492",
+      "appid": 2350790,
+      "name": "Ancard",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/20229c3b556e5a865394039315ec2219124ad04b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/649ff367b16585de435ac94497fdf9cf4d8904fd.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079491",
+      "appid": 2350790,
+      "name": "Bloblet",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/19b577e8c1fef83a83b8e0cdd06306ed4200c6a2.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/7e0c7d55937080a3cabe36cc429b69ca77d66977.jpg",
       "animated": true
     },
     {

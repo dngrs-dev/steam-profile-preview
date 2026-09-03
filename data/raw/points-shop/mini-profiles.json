@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1253,
-    "saved_count": 1253,
+    "total_count": 1255,
+    "saved_count": 1255,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-08-28T15:29:52.804964+00:00",
-    "next_cursor": "AoJ4oOT/0ZADVa6YAQ=="
+    "updated_at": "2026-09-03T08:09:45.821983+00:00",
+    "next_cursor": "AoJw1ZyL25ADVPiSAQ=="
   },
   "data": [
     {
@@ -171,6 +171,26 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/8e0d891cc878ef26cecf5c1d08f07dd8e86b41d4.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/f28c50713c80c357c5584844adf54e5e5682c44a.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4643090/a10758919b26c7a4b1d2ff71eddc4d3b7b6e2d0a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4079498",
+      "appid": 2350790,
+      "name": "The Majestic Horizons of Kalina",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/58d6b969e1b4b509379456e5ff27d0781b84c151.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/8d29e55588ba17d67e87041f70a8757892691948.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/bb89bf14294845b34faf515ec7ee1a28a0ba514d.mp4",
+      "animated": true
+    },
+    {
+      "id": "4079496",
+      "appid": 2350790,
+      "name": "The Peaceful Skies of Aeolia",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/174cb8b6360a876ec5505c192df351f30fb1aac6.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/203a767caf6502ef2fe5afdf1f277a90ba42a6c2.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/bd844037ab7463bbca91eb76b53e7928065a8ba8.mp4",
       "animated": true
     },
     {

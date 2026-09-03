@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2051,
-    "saved_count": 2051,
+    "total_count": 2053,
+    "saved_count": 2053,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-01T08:45:58.068176+00:00",
-    "next_cursor": "AoJwuryfnpgDUZzDAQ=="
+    "updated_at": "2026-09-03T08:09:45.575771+00:00",
+    "next_cursor": "AoJw0r+kqZgDWqzFAQ=="
   },
   "data": [
     {
@@ -95,6 +95,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/35ffa8a3e4bb7014d257b20cde1c50fc2a4e344d.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/75894d571c645c78544e73c91ef3a6d93d736ece.png",
+      "animated": true
+    },
+    {
+      "id": "4079431",
+      "appid": 1414910,
+      "name": "Shimmering Stars",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1414910/a3d25860681b4c87222454f26fe95de5e2dee488.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1414910/08a769bb406a0e83ce8d98456becc1a3e71b31ac.png",
       "animated": true
     },
     {
@@ -216,6 +225,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/256bd8136e5bc0dbb00c3077cddc947a50d1dc5a.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4272270/1e8ae1d4db736abab4d6823c19f12b0870cb9c44.png",
+      "animated": true
+    },
+    {
+      "id": "4079489",
+      "appid": 2350790,
+      "name": "The Blob Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/cf8629d3a553ce0011f949c3e474a01e91ed9d60.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/0cba52d6a3cb55d8eb9026a9177ce490404030a7.png",
       "animated": true
     },
     {
