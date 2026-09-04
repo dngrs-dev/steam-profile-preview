@@ -2,15 +2,45 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1255,
-    "saved_count": 1255,
+    "total_count": 1259,
+    "saved_count": 1259,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-03T08:09:45.821983+00:00",
-    "next_cursor": "AoJw1ZyL25ADVPiSAQ=="
+    "updated_at": "2026-09-04T08:04:46.845358+00:00",
+    "next_cursor": "AoJ4sJrM5ZADVJWSAQ=="
   },
   "data": [
+    {
+      "id": "4079892",
+      "appid": 4246860,
+      "name": "Anomalous Phenomena",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/50c567d7137c97ef43b62a73bab4d10a8568a576.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/d9208925ab3ffd210f068ea72b79eed093fa3327.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/d5dd5cfa46ccd245eb4ae72df71f7e2d42abef08.mp4",
+      "animated": true
+    },
+    {
+      "id": "4079902",
+      "appid": 4246860,
+      "name": "A City to Burn",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/ab78d1ab87ad1d93029960fea8ac848b31520de0.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/3aadb770cd22a909a2c5f47b301aef8266fb2a76.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/6b43f333f7d705a1e7c76df8f8bd640aaeb7b393.mp4",
+      "animated": true
+    },
+    {
+      "id": "4079893",
+      "appid": 4246860,
+      "name": "Ping-Pong",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/a2b6170e4aa175a6bf9411acd11709f6774d003d.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/bc5385374be6527e97006cf1f7b31ce9cbe8f8bc.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/60d06464acbef8e831138fdadf6dc7845229d807.mp4",
+      "animated": true
+    },
     {
       "id": "4077316",
       "appid": 3882350,
@@ -281,6 +311,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/dce3abfef7d1613706aefacf913d234081fcb1d8.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/7c3e10c81fe1fe432fc8ae9a4ec07a67649d711d.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3470550/60a517364675e24fee934f7ec6095f462d3616fe.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080329",
+      "appid": 2638890,
+      "name": "Onimusha: WotS Profile (Genma)",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/0db92e48551f0d163938e7ff43e09ed121b415d6.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/9ad88372246a1fd5b30830ab826ce67674641856.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/72c7a4fbd524df74dfe95677222aed14e1a281ea.mp4",
       "animated": true
     },
     {

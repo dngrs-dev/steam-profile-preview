@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3105,
-    "saved_count": 3105,
+    "total_count": 3116,
+    "saved_count": 3116,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-03T08:09:45.370180+00:00",
-    "next_cursor": "AoJwtYb5wZoDXc7QAQ=="
+    "updated_at": "2026-09-04T08:04:45.580560+00:00",
+    "next_cursor": "AoJ4/IPD05oDXoTZAQ=="
   },
   "data": [
     {
@@ -120,6 +120,51 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/ec3175163a9a704b4f2aa1ebedf474e64c877183.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/2dc4063e71ce5170f1777c137fbfce7af63d9cc5.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079891",
+      "appid": 4246860,
+      "name": "Bones",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/298355bd1c72c3defa2c74ae30ac0beeb4f1572d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/83d0faf2ce002ac0b963c3adbfcce33fbfc27a43.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079890",
+      "appid": 4246860,
+      "name": "Volvox",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/529d4009853bb532953b1057306aa3536fa53f2d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/995a43ecee7b8cfcb12b13484647dc0b153f4509.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079889",
+      "appid": 4246860,
+      "name": "Kitty",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/7df7940ef0120cf097f508f39425dc7d8afbb801.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/87b0f6f5c55d97e5eb537386e32410f26eda48d6.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079888",
+      "appid": 4246860,
+      "name": "Super",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/def9395e8a5f32b02d16bd720f493dd3c5062e09.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/672af4d7bc5e8539bca9d1964ffdd285ab609e00.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079887",
+      "appid": 4246860,
+      "name": "Scan",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/4887c120d828153163e0431fd47a2cab8bd0368d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/edcd28f924e50695868e86f62a2d0d53e673eb55.jpg",
       "animated": true
     },
     {
@@ -681,6 +726,15 @@
       "animated": true
     },
     {
+      "id": "4080328",
+      "appid": 2638890,
+      "name": "Onimusha: WotS Profile (Genma)",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/86e33f2c3cb8c677705be3b7c403dfdf2eec9d0d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/6cb6629cbdc348b7157201e6ab0adb740a9029d1.jpg",
+      "animated": true
+    },
+    {
       "id": "4064131",
       "appid": 3675470,
       "name": "Kitty",
@@ -786,6 +840,51 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3709430/8e80ee687be3f4922df5d0c5ef23ddcd384cb3ac.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3709430/a97e593707e67e2cb4e1ab0f642c59113873c54b.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079909",
+      "appid": 3971730,
+      "name": "Sinala / Maru",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3971730/d54da6015330dba44765ce013ccb28a03e1be0f1.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3971730/44ebe50cad16e2ca00e5760f4401dfc1600aea07.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079910",
+      "appid": 3971730,
+      "name": "Popol / Chill Chika",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3971730/c1e8f051e64ab1b4b1ce5a37a544029f013e67ea.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3971730/1b8bc5fbd5d513d061e887165e6682f42c9b37bc.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079911",
+      "appid": 3971730,
+      "name": "Hydrogear / Memamet Potato",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3971730/c3c084ab6d4420c14cedfb0e43e4baaefdab5c92.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3971730/e7cc445c6fbb911946c2eda2a1da6dbe5369893b.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079912",
+      "appid": 3971730,
+      "name": "MS / SHHA AHS",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3971730/a3d7c1a1a4ac41735c977e28a119422e7aee5952.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3971730/1526017df73e609583474205615920d6efcbba0b.jpg",
+      "animated": true
+    },
+    {
+      "id": "4079907",
+      "appid": 3971730,
+      "name": "DOLPHIN",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3971730/5282ae75818ff6901410e4e686f6439ac0aeab92.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3971730/606d3c72638351370893992d71ba7b1bd7984b94.jpg",
       "animated": true
     },
     {

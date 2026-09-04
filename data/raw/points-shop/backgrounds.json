@@ -2,15 +2,115 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63335,
-    "saved_count": 63335,
+    "total_count": 63366,
+    "saved_count": 63366,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-03T08:09:44.567448+00:00",
-    "next_cursor": "AoJw/qbAy54DUsfRCw=="
+    "updated_at": "2026-09-04T08:04:44.524864+00:00",
+    "next_cursor": "AoJ4zuqt6J0DX7mIBw=="
   },
   "data": [
+    {
+      "id": "4080084",
+      "appid": 3451980,
+      "name": "Sulfuric Plains",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3451980/41b69ffb82e74ab2d9c27a374b39fa79474b3e45.jpg"
+    },
+    {
+      "id": "4080082",
+      "appid": 3451980,
+      "name": "Savannah",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3451980/9f6bdf46b072c9896a1bc7786b5bfd4896945c8c.jpg"
+    },
+    {
+      "id": "4080080",
+      "appid": 3451980,
+      "name": "Plains",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3451980/f6197668944beb9592f6deb2a62877ce7b42e5e9.jpg"
+    },
+    {
+      "id": "4080079",
+      "appid": 3451980,
+      "name": "Outskirts",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3451980/83f9ba05e9c98c19d03f2eac669fc44ac8444669.jpg"
+    },
+    {
+      "id": "4080086",
+      "appid": 3451980,
+      "name": "Ocean",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3451980/58c82efded9993b803eeede2791cf167ff618cdd.jpg"
+    },
+    {
+      "id": "4080083",
+      "appid": 3451980,
+      "name": "Misty Forest",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3451980/5c31720e752ea075e679aa2d2a7c935c25205368.jpg"
+    },
+    {
+      "id": "4080085",
+      "appid": 3451980,
+      "name": "Forest",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3451980/08bbcc239ae3271be0589325373750d0c93dd5aa.jpg"
+    },
+    {
+      "id": "4080087",
+      "appid": 3451980,
+      "name": "Desert",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3451980/b08fa7961a791fdf3d9bb347ba2eabe1d8eb46b2.jpg"
+    },
+    {
+      "id": "4080088",
+      "appid": 3451980,
+      "name": "Deep Forest",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3451980/5e48f9684a31e6a1910bb91d2b096d61e7344206.jpg"
+    },
+    {
+      "id": "4080081",
+      "appid": 3451980,
+      "name": "Beach",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3451980/8a128aa35bb2d1996e40876eb40faa5082ff3f83.jpg"
+    },
+    {
+      "id": "4079905",
+      "appid": 4246860,
+      "name": "Slime Evening",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/f2677175e7fc907956c401459d0796cba41bedac.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/16956906dacc68cc1fce8b66ba6514a84878896d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/6623ec209c4da5b362ff7e449f6ac7b1d8140a50.mp4",
+      "animated": true
+    },
+    {
+      "id": "4079904",
+      "appid": 4246860,
+      "name": "Locust Day",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/579b83651918379ba68752f61823ddff2c760d82.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/6a867d494b0040cc8f71ec72cfe2edf8db09ae7b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/344274c0765a9aa63041fd5b828ad9f6e5ceed16.mp4",
+      "animated": true
+    },
+    {
+      "id": "4079903",
+      "appid": 4246860,
+      "name": "Mushroom Morning",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/6a6622cb3c09fed2c82f036ce4f9eae65c040b01.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/61603c162e8676e684ee5c8e8f4a571f27b8861c.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/a14c33b47de48dc4830779cc455a2b318142e3fd.mp4",
+      "animated": true
+    },
     {
       "id": "4079203",
       "appid": 2412960,
@@ -353,6 +453,16 @@
       "name": "Badger's Home",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2933200/c8ee4c64bae48d92d65e44d9226bbc7fbdb7f117.jpg"
+    },
+    {
+      "id": "4079894",
+      "appid": 4246860,
+      "name": "Alien Night",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/c4bf36ed5430a656391678770e501b89df98eb21.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/9bfc6afdd5697823ea1a7e08e2cb779b010c1506.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/807a4c07ce934e7c339ec6a7cd174619b0679df5.mp4",
+      "animated": true
     },
     {
       "id": "4076327",
@@ -1398,6 +1508,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2825860/2a0a45955ba5caab22979bbc61576bcf0a4ef41c.jpg"
     },
     {
+      "id": "4080330",
+      "appid": 2638890,
+      "name": "Onimusha: WotS Profile (Genma)",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/5ea18ce7d4059351b11c06f9625642a903af89de.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/697ed9a1413f649e02e643a93c08fb3194b9650b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/b077b5f8e795ce430287ef084de34caf9943c7f4.mp4",
+      "animated": true
+    },
+    {
       "id": "4068008",
       "appid": 4359170,
       "name": "Girls",
@@ -1826,12 +1946,47 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/bf94a637ab6e625133fe7bc55238ba9052c68661.jpg"
     },
     {
+      "id": "4080104",
+      "appid": 3265840,
+      "name": "Peaceful Cohabitating",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3265840/c9456c55ca2b261e511f91cd4b8b5d9c5bc8b16e.jpg"
+    },
+    {
+      "id": "4080103",
+      "appid": 3265840,
+      "name": "Restauration starts now",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3265840/966020a613ec02d039efaaa917a3318f46270266.jpg"
+    },
+    {
       "id": "4076805",
       "appid": 2713000,
       "name": "To new beginnings",
       "description": "Uncover Sophia’s hidden ties to the island",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/1dce764fb5e3e7382b25ad447a249512721bea39.jpg"
+    },
+    {
+      "id": "4080102",
+      "appid": 3265840,
+      "name": "Little animals on the prairie",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3265840/2365e97cbd436ce2e45c6afed651be73b9ab1bcb.jpg"
+    },
+    {
+      "id": "4080101",
+      "appid": 3265840,
+      "name": "The Jungle Nook",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3265840/c5c3e32675a0863768930e1b535039b37a8df3ae.jpg"
+    },
+    {
+      "id": "4080100",
+      "appid": 3265840,
+      "name": "Apprentice Explorer",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3265840/209af561ffc20de889d862e8f8565cd574c81f81.jpg"
     },
     {
       "id": "4076803",
@@ -2088,6 +2243,70 @@
       "name": "Mask",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2980270/3790f2d249711c4355546d221f5a7da5413a3158.jpg"
+    },
+    {
+      "id": "4080314",
+      "appid": 2638890,
+      "name": "Way of the Sword",
+      "description": "The path walked by those who devote their very soul to the blade. Can Musashi remain on it despite becoming less human by the minute?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/8e7cfb49b59733ec9b3d4c109285b0e1834e8ff9.jpg"
+    },
+    {
+      "id": "4080311",
+      "appid": 2638890,
+      "name": "Takamura and Okuni",
+      "description": "Driven by their own personal goals and motivations, Ono no Takamura, a formidable feller of Genma despite his age, and Izumo no Okuni, famed in the capital for her \"Kabuki Dance\", support Musashi in his quest.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/130facf8c5700e4c0f13fd5e0e4c8b26860cdf41.jpg"
+    },
+    {
+      "id": "4080310",
+      "appid": 2638890,
+      "name": "Sasaki Ganryu",
+      "description": "A swordsman, also known by the name Sasaki Kojiro. His fate seems inescapably intertwined with Musashi's. It would appear he also wields an Oni Gauntlet...",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/dadeee3f6735b91bbb697dd610ffa90c1c257798.jpg"
+    },
+    {
+      "id": "4080315",
+      "appid": 2638890,
+      "name": "Musashi and the Oni Lady",
+      "description": "Miyamoto Musashi and the Oni Lady who supports him in his endeavors. Their bloodied fates have brought them together, but where will this journey take them?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/78d213e67c1c0c0d3a95f2894bf2cf040aba3811.jpg"
+    },
+    {
+      "id": "4080316",
+      "appid": 2638890,
+      "name": "Musashi and Ganryu",
+      "description": "Miyamoto Musashi and his nemesis, Sasaki Ganryu. What lies at the end of the intertwined paths of these Oni Gauntlet wielding warriors?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/11b02d1512a1462ce0d9277b489af14c48845bac.jpg"
+    },
+    {
+      "id": "4080309",
+      "appid": 2638890,
+      "name": "Miyamoto Musashi",
+      "description": "An ardent samurai who arrives in Kyoto looking to prove that he is unmatched in the way of the sword. However, the path before him takes a strange and unexpected turn.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/7cb718ff985f5f9c3c52bf321eeba49462d0cdad.jpg"
+    },
+    {
+      "id": "4080312",
+      "appid": 2638890,
+      "name": "Kubi Akari",
+      "description": "A strange, floating Genma variant, whose skin has a pale-bluish hue. They consume the floating souls that Musashi needs for his gauntlet, and puff up before firing blasts of energy at their prey. Despite their diminutive size, they should not be underestimated.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/6c1158985846677603dee5b4edbee3c1c4b034b0.jpg"
+    },
+    {
+      "id": "4080313",
+      "appid": 2638890,
+      "name": "Dokyo and the Greater Nue",
+      "description": "Dokyo is an unusual entity that spends much of her time in her laboratory under the capital, engrossed in creating new Genma variants. The Greater Nue is one of those creations. How will Musashi fend off such fearsome foes?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/178d0b0fd89ed5db38b5d05ed79fc7fc97c57d13.jpg"
     },
     {
       "id": "4064239",
@@ -7721,6 +7940,27 @@
       "name": "Stable Renovation",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3710840/ebe3aae4175b95554e113ec858754417190d4a9e.jpg"
+    },
+    {
+      "id": "2813004",
+      "appid": 3971730,
+      "name": "DOLPHIN＆Extraterrestrials",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3971730/7d5da195f7031c0788cc8c1f8a1d560fabfd4732.jpg"
+    },
+    {
+      "id": "2813003",
+      "appid": 3971730,
+      "name": "DOLPHIN",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3971730/9c4b2c179871ded9d4e2e6e1cca5a8ad462fc0cc.jpg"
+    },
+    {
+      "id": "2813002",
+      "appid": 3971730,
+      "name": "Interview Office",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3971730/5ea48c1a8b671c2927b63022524ccbef21f85e1c.jpg"
     },
     {
       "id": "2357869",
