@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3116,
-    "saved_count": 3116,
+    "total_count": 3124,
+    "saved_count": 3124,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-04T08:04:45.580560+00:00",
-    "next_cursor": "AoJ4/IPD05oDXoTZAQ=="
+    "updated_at": "2026-09-05T07:45:14.385118+00:00",
+    "next_cursor": "AoJ4q7mo2ZoDX8jSAQ=="
   },
   "data": [
     {
@@ -2305,6 +2305,42 @@
       "animated": true
     },
     {
+      "id": "4080562",
+      "appid": 1205270,
+      "name": "Magin Emperor",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/c25a3b077043a2148d6b3c53247de5f9b169f320.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/ed0739a80d960f3aad2699c7448744443f0cb318.jpg",
+      "animated": true
+    },
+    {
+      "id": "4080561",
+      "appid": 1205270,
+      "name": "Magin Sorceress",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/b2874f66fae74dcdb3d31aad8e862c0532c55aa2.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/7927fe41498e02fdd5d499fce4265297cf6fe491.jpg",
+      "animated": true
+    },
+    {
+      "id": "4080556",
+      "appid": 1205270,
+      "name": "Rezun",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/eed3015de02f9844d1380bb096f42d561027d98a.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/ae7c4c1b8eedc1c7e6b1912a03b66198ae626f33.jpg",
+      "animated": true
+    },
+    {
+      "id": "4080555",
+      "appid": 1205270,
+      "name": "Nyvia",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/d4d2147da875f60959f5310dabdd52e65a90a53e.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/fa448eb12574bc17f8bd3517e443eb818059056d.jpg",
+      "animated": true
+    },
+    {
       "id": "1332154",
       "appid": 1290760,
       "name": "Gecko",
@@ -2320,6 +2356,42 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1290760/c8c346b8a80e21cd5b3188bee6d1a02264cb6bf9.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1290760/d90fd454d8cd24ab61387b64e455aa017767e711.jpg",
+      "animated": true
+    },
+    {
+      "id": "4080550",
+      "appid": 1205270,
+      "name": "Elester's Essence",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/a47b468258873f14ee914c0169752e9d4c626830.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/f83593a1e1047f1dccea2a61e66f3adc7f2720dc.jpg",
+      "animated": true
+    },
+    {
+      "id": "4080549",
+      "appid": 1205270,
+      "name": "Essence Machinery",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/76cd3a28bd683d4dea2336df08828c6ee5780d64.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/ae369c6b40f4014df09acb1462ddb373a32df2e7.jpg",
+      "animated": true
+    },
+    {
+      "id": "4080548",
+      "appid": 1205270,
+      "name": "Loopy Magin",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/e88c9c162eb1fe22a487a39ab4b948c896c2f385.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/99c1e919fbfc6e5feb018f39b64717833da023a5.jpg",
+      "animated": true
+    },
+    {
+      "id": "4080547",
+      "appid": 1205270,
+      "name": "Doggo chillout",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/0eeff28cc5645517abc82f6db627782ad6e3d777.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/847e4b6b6ab76d380bd19853e99f228a6bf18f3d.jpg",
       "animated": true
     },
     {

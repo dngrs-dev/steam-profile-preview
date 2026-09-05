@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2062,
-    "saved_count": 2062,
+    "total_count": 2071,
+    "saved_count": 2071,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-04T08:04:46.351631+00:00",
-    "next_cursor": "AoJ46qbDupgDXJXFAQ=="
+    "updated_at": "2026-09-05T07:45:14.795098+00:00",
+    "next_cursor": "AoJwjeLMxJgDUITKAQ=="
   },
   "data": [
     {
@@ -46,6 +46,24 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1929290/d8797b1f02b73f6f574384a2ab04b6504cdfdbdc.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1929290/6c086628d7d57730b9765ad296652e08ac557e3d.png",
+      "animated": true
+    },
+    {
+      "id": "4080652",
+      "appid": 3426440,
+      "name": "Circle Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/3bff877d59201e6c9c94485b596154bd1d363611.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/359bbd94a864a9994f0c5ba21b695a34bb26cd34.png",
+      "animated": true
+    },
+    {
+      "id": "4080651",
+      "appid": 3426440,
+      "name": "Instaframe",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/66b7917514956b43e6ec5ada8bb49bf0921d9d6c.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/d8abc4a9c7facb7ec97433efccacd3d7eec9f89b.png",
       "animated": true
     },
     {
@@ -1535,6 +1553,69 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4439310/eee23b8486590fdb38e6c6ca5885f5d377e2aa9c.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4439310/7a2f0e495d423dff0b999eea4b462d89579a061c.png",
+      "animated": true
+    },
+    {
+      "id": "4080569",
+      "appid": 1205270,
+      "name": "Magin Cat",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/032a4a1183649e07bf88cdd5591d2ec621a8c76f.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/902741f95f7311b2b609026f2a5f8f19cd3a9892.png",
+      "animated": true
+    },
+    {
+      "id": "4080568",
+      "appid": 1205270,
+      "name": "Magin Elester's Room",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/ec269acbfb6c8bfe7c98a2bc60a28600ea7777b6.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/ea706c26c5ffac38f5a5198afdd98b5e9b2ebbff.png",
+      "animated": true
+    },
+    {
+      "id": "4080567",
+      "appid": 1205270,
+      "name": "Magin Candles",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/22b2ea1b381c087eada2b1c7813319f0faf2fca3.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/970c71d0bbf559ad9fc6f67fae0ed15c8214c486.png",
+      "animated": true
+    },
+    {
+      "id": "4080566",
+      "appid": 1205270,
+      "name": "Magin Cultist Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/6277ba1d24022c11508bb546bccc3c4fb8b9eb81.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/5ef5485721a7556aafa56584d10c97583f6fc7ea.png",
+      "animated": true
+    },
+    {
+      "id": "4080565",
+      "appid": 1205270,
+      "name": "Magin Frog",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/3b68c1f621d53822faa31f9355c765a2080199ac.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/0c637fff269d16bba5560e33042ec9cc1c634817.png",
+      "animated": true
+    },
+    {
+      "id": "4080564",
+      "appid": 1205270,
+      "name": "Magin Butterflies",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/4f6d35398ae93e383d5f694b63b162180e94c7be.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/d81e06e73780fddc7f06b794cebd0a552d460810.png",
+      "animated": true
+    },
+    {
+      "id": "4080563",
+      "appid": 1205270,
+      "name": "Magin Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/b9d5d91f2a0a3ce6232dc563233ce73603b003ca.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/d223707dd309b1cf2604ffe23d21279d0370a847.png",
       "animated": true
     },
     {

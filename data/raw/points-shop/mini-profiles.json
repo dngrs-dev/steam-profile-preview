@@ -2,15 +2,35 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1259,
-    "saved_count": 1259,
+    "total_count": 1267,
+    "saved_count": 1267,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-04T08:04:46.845358+00:00",
-    "next_cursor": "AoJ4sJrM5ZADVJWSAQ=="
+    "updated_at": "2026-09-05T07:45:15.206266+00:00",
+    "next_cursor": "AoJ4jdGxqpEDWeeUAQ=="
   },
   "data": [
+    {
+      "id": "4080656",
+      "appid": 3426440,
+      "name": "2",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/c8c4660a0fbc668e6611065b8efb41dfa918721f.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/29297118fc94f011671ef75fe39a19dde1d376ea.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/a70ed18c9668f34961c0c928de1a41340cc91230.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080655",
+      "appid": 3426440,
+      "name": "Animated Heart Miniback",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/08eecb7e11de4875f51eeef31ba9f79fff27eb40.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/ec5124df7e08dd310aa50687f4f87f40b5d4327c.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/0b34dbbca6134a289efe864e312be6f1d3f33f84.mp4",
+      "animated": true
+    },
     {
       "id": "4079892",
       "appid": 4246860,
@@ -796,6 +816,66 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1290760/2fe5d521ff11566a82fe4163c96fcc70c6b69165.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1290760/dc4354215b90754424e9594b9353f620e8507584.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1290760/f21bf7752ad4d20b3eaee9c3f2d29ccce75b08f7.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080559",
+      "appid": 1205270,
+      "name": "Cultists",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/b6c303999ae7ad791fd7b3ecf7b57604a15984a7.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/b78b12ef18797e69122626005effe9266b637791.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/a6ae05f99afb1d675adcde04b2031f4ca74ffef5.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080554",
+      "appid": 1205270,
+      "name": "Elester vs Rezun",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/5b7bcc1b06234b91271c2df878da7fb7ce61fc15.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/0ce4912622177eeba689f29589bfb8ae2cc1c703.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/699410e36caa254d5e199e10d619215a9e61a6a5.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080560",
+      "appid": 1205270,
+      "name": "Essence Builders",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/32d583164370e04f6394fda706f7a23b0f0c9f55.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/caffbc3776ff3ce479b4e5d606f50ecac33f9f37.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/c37eea5ed63f06402bbd2be136b7ab75d24aaed6.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080552",
+      "appid": 1205270,
+      "name": "Great Windmills",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/b7dc1b039601aafcb567e77029d3aa98e87764f0.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/0bd7626abc2ed7dac028d90e0ec2d69aaf92e9b0.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/7ec8289b77ca8a01084d8e774a8455f976c8706e.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080546",
+      "appid": 1205270,
+      "name": "Tahon's hut chillout",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/e57e280a07848aa5a3072da7207bd3387afd9b38.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/8369885f0e9e74d00ed46d2c61c52017096037f1.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/74dbbee72cded298fe3dcbcb5b685dcc0def2214.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080544",
+      "appid": 1205270,
+      "name": "Harvan's Ambush",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/47dfea3cd4a8f8e541c511012c6478ad0e22d035.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/743da4622e116a36618e9c0d455ad9964e3de0ce.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/357941abb677bd966faeece32a3f29c61c42f958.mp4",
       "animated": true
     },
     {

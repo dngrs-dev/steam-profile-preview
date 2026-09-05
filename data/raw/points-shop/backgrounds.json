@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63366,
-    "saved_count": 63366,
+    "total_count": 63404,
+    "saved_count": 63404,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-04T08:04:44.524864+00:00",
-    "next_cursor": "AoJ4zuqt6J0DX7mIBw=="
+    "updated_at": "2026-09-05T07:45:13.602908+00:00",
+    "next_cursor": "AoJ4xsiQgp0DV5bgAQ=="
   },
   "data": [
     {
@@ -110,6 +110,71 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/61603c162e8676e684ee5c8e8f4a571f27b8861c.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/a14c33b47de48dc4830779cc455a2b318142e3fd.mp4",
       "animated": true
+    },
+    {
+      "id": "4080653",
+      "appid": 3426440,
+      "name": "Animated Shop Back",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/528b8086cbfbc55759d6d30b19690ac88f5f26a9.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/124354ac78f174b2417aedac55730a4f7418fc15.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/b4f90e7e6713179a01d06661c83669e076a8da7c.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080654",
+      "appid": 3426440,
+      "name": "Animated Heart Back",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/2eecacf7bed6b1dc14e64681560153f7a31a42d3.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/87cae9cc2bcad91a648afb12a5a2db45c67323cf.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/b57d12bb563aaf5890cbb06a59311fe945079cee.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080645",
+      "appid": 3426440,
+      "name": "Exclusive Back",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/d96f7dee12d66c9a2e76955803f10c4d4ffbace1.jpg"
+    },
+    {
+      "id": "4080644",
+      "appid": 3426440,
+      "name": "Unique Back",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/e36d797942f071ab6ad6d1b5749d359464646301.jpg"
+    },
+    {
+      "id": "4080643",
+      "appid": 3426440,
+      "name": "Ordinary Back",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/a2201007476cd70c43a1144869ee0de55d6c1841.jpg"
+    },
+    {
+      "id": "4080407",
+      "appid": 1758950,
+      "name": "Uncommon Mad Lanun Meme",
+      "description": "Look at em angry at Inchester for not selling them guns",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1758950/53fec7926b3bf05e67475b96146d48608c9c9b89.jpg"
+    },
+    {
+      "id": "4080408",
+      "appid": 1758950,
+      "name": "Rare Elites Draugr and Lanun",
+      "description": "An awesome shots worth to make background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1758950/4b5380af9ce1cce08cab80c092cd6a308154ad7c.jpg"
+    },
+    {
+      "id": "4080406",
+      "appid": 1758950,
+      "name": "Common Inchester Meme",
+      "description": "Inchester being smirk",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1758950/25044e766f5e1c6adc6b5bbd05f6f42c1d6d2287.jpg"
     },
     {
       "id": "4079203",
@@ -295,6 +360,30 @@
       "name": "Delphine",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3854420/f4609111658b31c1e9d1eaad2c3f4392868941d3.jpg"
+    },
+    {
+      "id": "4080698",
+      "appid": 2127570,
+      "name": "The Greenhearth Co-Op",
+      "description": "The Greenhearth co-op is home to a variety of residents, each with their own quirks and stories.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2127570/fc8114a64e0ee83b5bcf573bce5dc0c8e5f4199c.jpg"
+    },
+    {
+      "id": "4080697",
+      "appid": 2127570,
+      "name": "Nighttime Balcony",
+      "description": "At night, the ghost bees come out. The witching hour is perfect for spellcasting.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2127570/a8558cbff1b1e1989ea83473ba6238eaa36bccce.jpg"
+    },
+    {
+      "id": "4080696",
+      "appid": 2127570,
+      "name": "Daytime Balcony",
+      "description": "A calm day for some plant care.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2127570/7f2b179cb2ff929acc19852f9af4f3aae65c4995.jpg"
     },
     {
       "id": "4078966",
@@ -987,6 +1076,34 @@
       "description": "Not all gladiators are brave enough to take their balls to space...",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2960500/66e933f436cb85ce752262c5f84c604752db4fd7.jpg"
+    },
+    {
+      "id": "4073582",
+      "appid": 4010900,
+      "name": "Insert Coin",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4010900/59d9d4d2795ae2510ba1285afdbed6c9db1a1a7a.jpg"
+    },
+    {
+      "id": "4073581",
+      "appid": 4010900,
+      "name": "The Place to Play",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4010900/7f3454da4130c37b7ce9fed18b2f4ad27fccc087.jpg"
+    },
+    {
+      "id": "4073580",
+      "appid": 4010900,
+      "name": "Retro Rush",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4010900/1f1435f656acddf9c3178b4f61bca14e69984092.jpg"
+    },
+    {
+      "id": "4073579",
+      "appid": 4010900,
+      "name": "Arcade Lounge",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4010900/e56470d154c9223654f89bdd6367dacbecb21450.jpg"
     },
     {
       "id": "4071639",
@@ -2872,6 +2989,69 @@
       "name": "Worldwide Truck-kun",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3642010/964211789dbd2de5f865c4473406505218c01863.jpg"
+    },
+    {
+      "id": "4080726",
+      "appid": 3833760,
+      "name": "Purple Cave",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3833760/e0e0492b8d97ea3be7c1d6f77e38a558be0c84cb.jpeg"
+    },
+    {
+      "id": "4080725",
+      "appid": 3833760,
+      "name": "The Abyss",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3833760/79bcee77646e4da53b677d30fd1bd8a1238210fe.jpeg"
+    },
+    {
+      "id": "4080723",
+      "appid": 3833760,
+      "name": "Ice Cave",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3833760/d26db8f6486d10a7eaefeeb82a108d2b20403ef8.jpeg"
+    },
+    {
+      "id": "4080722",
+      "appid": 3833760,
+      "name": "Magma Cave",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3833760/78bd3c37d435f642c49f89f6398efeb78fa0e7f9.jpeg"
+    },
+    {
+      "id": "4080724",
+      "appid": 3833760,
+      "name": "Acid Cave",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3833760/a296f2bd44ec6708f54a223d362d30bd6f719712.jpeg"
+    },
+    {
+      "id": "4080721",
+      "appid": 3833760,
+      "name": "Underwater Cave",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3833760/ae4d4fc2d64b167fac210db95b82f3ce76c1f8ae.jpeg"
+    },
+    {
+      "id": "4080720",
+      "appid": 3833760,
+      "name": "Gold Mines",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3833760/36aa4f6eab71e6e2c46902a843d3848946febd9b.jpeg"
+    },
+    {
+      "id": "4080719",
+      "appid": 3833760,
+      "name": "Iron Mines",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3833760/06b180042435ec0ef99ddf3b678a994ff7cf3ea6.jpeg"
+    },
+    {
+      "id": "4080718",
+      "appid": 3833760,
+      "name": "Copper Mines",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3833760/897e246956c46ae9d11fb573cbfa6f5730548880.jpeg"
     },
     {
       "id": "4065697",
@@ -6262,6 +6442,27 @@
       "description": "Each new era is defined by whoever claims the Crown of Command. Could it be you?",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/908060/f6b0ba292c560d794fc1519a857031e7b3cb4ba8.jpg"
+    },
+    {
+      "id": "4080855",
+      "appid": 3578240,
+      "name": "Profile Background Eve",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3578240/8d06570f197aa5126a217785c42bea22e09927d5.jpg"
+    },
+    {
+      "id": "4080857",
+      "appid": 3578240,
+      "name": "Profile Background Andie",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3578240/01e74309d1e99402bda5fc7aa967c61d0fa813fa.jpg"
+    },
+    {
+      "id": "4080856",
+      "appid": 3578240,
+      "name": "Profile Background Azra",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3578240/7dd0c9cf878aeecf84d26d0d52f8344720837a25.jpg"
     },
     {
       "id": "3134681",
@@ -12251,6 +12452,66 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3733830/5eefacec931a6ab96ec5e341d39ec849ee7dc7d6.jpg"
     },
     {
+      "id": "4080553",
+      "appid": 1205270,
+      "name": "Elester vs Rezun",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/c4ce9794e4b3a0e8441995634a1c15248ff27096.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/97215b33278dcd4fe0a974a64d026a76ca83376b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/628f69478dc3f3b0c008e33173620485a1f01d5c.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080551",
+      "appid": 1205270,
+      "name": "Great Windmills",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/bf8e81a6e7ec0264171a19cb38c15701d82ebc50.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/9659a6277f479446fcc5b92491e2744642f3568f.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/c3f97da9b0b600564883bb259565ad12addb813d.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080558",
+      "appid": 1205270,
+      "name": "Essence Builders",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/7bd8cdfba703e777139e652981e9734b9fbd3104.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/7d87f177179d0ad9d83a07d7fe247d0ea629a33d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/02dc5d6a2bedc88d2f826173588314c362443f33.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080543",
+      "appid": 1205270,
+      "name": "Tahon's hut chillout",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/9b89670f2749a4ad785188a255ec94b7e12d7bff.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/afbbeb98389492b5c5eaf881adb1003485d3bc7d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/473b4511f3d25767e6e1c8af9ff2553edf1db86a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080557",
+      "appid": 1205270,
+      "name": "Cultists",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/de4e2aa627b057d4d6c0d1b4bcd8eebace21876d.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/6d6ae603c3e2180301620d383d9a7e10e9379e9c.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/928bcb1113e448cd8ff034d07120065fbed1c6ec.mp4",
+      "animated": true
+    },
+    {
+      "id": "4080545",
+      "appid": 1205270,
+      "name": "Harvan's Ambush",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/100974fb3b70f1a3d4a620553f0843d07f56436b.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/d8fbd7d512136bbecfdf8b2b44573808770fa956.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/f19d61b6dbf26a37454ba63daaff01624f45bf93.mp4",
+      "animated": true
+    },
+    {
       "id": "1157730",
       "appid": 3785710,
       "name": "Ramyun",
@@ -13147,6 +13408,13 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3539440/8e80e6d749e0cf057ca545a2564263ce2ca79437.jpg"
     },
     {
+      "id": "4080530",
+      "appid": 1205270,
+      "name": "Magin Elester & Sarera Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/693f11bc50f9cd13ff3af821857e64f1e7d83c75.jpg"
+    },
+    {
       "id": "921016",
       "appid": 3055230,
       "name": "Vika Ekzorchist",
@@ -13705,6 +13973,34 @@
       "name": "Bots",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2779120/7a2a9700cfca846b361ceda990cea69dba8ee8e6.jpg"
+    },
+    {
+      "id": "4080528",
+      "appid": 1205270,
+      "name": "Magin Chamber Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/7ce498984d80bb07071a9dd345fc0d528c836b4a.jpg"
+    },
+    {
+      "id": "4080532",
+      "appid": 1205270,
+      "name": "Magin Tahon Orestes Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/fc0f0726e39f3ffea58754275fdbc0d7ba6f89bf.jpg"
+    },
+    {
+      "id": "4080531",
+      "appid": 1205270,
+      "name": "Magin Harvans Clash Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/e165dd13107bd47771aed2426847d48084fa7470.jpg"
+    },
+    {
+      "id": "4080529",
+      "appid": 1205270,
+      "name": "Magin Townhouse Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1205270/14d69a07e7cad364414940878740542d02f9d03a.jpg"
     },
     {
       "id": "797339",
