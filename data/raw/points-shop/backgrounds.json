@@ -2,15 +2,46 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63404,
-    "saved_count": 63404,
+    "total_count": 63414,
+    "saved_count": 63414,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-05T07:45:13.602908+00:00",
-    "next_cursor": "AoJ4xsiQgp0DV5bgAQ=="
+    "updated_at": "2026-09-06T07:59:24.077108+00:00",
+    "next_cursor": "AoJwtu3swp8DUrXADw=="
   },
   "data": [
+    {
+      "id": "4081052",
+      "appid": 3023620,
+      "name": "Outside",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3023620/9f7ed5fbba996788ac06a7a1fb588d2ad63e42ad.jpg"
+    },
+    {
+      "id": "4081050",
+      "appid": 3023620,
+      "name": "Motivation Rain",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3023620/33eacbdc969d181a898f07ebb9d3db383283ed1a.jpg"
+    },
+    {
+      "id": "4081051",
+      "appid": 3023620,
+      "name": "Friend's embrace",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3023620/154d122049b48a5577d245dffef869a28d0ee643.jpg"
+    },
+    {
+      "id": "4081053",
+      "appid": 3023620,
+      "name": "Inside the Machine",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3023620/71b643fb7c217096404c53a13d3a1677b08fc73d.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3023620/8dbac07e65738747b2152906d5e0ae66ce0110da.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3023620/af036a887004eeb1a3825fc13fc4bb6d2edb520e.mp4",
+      "animated": true
+    },
     {
       "id": "4080084",
       "appid": 3451980,
@@ -130,6 +161,30 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/87cae9cc2bcad91a648afb12a5a2db45c67323cf.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/b57d12bb563aaf5890cbb06a59311fe945079cee.mp4",
       "animated": true
+    },
+    {
+      "id": "4080956",
+      "appid": 2499040,
+      "name": "Svyatozar and Volkolak",
+      "description": "Volkolak — a mighty werewolf that Svyatozar transforms into to unleash beastly rage, deliver devastating attacks, and overcome obstacles.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2499040/407dae1817e523ea1a58fcc5355da0c80112fcaa.jpg"
+    },
+    {
+      "id": "4080955",
+      "appid": 2499040,
+      "name": "Dark Volkolak and Koschei the Immortal",
+      "description": "The story unfolds in a grim medieval realm known as \"The Far-away State\". Once a peaceful land inhabited by humans, it fell under a deadly curse by the necromancer Koschei the Immortal, driving its people mad or turning them into vicious monsters. Following a series of tragic events, the protagonist awakens an ancient Volkolak magic he never knew he possessed.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2499040/9ee95e603c0804acf5162291578e5cea1ea4d706.jpg"
+    },
+    {
+      "id": "4080957",
+      "appid": 2499040,
+      "name": "The Wich and The Blackmith",
+      "description": "The Witch — a wise mystic and keeper of ancient traditions. She guides Svyatozar, helps him unlock the werewolf's hidden powers, and brews healing potions.\r\nThe Blacksmith — Svyatozar's father. A surviving craftsman who helps his son bear his burden by forging and upgrading magical gear and weapons.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2499040/75442f57995f5110bbeca3a1347327041f9bcaa2.jpg"
     },
     {
       "id": "4080645",
@@ -584,6 +639,20 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/bea042a0a09815857f06d5712df6421409e274ef.jpg"
     },
     {
+      "id": "4080982",
+      "appid": 3618390,
+      "name": "Hungry Table Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3618390/bb3ec172ba8d1984f524e799a5deba1d637b18d9.jpg"
+    },
+    {
+      "id": "4080981",
+      "appid": 3618390,
+      "name": "Special Coins Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3618390/ca6327a9a08767441a86e0a78311cde56d2046f1.jpg"
+    },
+    {
       "id": "4078445",
       "appid": 4588700,
       "name": "Unique Back",
@@ -603,6 +672,13 @@
       "name": "Usual Back",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4588700/6b03503faf9ec6e5888395aa935277de570420a5.jpg"
+    },
+    {
+      "id": "4080980",
+      "appid": 3618390,
+      "name": "Base Coins Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3618390/3e19a112f8ee57c5231931453765cf0f4e198e4b.jpg"
     },
     {
       "id": "4076329",

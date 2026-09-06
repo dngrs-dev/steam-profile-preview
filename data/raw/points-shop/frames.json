@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2071,
-    "saved_count": 2071,
+    "total_count": 2072,
+    "saved_count": 2072,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-05T07:45:14.795098+00:00",
-    "next_cursor": "AoJwjeLMxJgDUITKAQ=="
+    "updated_at": "2026-09-06T07:59:25.187938+00:00",
+    "next_cursor": "AoJ4s+rMxJgDUYTKAQ=="
   },
   "data": [
     {
@@ -64,6 +64,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/66b7917514956b43e6ec5ada8bb49bf0921d9d6c.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/d8abc4a9c7facb7ec97433efccacd3d7eec9f89b.png",
+      "animated": true
+    },
+    {
+      "id": "4081054",
+      "appid": 3023620,
+      "name": "Frame of reference",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3023620/0386fb0673ba4147ce10b27530ac01546fbacf1c.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3023620/58d8cf190534d262973469d221c410c1fd0ca321.png",
       "animated": true
     },
     {
