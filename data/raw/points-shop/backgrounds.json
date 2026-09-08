@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63414,
-    "saved_count": 63414,
+    "total_count": 63421,
+    "saved_count": 63421,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-06T07:59:24.077108+00:00",
-    "next_cursor": "AoJwtu3swp8DUrXADw=="
+    "updated_at": "2026-09-08T08:11:44.282816+00:00",
+    "next_cursor": "AoJwtu3swp8DWbXADw=="
   },
   "data": [
     {
@@ -279,6 +279,27 @@
       "name": "Dark Sailor",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4294490/64ee9bffc43cbcfb17e3c4bf80597392df1740f9.jpg"
+    },
+    {
+      "id": "4081558",
+      "appid": 4491190,
+      "name": "Extraordinary back",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4491190/f948a60ffcc4e5995a854b2549fa6bc54141e4aa.jpg"
+    },
+    {
+      "id": "4081557",
+      "appid": 4491190,
+      "name": "Unordinary Back",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4491190/f083aff50af124cca92a7cc21033a1fb44f943a5.jpg"
+    },
+    {
+      "id": "4081556",
+      "appid": 4491190,
+      "name": "Ordinary Back",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4491190/33701b6fae99c8d1c252a7f05c03f8a21942168d.jpg"
     },
     {
       "id": "4077705",
@@ -3130,6 +3151,20 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3833760/897e246956c46ae9d11fb573cbfa6f5730548880.jpeg"
     },
     {
+      "id": "4081949",
+      "appid": 2481810,
+      "name": "A Revolutionary Creation",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2481810/3488727054e7a3edf7bb3de53e9d3a3fc6f39b5d.jpg"
+    },
+    {
+      "id": "4081950",
+      "appid": 2481810,
+      "name": "The Pursuit of Mastery",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2481810/72d01297907202d705970c4a2b13ca02699c08d6.jpg"
+    },
+    {
       "id": "4065697",
       "appid": 3723750,
       "name": "Plarbo & Astute Ooze",
@@ -3144,6 +3179,20 @@
       "description": "Which path will you choose?",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3723750/4558af1cf363c39eb785980db3023ebfa8576672.jpg"
+    },
+    {
+      "id": "4081948",
+      "appid": 2481810,
+      "name": "Juxtaposition of Iron and Magic",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2481810/a057c88a655e5b1f952f4269791929b9f841f45d.jpg"
+    },
+    {
+      "id": "4081947",
+      "appid": 2481810,
+      "name": "A Symphony of Swords and the Abyss",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2481810/d5865de4eb6251d8b7025e8daaaf76a88004b12d.jpg"
     },
     {
       "id": "4065706",
