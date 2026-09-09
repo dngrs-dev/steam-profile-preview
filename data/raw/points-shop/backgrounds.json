@@ -2,15 +2,79 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63421,
-    "saved_count": 63421,
+    "total_count": 63442,
+    "saved_count": 63442,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-08T08:11:44.282816+00:00",
-    "next_cursor": "AoJwtu3swp8DWbXADw=="
+    "updated_at": "2026-09-09T08:15:15.369374+00:00",
+    "next_cursor": "AoJwm//gxZ8DVOnADw=="
   },
   "data": [
+    {
+      "id": "4082195",
+      "appid": 4246910,
+      "name": "Warmth and Precision",
+      "description": "Ash’s precision and Jamie’s warmth are very different ingredients, but together they keep the café in perfect balance.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/bc4b5f6a5f9312c5ae246ffc533ddeb0ce7630e8.jpg"
+    },
+    {
+      "id": "4082194",
+      "appid": 4246910,
+      "name": "Sugar and Spark",
+      "description": "Noelle brings the sweetness. Ellis brings the spark. Together, they make every guest feel welcome.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/38f342332e09db3972f8b4777714f1a807a4f563.jpg"
+    },
+    {
+      "id": "4082193",
+      "appid": 4246910,
+      "name": "Ellis Lights Up the Room",
+      "description": "Ellis serves every table with bright energy, easy charm, and a smile customers remember.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/a5a81fc952031cde5e83a405955e1ccca044f17a.jpg"
+    },
+    {
+      "id": "4082192",
+      "appid": 4246910,
+      "name": "Jamie’s Home Cooking",
+      "description": "Jamie’s warmth and steady hands make the kitchen feel like the heart of the café.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/da3c72366ee313367d57896fa71aa83039a81b9f.jpg"
+    },
+    {
+      "id": "4082191",
+      "appid": 4246910,
+      "name": "Ash’s Perfect Pour",
+      "description": "With a sharp eye and even sharper standards, Ash turns every cup into a test of perfection.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/9619abaf9b8270f60f412bd0d1e4bf54984e7c3d.jpg"
+    },
+    {
+      "id": "4082190",
+      "appid": 4246910,
+      "name": "Noelle’s Sweet Welcome",
+      "description": "Noelle brings a shy smile, homemade pastries, and a little extra sweetness to every shift.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/24e0b02e71ffd34ebf1697e7375a5d92c9fc6fbd.jpg"
+    },
+    {
+      "id": "4082189",
+      "appid": 4246910,
+      "name": "Coffeehouse Favorites",
+      "description": "Coffee, muffins, parfaits, cat cookies, and strawberry cake. A little taste of everything waiting at Whiskers Coffeehouse.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/0ec03ad705f55d5216468074b17daad06027ee8a.jpg"
+    },
+    {
+      "id": "4082188",
+      "appid": 4246910,
+      "name": "The Real Boss",
+      "description": "Whether he is patrolling the café or accepting a well-earned head scratch, Mr. Whiskers makes sure everyone remembers who really runs the place.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/a759f6a756aa7c1c8637909618512bd09f9908c4.jpg"
+    },
     {
       "id": "4081052",
       "appid": 3023620,
@@ -265,6 +329,48 @@
       "name": "Bolik and Lolik",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2412960/7fd8de73030de407e345881abc503a55807a025e.jpg"
+    },
+    {
+      "id": "4080451",
+      "appid": 3219630,
+      "name": "Wallace House",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/7e4a0074f6adad61886e043538a5746e5600561e.jpg"
+    },
+    {
+      "id": "4080450",
+      "appid": 3219630,
+      "name": "That Show",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/e92d8a6db89fc34218818f993a281908a10330d3.jpg"
+    },
+    {
+      "id": "4080449",
+      "appid": 3219630,
+      "name": "Some Flowers",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/95000d5a1ed4be0236a20342cb69f9e65c563d84.jpg"
+    },
+    {
+      "id": "4080448",
+      "appid": 3219630,
+      "name": "Myer's House Upstairs",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/999dca964271175bf51cf58c48b4889089923888.jpg"
+    },
+    {
+      "id": "4080444",
+      "appid": 3219630,
+      "name": "Grandma's Den",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/9626ba786d7ac68ad47ac5e2287a14e1ace89616.jpg"
+    },
+    {
+      "id": "4080443",
+      "appid": 3219630,
+      "name": "Another Decade",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/eedc7a5222faa473f833dbbf18b0ef9fde7f74f0.jpg"
     },
     {
       "id": "4078967",
@@ -548,6 +654,34 @@
       "name": "Restricted Sector",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4737180/c470f3e5d5bfd0cdf2fdaadb3e142c91b664836a.jpg"
+    },
+    {
+      "id": "4080452",
+      "appid": 3219630,
+      "name": "Welcome Home",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/ad6c66536a766dd32f70403e60a62b44ef5b62aa.jpg"
+    },
+    {
+      "id": "4080447",
+      "appid": 3219630,
+      "name": "Loomis and Michael",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/8602c8909cf57a7a3f1810a4ed198c70539825a4.jpg"
+    },
+    {
+      "id": "4080446",
+      "appid": 3219630,
+      "name": "He's There",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/a3d049e659d3047064e893945fa483940ffeb1e8.jpg"
+    },
+    {
+      "id": "4080445",
+      "appid": 3219630,
+      "name": "He's Here",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/ab0b0b06bf4754478bba361091a50c06523f0753.jpg"
     },
     {
       "id": "4076157",
@@ -1375,6 +1509,13 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3413800/fd987d1ba46372bc5292d0142e3c40c0ac9b710a.jpg"
     },
     {
+      "id": "4072930",
+      "appid": 3794210,
+      "name": "Treasures From Below",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3794210/2456e9f33190edcb12098fb9192a7f7262ea3ff0.jpg"
+    },
+    {
       "id": "4066685",
       "appid": 3812600,
       "name": "Table",
@@ -1383,12 +1524,26 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/73f447c9b7772e716c63684ac09a8b614dedf690.jpg"
     },
     {
+      "id": "4072929",
+      "appid": 3794210,
+      "name": "The Frozen North",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3794210/89413c7f89acea2dfd4437c1b61b8b4865f71cca.jpg"
+    },
+    {
       "id": "4066684",
       "appid": 3812600,
       "name": "Repair Shop",
       "description": "Updated August 12 2026",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3812600/f1ccad3232c8862e716c40851724c244ba30bf6d.jpg"
+    },
+    {
+      "id": "4072928",
+      "appid": 3794210,
+      "name": "Welcome to Hell",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3794210/0d7b675514be4979a20ca269c4a960df2640d013.jpg"
     },
     {
       "id": "4066693",
