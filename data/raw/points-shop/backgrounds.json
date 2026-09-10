@@ -2,15 +2,57 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63442,
-    "saved_count": 63442,
+    "total_count": 63462,
+    "saved_count": 63462,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-09T08:15:15.369374+00:00",
-    "next_cursor": "AoJwm//gxZ8DVOnADw=="
+    "updated_at": "2026-09-10T08:14:47.876161+00:00",
+    "next_cursor": "AoJwpJfSx58DUOmrDw=="
   },
   "data": [
+    {
+      "id": "4082949",
+      "appid": 3021350,
+      "name": "诗萌早安",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3021350/41b2ca72205959e66b07bc3280e595a7d69d89e7.jpg"
+    },
+    {
+      "id": "4082960",
+      "appid": 3021350,
+      "name": "何璐教室",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3021350/4f1dcca623f0d8760c5864f306fd39fec345c91f.jpg"
+    },
+    {
+      "id": "4082961",
+      "appid": 3021350,
+      "name": "毕业典礼",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3021350/ff8286499dea86c20b4b7a9c0cf17e02a87653a9.jpg"
+    },
+    {
+      "id": "4082772",
+      "appid": 1784780,
+      "name": "City house",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1784780/d6a801c30a5816e4bd9d7117e1e0eed021fd7e6c.jpg"
+    },
+    {
+      "id": "4082771",
+      "appid": 1784780,
+      "name": "Pitate house",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1784780/f93df066ab1cb61ecfa7533449a26a3e773f595a.jpg"
+    },
+    {
+      "id": "4082770",
+      "appid": 1784780,
+      "name": "Farm house",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1784780/1cf7f936d047e81f6f87488228384c31fa74dbe3.jpg"
+    },
     {
       "id": "4082195",
       "appid": 4246910,
@@ -74,6 +116,20 @@
       "description": "Whether he is patrolling the café or accepting a well-earned head scratch, Mr. Whiskers makes sure everyone remembers who really runs the place.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/a759f6a756aa7c1c8637909618512bd09f9908c4.jpg"
+    },
+    {
+      "id": "4082740",
+      "appid": 3383040,
+      "name": "Zombie silhouettes",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3383040/312269f9c87fbd3966d35ae57f4df4031979976a.jpg"
+    },
+    {
+      "id": "4082741",
+      "appid": 3383040,
+      "name": "Zombies are closer than they appear",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3383040/91680e8bbd335e132edc327a99a8e5e6113b8e6d.jpg"
     },
     {
       "id": "4081052",
@@ -205,6 +261,20 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/61603c162e8676e684ee5c8e8f4a571f27b8861c.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/a14c33b47de48dc4830779cc455a2b318142e3fd.mp4",
       "animated": true
+    },
+    {
+      "id": "4082742",
+      "appid": 3383040,
+      "name": "Survivors' best friends",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3383040/c4c135b9562b17ab20bd2890e2cf99f5c59fe1d2.jpg"
+    },
+    {
+      "id": "4082743",
+      "appid": 3383040,
+      "name": "Pigeon boot",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3383040/57ff8fcc021aaf0f5f8920bd240a7ba642984c17.jpg"
     },
     {
       "id": "4080653",
@@ -406,6 +476,27 @@
       "name": "Ordinary Back",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4491190/33701b6fae99c8d1c252a7f05c03f8a21942168d.jpg"
+    },
+    {
+      "id": "4082559",
+      "appid": 3330210,
+      "name": "ProfileBackgroundCosmic",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3330210/7fc7bf8dbb05cf42818000d030a92ddf8c9f2b24.jpg"
+    },
+    {
+      "id": "4082558",
+      "appid": 3330210,
+      "name": "FruitLyla",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3330210/cb7fc8e6ee9fed484c47f2f38e1e398988af8b38.jpg"
+    },
+    {
+      "id": "4082557",
+      "appid": 3330210,
+      "name": "FlyingChicken",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3330210/51c16338e1a9fb5f3c01bf72ca4660963e730ceb.jpg"
     },
     {
       "id": "4077705",
@@ -1950,6 +2041,34 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3240310/a77ed64413c1ed47e0ac48f4a7ac7b6dc00e357a.jpg"
     },
     {
+      "id": "4083040",
+      "appid": 2821390,
+      "name": "Wheelswood",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2821390/62b397228bb3122c96156abf065a042bb0d9485d.jpg"
+    },
+    {
+      "id": "4083030",
+      "appid": 2821390,
+      "name": "Tentacle Bay",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2821390/de2c9fcc6c13dbe58b60eab86644ab8cfd61e19d.jpg"
+    },
+    {
+      "id": "4083042",
+      "appid": 2821390,
+      "name": "Drifty Temples",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2821390/5700a1931edd5ff05e9b0aeabe399eb59e583478.jpg"
+    },
+    {
+      "id": "4083041",
+      "appid": 2821390,
+      "name": "Gearville",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2821390/691df579bcb2d25a99c0a52a1014ffcd515d7947.jpg"
+    },
+    {
       "id": "4068485",
       "appid": 1189100,
       "name": "Fengtian vs Zhili",
@@ -2408,6 +2527,20 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1883840/95be38986a6e1dd902321cdd1d044439d5e499f3.jpg"
     },
     {
+      "id": "4082735",
+      "appid": 4027450,
+      "name": "Torneko＆Dragon",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4027450/1813b01d339618f72f6e071ae2f1b76b06513056.jpg"
+    },
+    {
+      "id": "4082734",
+      "appid": 4027450,
+      "name": "Mystery Dungeon Monsters",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4027450/210667711ff85ab2681c5966b5adb87c654f0e1e.jpg"
+    },
+    {
       "id": "4065616",
       "appid": 1478970,
       "name": "Arena",
@@ -2676,6 +2809,13 @@
       "description": "Dokyo is an unusual entity that spends much of her time in her laboratory under the capital, engrossed in creating new Genma variants. The Greater Nue is one of those creations. How will Musashi fend off such fearsome foes?",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2638890/178d0b0fd89ed5db38b5d05ed79fc7fc97c57d13.jpg"
+    },
+    {
+      "id": "4082736",
+      "appid": 4027450,
+      "name": "Torneko",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4027450/aca3748ca73fc52c9f83acfa0f7cc0981603ecb0.jpg"
     },
     {
       "id": "4064239",
