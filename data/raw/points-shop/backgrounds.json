@@ -2,15 +2,43 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63462,
-    "saved_count": 63462,
+    "total_count": 63466,
+    "saved_count": 63466,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-10T08:14:47.876161+00:00",
-    "next_cursor": "AoJwpJfSx58DUOmrDw=="
+    "updated_at": "2026-09-11T08:09:33.978115+00:00",
+    "next_cursor": "AoJ4n/fxx58DX6LDDw=="
   },
   "data": [
+    {
+      "id": "4083444",
+      "appid": 2586440,
+      "name": "Father Time",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2586440/4ba11828a920f5609cad5bf77a9c2eadf83b7415.jpg"
+    },
+    {
+      "id": "4083447",
+      "appid": 2586440,
+      "name": "House",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2586440/36c7487bc081331e6c4ffc7cd7198049cd0cb91d.jpg"
+    },
+    {
+      "id": "4083446",
+      "appid": 2586440,
+      "name": "Kimiko's Curse",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2586440/9c0b80e245d25272fcfa995dcf668fd5859c101b.jpg"
+    },
+    {
+      "id": "4083445",
+      "appid": 2586440,
+      "name": "Stage",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2586440/17c3643f2a7eb2408ad1f98f578f54f1fc92513d.jpg"
+    },
     {
       "id": "4082949",
       "appid": 3021350,
@@ -31,6 +59,54 @@
       "name": "毕业典礼",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3021350/ff8286499dea86c20b4b7a9c0cf17e02a87653a9.jpg"
+    },
+    {
+      "id": "4083305",
+      "appid": 4946460,
+      "name": "The Soulscript",
+      "description": "The guild-issued chronicle every adventurer carries. Every long road starts there.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4946460/751a22752f7273a321719d530fc00e8b79d926fa.jpg"
+    },
+    {
+      "id": "4083304",
+      "appid": 4946460,
+      "name": "Caerdwyn Barrows",
+      "description": "Root-choked burial tunnels beneath a fallen thane's barrow. The tunnels beyond were never charted, and not for lack of trying.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4946460/ba36c81a0939e3220a6449385f3484be9597d5cf.jpg"
+    },
+    {
+      "id": "4083303",
+      "appid": 4946460,
+      "name": "The Forge",
+      "description": "The Guild's forge at full heat. Everything that ever kept an adventurer alive started as something that looked like nothing in this room.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4946460/429c02e1e3ea21fab2168565ca467029b39c9315.jpg"
+    },
+    {
+      "id": "4083302",
+      "appid": 4946460,
+      "name": "The Inn",
+      "description": "A made bed, a lit hearth, and a place to rest during your journey.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4946460/df0cc847b8e6e6780ccd92cf21bacc0482e7528b.jpg"
+    },
+    {
+      "id": "4083300",
+      "appid": 4946460,
+      "name": "Journeybound",
+      "description": "Summoned to a world you do not remember arriving in, with nothing but a guild charter and a long way up.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4946460/ade393d257ab1ee9fdbfcb0b8a6d3aa2eedfda97.jpg"
+    },
+    {
+      "id": "4083301",
+      "appid": 4946460,
+      "name": "The Sanctum",
+      "description": "Hearthhome's Sanctum, where grace is offered and answered.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4946460/899c771c47b87fef9b91e840efbb6fc0088dd40a.jpg"
     },
     {
       "id": "4082772",
@@ -275,6 +351,27 @@
       "name": "Pigeon boot",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3383040/57ff8fcc021aaf0f5f8920bd240a7ba642984c17.jpg"
+    },
+    {
+      "id": "4083128",
+      "appid": 1510440,
+      "name": "Hennessy on the Trail",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1510440/692dab4b4f730a86de6e6b7270c5b9ad164ba480.jpg"
+    },
+    {
+      "id": "4083127",
+      "appid": 1510440,
+      "name": "Silly Amphibian",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1510440/76270f50615f3340ade79a391400fab034451b30.jpg"
+    },
+    {
+      "id": "4083126",
+      "appid": 1510440,
+      "name": "Into the Wild",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1510440/99889eba8682272eb37212a8dc6f6734faa2ae1d.jpg"
     },
     {
       "id": "4080653",
@@ -481465,70 +481562,6 @@
       "name": "The Siren Calls",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/49520/9ea3a32e10ef0771d410eba63ac48103f158342a.jpg"
-    },
-    {
-      "id": "6889",
-      "appid": 49520,
-      "name": "Pandora Haze",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/49520/d91b7a9b9180ba8d2793eb59514d91452b1e3f57.jpg"
-    },
-    {
-      "id": "6879",
-      "appid": 49520,
-      "name": "Zero",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/49520/420264c5c4b1e58d3dcaf75d8376cd68c026be17.jpg"
-    },
-    {
-      "id": "6861",
-      "appid": 49520,
-      "name": "Axton",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/49520/3ec8a59438a8e3c5ebcaca8b1f9e88a9b836f3bb.jpg"
-    },
-    {
-      "id": "80321",
-      "appid": 219740,
-      "name": "The Birds and the Bees and the Dogs",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/219740/778e0b80755bdb9094fcc95c644183f1da7155a1.png"
-    },
-    {
-      "id": "80345",
-      "appid": 219740,
-      "name": "Deerclops",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/219740/3600bf9f4c664a8d630e68b0dff8e507b1686014.png"
-    },
-    {
-      "id": "82747",
-      "appid": 219740,
-      "name": "Sure Beats Darkness",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/219740/d069b58e191d0218dca26785afd183714a790ab5.png"
-    },
-    {
-      "id": "81615",
-      "appid": 219740,
-      "name": "Titlecard",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/219740/f0d252d31d85e96ed54642933ce0a7343b406f5b.png"
-    },
-    {
-      "id": "80436",
-      "appid": 219740,
-      "name": "Smallbirds",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/219740/7439be4f1046a90b567a55a44e973d663f195884.png"
-    },
-    {
-      "id": "22088",
-      "appid": 385270,
-      "name": "Jetfire original",
-      "description": "it looks at you.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/385270/bf5a7b210ddac0ed55bd88fcc33c52f4626736b3.jpg"
     }
   ]
 }
