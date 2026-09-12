@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1267,
-    "saved_count": 1267,
+    "total_count": 1268,
+    "saved_count": 1268,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-05T07:45:15.206266+00:00",
-    "next_cursor": "AoJ4jdGxqpEDWeeUAQ=="
+    "updated_at": "2026-09-12T08:00:21.389902+00:00",
+    "next_cursor": "AoJwnr/KqpEDVKWVAQ=="
   },
   "data": [
     {
@@ -79,6 +79,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/802f43bc37ffea1e490bb7060a5566ad9fc1cd39.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/1df183371baa3230459951b171e41b778f46987c.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3872710/5d331bfae8f558ff190c8b45f8a67b329a7c0397.mp4",
+      "animated": true
+    },
+    {
+      "id": "4083814",
+      "appid": 1295660,
+      "name": "Mini Gold Hex Grid",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1295660/ccfb60393440b59734a631112eed659d610f03a0.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1295660/50979b2f290f2ef7200d0ca83d0bedf78a46cdd9.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1295660/be3ed41a590b6c0d156257da55bde8fa0e245450.mp4",
       "animated": true
     },
     {

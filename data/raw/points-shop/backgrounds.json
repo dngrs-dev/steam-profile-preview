@@ -2,15 +2,57 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63466,
-    "saved_count": 63466,
+    "total_count": 63494,
+    "saved_count": 63494,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-11T08:09:33.978115+00:00",
-    "next_cursor": "AoJ4n/fxx58DX6LDDw=="
+    "updated_at": "2026-09-12T08:00:19.468128+00:00",
+    "next_cursor": "AoJw4ruJvZwDV+bcAQ=="
   },
   "data": [
+    {
+      "id": "4083962",
+      "appid": 4242040,
+      "name": "Yukie Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4242040/abe89c79782dc8ea53dc2d1ed0005fdd86bfda1e.jpg"
+    },
+    {
+      "id": "4083960",
+      "appid": 4242040,
+      "name": "Saori Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4242040/e052325e81ea46a5d549ddf7a4e7911920b1213b.jpg"
+    },
+    {
+      "id": "4083965",
+      "appid": 4242040,
+      "name": "Mio Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4242040/15ece47eb2a5fdf51e1b18dbec03028c0cf24e3f.jpg"
+    },
+    {
+      "id": "4083961",
+      "appid": 4242040,
+      "name": "Ichika Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4242040/a1eaebd35df39b983e26c8397049eba6dc90935c.jpg"
+    },
+    {
+      "id": "4083963",
+      "appid": 4242040,
+      "name": "Hiyori Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4242040/6816c2a0fb84a8d23737441123481f228f337389.jpg"
+    },
+    {
+      "id": "4083964",
+      "appid": 4242040,
+      "name": "Akane Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4242040/6efbbf97fab651360a81b63f098bb81d21c51d89.jpg"
+    },
     {
       "id": "4083444",
       "appid": 2586440,
@@ -40,6 +82,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2586440/17c3643f2a7eb2408ad1f98f578f54f1fc92513d.jpg"
     },
     {
+      "id": "4083537",
+      "appid": 3999940,
+      "name": "Libby",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3999940/418c68a382be868cc19541c27c7dc93b986152ed.jpg"
+    },
+    {
+      "id": "4083539",
+      "appid": 3999940,
+      "name": "Sera & Stephanie",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3999940/3ba8e22ea5ed068522c2b6e958e4253981f1a146.jpg"
+    },
+    {
+      "id": "4083538",
+      "appid": 3999940,
+      "name": "MC Cool",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3999940/e50b410182678772c0a40274cea9290384bdc6f7.jpg"
+    },
+    {
       "id": "4082949",
       "appid": 3021350,
       "name": "诗萌早安",
@@ -59,6 +122,76 @@
       "name": "毕业典礼",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3021350/ff8286499dea86c20b4b7a9c0cf17e02a87653a9.jpg"
+    },
+    {
+      "id": "4083542",
+      "appid": 4355490,
+      "name": "April Night",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4355490/bcc7c0228a9daf3c74c32ce10a89b728fe00b00e.jpg"
+    },
+    {
+      "id": "4083545",
+      "appid": 4355490,
+      "name": "Dan",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4355490/b34e5cbdfe2e226820c59da55e47894222bf45d5.jpg"
+    },
+    {
+      "id": "4083546",
+      "appid": 4355490,
+      "name": "Empress",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4355490/725a7c319658a94df15839862ac73e8bb3621c8f.jpg"
+    },
+    {
+      "id": "4083550",
+      "appid": 4355490,
+      "name": "ZeeZee Night",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4355490/a9c55c65ce87f7cb68f46cccdbb33c7aba2ca4e1.jpg"
+    },
+    {
+      "id": "4083549",
+      "appid": 4355490,
+      "name": "ZeeZee",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4355490/c0c7f96ae264ac4e9a58f5b47a8d0ef2bdfebe4d.jpg"
+    },
+    {
+      "id": "4083548",
+      "appid": 4355490,
+      "name": "Samantha",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4355490/ca6eaf75ad1761a3fad146c832182c2b1a522886.jpg"
+    },
+    {
+      "id": "4083547",
+      "appid": 4355490,
+      "name": "Lilian",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4355490/85d3e1782e5bde6edd4b63aaeb6eade5d3d31617.jpg"
+    },
+    {
+      "id": "4083544",
+      "appid": 4355490,
+      "name": "Clarissa",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4355490/2f19bd4f425d2688601637f330f0d5840cfdcd93.jpg"
+    },
+    {
+      "id": "4083543",
+      "appid": 4355490,
+      "name": "Blaze",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4355490/be1b0c57a27cd2beb6081313d36c8b69f203df8b.jpg"
+    },
+    {
+      "id": "4083541",
+      "appid": 4355490,
+      "name": "April",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4355490/d682cc67a96b686f4fe6ec8b48058f8ad57c07ae.jpg"
     },
     {
       "id": "4083305",
@@ -1146,6 +1279,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2960500/e617cb7bd988b787803a3bd5c0c7ed39af7e5e28.jpg"
     },
     {
+      "id": "4083813",
+      "appid": 1295660,
+      "name": "Gold Hex Grid",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1295660/16ff30928bff8bfd3c0073f6cd2037e4f7c3eba6.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1295660/ee8592f01ca085ea03b481bde9e8f2c01b765255.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1295660/9f3085e98e222058e245ff9f72397a87f305a2b6.mp4",
+      "animated": true
+    },
+    {
       "id": "4072292",
       "appid": 4914090,
       "name": "2026 Steam China Showcase Profile Background",
@@ -1531,6 +1674,27 @@
       "description": "The vintage billboard design from the Twisted Tower theme park!",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1575990/97ce24e835039fa13cb2e7aba083fe61db8af083.jpg"
+    },
+    {
+      "id": "4083824",
+      "appid": 1653230,
+      "name": "Toxicroak Monarch",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1653230/a531e8ea744451cb6c3c5fa3bbd0ad9db8e2e499.jpg"
+    },
+    {
+      "id": "4083822",
+      "appid": 1653230,
+      "name": "Velissari Bladetail",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1653230/98f4be741e083b29a2d28d4aafa60e1e14c6041f.jpg"
+    },
+    {
+      "id": "4083823",
+      "appid": 1653230,
+      "name": "Azure Furball",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1653230/25de2781dafdb8c422355fae0528f70210a27d7e.jpg"
     },
     {
       "id": "4071630",
@@ -10152,6 +10316,22 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2723430/161792484423e57bef3370939221e62eef363be8.jpg"
     },
     {
+      "id": "4083735",
+      "appid": 3759140,
+      "name": "RedCarpet",
+      "description": "Too much pressure",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3759140/080a2a3df1f7cb5cb6ae36a8e1e05733a6d66436.jpg"
+    },
+    {
+      "id": "4083732",
+      "appid": 3759140,
+      "name": "Meeting",
+      "description": "We need a miracle to get out from here",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3759140/a9674b6ac912a488298c5d2f7b58a1054a90fb96.jpg"
+    },
+    {
       "id": "1778374",
       "appid": 2364560,
       "name": "The Seer",
@@ -11049,6 +11229,16 @@
       "name": "It Had To Be Done",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3634520/47ff70e382d54025e1f3115bd330f16920740283.jpg"
+    },
+    {
+      "id": "4083737",
+      "appid": 3759140,
+      "name": "RainyNight",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3759140/74216d80bf40de4846b812bd7d65acda3e70cba4.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3759140/966f3a8f3ddfaa68b6a6d094f6b0ee6d79fee24e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3759140/1e8e230a194f667c83062f9064f3196a507514e7.mp4",
+      "animated": true
     },
     {
       "id": "4063224",
@@ -12301,6 +12491,14 @@
       "name": "Heroes",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3105440/6d7927c08967410977fdc58fea997473eb5529dc.jpg"
+    },
+    {
+      "id": "4083733",
+      "appid": 3759140,
+      "name": "Nitroglycerine",
+      "description": "Easy to start, but hard to master",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3759140/e47de77abfa1a4752cff389f77d56868273646a0.jpg"
     },
     {
       "id": "1307359",
@@ -15132,6 +15330,14 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2655080/aff9ddffe070325220a3600f935f4c750eaec9ba.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2655080/c2ccf3fb0ee9885fa0575409bc01149eb2e00bbb.mp4",
       "animated": true
+    },
+    {
+      "id": "4083734",
+      "appid": 3759140,
+      "name": "Dark",
+      "description": "Headlights is not useless",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3759140/e368f299c8dbc3a2c589ec93f82eb7afca30cca7.jpg"
     },
     {
       "id": "398362",
