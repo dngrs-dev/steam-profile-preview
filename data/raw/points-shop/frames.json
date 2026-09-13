@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2072,
-    "saved_count": 2072,
+    "total_count": 2074,
+    "saved_count": 2074,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-06T07:59:25.187938+00:00",
-    "next_cursor": "AoJ4s+rMxJgDUYTKAQ=="
+    "updated_at": "2026-09-13T08:24:56.116942+00:00",
+    "next_cursor": "AoJwrqaDxpgDXI/FAQ=="
   },
   "data": [
     {
@@ -49,6 +49,15 @@
       "animated": true
     },
     {
+      "id": "4083263",
+      "appid": 4197860,
+      "name": "Glitch Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197860/aa728527417fc53dce7fed4165848acc1c3f5f10.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197860/b25639540b7c66f68a61404050ee1bf8b55216e3.png",
+      "animated": true
+    },
+    {
       "id": "4080652",
       "appid": 3426440,
       "name": "Circle Frame",
@@ -73,6 +82,26 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3023620/0386fb0673ba4147ce10b27530ac01546fbacf1c.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3023620/58d8cf190534d262973469d221c410c1fd0ca321.png",
+      "animated": true
+    },
+    {
+      "id": "4084124",
+      "appid": 3950130,
+      "name": "Assistant",
+      "description": "Just checkin' in to see if you need help!",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3950130/a8338bbe71eda96571f343148b7f840dc35c3b72.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3950130/2873da32bb89a81596a6d4d789f2e7b37be2eff2.png",
+      "animated": true
+    },
+    {
+      "id": "4084123",
+      "appid": 3950130,
+      "name": "Window Panel",
+      "description": "A window panel from copOS.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3950130/c14dc7e9db9625069201a0c6918ffdd0d0023cf0.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3950130/4aae3433fde01ae58fe9778e481566680e9c72de.png",
       "animated": true
     },
     {
@@ -1463,6 +1492,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3191030/73f1c0b6badab7cb86430806c08c5f1c4d62f8ce.apng",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3191030/e74f8f08864c721a916620d102ed219c3dcb9d81.png",
+      "animated": true
+    },
+    {
+      "id": "4083738",
+      "appid": 3759140,
+      "name": "Old Film",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3759140/f09484e349954a77555c7232216eb7313e71bfce.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3759140/ea5ad65131f247b72d72ed9b2a211b37ebea1458.png",
       "animated": true
     },
     {
@@ -19058,21 +19096,6 @@
       "name": "Vanguard X-Wing",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1222730/e81701db085735b48bfdae7c8a97393a02759bb5.png"
-    },
-    {
-      "id": "99677",
-      "appid": 632360,
-      "name": "Magma Worm Frame",
-      "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/632360/7617c94cb79497d51f74606e7991861d776505c9.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/632360/6cac9589a8379897b0d5b2c2afcc2f79de805fd2.png",
-      "animated": true
-    },
-    {
-      "id": "80141",
-      "appid": 683320,
-      "name": "test",
-      "point_cost": 500
     }
   ]
 }

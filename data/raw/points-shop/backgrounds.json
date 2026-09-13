@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63494,
-    "saved_count": 63494,
+    "total_count": 63500,
+    "saved_count": 63500,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-12T08:00:19.468128+00:00",
-    "next_cursor": "AoJw4ruJvZwDV+bcAQ=="
+    "updated_at": "2026-09-13T08:24:55.137750+00:00",
+    "next_cursor": "AoJ4prDc0Z8DUcXIDw=="
   },
   "data": [
     {
@@ -52,6 +52,27 @@
       "name": "Akane Background",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4242040/6efbbf97fab651360a81b63f098bb81d21c51d89.jpg"
+    },
+    {
+      "id": "4084009",
+      "appid": 4530240,
+      "name": "End 02",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4530240/c3059758f15216b5a14ee6427c435276ba3be83b.jpg"
+    },
+    {
+      "id": "4084007",
+      "appid": 4530240,
+      "name": "Wall",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4530240/cf3b95a609361182a14873d9b37f8fc03defeb2e.jpg"
+    },
+    {
+      "id": "4084008",
+      "appid": 4530240,
+      "name": "End 01",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4530240/d90b1dd8a197a5ebc2bd14b8a82105a14280cce7.jpg"
     },
     {
       "id": "4083444",
@@ -339,6 +360,30 @@
       "name": "Zombies are closer than they appear",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3383040/91680e8bbd335e132edc327a99a8e5e6113b8e6d.jpg"
+    },
+    {
+      "id": "4084119",
+      "appid": 3950130,
+      "name": "Frog Blog",
+      "description": "From the blog with the frogs!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3950130/6a8ea3c7193997b3bddd5632964c778f8824aef3.jpg"
+    },
+    {
+      "id": "4084120",
+      "appid": 3950130,
+      "name": "Mole Bliss",
+      "description": "A molecop touching grass for the first time in his life.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3950130/c03ab04686f9cc8024925ae39e24f3d91ddd030d.jpg"
+    },
+    {
+      "id": "4084118",
+      "appid": 3950130,
+      "name": "Red Mole Desert",
+      "description": "When viewed at a certain angle, the moon resembles that of a moleman.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3950130/ccc07c9dd6aae6142af1c51774dc074bcdb137c9.jpg"
     },
     {
       "id": "4081052",
