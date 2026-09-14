@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63500,
-    "saved_count": 63500,
+    "total_count": 63503,
+    "saved_count": 63503,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-13T08:24:55.137750+00:00",
-    "next_cursor": "AoJ4prDc0Z8DUcXIDw=="
+    "updated_at": "2026-09-14T09:05:16.924694+00:00",
+    "next_cursor": "AoJ4jrXd0Z8DU8XIDw=="
   },
   "data": [
     {
@@ -1322,6 +1322,27 @@
       "description": "The many faces of a true bowler!",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2960500/e617cb7bd988b787803a3bd5c0c7ed39af7e5e28.jpg"
+    },
+    {
+      "id": "4084700",
+      "appid": 3837350,
+      "name": "Votan_Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3837350/3145c39e99b95ebba8d7322b292c40ee1a7c6442.jpg"
+    },
+    {
+      "id": "4084701",
+      "appid": 3837350,
+      "name": "Redfins_Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3837350/8e9abd09f68690ded255f71af0a07efd67353bae.jpg"
+    },
+    {
+      "id": "4084699",
+      "appid": 3837350,
+      "name": "Vero_Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3837350/4174f33b48b3d19de555f503a5933d3c52c64200.jpg"
     },
     {
       "id": "4083813",
