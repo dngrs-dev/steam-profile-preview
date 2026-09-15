@@ -2,15 +2,135 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63503,
-    "saved_count": 63503,
+    "total_count": 63522,
+    "saved_count": 63522,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-14T09:05:16.924694+00:00",
-    "next_cursor": "AoJ4jrXd0Z8DU8XIDw=="
+    "updated_at": "2026-09-15T08:48:07.056212+00:00",
+    "next_cursor": "AoJ4h/DP1J8DWKXDDw=="
   },
   "data": [
+    {
+      "id": "4085224",
+      "appid": 3473250,
+      "name": "MineSweeper Background",
+      "description": "A panorama of different BroomSweeper mechanics and items strewn across a beautiful Office layout. Lucky Ducks galore!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3473250/b4de65015c6da90c9757433a3f89f35a5eaaaf95.jpg"
+    },
+    {
+      "id": "4085225",
+      "appid": 3473250,
+      "name": "Mischievous Bunnies",
+      "description": "Some mischievous Dust Bunnies dusturb a very quaint Office, looking for something interesting. Some of them are playing a grid-based game on the old school CRT Monitor. Oops! Coffee splashes down on the computer, I hope it's going to be ok. Ah, another pesky Dust Bunny poking it's head through the ceiling tiles.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3473250/f7483b91768b0b71cfc3f79ab58cf1a1a1df6379.jpg"
+    },
+    {
+      "id": "4085226",
+      "appid": 3473250,
+      "name": "Eerie, Ohio Postcard",
+      "description": "A lovely panoramic view of scenic Eerie, Ohio in postcard form. It displays lovely views such as.....a guardrail.....a gas station sign.....and even......an empty soda can!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3473250/152804b3be36a532d618d1e91016728cf05f881a.jpg"
+    },
+    {
+      "id": "4085144",
+      "appid": 4567710,
+      "name": "Matsuri&Ruri Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4567710/99822b82ef04adeee5b8a024157a24f624b53ca9.jpg"
+    },
+    {
+      "id": "4085143",
+      "appid": 4567710,
+      "name": "Shio Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4567710/79ecd8eaec9d48891585ea1b2d4bb2931481b46d.jpg"
+    },
+    {
+      "id": "4085142",
+      "appid": 4567710,
+      "name": "Rinne Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4567710/519422123e2f7331dc356060b8ff8e76112dff16.jpg"
+    },
+    {
+      "id": "4085141",
+      "appid": 4567710,
+      "name": "Sena Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4567710/eb5b5298a3a5e3747777fb9d17f6d2aca6f6adf0.jpg"
+    },
+    {
+      "id": "4085140",
+      "appid": 4567710,
+      "name": "Miyori Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4567710/ca9a65624a4857c15601b0dbbd226c67ffe0e2b8.jpg"
+    },
+    {
+      "id": "4085262",
+      "appid": 3686940,
+      "name": "Gone Missing",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3686940/ce58502715001a18567fbe3e349b7f748cdf5930.jpg"
+    },
+    {
+      "id": "4085263",
+      "appid": 3686940,
+      "name": "Welcome To Soviet!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3686940/57639996c7c12d39fdd83385d71bb4954ed2722d.jpg"
+    },
+    {
+      "id": "4085264",
+      "appid": 3686940,
+      "name": "Down Below",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3686940/f5c1480bf4a57afbe866e1390cfd78f75c7c64ec.jpg"
+    },
+    {
+      "id": "4085006",
+      "appid": 931060,
+      "name": "The Master",
+      "description": "Some serve willingly. Others learn to obey.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/931060/c149b91b0a307cac344b191b338288e5b9ba48bb.jpg"
+    },
+    {
+      "id": "4084997",
+      "appid": 931060,
+      "name": "The Shadow",
+      "description": "If a shadow wears your face, which one of you is real?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/931060/5cffd3d9e08a732f2d1c29a3739503a7bdb51571.jpg"
+    },
+    {
+      "id": "4085007",
+      "appid": 931060,
+      "name": "The Sorrow Wheel",
+      "description": "Every sorrow keeps it turning.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/931060/80c21142750e2b20dcc899ede95edde5a88d9bfb.jpg"
+    },
+    {
+      "id": "4084998",
+      "appid": 931060,
+      "name": "Stone Memories",
+      "description": "Some memories were never meant to fade.     They watch. They remember. They never speak.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/931060/fadf89dd2b94e99191463fa13e78313ca7539fb9.jpg"
+    },
+    {
+      "id": "4084999",
+      "appid": 931060,
+      "name": "Flesh and Bone",
+      "description": "Not everything that lives was born.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/931060/9d74fa5f03dd80dd22b2fdc0e22b6182348221be.jpg"
+    },
     {
       "id": "4083962",
       "appid": 4242040,
@@ -730,6 +850,30 @@
       "name": "Dark Sailor",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4294490/64ee9bffc43cbcfb17e3c4bf80597392df1740f9.jpg"
+    },
+    {
+      "id": "4085250",
+      "appid": 4738000,
+      "name": "Fairy Bath",
+      "description": "Fairies are very fond of swimming.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4738000/fc2ba965c3e8d8ee2c8bfc05b36c748c163d68d2.jpg"
+    },
+    {
+      "id": "4085249",
+      "appid": 4738000,
+      "name": "The magical dwelling of fairies.",
+      "description": "The magical dwelling of the fairies serves as a resting place for the fairies and also as a place to study magic.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4738000/f09bb92ab867c02379d99534326d507ee5cd59b9.jpg"
+    },
+    {
+      "id": "4085248",
+      "appid": 4738000,
+      "name": "The Golden Fairy's Ship",
+      "description": "The Golden Fairy ship is patrolling the Bermuda.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4738000/2163b0c9e8186de96a49ca66882cad627adb2e4c.jpg"
     },
     {
       "id": "4081558",
