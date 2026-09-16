@@ -2,15 +2,45 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1268,
-    "saved_count": 1268,
+    "total_count": 1271,
+    "saved_count": 1271,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-12T08:00:21.389902+00:00",
-    "next_cursor": "AoJwnr/KqpEDVKWVAQ=="
+    "updated_at": "2026-09-16T08:42:21.928723+00:00",
+    "next_cursor": "AoJ4wP6cuJEDUsaWAQ=="
   },
   "data": [
+    {
+      "id": "4085551",
+      "appid": 3180070,
+      "name": "Mini Fleeting Moments",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/4585d854fc3ac903e024cfd709d8a06344a0ae44.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/5baf85c05765a097f1cb7456a8a394711aa18ddb.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/5fe1024bc95f6e3edb51e8f1f9ab0f4b58b8ecc3.mp4",
+      "animated": true
+    },
+    {
+      "id": "4085552",
+      "appid": 3180070,
+      "name": "Mini Pale Apparition",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/bd5e490ecdb0a77a164f3ec94815cf80139b055c.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/c1ca9899ec71294c8588e6627b1d9ad07b769c6b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/7032676ede0bbc3e29fd771e38954eb20638e519.mp4",
+      "animated": true
+    },
+    {
+      "id": "4085550",
+      "appid": 3180070,
+      "name": "Ashen Skies",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/9104b5e3d1ad8f649b4f87986464bd8fca9f1e6d.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/f55d318ac5730c975666c0ccaaee6c57ef6576e5.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/ea82ad48facbc797e27335346bb224340d8f07ac.mp4",
+      "animated": true
+    },
     {
       "id": "4080656",
       "appid": 3426440,

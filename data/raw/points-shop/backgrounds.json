@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63522,
-    "saved_count": 63522,
+    "total_count": 63533,
+    "saved_count": 63533,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-15T08:48:07.056212+00:00",
-    "next_cursor": "AoJ4h/DP1J8DWKXDDw=="
+    "updated_at": "2026-09-16T08:42:20.078520+00:00",
+    "next_cursor": "AoJwh+SCpJ0DW7eABA=="
   },
   "data": [
     {
@@ -69,6 +69,16 @@
       "name": "Miyori Background",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4567710/ca9a65624a4857c15601b0dbbd226c67ffe0e2b8.jpg"
+    },
+    {
+      "id": "4085548",
+      "appid": 3180070,
+      "name": "Fleeting Moments",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/7e29b39998430116c43031f958c4a5195d3255ea.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/d2338c0beb47f5aa68e6aa51d7c109090e29634c.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/84cf56960d92249cce688223db2697967015afb5.mp4",
+      "animated": true
     },
     {
       "id": "4085262",
@@ -244,6 +254,26 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3999940/e50b410182678772c0a40274cea9290384bdc6f7.jpg"
     },
     {
+      "id": "4085549",
+      "appid": 3180070,
+      "name": "Pale Apparition",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/85f0f7ca031fc2da56a1ff0794035134d5f71540.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/b95fc2e697da79030e4a4fc7eb0bfc82af8f2c71.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/8c08647567bf57088d8bef504129127084a86f6e.mp4",
+      "animated": true
+    },
+    {
+      "id": "4085547",
+      "appid": 3180070,
+      "name": "Existential Stand-off",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/9bd80a905632bdec3e79131d83c635e1822a5cb8.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/89223b5b2fc9e9312cf8018798e62852648cc5de.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/5a365f5a2e5eabafda0aba2cb44fa2163a32e3b8.mp4",
+      "animated": true
+    },
+    {
       "id": "4082949",
       "appid": 3021350,
       "name": "诗萌早安",
@@ -263,6 +293,30 @@
       "name": "毕业典礼",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3021350/ff8286499dea86c20b4b7a9c0cf17e02a87653a9.jpg"
+    },
+    {
+      "id": "4085650",
+      "appid": 5180470,
+      "name": "The Manor",
+      "description": "Gold glows behind guarded windows. For most, that is a warning. For a thief, it is an invitation.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5180470/2fe15ccda45f0084554b5fea49eb81bbf5092204.jpg"
+    },
+    {
+      "id": "4085649",
+      "appid": 5180470,
+      "name": "The Restless Dead",
+      "description": "The grave is only a promise made by the living. Down here, the dead have long since broken it.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5180470/eedb380369c950061887a169c17e628cd39d582d.jpg"
+    },
+    {
+      "id": "4085648",
+      "appid": 5180470,
+      "name": "The City Below",
+      "description": "Far beneath the quiet world above, towers and bridges rise from the dark. Every light marks a path. Every shadow offers another.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5180470/cf2db4d9521ebba7bd17f80e5e645fcf4b8ebf7e.jpg"
     },
     {
       "id": "4083542",
@@ -12340,6 +12394,41 @@
       "name": "Tyche",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2435870/90bbc7608cf4a53bc8058fa64899f2eeb9b8f299.jpg"
+    },
+    {
+      "id": "4085824",
+      "appid": 4668870,
+      "name": "Background5",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4668870/ad254fc98049504fd6c1bee4f3449c7386a01ec0.jpg"
+    },
+    {
+      "id": "4085823",
+      "appid": 4668870,
+      "name": "Background4",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4668870/5257ed58955c89061813daab5bd0e3da9426edf4.jpg"
+    },
+    {
+      "id": "4085822",
+      "appid": 4668870,
+      "name": "Background3",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4668870/12573652b9dcebaae339639e161818c25b89a6f5.jpg"
+    },
+    {
+      "id": "4085821",
+      "appid": 4668870,
+      "name": "Background2",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4668870/072751a74edb66973bc93c32921ab4fb97db5dd8.jpg"
+    },
+    {
+      "id": "4085820",
+      "appid": 4668870,
+      "name": "Background1",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4668870/edb6479f541241731afd5af2a405d2280c1fb7e7.jpg"
     },
     {
       "id": "1423200",

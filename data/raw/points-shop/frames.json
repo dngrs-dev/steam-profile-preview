@@ -2,15 +2,73 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2075,
-    "saved_count": 2075,
+    "total_count": 2081,
+    "saved_count": 2081,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-15T08:48:08.421349+00:00",
-    "next_cursor": "AoJ4mOuNzJgDX5XFAQ=="
+    "updated_at": "2026-09-16T08:42:21.448211+00:00",
+    "next_cursor": "AoJw88ywzJgDW7fIAQ=="
   },
   "data": [
+    {
+      "id": "4085846",
+      "appid": 4246910,
+      "name": "Snowy Whiskers",
+      "description": "White cat ears, pink whiskers, and a little wiggle.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/2c54aaf74261a2e664c793ad79591261ef0f1161.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/5c5265e7649f700471cccd57e0f0850d71a4231a.png",
+      "animated": true
+    },
+    {
+      "id": "4085845",
+      "appid": 4246910,
+      "name": "Midnight Whiskers",
+      "description": "Dark cat ears with a playful pink whisker wiggle.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/29aaf05d31041d9d5f43740e5c1ed52641f267c5.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/d2eaee3656bbb932acc75cdb5be3cf13417ac054.png",
+      "animated": true
+    },
+    {
+      "id": "4085844",
+      "appid": 4246910,
+      "name": "Pink Whiskers",
+      "description": "Pink cat ears and a gentle whisker wiggle.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/d180b557ef707f4e62d10d1586508fbcbf4eb3bf.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/5c02ab38bb44384182bf96de2fba207a67b3cc86.png",
+      "animated": true
+    },
+    {
+      "id": "4085843",
+      "appid": 4246910,
+      "name": "Petal Drift",
+      "description": "Soft pink petals drift from blossom to blossom.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/c4e8e167c0e1c37721f4b6aaf0fbd4d8c5618cf9.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/33eb38448d309f0b1a27404f3bc64d036b3029bb.png",
+      "animated": true
+    },
+    {
+      "id": "4085554",
+      "appid": 3180070,
+      "name": "Peek",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/8495c4cbbbde4406438bd07d6cdc74a5bbf8f229.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/7be2feb72d979227bf81322145fa5e6ff7e24197.png",
+      "animated": true
+    },
+    {
+      "id": "4085553",
+      "appid": 3180070,
+      "name": "Unbothered",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/45551932b60b87ed2b2c7daaeaaf0742fb97c483.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/6ce015e87b67a0c69c60dbf58371128f450d6ee6.png",
+      "animated": true
+    },
     {
       "id": "4084941",
       "appid": 4197850,

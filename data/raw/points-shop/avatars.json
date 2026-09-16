@@ -2,15 +2,149 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3124,
-    "saved_count": 3124,
+    "total_count": 3130,
+    "saved_count": 3130,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-05T07:45:14.385118+00:00",
-    "next_cursor": "AoJ4q7mo2ZoDX8jSAQ=="
+    "updated_at": "2026-09-16T08:42:20.968771+00:00",
+    "next_cursor": "AoJw+oO245oDXNLSAQ=="
   },
   "data": [
+    {
+      "id": "4085848",
+      "appid": 4246910,
+      "name": "Ash – Poolside Break",
+      "description": "A little sunshine, a little downtime, and Ash.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/dab8902c0aea3e74a0251850c285b09060c49f5a.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/4e0fef91e6093449d89b669a92b85845382724e7.jpg",
+      "animated": true
+    },
+    {
+      "id": "4085852",
+      "appid": 4246910,
+      "name": "Jamie – Cow Cutie",
+      "description": "A playful look with a little extra charm.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/bd223afcb8f292c0cae6a40bf1d0d712547f0d08.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/c65f1fa70ec531ccacf11cd9406bcce3634d45ff.jpg",
+      "animated": true
+    },
+    {
+      "id": "4085850",
+      "appid": 4246910,
+      "name": "Ellis – Coffee Break",
+      "description": "One more sip. Then back to everything else.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/8a43eaf60111fa5f1d5c3809581fac764794f3ea.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/1e171aeea69a25573ff50952e1b8a83757fd61ca.jpg",
+      "animated": true
+    },
+    {
+      "id": "4085854",
+      "appid": 4246910,
+      "name": "Noelle – Maid for a Break",
+      "description": "Even a busy maid needs a moment to rest.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/877abdeae4c5e4c6bace0d815a43efcae3667deb.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/48d3845ea62b01cbcf1ccf3612cb89d4411605d6.jpg",
+      "animated": true
+    },
+    {
+      "id": "4085853",
+      "appid": 4246910,
+      "name": "Noelle – Quiet Company",
+      "description": "Some days, a little company is all you need.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/56b353688322e57eba9baa600df1926456467b3d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/ce6c6721b6b4869db731f8814beaadc813f789ef.jpg",
+      "animated": true
+    },
+    {
+      "id": "4085851",
+      "appid": 4246910,
+      "name": "Jamie – Just Jamie",
+      "description": "A soft smile for a quiet moment together.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/2c9192a5073401948ca126246222fab1b6b009fe.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/5513ae7842f9fbb2decd0e66e4228ff1664781b7.jpg",
+      "animated": true
+    },
+    {
+      "id": "4085849",
+      "appid": 4246910,
+      "name": "Ellis – Cozy Company",
+      "description": "Good company makes every day a little cozier.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/e64d2b32a33c5d8adcfc859a255cec22e90620f1.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/bb98ecabf86fdc6c44f40950721569539c757414.jpg",
+      "animated": true
+    },
+    {
+      "id": "4085847",
+      "appid": 4246910,
+      "name": "Ash – A Little Smile",
+      "description": "A familiar smile to brighten your day.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/7f6fd35a8cffc5eeff7ab9318af9d9921283a1ee.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/d789f5d65cb75f28978c6a8b07a00ee70fdf6f45.jpg",
+      "animated": true
+    },
+    {
+      "id": "4085558",
+      "appid": 3180070,
+      "name": "Tall Guy",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/20a430d9ff3ebbd001eb5f270fc90bb40a6f01ba.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/f593707c1397cc263b03d99709d19a2377d2ce0e.jpg",
+      "animated": true
+    },
+    {
+      "id": "4085557",
+      "appid": 3180070,
+      "name": "Pale Visitor",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/aab01e62bede5e336013be6d6cd832c19b004041.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/13a27ebe018035fed7b3a6a07b428f2964bd747a.jpg",
+      "animated": true
+    },
+    {
+      "id": "4085556",
+      "appid": 3180070,
+      "name": "Napyordish",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/c748249b9659f367cfcd1adb7da975b73935ee74.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/83b6061dc6b814c08d297a9b49d9c4f9b75c3b5b.jpg",
+      "animated": true
+    },
+    {
+      "id": "4085555",
+      "appid": 3180070,
+      "name": "Ballerina",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/4e0db981251dfea361d6de2e5c1b8f0548560472.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/fd4dc8e694fdf07b8d5d36cc6a8955c1f9e89fd5.jpg",
+      "animated": true
+    },
+    {
+      "id": "4084939",
+      "appid": 4197850,
+      "name": "RPG Warrior",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197850/f2e4c9c8f1b70e5fa8c3a93fdbf231aec363a0a0.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197850/38c041b8a29df210945561e2baab5804e7ba6a9d.jpg",
+      "animated": true
+    },
+    {
+      "id": "4083265",
+      "appid": 4197860,
+      "name": "Programming Bunny",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197860/c811dd38817f8be30eca0950354df3f9f73fde90.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197860/cf61bae470d8a0f83b8b8a2c6b088c2067c19d2d.jpg",
+      "animated": true
+    },
     {
       "id": "4077318",
       "appid": 3882350,
@@ -2053,6 +2187,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3191030/f036677609cef90920c61bef5900cafac9c122b5.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3191030/393e9bf9f248de129bb01fd10b55c94ae31ac437.jpg",
+      "animated": true
+    },
+    {
+      "id": "4083736",
+      "appid": 3759140,
+      "name": "Descending",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3759140/7bd19b83fbae2005477a86166f19d83fe450dbc8.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3759140/e0248f5b4a0f3ee92190c083602f25a910386d9e.jpg",
       "animated": true
     },
     {
@@ -28897,87 +29040,6 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1442870/5c6d12fe965d46def2989e9fb74fc0b100765258.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1442870/996d62d29f7d987aa6430a668521840793075776.jpg",
-      "animated": true
-    },
-    {
-      "id": "101001",
-      "appid": 1097150,
-      "name": "Wave",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1097150/c33beb91c02f1a2c9b2d3e8d820d3f5be0b08b06.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1097150/80e0924e02e35ad65eae1c404bc865b50a5a6610.jpg",
-      "animated": true
-    },
-    {
-      "id": "101000",
-      "appid": 1097150,
-      "name": "Neener",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1097150/2fb8fd91cbdc6f8a3f630579a0ee479d5c22505f.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1097150/2c594e15c94686e8eaf493e141180d6ebda8d5a4.jpg",
-      "animated": true
-    },
-    {
-      "id": "100999",
-      "appid": 1097150,
-      "name": "Heart",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1097150/3d74622ed9bc658f2a281b45c2ad31275a2e92a0.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1097150/e292dbafdfe72239bc606cb6234904bba1cee03b.jpg",
-      "animated": true
-    },
-    {
-      "id": "100998",
-      "appid": 1097150,
-      "name": "Dance",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1097150/f4bcc58675c6241c9c9663b1fde18fa2f8564f87.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1097150/25bb295f1fabf9c9fa22aebbc7f7357a5e3b3f2e.jpg",
-      "animated": true
-    },
-    {
-      "id": "101092",
-      "appid": 728880,
-      "name": "Raccoon Chef w Utensils",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/728880/339bdabeee22e675a9d4e7efb72c01b0ee6cfa95.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/728880/be0439d435ea1a63a3a1f5443438192dfa9bc1e6.gif",
-      "animated": true
-    },
-    {
-      "id": "101091",
-      "appid": 728880,
-      "name": "Raccoon Chef",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/728880/7e87da8dd8c32ea5bd7e971de466a870e5e70cb0.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/728880/77c1d34497f69650959e1e48184f228a9f5f8b10.gif",
-      "animated": true
-    },
-    {
-      "id": "101090",
-      "appid": 728880,
-      "name": "Kevin Avatar",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/728880/d3ad0d6753d35b785441b0aeda66e9d9e5029c1b.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/728880/8f6e2255717c32fc8bf92de0a6bf8427e4c73df7.gif",
-      "animated": true
-    },
-    {
-      "id": "99676",
-      "appid": 632360,
-      "name": "Skull Avatar",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/632360/94c2f6176bd6cd85fa978e5ab155dac232a8cd06.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/632360/ea018571a8aada00211ed161e6693d8b0f41bd24.png",
-      "animated": true
-    },
-    {
-      "id": "99675",
-      "appid": 632360,
-      "name": "Wigglemushs",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/632360/0595eb3f6eec475794cc0bc756a879e74c7b69c8.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/632360/27569c5b3ed30144c8e665db23614d66c6d61725.png",
       "animated": true
     }
   ]
