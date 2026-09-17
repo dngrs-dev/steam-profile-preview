@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3130,
-    "saved_count": 3130,
+    "total_count": 3134,
+    "saved_count": 3134,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-16T08:42:20.968771+00:00",
-    "next_cursor": "AoJw+oO245oDXNLSAQ=="
+    "updated_at": "2026-09-17T08:45:43.040286+00:00",
+    "next_cursor": "AoJ4hL+245oDUNPSAQ=="
   },
   "data": [
     {
@@ -39,6 +39,42 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/8a43eaf60111fa5f1d5c3809581fac764794f3ea.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/1e171aeea69a25573ff50952e1b8a83757fd61ca.jpg",
+      "animated": true
+    },
+    {
+      "id": "4086267",
+      "appid": 2349820,
+      "name": "头像-雪龙",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/f64f562f18b7d6502aa0ab3663167fd7d45f7f58.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/6b1ddb62b9043d7952db9fa9c6f0d5ea71d2d834.jpg",
+      "animated": true
+    },
+    {
+      "id": "4086266",
+      "appid": 2349820,
+      "name": "头像-雪宝",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/7892184ed6c3fc62f4263876ceb97d07fd7dea48.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/466987108245c876d54f9332804a13e747be54c4.jpg",
+      "animated": true
+    },
+    {
+      "id": "4086269",
+      "appid": 2349820,
+      "name": "头像-转运锦鲤",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/d99abb9a20116a3af680a28c712bdb17e67f388c.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/27de9ab6019c5efac2d7350e9b3bc9024b4c97f1.jpg",
+      "animated": true
+    },
+    {
+      "id": "4086268",
+      "appid": 2349820,
+      "name": "头像-哭晕了",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/22945bedcd1220121e122f5863d19e40c9f4af10.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/d18d0597f3db7fcda90af8568b875f72e3270cf1.jpg",
       "animated": true
     },
     {

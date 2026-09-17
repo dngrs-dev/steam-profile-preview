@@ -2,15 +2,96 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63533,
-    "saved_count": 63533,
+    "total_count": 63546,
+    "saved_count": 63546,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-16T08:42:20.078520+00:00",
-    "next_cursor": "AoJwh+SCpJ0DW7eABA=="
+    "updated_at": "2026-09-17T08:45:41.686656+00:00",
+    "next_cursor": "AoJ41MCI158DXLHADw=="
   },
   "data": [
+    {
+      "id": "4086134",
+      "appid": 2768420,
+      "name": "The Knight",
+      "description": "A portrait of a 'hero'.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2768420/5f2ab27b5691f006bd1f4824911ef847ef83fa90.jpg"
+    },
+    {
+      "id": "4086133",
+      "appid": 2768420,
+      "name": "Nameless Knight",
+      "description": "Am I... was I a knight?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2768420/46ca895f22173217d67eee025b97a6ac5b1896fb.jpg"
+    },
+    {
+      "id": "4086137",
+      "appid": 2768420,
+      "name": "The Marchioness",
+      "description": "A painted figure whose castle now lies abandoned.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2768420/43d8fb5b8bdafd4d8f8d4bcea8eeda4b70842026.jpg"
+    },
+    {
+      "id": "4086136",
+      "appid": 2768420,
+      "name": "The House of Winter",
+      "description": "A raven and a sycamore tree.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2768420/c7b255bce3244e6b07679464ba1144dde39f1683.jpg"
+    },
+    {
+      "id": "4086135",
+      "appid": 2768420,
+      "name": "Moonlight",
+      "description": "The Shore of the living world is beautiful... or as empty as the Sunless Sea.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2768420/57d458b8afb473bc9cf4d17ef3f4c58d72fb0e8e.jpg"
+    },
+    {
+      "id": "4086376",
+      "appid": 4602300,
+      "name": "Audition Animated Back",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/0fe427cf1c8fff233c1d56f28a76082e99b2b31f.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/6cc8424f46ec7c8f55d6eba003612b80529e7017.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/2b6ac796e00a625a4ed5e0f6b690cd3e12bb0c45.mp4",
+      "animated": true
+    },
+    {
+      "id": "4086374",
+      "appid": 4602300,
+      "name": "Casting Animated Back",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/04fa5a06656d40df7a727898e79ed05d1e2dfb97.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/af77107cc962a30f463c31f2f79b09ab70e351b8.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/efc382aced66f8723a74820827528cd905df5f98.mp4",
+      "animated": true
+    },
+    {
+      "id": "4086367",
+      "appid": 4602300,
+      "name": "Golden Pass",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/9dcf5627588f09e7e9516fc895948b4509667de7.jpg"
+    },
+    {
+      "id": "4086366",
+      "appid": 4602300,
+      "name": "VIP Pass",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/01abc2971fd81113e9cdc30f3fae282f7d201662.jpg"
+    },
+    {
+      "id": "4086365",
+      "appid": 4602300,
+      "name": "Studio Pass",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/ba0a7abac61e8c038c9548b0a986995cf92f3b04.jpg"
+    },
     {
       "id": "4085224",
       "appid": 3473250,
@@ -435,6 +516,27 @@
       "description": "Hearthhome's Sanctum, where grace is offered and answered.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4946460/899c771c47b87fef9b91e840efbb6fc0088dd40a.jpg"
+    },
+    {
+      "id": "4086086",
+      "appid": 3340810,
+      "name": "The castle",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3340810/91f84cd30929786ad9ad5eda916f7f06b8146461.jpg"
+    },
+    {
+      "id": "4086085",
+      "appid": 3340810,
+      "name": "The town",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3340810/42af400156cbf29d4c353551ea83d4c779a29ca7.jpg"
+    },
+    {
+      "id": "4086084",
+      "appid": 3340810,
+      "name": "The mine",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3340810/eaa2cec08898eb8c30595159f6e87de0fce04abc.jpg"
     },
     {
       "id": "4082772",

@@ -2,15 +2,60 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2081,
-    "saved_count": 2081,
+    "total_count": 2086,
+    "saved_count": 2086,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-16T08:42:21.448211+00:00",
-    "next_cursor": "AoJw88ywzJgDW7fIAQ=="
+    "updated_at": "2026-09-17T08:45:43.583312+00:00",
+    "next_cursor": "AoJwxMTx3pgDVczIAQ=="
   },
   "data": [
+    {
+      "id": "4086265",
+      "appid": 2349820,
+      "name": "头像框-银河梦语",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/c86dd4a0d864ec3735b2d44b9c604fe61fb18b33.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/edb3729f4b8056a505402413be1085b71d8fbcf8.png",
+      "animated": true
+    },
+    {
+      "id": "4086262",
+      "appid": 2349820,
+      "name": "头像框-碧波琉璃",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/804eb07c8897390902a1616674bb33df4f02b6f4.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/32896634373e11f8aee1a8f90bd486fc6896dafc.png",
+      "animated": true
+    },
+    {
+      "id": "4086263",
+      "appid": 2349820,
+      "name": "头像框-流云锋影",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/73ed1934da653eb6c798e49a12c8455868dac218.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/6d7f867afbd80365672615f2b5cd8b5a543328d5.png",
+      "animated": true
+    },
+    {
+      "id": "4086264",
+      "appid": 2349820,
+      "name": "头像框-冥咒浮光",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/ce3ceaf6338e2c159203eb100e3cb4fbff95f680.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/7f45b165f89ef52b3fc53afdaa5d7305c51a2468.png",
+      "animated": true
+    },
+    {
+      "id": "4086373",
+      "appid": 4602300,
+      "name": "Temptation",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/371c326bf6797ef26fa9c0f091c8262f8ae509b4.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/cd1c22b4eb5adfb9af8fe5b51cf73b6cd765749f.png",
+      "animated": true
+    },
     {
       "id": "4085846",
       "appid": 4246910,

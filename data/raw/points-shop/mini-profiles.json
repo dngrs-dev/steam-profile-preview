@@ -2,15 +2,35 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1271,
-    "saved_count": 1271,
+    "total_count": 1273,
+    "saved_count": 1273,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-16T08:42:21.928723+00:00",
-    "next_cursor": "AoJ4wP6cuJEDUsaWAQ=="
+    "updated_at": "2026-09-17T08:45:43.879345+00:00",
+    "next_cursor": "AoJw8uqawJEDVsKWAQ=="
   },
   "data": [
+    {
+      "id": "4086377",
+      "appid": 4602300,
+      "name": "Audition Animated Miniback",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/5f17ed4a296a4bbcd43f866eecb4f11825a5bd3d.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/62c5f52df6aeff48ce1783282ce76fc7a04e44c7.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/5e7486084b8092fd8df3e32150c97b8879fb6a3a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4086375",
+      "appid": 4602300,
+      "name": "Casting Animated Miniback",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/9a87bd267cfe136b9d348e464e782e8c99bf7831.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/f885628dbc09b86737429170b738cc87f13d996d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/a75d1179597534d1079db6d94fce032e4deef99e.mp4",
+      "animated": true
+    },
     {
       "id": "4085551",
       "appid": 3180070,
