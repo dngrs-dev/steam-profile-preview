@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2086,
-    "saved_count": 2086,
+    "total_count": 2089,
+    "saved_count": 2089,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-17T08:45:43.583312+00:00",
-    "next_cursor": "AoJwxMTx3pgDVczIAQ=="
+    "updated_at": "2026-09-18T08:22:13.838427+00:00",
+    "next_cursor": "AoJ4586I85gDWLTHAQ=="
   },
   "data": [
     {
@@ -121,6 +121,36 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197850/1013ac38b63304a83eed4595035d727614195367.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197850/632eff9bccd6d4c3ced60dbc4683f38d692177f4.png",
+      "animated": true
+    },
+    {
+      "id": "4086732",
+      "appid": 1876280,
+      "name": "PAicom Protogen Furry - Wojak [Blue Theme]",
+      "description": "Omg you are getting a PAicom Protogen Furry Assistant animated profile frame ?!67?!?!? ™\r\n\r\nArtwork & Animation: @Maggi Studios (on Instagram)\r\nConcept: Ovidiu Dendrino",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/9ad7f25e2d0abafd79df740e97fa6e1b5c370e94.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/5f0fa528c3ecee25e83129394108166d8bb7e721.png",
+      "animated": true
+    },
+    {
+      "id": "4086734",
+      "appid": 1876280,
+      "name": "PAicom Protogen Furry - Thinking [Light Theme]",
+      "description": "Omg you are getting a PAicom Protogen Furry Assistant animated profile frame ?!67?!?!? ™\r\n\r\nArtwork & Animation: @Maggi Studios (on Instagram)\r\nConcept: Ovidiu Dendrino",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/f2c76d1aa3bac3cef276618cb47b9cc6e0ac92f6.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/e5f7e3fd2c3dc45a2d743cc8350976948edb4926.png",
+      "animated": true
+    },
+    {
+      "id": "4086733",
+      "appid": 1876280,
+      "name": "PAicom Protogen Furry - Angry [Dark Theme]",
+      "description": "Omg you are getting a PAicom Protogen Furry Assistant animated profile frame ?!67?!?!? ™\r\n\r\nArtwork & Animation: @Maggi Studios (on Instagram)\r\nConcept: Ovidiu Dendrino",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/1927ed14fd1ff823e48f27bf53f2f4faa5058b33.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/6ce3a8c05ca1dd9ce05aa82406ac9f8432dec868.png",
       "animated": true
     },
     {

@@ -2,15 +2,36 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63546,
-    "saved_count": 63546,
+    "total_count": 63559,
+    "saved_count": 63559,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-17T08:45:41.686656+00:00",
-    "next_cursor": "AoJ41MCI158DXLHADw=="
+    "updated_at": "2026-09-18T08:22:12.777752+00:00",
+    "next_cursor": "AoJ4r5G4lZMDWNalAQ=="
   },
   "data": [
+    {
+      "id": "4086873",
+      "appid": 4301300,
+      "name": "Battlefield",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4301300/054a02243eca1e0100861e9a1974555955c9ccf6.jpg"
+    },
+    {
+      "id": "4086872",
+      "appid": 4301300,
+      "name": "Wildfire",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4301300/e99a2008f046eed63e651211c16792ee03e3ef99.jpg"
+    },
+    {
+      "id": "4086871",
+      "appid": 4301300,
+      "name": "Silent Night",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4301300/683ac8fa8b8a3abe7d5308e7e950c3f7281f79d7.jpg"
+    },
     {
       "id": "4086134",
       "appid": 2768420,
@@ -50,6 +71,28 @@
       "description": "The Shore of the living world is beautiful... or as empty as the Sunless Sea.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2768420/57d458b8afb473bc9cf4d17ef3f4c58d72fb0e8e.jpg"
+    },
+    {
+      "id": "4086731",
+      "appid": 1876280,
+      "name": "PAicom Protogen Furry - Pride [ANIMATED]",
+      "description": "Omg you are getting a PAicom Protogen Furry Assistant animated background ?!67?!?!? ™\r\n\r\nArtwork & Animation: @Maggi Studios (on Instagram)\r\nConcept: Ovidiu Dendrino",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/e6667e81b043c6d8380ac84be53b1e999e968a7b.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/11382f7a6cfb7ec52f1b42bde34e01818a43a0dc.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/6f18a628c80d0e228e6aad7d2353b89fc7762696.mp4",
+      "animated": true
+    },
+    {
+      "id": "4086737",
+      "appid": 1876280,
+      "name": "Five Nights At PAicom's (Furry) [ANIMATED]",
+      "description": "Omg you are getting a PAicom Protogen Furry Assistant animated background ?!67?!?!? ™\r\n\r\nArtwork & Animation: @Maggi Studios (on Instagram)",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/ee4bc952c18458eeccad4777e6a9f3b1029375b5.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/7e312a1f7118aca68aa9feba585fc0874d692d1e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/17d2948db28e79dcbdc4832462f5e59e4141fca2.mp4",
+      "animated": true
     },
     {
       "id": "4086376",
@@ -265,6 +308,13 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4242040/6efbbf97fab651360a81b63f098bb81d21c51d89.jpg"
     },
     {
+      "id": "4086523",
+      "appid": 2459550,
+      "name": "Grand Artificer",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2459550/e842e749bd3267382e88e90eb0da7501b398f1eb.jpg"
+    },
+    {
       "id": "4084009",
       "appid": 4530240,
       "name": "End 02",
@@ -374,6 +424,13 @@
       "name": "毕业典礼",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3021350/ff8286499dea86c20b4b7a9c0cf17e02a87653a9.jpg"
+    },
+    {
+      "id": "4086526",
+      "appid": 2459550,
+      "name": "Inferno Hydra",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2459550/23c2aea3d4b89f6ad39a47426dfed204d46243d5.jpg"
     },
     {
       "id": "4085650",
@@ -691,6 +748,30 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3023620/8dbac07e65738747b2152906d5e0ae66ce0110da.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3023620/af036a887004eeb1a3825fc13fc4bb6d2edb520e.mp4",
       "animated": true
+    },
+    {
+      "id": "4086735",
+      "appid": 1876280,
+      "name": "Five Nights At PAicom's (Protogen Furry)",
+      "description": "Omg you are getting a PAicom Protogen Furry Assistant background ?!67?!?!? ™\r\n\r\nArtwork: @Maggi Studios (on Instagram)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/ee4bc952c18458eeccad4777e6a9f3b1029375b5.jpg"
+    },
+    {
+      "id": "4086730",
+      "appid": 1876280,
+      "name": "PAicom Protogen Furry - Pride",
+      "description": "Omg you are getting a PAicom Protogen Furry Assistant background ?!67?!?!? ™\r\n\r\nArtwork: @Maggi Studios (on Instagram)\r\nConcept: Ovidiu Dendrino",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/e6667e81b043c6d8380ac84be53b1e999e968a7b.jpg"
+    },
+    {
+      "id": "4086736",
+      "appid": 1876280,
+      "name": "PAicom Protogen Furry - Flash",
+      "description": "Omg you are getting a PAicom Protogen Furry Assistant background ?!67?!?!? ™\r\n\r\nArtwork: @Maggi Studios (on Instagram)\r\nConcept: Ovidiu Dendrino",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/2de6d3acc2c520fefe44c3c0759aa1c63da1b4a2.jpg"
     },
     {
       "id": "4080084",
@@ -57474,6 +57555,27 @@
       "name": "Tristan",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1510470/346a6fb73f293e79c33e4460c0bd29b541b76991.jpg"
+    },
+    {
+      "id": "4086524",
+      "appid": 2459550,
+      "name": "Skeleton King",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2459550/5fcd69ac6d30c2862d94d646dab67b77f27d3195.jpg"
+    },
+    {
+      "id": "4086522",
+      "appid": 2459550,
+      "name": "Emberward",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2459550/d8cc0988d207d6f7149b39afaa2d9c7370fc0ac2.jpg"
+    },
+    {
+      "id": "4086525",
+      "appid": 2459550,
+      "name": "Steelrail Overlord",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2459550/9eeb213af4fc945001338b45e12886783f1b2fa8.jpg"
     },
     {
       "id": "348947",

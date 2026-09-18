@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1273,
-    "saved_count": 1273,
+    "total_count": 1277,
+    "saved_count": 1277,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-17T08:45:43.879345+00:00",
-    "next_cursor": "AoJw8uqawJEDVsKWAQ=="
+    "updated_at": "2026-09-18T08:22:14.099438+00:00",
+    "next_cursor": "AoJ4yofMzJEDXfyVAQ=="
   },
   "data": [
     {
@@ -59,6 +59,50 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/9104b5e3d1ad8f649b4f87986464bd8fca9f1e6d.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/f55d318ac5730c975666c0ccaaee6c57ef6576e5.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/ea82ad48facbc797e27335346bb224340d8f07ac.mp4",
+      "animated": true
+    },
+    {
+      "id": "4086718",
+      "appid": 1876280,
+      "name": "PAicom Protogen Furry - Woozy [ANIMATED]",
+      "description": "Omg you are getting a PAicom Protogen Furry Assistant animated mini background ?!67?!?!? ™\r\n\r\nArtwork & Animation: @Maggi Studios (on Instagram)\r\nConcept: Ovidiu Dendrino",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/c4b7a6520ac79012ccd2a273fe05aa223b80900f.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/24f47d8ccd200c384a16c446353aa509074fefde.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/4ad54725425e619d34a8ce3dac8a8a96feb1efec.mp4",
+      "animated": true
+    },
+    {
+      "id": "4086715",
+      "appid": 1876280,
+      "name": "PAicom Protogen Furry - Warning [ANIMATED]",
+      "description": "Omg you are getting a PAicom Protogen Furry Assistant animated mini background ?!67?!?!? ™\r\n\r\nArtwork & Animation: @Maggi Studios (on Instagram)\r\nConcept: Ovidiu Dendrino",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/996bfa246ff04e2eec1907910ec864d663be2a33.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/e0876634b7870fb1f96ef0648d54b7c2370ab549.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/c7fe5014f60bcb8b5f0c46cdc664c25b3657cf10.mp4",
+      "animated": true
+    },
+    {
+      "id": "4086716",
+      "appid": 1876280,
+      "name": "PAicom Protogen Furry - Scrolling [ANIMATED]",
+      "description": "Omg you are getting a PAicom Protogen Furry Assistant animated mini background ?!67?!?!? ™\r\n\r\nArtwork & Animation: @Maggi Studios (on Instagram)\r\nConcept: Ovidiu Dendrino",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/0dc067fb6033b80cd3f612bf946b410f24288cc4.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/78a5511004d7f2f84395d0443258a3802620a845.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/16e3bc72e2aee274135c9029adf03a6f3323e12b.mp4",
+      "animated": true
+    },
+    {
+      "id": "4086717",
+      "appid": 1876280,
+      "name": "PAicom Protogen Furry - Sobbing [ANIMATED]",
+      "description": "Omg you are getting a PAicom Protogen Furry Assistant animated mini background ?!67?!?!? ™\r\n\r\nArtwork & Animation: @Maggi Studios (on Instagram)\r\nConcept: Ovidiu Dendrino",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/d6a240d8bebb779d6209b8b743edfa485fbbb313.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/5104ebc180d0d08d2e5231cb6209ed101c23ffbc.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/881c9d8ada0a55d1f0503076900719ccabc2e178.mp4",
       "animated": true
     },
     {
