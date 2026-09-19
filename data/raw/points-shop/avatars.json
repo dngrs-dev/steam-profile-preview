@@ -2,15 +2,78 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3134,
-    "saved_count": 3134,
+    "total_count": 3143,
+    "saved_count": 3143,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-17T08:45:43.040286+00:00",
-    "next_cursor": "AoJ4hL+245oDUNPSAQ=="
+    "updated_at": "2026-09-19T08:09:26.997331+00:00",
+    "next_cursor": "AoJwkvaT75oDWbiTAg=="
   },
   "data": [
+    {
+      "id": "4087291",
+      "appid": 1179080,
+      "name": "Unspeakable",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/250098df7d34cbc5932e4c9efad1802bbd8a38d9.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/926ffa2d0acf726a54c8b5ddc5053b7b766cd82d.jpg",
+      "animated": true
+    },
+    {
+      "id": "4087288",
+      "appid": 1179080,
+      "name": "John Ward",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/e6961e22ce8044824720c88ffd09bdaf5b391507.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/2a946072e83a18df763f4c4a2c77b7e69e6ed62c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4087298",
+      "appid": 1179080,
+      "name": "Miriam",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/3c5524cd1a247a6999e9bf250aac3088988f0254.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/ff65f9ed126e119ed1c6e269aa7b0845241794c5.jpg",
+      "animated": true
+    },
+    {
+      "id": "4087297",
+      "appid": 1179080,
+      "name": "Michael",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/a1db2381a9091ea6d0a2da1ab66a171bfe2a71b8.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/cf1881c49bb5b48752103144c6327566fb72bfdc.jpg",
+      "animated": true
+    },
+    {
+      "id": "4087296",
+      "appid": 1179080,
+      "name": "Malphas",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/6001518bacfb2aebf2c71edd4fbdfeb1fad15d99.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/5cf0c9498d2fdec48334a41b1c38dadb8166b990.jpg",
+      "animated": true
+    },
+    {
+      "id": "4087295",
+      "appid": 1179080,
+      "name": "Elevator Friend",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/fb6e11f124d27ad715834bd3a6da10ae874c4632.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/10361e068f86a530180347d00c1352d05d4dae22.jpg",
+      "animated": true
+    },
+    {
+      "id": "4087290",
+      "appid": 1179080,
+      "name": "Father Garcia",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/9e10b02eb8d0ee155516c357ec421a8320bb6779.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/9c0330ed4e8abd1046ac092e5ea211d54f764a24.jpg",
+      "animated": true
+    },
     {
       "id": "4085848",
       "appid": 4246910,
@@ -75,6 +138,24 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/22945bedcd1220121e122f5863d19e40c9f4af10.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2349820/d18d0597f3db7fcda90af8568b875f72e3270cf1.jpg",
+      "animated": true
+    },
+    {
+      "id": "4087289",
+      "appid": 1179080,
+      "name": "Amy",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/b1779b60bd85c3363953aa1ddb459526905f1d17.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/0e89afcc29afc79d833fdbfb15e840ba94fbd978.jpg",
+      "animated": true
+    },
+    {
+      "id": "4087292",
+      "appid": 1179080,
+      "name": "Gary",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/1d94a29e290fbf261aa1fa82b0fc643587bbc69e.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/3accd6544fc355c22b1af6086d59c45a1d0e02c2.jpeg",
       "animated": true
     },
     {

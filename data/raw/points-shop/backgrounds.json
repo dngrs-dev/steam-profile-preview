@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63559,
-    "saved_count": 63559,
+    "total_count": 63567,
+    "saved_count": 63567,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-18T08:22:12.777752+00:00",
-    "next_cursor": "AoJ4r5G4lZMDWNalAQ=="
+    "updated_at": "2026-09-19T08:09:26.065194+00:00",
+    "next_cursor": "AoJwi6/72J8DXovADw=="
   },
   "data": [
     {
@@ -158,6 +158,27 @@
       "description": "A lovely panoramic view of scenic Eerie, Ohio in postcard form. It displays lovely views such as.....a guardrail.....a gas station sign.....and even......an empty soda can!",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3473250/152804b3be36a532d618d1e91016728cf05f881a.jpg"
+    },
+    {
+      "id": "4087318",
+      "appid": 2709090,
+      "name": "Twins",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2709090/54a0441923cc23896bbb2a85269c4a594b154aa0.jpg"
+    },
+    {
+      "id": "4087317",
+      "appid": 2709090,
+      "name": "Lily & Anne",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2709090/ca1ac7e1f36e775c04fb52f5577b9bd447aa2e87.jpg"
+    },
+    {
+      "id": "4087316",
+      "appid": 2709090,
+      "name": "Alice & Clara",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2709090/3ef3a184d6ab809ec2066ce23910b575e4180ab8.jpg"
     },
     {
       "id": "4085144",
@@ -1687,6 +1708,41 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/c70b251ff5ea2e51fbc36834e854da7526621e7a.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/d82c362029e606218875a1bf4ef5d5e90f99c50e.mp4",
       "animated": true
+    },
+    {
+      "id": "4074097",
+      "appid": 5120650,
+      "name": "Background5",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5120650/041a620443bd99dcea0135cea67a4cbc4692fa98.jpg"
+    },
+    {
+      "id": "4074096",
+      "appid": 5120650,
+      "name": "Background4",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5120650/22baa60901557e3d129103f2977c349bbf0bf713.jpg"
+    },
+    {
+      "id": "4074095",
+      "appid": 5120650,
+      "name": "Background3",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5120650/93c3a308c18536da412b468a2fb4052b85f8b3bb.jpg"
+    },
+    {
+      "id": "4074094",
+      "appid": 5120650,
+      "name": "Background2",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5120650/bfecceb9856bec7d51d369c5b5c5f7fc439d46ed.jpg"
+    },
+    {
+      "id": "4074093",
+      "appid": 5120650,
+      "name": "Background1",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5120650/62af139bc4fc9a0d601a8d8fad0e8e20206c96c9.jpg"
     },
     {
       "id": "4074135",
