@@ -2,15 +2,57 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63567,
-    "saved_count": 63567,
+    "total_count": 63573,
+    "saved_count": 63573,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-19T08:09:26.065194+00:00",
-    "next_cursor": "AoJwi6/72J8DXovADw=="
+    "updated_at": "2026-09-20T08:41:58.108112+00:00",
+    "next_cursor": "AoJwqKKK2Z8DXNTDDw=="
   },
   "data": [
+    {
+      "id": "4087397",
+      "appid": 4934050,
+      "name": "Shadow",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4934050/8b26888defe28435325f47ae298454349d49e8b7.jpg"
+    },
+    {
+      "id": "4087400",
+      "appid": 4934050,
+      "name": "Sentinel",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4934050/6f1c03e867abf18552679aeb2635b36df4264b28.jpg"
+    },
+    {
+      "id": "4087398",
+      "appid": 4934050,
+      "name": "Pulse",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4934050/03bda8646b5e3a06336af6d51f0840065730bc0d.jpg"
+    },
+    {
+      "id": "4087396",
+      "appid": 4934050,
+      "name": "Overdrive",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4934050/63816b91a44fa762e0902bc46f53f4c4c641ea49.jpg"
+    },
+    {
+      "id": "4087399",
+      "appid": 4934050,
+      "name": "Dominion",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4934050/bebad3b5f19b1eee3e74a018680268c29cb2a72e.jpg"
+    },
+    {
+      "id": "4087395",
+      "appid": 4934050,
+      "name": "Afterhours",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4934050/05d4430b18091d3f191e8659bf37521b4ba0839f.jpg"
+    },
     {
       "id": "4086873",
       "appid": 4301300,
