@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3143,
-    "saved_count": 3143,
+    "total_count": 3145,
+    "saved_count": 3145,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-19T08:09:26.997331+00:00",
-    "next_cursor": "AoJwkvaT75oDWbiTAg=="
+    "updated_at": "2026-09-21T09:07:05.812405+00:00",
+    "next_cursor": "AoJ49aXs/poDWf3TAQ=="
   },
   "data": [
     {
@@ -206,6 +206,24 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/7f6fd35a8cffc5eeff7ab9318af9d9921283a1ee.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/d789f5d65cb75f28978c6a8b07a00ee70fdf6f45.jpg",
+      "animated": true
+    },
+    {
+      "id": "4088068",
+      "appid": 4249650,
+      "name": "more love yuri shuyu",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/2381b2c820ac71253b095b15ee63a8bebf340443.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/2a99a107af93bbdd0037780e2115c88905ca3822.jpg",
+      "animated": true
+    },
+    {
+      "id": "4088067",
+      "appid": 4249650,
+      "name": "more love yuri luxi",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/f45d0c43b972b9372f5cb7f74d1be917a51b6dcb.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/56dde1bf3aefa19a8c885877b5d5cc2cd52cb353.jpg",
       "animated": true
     },
     {

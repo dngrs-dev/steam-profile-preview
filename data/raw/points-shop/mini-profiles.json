@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1277,
-    "saved_count": 1277,
+    "total_count": 1278,
+    "saved_count": 1278,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-18T08:22:14.099438+00:00",
-    "next_cursor": "AoJ4yofMzJEDXfyVAQ=="
+    "updated_at": "2026-09-21T09:07:06.290292+00:00",
+    "next_cursor": "AoJ4h8fMzJEDXvyVAQ=="
   },
   "data": [
     {
@@ -39,6 +39,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/4585d854fc3ac903e024cfd709d8a06344a0ae44.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/5baf85c05765a097f1cb7456a8a394711aa18ddb.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/5fe1024bc95f6e3edb51e8f1f9ab0f4b58b8ecc3.mp4",
+      "animated": true
+    },
+    {
+      "id": "4088070",
+      "appid": 4249650,
+      "name": "more love yuri",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/93dfad4fe593c0af5da30c6fbad96b9faa277d0c.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/769c68235b920d7376629a00ceba7fe8a398f209.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/1f37addb88380a529d766a90f0c5df271b470250.mp4",
       "animated": true
     },
     {

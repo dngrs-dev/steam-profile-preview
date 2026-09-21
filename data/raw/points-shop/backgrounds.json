@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63573,
-    "saved_count": 63573,
+    "total_count": 63577,
+    "saved_count": 63577,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-20T08:41:58.108112+00:00",
-    "next_cursor": "AoJwqKKK2Z8DXNTDDw=="
+    "updated_at": "2026-09-21T09:07:04.904677+00:00",
+    "next_cursor": "AoJwr66h2Z8DXKzADw=="
   },
   "data": [
     {
@@ -329,6 +329,13 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/931060/9d74fa5f03dd80dd22b2fdc0e22b6182348221be.jpg"
     },
     {
+      "id": "4088065",
+      "appid": 4249650,
+      "name": "Affectionate closeness",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/9eef15675a2842aedee33c4708294d59122683df.jpg"
+    },
+    {
       "id": "4083962",
       "appid": 4242040,
       "name": "Yukie Background",
@@ -369,6 +376,30 @@
       "name": "Akane Background",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4242040/6efbbf97fab651360a81b63f098bb81d21c51d89.jpg"
+    },
+    {
+      "id": "4088069",
+      "appid": 4249650,
+      "name": "more love yuri",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/160551fd2d3cf1216eada3e019746198a0edbdd6.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/6ae9b0d91e2d1d231c367bfcfd9746e01306d9fd.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/c8f977c104bb4597be60e7f14f5f863b0ba18a0f.mp4",
+      "animated": true
+    },
+    {
+      "id": "4088066",
+      "appid": 4249650,
+      "name": "more love yuri",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/948b14d343a39cd2996ec95c7c4aa5ed6fb24f75.jpg"
+    },
+    {
+      "id": "4088064",
+      "appid": 4249650,
+      "name": "The beginning of a wonderful day",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/c4b1dfb9bad725061a6994936cd6d134d822799e.jpg"
     },
     {
       "id": "4086523",
