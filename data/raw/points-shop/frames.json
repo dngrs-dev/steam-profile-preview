@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2092,
-    "saved_count": 2092,
+    "total_count": 2093,
+    "saved_count": 2093,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-19T08:09:27.491693+00:00",
-    "next_cursor": "AoJwwOqK85gDW7THAQ=="
+    "updated_at": "2026-09-22T08:39:45.025914+00:00",
+    "next_cursor": "AoJw1+bq85gDVubGAQ=="
   },
   "data": [
     {
@@ -27,6 +27,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/60fb40861c7204082446aa449329dd3529cd782f.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/185797b4642f2ddde1285a7e7f56ff8cc412235c.png",
+      "animated": true
+    },
+    {
+      "id": "4088251",
+      "appid": 5176350,
+      "name": "Animated Avatar Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/704c09e37d10a16f94deaead631cb0d5832e0b0a.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/b6166c8ed83562dd71c28154d25e8d0b402509d6.png",
       "animated": true
     },
     {

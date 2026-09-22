@@ -2,15 +2,25 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1278,
-    "saved_count": 1278,
+    "total_count": 1279,
+    "saved_count": 1279,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-21T09:07:06.290292+00:00",
-    "next_cursor": "AoJ4h8fMzJEDXvyVAQ=="
+    "updated_at": "2026-09-22T08:39:45.266248+00:00",
+    "next_cursor": "AoJ42rHSzpEDX/+XAQ=="
   },
   "data": [
+    {
+      "id": "4088250",
+      "appid": 5176350,
+      "name": "Animated Mini-profile Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/2c7efd63d81a829dd71d2a01e6212e9acc0dc004.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/cb6b3b1885c734c3400f0f96d51283044bf4cf84.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/d53ffd8723e93883509bebd100ea8957a35a7e6a.mp4",
+      "animated": true
+    },
     {
       "id": "4086377",
       "appid": 4602300,

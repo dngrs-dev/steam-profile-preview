@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3145,
-    "saved_count": 3145,
+    "total_count": 3146,
+    "saved_count": 3146,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-21T09:07:05.812405+00:00",
-    "next_cursor": "AoJ49aXs/poDWf3TAQ=="
+    "updated_at": "2026-09-22T08:39:44.773239+00:00",
+    "next_cursor": "AoJw9brs/poDWv3TAQ=="
   },
   "data": [
     {
@@ -72,6 +72,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/9e10b02eb8d0ee155516c357ec421a8320bb6779.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/9c0330ed4e8abd1046ac092e5ea211d54f764a24.jpg",
+      "animated": true
+    },
+    {
+      "id": "4088252",
+      "appid": 5176350,
+      "name": "Animated Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/138b233fcf752ae7cc62b1f2e1070ede3df0c6db.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/5befe7b488cc454885a5b52bb43a56f68b7b703c.jpg",
       "animated": true
     },
     {
