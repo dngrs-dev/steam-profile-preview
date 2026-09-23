@@ -2,15 +2,44 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63577,
-    "saved_count": 63577,
+    "total_count": 63589,
+    "saved_count": 63589,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-21T09:07:04.904677+00:00",
-    "next_cursor": "AoJwr66h2Z8DXKzADw=="
+    "updated_at": "2026-09-23T08:41:51.241657+00:00",
+    "next_cursor": "AoJwxvC6258DVavIDw=="
   },
   "data": [
+    {
+      "id": "4088636",
+      "appid": 1684610,
+      "name": "Happy Halloween!",
+      "description": "A mischievous Halloween ghost is coming!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1684610/d15590976cb5b72c8dd62888200fee9ba1aa45c4.jpg"
+    },
+    {
+      "id": "4088079",
+      "appid": 3407390,
+      "name": "Severed Claws",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3407390/2c13bcae2ddd820208d1951968486a161fe7b40a.jpg"
+    },
+    {
+      "id": "4088081",
+      "appid": 3407390,
+      "name": "Sandshapers",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3407390/cbe938df870cac04f203cf279b59bd65ed6645a5.jpg"
+    },
+    {
+      "id": "4088080",
+      "appid": 3407390,
+      "name": "Order of Zelevas",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3407390/aad00e4875d08038140dca984d54aecfc639f7f0.jpg"
+    },
     {
       "id": "4087397",
       "appid": 4934050,
@@ -54,6 +83,54 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4934050/05d4430b18091d3f191e8659bf37521b4ba0839f.jpg"
     },
     {
+      "id": "4088639",
+      "appid": 1684610,
+      "name": "Cherry Blossoms",
+      "description": "There’s a Japanese proverb that goes, “Dumplings over flowers.”\r\nIt refers to people who prefer food to beautiful things.\r\nWhich one are you?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1684610/8b9e869f2bf76e3e8e7aaced0e56e9dbcb813dd1.jpg"
+    },
+    {
+      "id": "4088638",
+      "appid": 1684610,
+      "name": "Cute Maid",
+      "description": "Do you like cute maid girls?\r\nWould you like a parfait or a smile?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1684610/b6cef24c4fbdcc8f449b379bb716c5d712420150.jpg"
+    },
+    {
+      "id": "4088637",
+      "appid": 1684610,
+      "name": "Magical Girl",
+      "description": "She's such a cute magical girl!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1684610/84c95a8ac5e94593971ee5eac200462258fde35f.jpg"
+    },
+    {
+      "id": "4089023",
+      "appid": 2836990,
+      "name": "Drunken Rogue Lita",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2836990/71e2e8f3ca5743577cba04c665950ba9a867ef53.jpg"
+    },
+    {
+      "id": "4089022",
+      "appid": 2836990,
+      "name": "Drunken Rogue Peddler",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2836990/b2b209918bf0a626f4c278653bde22fc43a626d5.jpg"
+    },
+    {
+      "id": "4088249",
+      "appid": 5176350,
+      "name": "Animated Profile Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/45b1e6e1dc5b8fd8f75684298d4fe1f83c3254df.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/0a1d7e53d90dcc0bf0def5374e4631ad69db1054.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/a9243ff536b37cb80ff895d4b6f7738c39cad904.mp4",
+      "animated": true
+    },
+    {
       "id": "4086873",
       "appid": 4301300,
       "name": "Battlefield",
@@ -73,6 +150,20 @@
       "name": "Silent Night",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4301300/683ac8fa8b8a3abe7d5308e7e950c3f7281f79d7.jpg"
+    },
+    {
+      "id": "4089020",
+      "appid": 2836990,
+      "name": "Drunken Rogue Elf",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2836990/ee72a7cf481cbe2ecdb6d6e1d2e920ee79173763.jpg"
+    },
+    {
+      "id": "4089021",
+      "appid": 2836990,
+      "name": "Drunken Rogue Endo",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2836990/9e0fba7af6e7842c14624ceb4281390cf0d222ce.jpg"
     },
     {
       "id": "4086134",
@@ -135,6 +226,46 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/7e312a1f7118aca68aa9feba585fc0874d692d1e.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/17d2948db28e79dcbdc4832462f5e59e4141fca2.mp4",
       "animated": true
+    },
+    {
+      "id": "4088776",
+      "appid": 4127360,
+      "name": "Big Ben",
+      "description": "London's clock keeps every secret on time.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4127360/89a8fcd873a7b525988a0598da38ef2593bd2638.jpg"
+    },
+    {
+      "id": "4088775",
+      "appid": 4127360,
+      "name": "The Alley",
+      "description": "Fog, shadows, and one dropped clue.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4127360/5e5876c368f5ea580b0386023068ad639f645082.jpg"
+    },
+    {
+      "id": "4088774",
+      "appid": 4127360,
+      "name": "The Theatre",
+      "description": "The show stopped. The mystery didn't.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4127360/6f26650db2832b07bb26351b93fa4257508a7453.jpg"
+    },
+    {
+      "id": "4088773",
+      "appid": 4127360,
+      "name": "The Pub",
+      "description": "Loose lips and last orders.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4127360/6319df85e2d3647b1044b13071a78751727a94f8.jpg"
+    },
+    {
+      "id": "4088772",
+      "appid": 4127360,
+      "name": "Detective's Office",
+      "description": "Where every case begins - coffee cold, mind sharp.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4127360/3b2c6122230b93a3a857f841c5ddaf013ee21538.jpg"
     },
     {
       "id": "4086376",
@@ -482362,44 +482493,6 @@
       "description": "The most secret technique in Offspring Fling! (Well, maybe it's not a secret anymore.)",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/211360/9fa912cfd028d2b5e4e63feae7769dde88646d61.jpg"
-    },
-    {
-      "id": "59737",
-      "appid": 211360,
-      "name": "Spikies Everywhere",
-      "description": "The cuddly spikies from Offspring Fling!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/211360/9171f4b7cf31e55c9b12d2c0ac6261e39bb4ab20.jpg"
-    },
-    {
-      "id": "59704",
-      "appid": 211360,
-      "name": "Stack of Offspring!",
-      "description": "A Momma proudly stacks her children from Offspring Fling!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/211360/74cf6e294e99a0320daeb0a0c8c8f21c64b370b1.jpg"
-    },
-    {
-      "id": "59692",
-      "appid": 211360,
-      "name": "Offspring Fling Forest",
-      "description": "The forest background from Offspring Fling!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/211360/7538841421dea4da2e4f1dfe1ea1d1c2d0c0632e.jpg"
-    },
-    {
-      "id": "6883",
-      "appid": 49520,
-      "name": "Vault Hunters",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/49520/0bf357fd2286c63a5ecd877667d02a57524c6508.jpg"
-    },
-    {
-      "id": "6869",
-      "appid": 49520,
-      "name": "The Siren Calls",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/49520/9ea3a32e10ef0771d410eba63ac48103f158342a.jpg"
     }
   ]
 }
