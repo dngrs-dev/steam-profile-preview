@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2093,
-    "saved_count": 2093,
+    "total_count": 2094,
+    "saved_count": 2094,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-22T08:39:45.025914+00:00",
-    "next_cursor": "AoJw1+bq85gDVubGAQ=="
+    "updated_at": "2026-09-24T08:34:49.204373+00:00",
+    "next_cursor": "AoJ4n8nc9pgDWqbIAQ=="
   },
   "data": [
     {
@@ -148,6 +148,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/45551932b60b87ed2b2c7daaeaaf0742fb97c483.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/6ce015e87b67a0c69c60dbf58371128f450d6ee6.png",
+      "animated": true
+    },
+    {
+      "id": "4089325",
+      "appid": 2380340,
+      "name": "Hazy",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2380340/1b056e751b715788badf103e1db304dc4e561f2b.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2380340/f2f47e4a404999d49c68658b3bd9414b955ec9b8.png",
       "animated": true
     },
     {

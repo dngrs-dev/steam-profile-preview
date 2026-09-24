@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3146,
-    "saved_count": 3146,
+    "total_count": 3147,
+    "saved_count": 3147,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-22T08:39:44.773239+00:00",
-    "next_cursor": "AoJw9brs/poDWv3TAQ=="
+    "updated_at": "2026-09-24T08:34:48.511578+00:00",
+    "next_cursor": "AoJ49M/s/poDW/3TAQ=="
   },
   "data": [
     {
@@ -269,6 +269,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/4e0db981251dfea361d6de2e5c1b8f0548560472.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/fd4dc8e694fdf07b8d5d36cc6a8955c1f9e89fd5.jpg",
+      "animated": true
+    },
+    {
+      "id": "4089326",
+      "appid": 2380340,
+      "name": "Morana",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2380340/7c1d0210fd4286a0ad1a377176f07f266755dc3c.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2380340/b578cf235c5f3053caaec8aefaf4da62d588ca7e.jpg",
       "animated": true
     },
     {

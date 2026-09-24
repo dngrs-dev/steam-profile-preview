@@ -2,15 +2,76 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63589,
-    "saved_count": 63589,
+    "total_count": 63614,
+    "saved_count": 63614,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-23T08:41:51.241657+00:00",
-    "next_cursor": "AoJwxvC6258DVavIDw=="
+    "updated_at": "2026-09-24T08:34:47.400235+00:00",
+    "next_cursor": "AoJ4qK2ElZ4DX+2bBw=="
   },
   "data": [
+    {
+      "id": "4089595",
+      "appid": 2286760,
+      "name": "Original",
+      "description": "The main visual for this game.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2286760/030b02f344fa8c070f00d40ed49262490a132e33.jpg"
+    },
+    {
+      "id": "4089601",
+      "appid": 2286760,
+      "name": "Illust",
+      "description": "An illustration created to resemble the etching art technique.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2286760/794cc0ee98e93efd452f5ed8ec2787b236595ad7.jpg"
+    },
+    {
+      "id": "4089324",
+      "appid": 2380340,
+      "name": "Blue space",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2380340/85c35e1641aacb88dc77ee9f2c24340ffc971262.jpg",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2380340/641061559e3b60e7655b87a5852f59c491d8ff94.mp4",
+      "animated": true
+    },
+    {
+      "id": "4089333",
+      "appid": 2380340,
+      "name": "Monsters",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2380340/51158f7f5684aea418d4b954c924db8c686c7dbe.jpg"
+    },
+    {
+      "id": "4089334",
+      "appid": 2380340,
+      "name": "Morana",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2380340/5aed8ff49276252b400d92bae0536543cb24f403.jpg"
+    },
+    {
+      "id": "4089328",
+      "appid": 2380340,
+      "name": "Blue Space",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2380340/85c35e1641aacb88dc77ee9f2c24340ffc971262.jpg"
+    },
+    {
+      "id": "4089335",
+      "appid": 2380340,
+      "name": "Morana",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2380340/195d4a9453ef475b97fd8e980a070fe03dda8a2f.jpg"
+    },
+    {
+      "id": "4089602",
+      "appid": 2286760,
+      "name": "Game Clear",
+      "description": "The illustration used for the stained-glass image that appears in the background upon clearing the game.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2286760/8650b1beda04f2b0d1c494710d2e483c1674eaad.jpg"
+    },
     {
       "id": "4088636",
       "appid": 1684610,
@@ -180,6 +241,44 @@
       "description": "Am I... was I a knight?",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2768420/46ca895f22173217d67eee025b97a6ac5b1896fb.jpg"
+    },
+    {
+      "id": "4089278",
+      "appid": 4439670,
+      "name": "Monsters",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4439670/256f61d94762e49c403fb3f2e9c758662149de89.jpg"
+    },
+    {
+      "id": "4089276",
+      "appid": 4439670,
+      "name": "Root & Scythariel",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4439670/24449846e19bed5c54f7a6217e5c06bf4cf0a13e.jpg"
+    },
+    {
+      "id": "4089240",
+      "appid": 4358690,
+      "name": "Factory",
+      "description": "Automated zombie factory",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4358690/d637d18e507566951a361b67d85209a0b0433863.jpg"
+    },
+    {
+      "id": "4089239",
+      "appid": 4358690,
+      "name": "Port Area",
+      "description": "Freed docks of the town",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4358690/45ba90f6dd629e82bfa557dc6a97992da46d514f.jpg"
+    },
+    {
+      "id": "4089238",
+      "appid": 4358690,
+      "name": "Ruined Temple",
+      "description": "Ruins of an ancient temple",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4358690/580037d1b44d9c15979d48de5caf1a2d90625b69.jpg"
     },
     {
       "id": "4086137",
@@ -387,6 +486,13 @@
       "name": "Miyori Background",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4567710/ca9a65624a4857c15601b0dbbd226c67ffe0e2b8.jpg"
+    },
+    {
+      "id": "4089277",
+      "appid": 4439670,
+      "name": "The Depths",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4439670/d213f63986ca5c8e494ee0c624460e8c2e5e0c16.jpg"
     },
     {
       "id": "4085548",
@@ -750,6 +856,41 @@
       "name": "April",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4355490/d682cc67a96b686f4fe6ec8b48058f8ad57c07ae.jpg"
+    },
+    {
+      "id": "4089660",
+      "appid": 3559510,
+      "name": "Marry Me",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559510/360634e888348f6128e43e7f470a090de9665d59.jpg"
+    },
+    {
+      "id": "4089659",
+      "appid": 3559510,
+      "name": "Cheese~",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559510/01478f0202ebdbd6cafa38e429b02dba88f3fcef.jpg"
+    },
+    {
+      "id": "4089658",
+      "appid": 3559510,
+      "name": "An Old Friend",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559510/87383ad6fbb138f4e5b6f8aa03b7f475aeaa9be0.jpg"
+    },
+    {
+      "id": "4089657",
+      "appid": 3559510,
+      "name": "A Date",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559510/7f3fcb52756b7c0de2f6262e1eecf71abc27cfc5.jpg"
+    },
+    {
+      "id": "4089656",
+      "appid": 3559510,
+      "name": "Say Hello",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559510/913ef8d5029c830b30963cb90e56767891f40210.jpg"
     },
     {
       "id": "4083305",
@@ -10428,6 +10569,48 @@
       "name": "Choose your way",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2706020/eece0af7088fb56de9f5621780e1c5c30e4d1026.jpg"
+    },
+    {
+      "id": "4089523",
+      "appid": 4245590,
+      "name": "Peter Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4245590/3dcc81291d03fffc49ec9449d204551a4aab9cae.jpg"
+    },
+    {
+      "id": "4089522",
+      "appid": 4245590,
+      "name": "Allan Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4245590/5b9a8f60d3af538459597970866763719016b72d.jpg"
+    },
+    {
+      "id": "4089521",
+      "appid": 4245590,
+      "name": "Ryuki Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4245590/c9c06e007b548e88a6cb64141abb24a103ce6d29.jpg"
+    },
+    {
+      "id": "4089520",
+      "appid": 4245590,
+      "name": "Raul Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4245590/e22af6ec7a3d67435906546039c625e087438528.jpg"
+    },
+    {
+      "id": "4089519",
+      "appid": 4245590,
+      "name": "Shelby Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4245590/4ba4c39ded1f7f9939e8d99842c05c4d7a4ddca2.jpg"
+    },
+    {
+      "id": "4089518",
+      "appid": 4245590,
+      "name": "Gill Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4245590/f7e7fa202b816cb97c211ef0987a966e1a4d6255.jpg"
     },
     {
       "id": "2272731",
