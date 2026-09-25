@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63614,
-    "saved_count": 63614,
+    "total_count": 63628,
+    "saved_count": 63628,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-24T08:34:47.400235+00:00",
-    "next_cursor": "AoJ4qK2ElZ4DX+2bBw=="
+    "updated_at": "2026-09-25T08:56:22.271701+00:00",
+    "next_cursor": "AoJwmP7U5Z8DXe/ADw=="
   },
   "data": [
     {
@@ -26,6 +26,70 @@
       "description": "An illustration created to resemble the etching art technique.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2286760/794cc0ee98e93efd452f5ed8ec2787b236595ad7.jpg"
+    },
+    {
+      "id": "4089010",
+      "appid": 3669870,
+      "name": "Simon Arish",
+      "description": "Wry, unflappable, and altruistic, Security Chief Simon Arish is an unshakable part of the FBC's backbone.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3669870/ba867a7aa17380549d5fc2e0d964ff4bd64b289b.jpg"
+    },
+    {
+      "id": "4089009",
+      "appid": 3669870,
+      "name": "Zoe de Vera",
+      "description": "Zoe de Vera is Dylan Faden’s FBC handler, working as Supervisory Special Agent – an agent in charge of the FBC’s field teams in the Manhattan area.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3669870/e5bdc24501fb86a74856654d0d39d4806656f343.jpg"
+    },
+    {
+      "id": "4089008",
+      "appid": 3669870,
+      "name": "Emily Pope",
+      "description": "Following her promotion to Head of Research during the Hiss invasion of 2019, and with Jesse Faden missing, Emily Pope has now taken on the emergency mantle of Acting Co-Director.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3669870/b71780ab2651ed01429d5311fa7d2ec08a43e1bf.jpg"
+    },
+    {
+      "id": "4089007",
+      "appid": 3669870,
+      "name": "Jesse Faden",
+      "description": "Looking for her brother, Jesse entered the Oldest House only to find the FBC in a crisis. She became the new Director of the FBC and saved them from the Hiss. Jesse has since disappeared, with Dylan now attempting to find her.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3669870/01dfd0cde30ceb71ac82575a0cb2f1e6f68aed75.jpg"
+    },
+    {
+      "id": "4089006",
+      "appid": 3669870,
+      "name": "Dylan Faden",
+      "description": "After years in confinement at the hands of the Federal Bureau of Control (FBC), Dylan Faden emerges into a warped Manhattan at the peak of a paranatural crisis.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3669870/0f77341a9f2f0904ceb788f59a68aa8231c9390a.jpg"
+    },
+    {
+      "id": "4089005",
+      "appid": 3669870,
+      "name": "CONTROL Resonant",
+      "description": "Dylan Faden must face a mysterious cosmic entity as it alters fundamental aspects of our reality, and he must harness his new-found powers to take the fight to the myriad threats overwhelming Manhattan.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3669870/c6b1cc08bcea89482898e85198323455733a00e4.jpg"
+    },
+    {
+      "id": "4089004",
+      "appid": 3669870,
+      "name": "The Hiss",
+      "description": "A chaotic and destructive extradimensional force which communicates and spreads via resonance. You are a worm through time.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3669870/752f206b3ece37192f7ef5c4e4697018408c6e64.jpg"
+    },
+    {
+      "id": "4089003",
+      "appid": 3669870,
+      "name": "The Aberrant",
+      "description": "The Aberrant is Dylan Faden's shapeshifting weapon that can take on many forms such as Crush.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3669870/41020cf37214df86f382d8d7c977ff0a6a858e2a.jpg"
     },
     {
       "id": "4089324",
@@ -65,12 +129,30 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2380340/195d4a9453ef475b97fd8e980a070fe03dda8a2f.jpg"
     },
     {
+      "id": "4090199",
+      "appid": 3106510,
+      "name": "She Is Waiting",
+      "description": "At the far end of the hall, someone is standing still.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3106510/596bc681d310670aeaf31398d8ef7d60b8ed1990.jpg"
+    },
+    {
       "id": "4089602",
       "appid": 2286760,
       "name": "Game Clear",
       "description": "The illustration used for the stained-glass image that appears in the background upon clearing the game.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2286760/8650b1beda04f2b0d1c494710d2e483c1674eaad.jpg"
+    },
+    {
+      "id": "4089859",
+      "appid": 3375110,
+      "name": "Cozy Windowsill",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/6f97a33fc5683934df6409d6154e83c6dd338a7e.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/07b50705f5e19f9a1cccd5061eb52e0c7b0e5d87.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/97bcb07efffce20ccd2017c7d22395c798123ae2.mp4",
+      "animated": true
     },
     {
       "id": "4088636",
@@ -211,6 +293,46 @@
       "name": "Silent Night",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4301300/683ac8fa8b8a3abe7d5308e7e950c3f7281f79d7.jpg"
+    },
+    {
+      "id": "4089863",
+      "appid": 3375110,
+      "name": "Windowsill Garden",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/ed95dcbb9948b4c554441ea4bed7d95461efe997.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/6e434feabc0e60441070ff7a1f6cd75e315386d7.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/640eb8d1df16a3fbb6adbb3adc371aa48f2e2278.mp4",
+      "animated": true
+    },
+    {
+      "id": "4089861",
+      "appid": 3375110,
+      "name": "Tiny Gardener",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/0ea2bfb2d37ebb45a1425d3352ac96e32918247b.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/34767b327bcf259601c1c5d18f5318282255d78b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/8b9d057c81f70de9bc2eb662e8b1f90f6f13a8d5.mp4",
+      "animated": true
+    },
+    {
+      "id": "4089862",
+      "appid": 3375110,
+      "name": "Green Eden",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/cc85cb7333eff34c3937bd851d519ef2c65ddc46.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/e2a78db71711e5c9ae2be1893038a93bc4d00538.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/750f40002f7a8879fbf4a84cb80756817531713a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4089860",
+      "appid": 3375110,
+      "name": "Above the City",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/c4aea6f51c93ae445e9e8c8a62f527264dd6a2d3.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/f75c363d1ed61429a4cff176b48b91b8a2073178.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/f48ad7fdaeafd6e3939d008a6e2dea8e786b1112.mp4",
+      "animated": true
     },
     {
       "id": "4089020",

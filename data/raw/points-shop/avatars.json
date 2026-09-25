@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3147,
-    "saved_count": 3147,
+    "total_count": 3150,
+    "saved_count": 3150,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-24T08:34:48.511578+00:00",
-    "next_cursor": "AoJ49M/s/poDW/3TAQ=="
+    "updated_at": "2026-09-25T08:56:22.980646+00:00",
+    "next_cursor": "AoJw74iegpsDXbDUAQ=="
   },
   "data": [
     {
@@ -233,6 +233,33 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/f45d0c43b972b9372f5cb7f74d1be917a51b6dcb.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/56dde1bf3aefa19a8c885877b5d5cc2cd52cb353.jpg",
+      "animated": true
+    },
+    {
+      "id": "4089853",
+      "appid": 3375110,
+      "name": "Curious Cat",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/71e4b7577f1cc1220a347900d8e5e3cf44a4393c.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/6ec63af263cea427b9e00665df5ffcaefefdc554.jpg",
+      "animated": true
+    },
+    {
+      "id": "4089855",
+      "appid": 3375110,
+      "name": "Tini Dron",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/4fe9cfda1f5274ce822446efa45b0859c9e6cd0f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/2cf5d8530f4f23c467b6ab53805970b12127ed0c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4089854",
+      "appid": 3375110,
+      "name": "Tiny Helper",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/383e67e7e12f5f066a7cf74c7d32b1c200f5c71b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/2d908e21951cfc9ef6dac60267b00bb1124f7763.jpg",
       "animated": true
     },
     {

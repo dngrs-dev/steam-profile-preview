@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2094,
-    "saved_count": 2094,
+    "total_count": 2097,
+    "saved_count": 2097,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-24T08:34:49.204373+00:00",
-    "next_cursor": "AoJ4n8nc9pgDWqbIAQ=="
+    "updated_at": "2026-09-25T08:56:23.231447+00:00",
+    "next_cursor": "AoJww5iQ+pgDV5zJAQ=="
   },
   "data": [
     {
@@ -130,6 +130,32 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/c4e8e167c0e1c37721f4b6aaf0fbd4d8c5618cf9.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246910/33eb38448d309f0b1a27404f3bc64d036b3029bb.png",
+      "animated": true
+    },
+    {
+      "id": "4089858",
+      "appid": 3375110,
+      "name": "Homegrown Tomatoes",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/e32e56cca9ddf3d33aed122dba6972bd57b64078.png",
+      "animated": true
+    },
+    {
+      "id": "4089857",
+      "appid": 3375110,
+      "name": "Window in Bloom",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/4065b57b1abff32d0471f005be797e722969dc77.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/b6731017bd6df4bc953c7f536a353b7dec733993.png",
+      "animated": true
+    },
+    {
+      "id": "4089856",
+      "appid": 3375110,
+      "name": "Garden Bounty",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/4dfae5c90276884e920b45049a80654ed4c5c48a.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/7d28fb122fd0201613f92d63d5858bed0a5a611e.png",
       "animated": true
     },
     {
