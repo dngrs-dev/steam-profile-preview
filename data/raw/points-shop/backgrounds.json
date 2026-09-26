@@ -2,15 +2,36 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63628,
-    "saved_count": 63628,
+    "total_count": 63641,
+    "saved_count": 63641,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-25T08:56:22.271701+00:00",
-    "next_cursor": "AoJwmP7U5Z8DXe/ADw=="
+    "updated_at": "2026-09-26T08:42:24.620375+00:00",
+    "next_cursor": "AoJ445yP5p8DVtDGDw=="
   },
   "data": [
+    {
+      "id": "4090646",
+      "appid": 4353350,
+      "name": "Resources",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4353350/c4ccac139688fdb41f2791e4291f5c578a80f8c1.jpg"
+    },
+    {
+      "id": "4090647",
+      "appid": 4353350,
+      "name": "Meeples",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4353350/24e67c00762ad82e6e3a139ca8e0f9b69801a33c.jpg"
+    },
+    {
+      "id": "4090645",
+      "appid": 4353350,
+      "name": "Green",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4353350/d432e34c2d1f644105970a9895d4b1f2da206639.jpg"
+    },
     {
       "id": "4089595",
       "appid": 2286760,
@@ -161,6 +182,79 @@
       "description": "A mischievous Halloween ghost is coming!",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1684610/d15590976cb5b72c8dd62888200fee9ba1aa45c4.jpg"
+    },
+    {
+      "id": "4090184",
+      "appid": 3222640,
+      "name": "Moonlit Nights",
+      "description": "The moon’s round face reflects off the lake’s surface, using it as a mirror. It’s quite a trek up here, but the view is worth it.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3222640/84c958ad3688d9ea35572c7f9b3464abcb5b24cd.jpg"
+    },
+    {
+      "id": "4090185",
+      "appid": 3222640,
+      "name": "Desert Sunset",
+      "description": "When the sun’s high, you’d better take shelter in the shade of those rock formations. Too much sun ain't good for you, partner.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3222640/e6ab58be2221177032397a840240e993132eae52.jpg"
+    },
+    {
+      "id": "4090183",
+      "appid": 3222640,
+      "name": "New Beginnings",
+      "description": "Lush, green land buzzing with insects and prospects of a new life. Who knows? Maybe soon it’ll become someone’s new forever home.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3222640/3ea3b730c6d095cf6a4ef5125c70b56800bf3d8e.jpg"
+    },
+    {
+      "id": "4090529",
+      "appid": 4132890,
+      "name": "Alternative Key Art",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4132890/13fd06a66849a2a0951f02a3abae19a82488f860.jpg"
+    },
+    {
+      "id": "4090527",
+      "appid": 4132890,
+      "name": "P.A.W. Screen",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4132890/3ca20dba0625119f4355df306a3ccba9b7e8a15a.jpg"
+    },
+    {
+      "id": "4090251",
+      "appid": 3376500,
+      "name": "Student Kitchen",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3376500/fd9dabcca05ff395216913d55965cafcae135411.jpg"
+    },
+    {
+      "id": "4090249",
+      "appid": 3376500,
+      "name": "Green Wallpaper",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3376500/3a5e55ef8a953bca79208d23ee025e8831e00a50.jpg"
+    },
+    {
+      "id": "4090248",
+      "appid": 3376500,
+      "name": "Table",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3376500/3a9d64889117d440eaf8f8f49424d69ede9a0dc2.jpg"
+    },
+    {
+      "id": "4090250",
+      "appid": 3376500,
+      "name": "Pink Wallpaper",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3376500/0b1cb74364440c95b110dd4164034060ffdca44d.jpg"
+    },
+    {
+      "id": "4090528",
+      "appid": 4132890,
+      "name": "Main Key Art",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4132890/df8065bf03e80159b60c165fa1211036f320dfa4.jpg"
     },
     {
       "id": "4088079",
