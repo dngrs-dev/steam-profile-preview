@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63641,
-    "saved_count": 63641,
+    "total_count": 63646,
+    "saved_count": 63646,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-26T08:42:24.620375+00:00",
-    "next_cursor": "AoJ445yP5p8DVtDGDw=="
+    "updated_at": "2026-09-28T09:58:06.875373+00:00",
+    "next_cursor": "AoJ48/ra558DW+bBDw=="
   },
   "data": [
     {
@@ -111,6 +111,27 @@
       "description": "The Aberrant is Dylan Faden's shapeshifting weapon that can take on many forms such as Crush.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3669870/41020cf37214df86f382d8d7c977ff0a6a858e2a.jpg"
+    },
+    {
+      "id": "4090732",
+      "appid": 3623530,
+      "name": "BG 1",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3623530/f2f0a7d39a2a423475870ad76018aa1c38e09dbf.jpg"
+    },
+    {
+      "id": "4090734",
+      "appid": 3623530,
+      "name": "BG 3",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3623530/00acbcf2b9d77614ff8b380a6e235f7aee48f409.jpg"
+    },
+    {
+      "id": "4090733",
+      "appid": 3623530,
+      "name": "BG 2",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3623530/53c1497b668ce49660f0a71a2d28aafcc6d13ca9.jpg"
     },
     {
       "id": "4089324",
@@ -881,6 +902,55 @@
       "name": "End 01",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4530240/d90b1dd8a197a5ebc2bd14b8a82105a14280cce7.jpg"
+    },
+    {
+      "id": "4091531",
+      "appid": 4622110,
+      "name": "Water Lily Bridal Dream",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4622110/8fbd0e884b2d111f4e468d0c291f649686646669.jpg"
+    },
+    {
+      "id": "4091525",
+      "appid": 4622110,
+      "name": "The Day We Met Again",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4622110/36ad324a87287b77fa430ca712ebfcd0d8d2f423.jpg"
+    },
+    {
+      "id": "4091529",
+      "appid": 4622110,
+      "name": "Cosplay Special Feature",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4622110/0c7d075e99bd3c63e78a50887ea86a535f5b83e8.jpg"
+    },
+    {
+      "id": "4091526",
+      "appid": 4622110,
+      "name": "Bickering Over Dinner",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4622110/71931d41383a50348c6cf07c38ed36a43b8685a7.jpg"
+    },
+    {
+      "id": "4091528",
+      "appid": 4622110,
+      "name": "Always by Your Side",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4622110/18ab6850ea87a9a4fd0e436d09b051160bb075b5.jpg"
+    },
+    {
+      "id": "4091530",
+      "appid": 4622110,
+      "name": "A Moment of Leisure",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4622110/6a2790ffb0344ec57cae98968ecb32fcda225602.jpg"
+    },
+    {
+      "id": "4091527",
+      "appid": 4622110,
+      "name": "A Long-Overdue Thank You",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4622110/e3dbca1f09ceb01518686ec14030a84e70dff523.jpg"
     },
     {
       "id": "4083444",
@@ -482853,45 +482923,6 @@
       "description": "Though immortal, the faeries dreaded capture.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/070d00f68e18315b8bd4b9e96b4eb1428533c751.jpg"
-    },
-    {
-      "id": "3348",
-      "appid": 38600,
-      "name": "Fate's Grasp",
-      "description": "She knew some of what echoes were spoke on the thread, but only so much.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/37c007d7ce028798ad90ff5c41f40931c1dd082b.jpg"
-    },
-    {
-      "id": "24113",
-      "appid": 201570,
-      "name": "Black Hole",
-      "description": "Into the abyss.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/201570/7d2aff0aefeb0e671852579149f796d1942167c7.jpg"
-    },
-    {
-      "id": "23935",
-      "appid": 201570,
-      "name": "Really Big Space",
-      "description": "In space no one can hear you blow up.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/201570/d6bead6cd17f75f2177ac93d8c71efc732e8066f.jpg"
-    },
-    {
-      "id": "42179",
-      "appid": 214360,
-      "name": "They Are Coming",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/214360/f4f01a8e2e8a3d918ef6e0176c77b5440253cd43.jpg"
-    },
-    {
-      "id": "59762",
-      "appid": 211360,
-      "name": "Acid Parry",
-      "description": "The most secret technique in Offspring Fling! (Well, maybe it's not a secret anymore.)",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/211360/9fa912cfd028d2b5e4e63feae7769dde88646d61.jpg"
     }
   ]
 }
