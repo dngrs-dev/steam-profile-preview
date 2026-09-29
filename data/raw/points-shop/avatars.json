@@ -2,15 +2,24 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3150,
-    "saved_count": 3150,
+    "total_count": 3159,
+    "saved_count": 3159,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-25T08:56:22.980646+00:00",
-    "next_cursor": "AoJw74iegpsDXbDUAQ=="
+    "updated_at": "2026-09-29T09:58:25.274294+00:00",
+    "next_cursor": "AoJ47/aWhJsDUa/UAQ=="
   },
   "data": [
+    {
+      "id": "4089855",
+      "appid": 3375110,
+      "name": "Tiny Drone",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/4fe9cfda1f5274ce822446efa45b0859c9e6cd0f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/2cf5d8530f4f23c467b6ab53805970b12127ed0c.jpg",
+      "animated": true
+    },
     {
       "id": "4087291",
       "appid": 1179080,
@@ -218,6 +227,42 @@
       "animated": true
     },
     {
+      "id": "4092342",
+      "appid": 4529120,
+      "name": "Moonlit Stroll",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4529120/d549236ccfd0ec35a47b11bf6b765a79ac526871.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4529120/7e940754d21dd22831ad1952eadb37c467625dba.jpg",
+      "animated": true
+    },
+    {
+      "id": "4092247",
+      "appid": 3946810,
+      "name": "Nowhere to Run",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/1b435249a386e40765c47dfa099f33790375c555.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/3c90c8cbfd7d6fa1b901b2c4c3c16ca89469e211.jpg",
+      "animated": true
+    },
+    {
+      "id": "4092246",
+      "appid": 3946810,
+      "name": "In a Passing Glance",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/0b18ba2f973628afa28e55209fb3c1302f6660dd.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/54fc7e4968e8a27427cdb6d6ffbf39bc161fa855.jpg",
+      "animated": true
+    },
+    {
+      "id": "4092236",
+      "appid": 3946810,
+      "name": "Between Dream and Dawn",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/a0c89a4fa32de9d046defcae5f81a48e9a07a028.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/7bd3f13388636530d6684bd8420e6d06c8da9f7e.jpg",
+      "animated": true
+    },
+    {
       "id": "4088068",
       "appid": 4249650,
       "name": "more love yuri shuyu",
@@ -242,15 +287,6 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/71e4b7577f1cc1220a347900d8e5e3cf44a4393c.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/6ec63af263cea427b9e00665df5ffcaefefdc554.jpg",
-      "animated": true
-    },
-    {
-      "id": "4089855",
-      "appid": 3375110,
-      "name": "Tini Dron",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/4fe9cfda1f5274ce822446efa45b0859c9e6cd0f.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/2cf5d8530f4f23c467b6ab53805970b12127ed0c.jpg",
       "animated": true
     },
     {
@@ -314,6 +350,24 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197850/f2e4c9c8f1b70e5fa8c3a93fdbf231aec363a0a0.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197850/38c041b8a29df210945561e2baab5804e7ba6a9d.jpg",
+      "animated": true
+    },
+    {
+      "id": "4092238",
+      "appid": 3946810,
+      "name": "Moonlit Smile",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/16504d25c157a75ce9fd8ba0f7f935b42cf71327.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/9cee341f6f26fec19a8dc575abb080e1cd407dc1.jpg",
+      "animated": true
+    },
+    {
+      "id": "4092237",
+      "appid": 3946810,
+      "name": "Destructive Smile",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/23dbbf1662f0cd46edce81eb0ebb8ed2ccc976d4.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/0d34df5010ef6c5f20f1c85ba57b290c4e74b895.jpg",
       "animated": true
     },
     {
@@ -398,6 +452,33 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/e5dead0801e641a093383942982ce18d30fe8431.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/a44181478016029e3525bd8dd9f2f3ce30f9ed9a.jpg",
+      "animated": true
+    },
+    {
+      "id": "4091881",
+      "appid": 2531310,
+      "name": "Moth",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2531310/62ef861517c2f44a3fa1041c5fe55b13b34d5976.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2531310/a16314bb693cae141ec9fe3878304d540d7165eb.jpg",
+      "animated": true
+    },
+    {
+      "id": "4091880",
+      "appid": 2531310,
+      "name": "Wolf",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2531310/afe95f9267384eb1d305109f124b9c7000601799.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2531310/9cc06a020276ce104010235350c43efdd6e20813.jpg",
+      "animated": true
+    },
+    {
+      "id": "4091879",
+      "appid": 1888930,
+      "name": "Firefly",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1888930/fb5f4aec7688cded5bc2fa6a70c629474736afaa.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1888930/0b535d3c4c1e080798c5c95789fd9cad50797cbb.jpg",
       "animated": true
     },
     {

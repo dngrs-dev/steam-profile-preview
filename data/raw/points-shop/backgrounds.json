@@ -2,15 +2,67 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63646,
-    "saved_count": 63646,
+    "total_count": 63660,
+    "saved_count": 63660,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-28T09:58:06.875373+00:00",
-    "next_cursor": "AoJ48/ra558DW+bBDw=="
+    "updated_at": "2026-09-29T09:58:24.497356+00:00",
+    "next_cursor": "AoJw5571658DU4fDDw=="
   },
   "data": [
+    {
+      "id": "4092356",
+      "appid": 4529120,
+      "name": "Poster",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4529120/f714cb12f2e746bdd625834cfbcff32c7056ae36.jpg"
+    },
+    {
+      "id": "4092350",
+      "appid": 4529120,
+      "name": "END",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4529120/c171d3fc5d0fe2554c6ff16725a60bcb51dcd994.jpg"
+    },
+    {
+      "id": "4092349",
+      "appid": 4529120,
+      "name": "Piantings",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4529120/5ef961c3ea66f85c45456616b9902e5831f5f77f.jpg"
+    },
+    {
+      "id": "4092343",
+      "appid": 4529120,
+      "name": "START",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4529120/197e0cafbe0901c485ea612b9fa60bc9e974b6f4.jpg"
+    },
+    {
+      "id": "4091841",
+      "appid": 3777850,
+      "name": "The Hub",
+      "description": "Where every mission begins.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3777850/dc040d569227f83c2e1fae492ddddea3a87b2eba.jpg"
+    },
+    {
+      "id": "4091840",
+      "appid": 3777850,
+      "name": "Simon & the Walkers",
+      "description": "Every group needs a man who gets his hands dirty.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3777850/cf92615bfc8296239a9449033afbb6093e0173d9.jpg"
+    },
+    {
+      "id": "4091839",
+      "appid": 3777850,
+      "name": "All-Out War",
+      "description": "The faces of the apocalypse.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3777850/f40431a3d30760eaae92dc0937149bc5b249cdd9.jpg"
+    },
     {
       "id": "4090646",
       "appid": 4353350,
@@ -24,6 +76,34 @@
       "name": "Meeples",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4353350/24e67c00762ad82e6e3a139ca8e0f9b69801a33c.jpg"
+    },
+    {
+      "id": "4091800",
+      "appid": 5166890,
+      "name": "All in Place",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5166890/e41516ded655c4a26b077c984727f663078fc36c.jpg"
+    },
+    {
+      "id": "4091799",
+      "appid": 5166890,
+      "name": "Eight Couriers",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5166890/c8e791a76cb54659ffb546009ab7ab7752fcc665.jpg"
+    },
+    {
+      "id": "4091798",
+      "appid": 5166890,
+      "name": "The Pile",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5166890/ebdc0080c5e733cf715e5240415b049937933ea9.jpg"
+    },
+    {
+      "id": "4091797",
+      "appid": 5166890,
+      "name": "Night Shift",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5166890/cd3485082c27b3e75651d79c60a484f20f4ce1e8.jpg"
     },
     {
       "id": "4090645",
@@ -297,6 +377,27 @@
       "name": "Order of Zelevas",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3407390/aad00e4875d08038140dca984d54aecfc639f7f0.jpg"
+    },
+    {
+      "id": "4092277",
+      "appid": 1912410,
+      "name": "Endure",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1912410/8982daecb2e1d610e3643dc8945180f75ea2efc0.jpg"
+    },
+    {
+      "id": "4092278",
+      "appid": 1912410,
+      "name": "Flow",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1912410/0867c9defcdb66da22d3a63701d99e98ae4d97aa.jpg"
+    },
+    {
+      "id": "4092279",
+      "appid": 1912410,
+      "name": "Thrive",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1912410/29bba787b30cba54ad342228734cefbd74ef16c7.jpg"
     },
     {
       "id": "4087397",
@@ -1177,6 +1278,36 @@
       "name": "Say Hello",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559510/913ef8d5029c830b30963cb90e56767891f40210.jpg"
+    },
+    {
+      "id": "4092243",
+      "appid": 3946810,
+      "name": "Starlight in a Dream",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/c3fec290b7cd62366a3ca36fea25d07b510a3601.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/f4506c3d9aad816c05424427e428bfc6fb133523.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/2fba3a5fd082ea35feb3b66a7ef6b2c25d1f975b.mp4",
+      "animated": true
+    },
+    {
+      "id": "4092244",
+      "appid": 3946810,
+      "name": "Moments in Her Words",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/b3bbf814abc78c821a9cb0cbe9af61ebae2d4676.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/0f67126734ff309ceb1c92249aa87b6806c0d6e9.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/428b8d80ad0263b538926afa71a7561cecb4e2a0.mp4",
+      "animated": true
+    },
+    {
+      "id": "4092245",
+      "appid": 3946810,
+      "name": "Always Watching You",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/f6611895a7ca680705186e2afa04c9385430d26e.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/3c33e3e866a9457cf01d5b498f276f4d42745db8.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/b98c3b7a394048429458ff304d1cfe26220d78da.mp4",
+      "animated": true
     },
     {
       "id": "4083305",
@@ -482899,30 +483030,6 @@
       "description": "He felt that his path was righteous. The sword gave him strength.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/0fd91e335b599b5373d2b04389df1cad5890fc0f.jpg"
-    },
-    {
-      "id": "3409",
-      "appid": 38600,
-      "name": "Shadow Matriarch",
-      "description": "She had access to hidden knowledge and tried to tell the others, but they would not listen. Banished by the sword, but would return again.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/3d4166e8b6440cd3d4102588bf9b1d7bb9a5c227.jpg"
-    },
-    {
-      "id": "3405",
-      "appid": 38600,
-      "name": "Dark Faeries",
-      "description": "The dark ones were not evil. They only lived with honesty, and thought nothing of wishes.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/4c8604e3adb6a6b425f956aa3c2d8b3aa30eec01.jpg"
-    },
-    {
-      "id": "3387",
-      "appid": 38600,
-      "name": "Pain Cries",
-      "description": "Though immortal, the faeries dreaded capture.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/070d00f68e18315b8bd4b9e96b4eb1428533c751.jpg"
     }
   ]
 }

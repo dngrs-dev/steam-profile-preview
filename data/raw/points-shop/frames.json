@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2097,
-    "saved_count": 2097,
+    "total_count": 2098,
+    "saved_count": 2098,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-25T08:56:23.231447+00:00",
-    "next_cursor": "AoJww5iQ+pgDV5zJAQ=="
+    "updated_at": "2026-09-29T09:58:25.606899+00:00",
+    "next_cursor": "AoJww5iQ+pgDWJzJAQ=="
   },
   "data": [
     {
@@ -249,6 +249,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/6ee23c245acfc7561a46a65eb949676f7ac5590b.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4246860/a08487c704cc3e2903783308d3172f03af071102.png",
+      "animated": true
+    },
+    {
+      "id": "4092239",
+      "appid": 3946810,
+      "name": "Running Through Seven Days",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/cf342fc174095abab066535b12ec39deb2508043.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/ffa0fffaa8af6052c054d955eee34b6f7734ec8e.png",
       "animated": true
     },
     {

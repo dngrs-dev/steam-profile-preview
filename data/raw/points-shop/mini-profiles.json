@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1279,
-    "saved_count": 1279,
+    "total_count": 1282,
+    "saved_count": 1282,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-22T08:39:45.266248+00:00",
-    "next_cursor": "AoJ42rHSzpEDX/+XAQ=="
+    "updated_at": "2026-09-29T09:58:26.366601+00:00",
+    "next_cursor": "AoJ4nMW735EDXZ2ZAQ=="
   },
   "data": [
     {
@@ -79,6 +79,36 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/9104b5e3d1ad8f649b4f87986464bd8fca9f1e6d.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/f55d318ac5730c975666c0ccaaee6c57ef6576e5.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3180070/ea82ad48facbc797e27335346bb224340d8f07ac.mp4",
+      "animated": true
+    },
+    {
+      "id": "4092242",
+      "appid": 3946810,
+      "name": "Uneasy Crimson Eyes",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/2de720e9314a5d488b0e71dddea1812bb4f07894.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/72d691f1c8da295e2fade80c6bff0e5ce2349305.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/2ac058f553f9bc01fc70c367897c74c2a41ed21a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4092240",
+      "appid": 3946810,
+      "name": "Prayer Beneath the Moon",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/07a4733c1c226c101737cc8c4278589404fe92bd.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/6c1abfe123ed2bbd5b17874db62622184681d794.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/6f437c4674bf5894824b3ef322a9b166a6fa6af5.mp4",
+      "animated": true
+    },
+    {
+      "id": "4092241",
+      "appid": 3946810,
+      "name": "Moments Together",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/e9c7f28c8f2dbc42b587018809caeb4a13734778.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/eb8ebbba1be695b96e938b4d81bce9c5c455b472.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/bdc399e1586cf7b31c5a87ac06139709fe717569.mp4",
       "animated": true
     },
     {
