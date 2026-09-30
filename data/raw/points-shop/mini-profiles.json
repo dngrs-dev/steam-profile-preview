@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1282,
-    "saved_count": 1282,
+    "total_count": 1283,
+    "saved_count": 1283,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-29T09:58:26.366601+00:00",
-    "next_cursor": "AoJ4nMW735EDXZ2ZAQ=="
+    "updated_at": "2026-09-30T09:50:13.222235+00:00",
+    "next_cursor": "AoJwn9m735EDXp2ZAQ=="
   },
   "data": [
     {
@@ -173,6 +173,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/08eecb7e11de4875f51eeef31ba9f79fff27eb40.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/ec5124df7e08dd310aa50687f4f87f40b5d4327c.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3426440/0b34dbbca6134a289efe864e312be6f1d3f33f84.mp4",
+      "animated": true
+    },
+    {
+      "id": "4092971",
+      "appid": 4368350,
+      "name": "Linguine Mini Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/db78b3ff44091c29b423299c0df7bb79afeaa346.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/56f2933988a787e98c8b4171158654e72101f8ba.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/095d85e22c1c1be76fa0c9738155d7c8f75afef9.mp4",
       "animated": true
     },
     {

@@ -2,15 +2,113 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63660,
-    "saved_count": 63660,
+    "total_count": 63687,
+    "saved_count": 63687,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-29T09:58:24.497356+00:00",
-    "next_cursor": "AoJw5571658DU4fDDw=="
+    "updated_at": "2026-09-30T09:50:11.924057+00:00",
+    "next_cursor": "AoJwzJeM9J8DWarCDw=="
   },
   "data": [
+    {
+      "id": "4092845",
+      "appid": 789260,
+      "name": "Man",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/789260/1ab727a75d003f024130deb1ca59bbbcffe5c993.jpg"
+    },
+    {
+      "id": "4092819",
+      "appid": 4513060,
+      "name": "WallPaper Mazet & Hajiyu",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4513060/bfddb3e01b34a5d8920db6ee1d28bc4e264cb240.jpg"
+    },
+    {
+      "id": "4092818",
+      "appid": 4513060,
+      "name": "Park Dona & Aholo Rupa",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4513060/b2faac0bfba827cccc0a71897f9015fa05122b5c.jpg"
+    },
+    {
+      "id": "4092817",
+      "appid": 4513060,
+      "name": "W2rd0 & Bukuki",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4513060/cee000d35c9a9fc933aec3538e91d466bcab5401.jpg"
+    },
+    {
+      "id": "4092671",
+      "appid": 1890310,
+      "name": "Wendigo",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1890310/bb376908b33a9bfec2180d6fd9417b4dce1617d3.jpg"
+    },
+    {
+      "id": "4092670",
+      "appid": 1890310,
+      "name": "Undertaker",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1890310/26a27f40f50ce2bdd2d7f9bfd2622b1dfffe2c55.jpg"
+    },
+    {
+      "id": "4092669",
+      "appid": 1890310,
+      "name": "Statue Dweller",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1890310/1eb903dda7a8e05d7224e6ff472051e05e82129a.jpg"
+    },
+    {
+      "id": "4092664",
+      "appid": 1890310,
+      "name": "Shadow",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1890310/a62d5618bceeba43ced10196f2b24ea774dececa.jpg"
+    },
+    {
+      "id": "4092668",
+      "appid": 1890310,
+      "name": "Scarecrow",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1890310/61742f8b12c0bc9bdf9b653bfb799f25068d57f1.jpg"
+    },
+    {
+      "id": "4092667",
+      "appid": 1890310,
+      "name": "Plague Herald",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1890310/0abff9632d3693c1e243d8572998524915292ff7.jpg"
+    },
+    {
+      "id": "4092672",
+      "appid": 1890310,
+      "name": "Lady of Blight",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1890310/83a2e904a7425178db9450ac3fd68821581a98c7.jpg"
+    },
+    {
+      "id": "4092666",
+      "appid": 1890310,
+      "name": "Jester",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1890310/3fce322822b5c1db907e0b6a0dd8aa2f44593893.jpg"
+    },
+    {
+      "id": "4092658",
+      "appid": 1890310,
+      "name": "Illdrake Knight",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1890310/e64c0f4374ccd102230789cb540f0b7bf9e0cb6d.jpg"
+    },
+    {
+      "id": "4092665",
+      "appid": 1890310,
+      "name": "Gorilla",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1890310/ce48871652b129e56e260abb66d51993aea32a26.jpg"
+    },
     {
       "id": "4092356",
       "appid": 4529120,
@@ -113,6 +211,51 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4353350/d432e34c2d1f644105970a9895d4b1f2da206639.jpg"
     },
     {
+      "id": "4092762",
+      "appid": 661500,
+      "name": "Farming",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/661500/210138c5ba2268836ced7358a873c9f036bf4103.jpg"
+    },
+    {
+      "id": "4092760",
+      "appid": 661500,
+      "name": "Campfire",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/661500/cb842ac7caf8c0b5ed7dc2174698d0d6cc1c8d48.jpg"
+    },
+    {
+      "id": "4092761",
+      "appid": 661500,
+      "name": "Bear Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/661500/5748736545e67ae2575f4f6778a21915636a9f9c.jpg"
+    },
+    {
+      "id": "4092637",
+      "appid": 3640430,
+      "name": "Yui by Utagawa Hiroshige",
+      "description": "Yui by Utagawa Hiroshige, ca. 1850",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3640430/39670932e56a74ceaa3e1b6c28377313b6448df5.jpg"
+    },
+    {
+      "id": "4092638",
+      "appid": 3640430,
+      "name": "Hinomisuki, Izumo by Kawase Hasui",
+      "description": "Hinomisuki, Izumo by Kawase Hasui, 1924",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3640430/677b5cc925d5e95f32f3a0fe8a2b99db4a23bcf9.jpg"
+    },
+    {
+      "id": "4092639",
+      "appid": 3640430,
+      "name": "Cherry Tree by Kobayashi Kiyochika",
+      "description": "Cherry Tree by Kobayashi Kiyochika, ca. 1880",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3640430/6d9a905c00b224da7144d7bbe7191b9d2d558407.jpg"
+    },
+    {
       "id": "4089595",
       "appid": 2286760,
       "name": "Original",
@@ -212,6 +355,27 @@
       "name": "BG 2",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3623530/53c1497b668ce49660f0a71a2d28aafcc6d13ca9.jpg"
+    },
+    {
+      "id": "4092847",
+      "appid": 789260,
+      "name": "Strange",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/789260/7de201ec897cac90ea3834bc2b57baf56de55e46.jpg"
+    },
+    {
+      "id": "4092846",
+      "appid": 789260,
+      "name": "Something",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/789260/626b1da234781586d6370d75020f21230cac6b4a.jpg"
+    },
+    {
+      "id": "4092844",
+      "appid": 789260,
+      "name": "Quiet Horizon",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/789260/f34ea62fb48a3bc856a970155b9fc88a53aa652e.jpg"
     },
     {
       "id": "4089324",
@@ -1692,6 +1856,54 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1510440/99889eba8682272eb37212a8dc6f6734faa2ae1d.jpg"
     },
     {
+      "id": "4092483",
+      "appid": 2543830,
+      "name": "Hunting blind",
+      "description": "A hunter uses a blind to hide from waterfowl",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2543830/73d105a17cdf4667200f171803a865c02103e59e.jpg"
+    },
+    {
+      "id": "4092482",
+      "appid": 2543830,
+      "name": "Kilimaya Reserve",
+      "description": "A majestic tree in Kilimaya Reserve",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2543830/31019e4fdf86abcbad31a45af38d91e0012f0d02.jpg"
+    },
+    {
+      "id": "4092481",
+      "appid": 2543830,
+      "name": "Flock of ducks",
+      "description": "A flock of ducks flying over New Laurentia",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2543830/d650e77217830d42ef639e7364f9178a45426dcf.jpg"
+    },
+    {
+      "id": "4092480",
+      "appid": 2543830,
+      "name": "Game Call",
+      "description": "A hunter using a game call",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2543830/072701a511a5336b7db6f4badf7968f25f55f794.jpg"
+    },
+    {
+      "id": "4092479",
+      "appid": 2543830,
+      "name": "Mountain View",
+      "description": "A mountain range in New Laurentia",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2543830/08b5d5ce3c7167439a4dba258f6e92475c0059b9.jpg"
+    },
+    {
+      "id": "4092478",
+      "appid": 2543830,
+      "name": "Hunting Stand",
+      "description": "A hunting stand in New Laurentia",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2543830/efb656eb4f2512467c3c9ecf727fcc7c70a8c9d3.jpg"
+    },
+    {
       "id": "4080653",
       "appid": 3426440,
       "name": "Animated Shop Back",
@@ -2434,6 +2646,16 @@
       "animated": true
     },
     {
+      "id": "4092970",
+      "appid": 4368350,
+      "name": "Big Linguine Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/2cdf547e65d047ac3eea8f7a4bc29b6971675434.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/7a10199f6581ad901961f498536e9e94418708de.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/867fb4856d8878855febe1da3f56f98be5a836ba.mp4",
+      "animated": true
+    },
+    {
       "id": "4076671",
       "appid": 1553260,
       "name": "The worm",
@@ -2469,6 +2691,26 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/bc8afa5e54267b83d0282a31cc548429d86d854d.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/c70b251ff5ea2e51fbc36834e854da7526621e7a.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/d82c362029e606218875a1bf4ef5d5e90f99c50e.mp4",
+      "animated": true
+    },
+    {
+      "id": "4092969",
+      "appid": 4368350,
+      "name": "Sunglasses Linguine Background Animated",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/cc8569e61ce742b8ccfe9e7c22d0d20ca5bfacc6.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/23d66f9cf72918e8fb70e03ebf21512389c18eec.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/142115193193950a7b331adcdd34efc408ef2b26.mp4",
+      "animated": true
+    },
+    {
+      "id": "4092968",
+      "appid": 4368350,
+      "name": "Linguine Background Animated",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/bfaf1e9be64743b56f2feb118dc1641a7019eb4c.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/e5c382d68ff3c354fb47151c8028e184dec8fa1f.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/5bf4624c7ef30b1758c3b1f13643727cac2c52c4.mp4",
       "animated": true
     },
     {
@@ -482990,46 +483232,6 @@
       "description": "Most Monster homes are a collection of found objects. Logs, leaves, televisions, and trampolines. Gobclaws' home is no different.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/226740/af4094c57aa69cdd42ef76cdbafb6b762f80c345.jpg"
-    },
-    {
-      "id": "4691",
-      "appid": 226740,
-      "name": "The Spawning Vat",
-      "description": "Here's where all good Monsters are born. You begin life as a Morsel, and you're every bit as delicious as you sound. You also have no rights, so someone could just come in and eat you. Oh well.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/226740/98318ae9c1ab02a5672268752fe013cf38c2fa9e.jpg"
-    },
-    {
-      "id": "4686",
-      "appid": 226740,
-      "name": "Portent Square",
-      "description": "Nestled in the forest is the Village of Omen, and here's Portent Square, where handsful of Monsterlings and Monsters play, chat, and bring Human children for the eating.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/226740/40b684786e7cd8b302b69a418142ade39b6800d0.jpg"
-    },
-    {
-      "id": "3396",
-      "appid": 38600,
-      "name": "Burning Call",
-      "description": "Their wings alighted the trees as the echoes pulled them closer.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/8145b2dba39b5be63624889136453051ca3fa333.jpg"
-    },
-    {
-      "id": "24413",
-      "appid": 201570,
-      "name": "Nebula",
-      "description": "Just a nice nebula.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/201570/c3f560767db75b6ac15cfacb10726292b2714ee6.jpg"
-    },
-    {
-      "id": "3417",
-      "appid": 38600,
-      "name": "Hero's Blade",
-      "description": "He felt that his path was righteous. The sword gave him strength.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/0fd91e335b599b5373d2b04389df1cad5890fc0f.jpg"
     }
   ]
 }

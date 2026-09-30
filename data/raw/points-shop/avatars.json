@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3159,
-    "saved_count": 3159,
+    "total_count": 3160,
+    "saved_count": 3160,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-29T09:58:25.274294+00:00",
-    "next_cursor": "AoJ47/aWhJsDUa/UAQ=="
+    "updated_at": "2026-09-30T09:50:12.718097+00:00",
+    "next_cursor": "AoJw3LuXhJsDUq/UAQ=="
   },
   "data": [
     {
@@ -415,6 +415,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/6d988a52d24796cd88ec6acf2794f073b005aa59.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4173110/8f318081e74f7abc5f34889e57e6cf5cb0623ec3.jpg",
+      "animated": true
+    },
+    {
+      "id": "4092972",
+      "appid": 4368350,
+      "name": "Sunglasses Linguine",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/99f7ce2215a1401680d2c9113841dba9c84d5ae9.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4368350/54bb19fbfa1a57c13ad6afdc94d160a46c46c4d6.jpg",
       "animated": true
     },
     {
