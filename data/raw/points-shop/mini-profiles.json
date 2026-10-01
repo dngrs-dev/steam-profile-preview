@@ -2,15 +2,45 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1283,
-    "saved_count": 1283,
+    "total_count": 1286,
+    "saved_count": 1286,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-30T09:50:13.222235+00:00",
-    "next_cursor": "AoJwn9m735EDXp2ZAQ=="
+    "updated_at": "2026-10-01T10:17:36.560127+00:00",
+    "next_cursor": "AoJ479C835EDUJ6ZAQ=="
   },
   "data": [
+    {
+      "id": "4093756",
+      "appid": 3421740,
+      "name": "Leaflings",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/67049a1abbc7e517c62638106b9803c5af075139.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/b3be01d4f29693c9c3cb0e1ae9eca256d963af2a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/4ac0493dd2bf166a26d2a7a3c95c33d1e17d0cb8.mp4",
+      "animated": true
+    },
+    {
+      "id": "4093759",
+      "appid": 3421740,
+      "name": "Garden Friends",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/cbf81d308dc54843662ada557020905946e516a8.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/4771b5b786169a1a01f36cc02bfa5f03da241ea0.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/a5f4a88b0e16c00695ed77a98c70d3b5475945c0.mp4",
+      "animated": true
+    },
+    {
+      "id": "4093758",
+      "appid": 3421740,
+      "name": "Sparkly Night",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/d20193b20a0e4d19e3d8aa648c7a8e634414df13.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/e2738a65c0a1eb78098e8bf11cc84711557d528d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/95b8251df5005f423e769434992e3fe3be618f70.mp4",
+      "animated": true
+    },
     {
       "id": "4088250",
       "appid": 5176350,

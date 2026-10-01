@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3160,
-    "saved_count": 3160,
+    "total_count": 3166,
+    "saved_count": 3166,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-30T09:50:12.718097+00:00",
-    "next_cursor": "AoJw3LuXhJsDUq/UAQ=="
+    "updated_at": "2026-10-01T10:17:36.086631+00:00",
+    "next_cursor": "AoJ4nev7h5sDVoTUAQ=="
   },
   "data": [
     {
@@ -18,6 +18,51 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/4fe9cfda1f5274ce822446efa45b0859c9e6cd0f.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/2cf5d8530f4f23c467b6ab53805970b12127ed0c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4093766",
+      "appid": 3421740,
+      "name": "Cat On Yellow",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/210325b2bf30d6b82cfd622d05accc2f26105099.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/d8f91d0fe5c50d163738ca1c8d2aa587fa832aeb.jpg",
+      "animated": true
+    },
+    {
+      "id": "4093765",
+      "appid": 3421740,
+      "name": "Froggy On Lilypad",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/fa6083f3f2e8548ba6287cbd65767fcb1b5d59cc.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/e7c1b7d45facd1efe36b82adaaef40c60ef75c07.jpg",
+      "animated": true
+    },
+    {
+      "id": "4093764",
+      "appid": 3421740,
+      "name": "Froggy On Yellow",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/7761ca00dde68a8a8e0a620cc7e98dfc488e8ecf.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/080d1af9d4ab7eac8955d12f4782739c8f9ae27d.jpg",
+      "animated": true
+    },
+    {
+      "id": "4093763",
+      "appid": 3421740,
+      "name": "Looking Leafling",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/39e939d0a605180958edefeacc0c7b8862a9f0d8.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/cde769871f311e6803d55499f6a29461c06a4a1f.jpg",
+      "animated": true
+    },
+    {
+      "id": "4093762",
+      "appid": 3421740,
+      "name": "Leafling On Yellow",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/37709a33820f4c64a5b279e075b8b68ef422837e.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/8875a96de951bb3d83544f87d1796f2313d80c96.jpg",
       "animated": true
     },
     {
@@ -90,6 +135,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/138b233fcf752ae7cc62b1f2e1070ede3df0c6db.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/5befe7b488cc454885a5b52bb43a56f68b7b703c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4093302",
+      "appid": 3045660,
+      "name": "头像-朱鹭子",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3045660/f11c750d8a424d27c518bbe719c2437dfd9bbd00.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3045660/fab1fb923a7bb945495efb37af4d7ff8d9b0562f.jpg",
       "animated": true
     },
     {

@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63687,
-    "saved_count": 63687,
+    "total_count": 63695,
+    "saved_count": 63695,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-09-30T09:50:11.924057+00:00",
-    "next_cursor": "AoJwzJeM9J8DWarCDw=="
+    "updated_at": "2026-10-01T10:17:35.530879+00:00",
+    "next_cursor": "AoJ4nNCb9p8DUs/EDw=="
   },
   "data": [
     {
@@ -38,6 +38,57 @@
       "name": "W2rd0 & Bukuki",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4513060/cee000d35c9a9fc933aec3538e91d466bcab5401.jpg"
+    },
+    {
+      "id": "4093737",
+      "appid": 3421740,
+      "name": "Sparkly Night",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/8d817d1994cfc86e9ad590329544376126c055c5.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/7981c6f823466a1025c98af7068dfbd11d4691e3.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/e09c1b69ce2f50f07606152c8118b874f1db5a3d.mp4",
+      "animated": true
+    },
+    {
+      "id": "4093738",
+      "appid": 3421740,
+      "name": "Garden Friends",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/140c2674bdc29d3de9b0f526df4075c286029c0f.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/2b32ca1fa331b62eab72b7bd7c724724e2e0a5d9.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/a2bea9c1d7d7174b0ae1d2b788159a754c7dc059.mp4",
+      "animated": true
+    },
+    {
+      "id": "4093736",
+      "appid": 3421740,
+      "name": "Leaflings",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/e76b19d25bffd796cdb1fe2ea3541064475dbbed.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/badf8a7dab5e31283c60403244d1b1d6fe0b3d94.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/194c331e0764fd72b44b3e86a208c24ba502d24b.mp4",
+      "animated": true
+    },
+    {
+      "id": "4093750",
+      "appid": 3421740,
+      "name": "Watercolors",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/e44426dcbfb20b0d0b8b955ff305359700163f1e.jpg"
+    },
+    {
+      "id": "4093767",
+      "appid": 3421740,
+      "name": "Sparkly Night",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/6e14afc9aa85b0de4595a81cd00a1865aadfdba2.jpg"
+    },
+    {
+      "id": "4093735",
+      "appid": 3421740,
+      "name": "Garden Ink",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/61f6c1071286506d63fc12859c75854b4b700157.jpg"
     },
     {
       "id": "4092671",
@@ -630,6 +681,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1684610/84c95a8ac5e94593971ee5eac200462258fde35f.jpg"
     },
     {
+      "id": "4093460",
+      "appid": 3834590,
+      "name": "Greenfield",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3834590/02d01167893afacd163aadf098b161aa3f70ce6b.jpg"
+    },
+    {
+      "id": "4093462",
+      "appid": 3834590,
+      "name": "Projectiles",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3834590/cc9fc99d34027f279c91271751ab6b7c7a2b474b.jpg"
+    },
+    {
+      "id": "4093461",
+      "appid": 3834590,
+      "name": "Heroes",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3834590/e012aeb6739c7751f32be011c7e02591c3b751b3.jpg"
+    },
+    {
       "id": "4089023",
       "appid": 2836990,
       "name": "Drunken Rogue Lita",
@@ -727,6 +799,27 @@
       "name": "Drunken Rogue Endo",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2836990/9e0fba7af6e7842c14624ceb4281390cf0d222ce.jpg"
+    },
+    {
+      "id": "4093297",
+      "appid": 3045660,
+      "name": "THFWbg_all",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3045660/4ca8024ca7646fb3e92ab58f6b97e8189eaafe3d.jpg"
+    },
+    {
+      "id": "4093296",
+      "appid": 3045660,
+      "name": "THFWbg_帕露西",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3045660/18e7642af05ac2e481872c4c6944553ac4d05539.jpg"
+    },
+    {
+      "id": "4093291",
+      "appid": 3045660,
+      "name": "THFWbg_小伞",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3045660/a9492d8d4a95a6a3773ad2684d026851a2ecd699.jpg"
     },
     {
       "id": "4086134",
@@ -1066,6 +1159,27 @@
       "description": "Not everything that lives was born.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/931060/9d74fa5f03dd80dd22b2fdc0e22b6182348221be.jpg"
+    },
+    {
+      "id": "4085745",
+      "appid": 3841510,
+      "name": "Lu Bu & Diaochan",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3841510/ff99287a0e28677412fef912569b4cd312ee9ed9.jpg"
+    },
+    {
+      "id": "4085744",
+      "appid": 3841510,
+      "name": "Sun Quan & Cao Cao",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3841510/5ef937b4b0889830c011f3fa09e7262bc8da835b.jpg"
+    },
+    {
+      "id": "4085743",
+      "appid": 3841510,
+      "name": "Liu Bei & Zhang Jiao",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3841510/fb3a701c6db296a9f6ab34084710c1cc627706d9.jpg"
     },
     {
       "id": "4088065",
@@ -483176,62 +483290,6 @@
       "description": "Background number 3 from Cubemen 2 that includes Larry and Laslo units",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/228440/e7c1f31b60ca2242fb56b8c3ea98ebd13d2c1ec0.jpg"
-    },
-    {
-      "id": "129129",
-      "appid": 228440,
-      "name": "Grill and Moty",
-      "description": "Background number 2 from Cubemen 2 that includes Grill and Moty units",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/228440/f8d3797eb1bd66ffcc9c2c2d3164cb7c4845b56f.jpg"
-    },
-    {
-      "id": "129377",
-      "appid": 228440,
-      "name": "Flint and Ricky",
-      "description": "Background number 1 from Cubemen 2 that includes Flint and Ricky units",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/228440/7cd5abda663764b8f498fa021eb0c2bcaba1259b.jpg"
-    },
-    {
-      "id": "59662",
-      "appid": 211360,
-      "name": "Offspring and Dinobaus!",
-      "description": "The Offspring and Dinobaus from Offspring Fling!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/211360/40563566feb970a4eaaa7f2909fcc8486e04e7a1.jpg"
-    },
-    {
-      "id": "4723",
-      "appid": 226740,
-      "name": "The Waelmist",
-      "description": "Also known as The Wailing Woods, the Waelmist is actually quite comfortable for Monsters and Animals alike. It's also a good place to harvest mushrooms.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/226740/53d5ca37de42aa55b77a52b61e368c349d9cfc37.jpg"
-    },
-    {
-      "id": "4734",
-      "appid": 226740,
-      "name": "Bubble Bubble Bubble",
-      "description": "This is the first thing you see in life. Deep in the goop of the Slime Pits, you form your initial thoughts as a Monster.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/226740/6e1847dc4144c5fcb4de09bce95fef620725f367.jpg"
-    },
-    {
-      "id": "4710",
-      "appid": 226740,
-      "name": "The Wild Meadow",
-      "description": "It looks idyllic, but the scorching sun, poison ivy, and families of carnivorous Stalklings make the Wild Meadow tough to traverse.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/226740/8fb0fdaea785b964b9b9dd2c42ded17a9ba52501.jpg"
-    },
-    {
-      "id": "4702",
-      "appid": 226740,
-      "name": "Gobclaws' Hovel",
-      "description": "Most Monster homes are a collection of found objects. Logs, leaves, televisions, and trampolines. Gobclaws' home is no different.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/226740/af4094c57aa69cdd42ef76cdbafb6b762f80c345.jpg"
     }
   ]
 }
