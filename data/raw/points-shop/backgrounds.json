@@ -2,15 +2,135 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63695,
-    "saved_count": 63695,
+    "total_count": 63751,
+    "saved_count": 63751,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-01T10:17:35.530879+00:00",
-    "next_cursor": "AoJ4nNCb9p8DUs/EDw=="
+    "updated_at": "2026-10-02T09:54:47.776649+00:00",
+    "next_cursor": "AoJ4gYOToZ8DVrSiDQ=="
   },
   "data": [
+    {
+      "id": "4094012",
+      "appid": 5308810,
+      "name": "Orange Quilt",
+      "point_cost": 1000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5308810/610916bf0f0b15caf9a70d00eb43ac882dad4280.jpg",
+      "tiled": true
+    },
+    {
+      "id": "4094011",
+      "appid": 5308810,
+      "name": "Green Quilt",
+      "point_cost": 1000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5308810/90017c61afd4633da7d2bb03637360ca416e80ba.jpg",
+      "tiled": true
+    },
+    {
+      "id": "4094010",
+      "appid": 5308810,
+      "name": "Pink Quilt",
+      "point_cost": 1000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5308810/1ab9c17ae689ef4a941ff0f06fc66b8d118144c3.jpg",
+      "tiled": true
+    },
+    {
+      "id": "4094009",
+      "appid": 5308810,
+      "name": "Blue Quilt",
+      "point_cost": 1000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5308810/9bdaad089b2743ccd713e43d69f67a0c42e02b8f.jpg",
+      "tiled": true
+    },
+    {
+      "id": "4094523",
+      "appid": 2965680,
+      "name": "Raphael",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2965680/ad755c68726be49c9ee12dc223184eb48b5e61f7.jpg"
+    },
+    {
+      "id": "4094521",
+      "appid": 2965680,
+      "name": "Main Building (before rain)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2965680/db5e227636bc970e5a222057e335a39b265e2dfb.jpg"
+    },
+    {
+      "id": "4094520",
+      "appid": 2965680,
+      "name": "Main Building (concept)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2965680/f5f63cb31f1d74f71f09580b275c177dbb856d32.jpg"
+    },
+    {
+      "id": "4094519",
+      "appid": 2965680,
+      "name": "Main Building (unseen world)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2965680/9d82e42ad566f52317433ad8c58654bc892bce06.jpg"
+    },
+    {
+      "id": "4094522",
+      "appid": 2965680,
+      "name": "Antonio",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2965680/453b061e389c8caadec5cd2e0a2c54ca55e095a7.jpg"
+    },
+    {
+      "id": "4094076",
+      "appid": 3729550,
+      "name": "The Forest",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3729550/9dc29b5b400226016a33c7114fa623520ebc4548.jpg"
+    },
+    {
+      "id": "4094075",
+      "appid": 3729550,
+      "name": "The Starters",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3729550/e79aa87df0cd07a3421639d49cb3bd8682575acd.jpg"
+    },
+    {
+      "id": "4094074",
+      "appid": 3729550,
+      "name": "The Adventurer",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3729550/fb0b0f93a0cde7e7cb29feaff4a622d8de51a012.jpg"
+    },
+    {
+      "id": "4094356",
+      "appid": 2444750,
+      "name": "Unrelenting Pursuit",
+      "description": "A hunter lizard, and a lifeless wooden doll. Their hunt never ends.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2444750/3b3c3f415f6e47b3508fcae86e4f7cf558fa9534.jpg"
+    },
+    {
+      "id": "4094354",
+      "appid": 2444750,
+      "name": "The Starless Path",
+      "description": "The North Star only points the way; it is never the destination. Find your own path, Traveler.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2444750/a22ad64810b29221358ae44ced9602b87db24b2a.jpg"
+    },
+    {
+      "id": "4094357",
+      "appid": 2444750,
+      "name": "Golden Crusade",
+      "description": "Get purged in flames, non-believers.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2444750/89c1eeeefa9b3d872c0af25bea329455a7f3967a.jpg"
+    },
+    {
+      "id": "4094355",
+      "appid": 2444750,
+      "name": "Benevolent Thorns",
+      "description": "Two most dangerous yet benevolent women warriors.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2444750/29fccc0f3edc851852247f39139b040e33e192a7.jpg"
+    },
     {
       "id": "4092845",
       "appid": 789260,
@@ -283,6 +403,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/661500/5748736545e67ae2575f4f6778a21915636a9f9c.jpg"
     },
     {
+      "id": "4093998",
+      "appid": 3636770,
+      "name": "The Cellar",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3636770/e644165be327b0a795a47bfb0ff6ad61ada3b905.jpg"
+    },
+    {
+      "id": "4093996",
+      "appid": 3636770,
+      "name": "Landscape",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3636770/011d2fe059fe4c2d4c159889725a3ea05605d963.jpg"
+    },
+    {
+      "id": "4093997",
+      "appid": 3636770,
+      "name": "Kate & Rustie",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3636770/246198f603e10534b13c1a931d00a0c808109709.jpg"
+    },
+    {
       "id": "4092637",
       "appid": 3640430,
       "name": "Yui by Utagawa Hiroshige",
@@ -427,6 +568,47 @@
       "name": "Quiet Horizon",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/789260/f34ea62fb48a3bc856a970155b9fc88a53aa652e.jpg"
+    },
+    {
+      "id": "4094161",
+      "appid": 4657600,
+      "name": "Barn Animated Back",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/ac620afcddd42f985daba69d7e81f099e304c21b.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/62a63606c8a29f9e58decc719097f207600738ea.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/850f6baa55a8f8ad2820e03717b26d37b4f42f91.mp4",
+      "animated": true
+    },
+    {
+      "id": "4094159",
+      "appid": 4657600,
+      "name": "Farmgirl Animated Back",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/02ed80c87ac83531c01520b65301d5be64a432c9.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/9ab7b979534184e8ad5e4217931dd11c0fbe0c2f.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/d8098cd195cd985c3c21b667ba9c126d416e775c.mp4",
+      "animated": true
+    },
+    {
+      "id": "4094151",
+      "appid": 4657600,
+      "name": "Bar in Focus",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/b341e6a20daf8f4a066452aaf8c5ba90fda66aa7.jpg"
+    },
+    {
+      "id": "4094150",
+      "appid": 4657600,
+      "name": "Underwear in Focus",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/4a422831e1dbbc34b338657a2590502265f57dce.jpg"
+    },
+    {
+      "id": "4094149",
+      "appid": 4657600,
+      "name": "Fields in Focus",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/d51c6d9259d604b3755ca29ed297fc7832e5a02e.jpg"
     },
     {
       "id": "4089324",
@@ -820,6 +1002,76 @@
       "name": "THFWbg_小伞",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3045660/a9492d8d4a95a6a3773ad2684d026851a2ecd699.jpg"
+    },
+    {
+      "id": "4094253",
+      "appid": 2116610,
+      "name": "The Marsh",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2116610/0839669bb67c004fb8434b175288129a0a784687.jpg"
+    },
+    {
+      "id": "4094257",
+      "appid": 2116610,
+      "name": "African Fish Eagle",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2116610/e9202ef3a1c251cefc8c4eb98050451786a9c188.jpg"
+    },
+    {
+      "id": "4094256",
+      "appid": 2116610,
+      "name": "Milky Way",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2116610/94ebeffb7dd521e6887fa1958a449dfe57b3fb94.jpg"
+    },
+    {
+      "id": "4094255",
+      "appid": 2116610,
+      "name": "Lion",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2116610/6516d0c25961acb0f6e5b5626b771ce49402c004.jpg"
+    },
+    {
+      "id": "4094254",
+      "appid": 2116610,
+      "name": "Grant's Zebra",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2116610/5f303cb79e6be5a100860a7b7065013dc33d24d6.jpg"
+    },
+    {
+      "id": "4094252",
+      "appid": 2116610,
+      "name": "Baby Leopard",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2116610/e3397d4745e6c64bd7bdba694b8580b672100248.jpg"
+    },
+    {
+      "id": "4094251",
+      "appid": 2116610,
+      "name": "White-Bearded Wildebeest",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2116610/e0ced2b5161209662a5e8cef31792e131d438909.jpg"
+    },
+    {
+      "id": "4094259",
+      "appid": 2116610,
+      "name": "Nile Crocodile",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2116610/f2c8620be27e272e9b7c128bf9551a76a9cd1d8c.jpg"
+    },
+    {
+      "id": "4094250",
+      "appid": 2116610,
+      "name": "African Elephant",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2116610/9e9b7bf23fd256fd99d89f548d81e2e6698b01d4.jpg"
+    },
+    {
+      "id": "4094258",
+      "appid": 2116610,
+      "name": "Chyulu",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2116610/18e47b3b6c3242f1c0801c5e9100eb4834b765be.jpg"
     },
     {
       "id": "4086134",
@@ -1422,6 +1674,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3021350/ff8286499dea86c20b4b7a9c0cf17e02a87653a9.jpg"
     },
     {
+      "id": "4092068",
+      "appid": 2288340,
+      "name": "I3 Base 01",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2288340/9f125fde8e43b978a68240a60f9ab8d941f64a40.jpg"
+    },
+    {
+      "id": "4092065",
+      "appid": 2288340,
+      "name": "Hangar02",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2288340/d5bb3156efbb96d6ca6bdf48a6c2d8dd5fd2f998.jpg"
+    },
+    {
+      "id": "4092067",
+      "appid": 2288340,
+      "name": "Menu",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2288340/ebb0da8b8f0cd25066ffe2847539b1355322402c.jpg"
+    },
+    {
       "id": "4086526",
       "appid": 2459550,
       "name": "Inferno Hydra",
@@ -1676,6 +1949,97 @@
       "name": "Farm house",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1784780/1cf7f936d047e81f6f87488228384c31fa74dbe3.jpg"
+    },
+    {
+      "id": "4092063",
+      "appid": 2288340,
+      "name": "Hangar01",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2288340/23d22cccb92e3d1e21d9f6f97987975b0cb19ca6.jpg"
+    },
+    {
+      "id": "4092066",
+      "appid": 2288340,
+      "name": "Briefing",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2288340/719482974b4f6f5834b176af5b9805a09d0576a7.jpg"
+    },
+    {
+      "id": "4092064",
+      "appid": 2288340,
+      "name": "Aircraft Carrier Hangar",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2288340/3f1a40145a66cc70d503dde8f5f581c36a5b123e.jpg"
+    },
+    {
+      "id": "4094208",
+      "appid": 1222540,
+      "name": "Aldebaran, Guardian of the Light Fount",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1222540/5648bd7e19ac69177e839631f047dafce779538f.jpg"
+    },
+    {
+      "id": "4094207",
+      "appid": 1222540,
+      "name": "Tenebrea, Guardian of the Ice Fount",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1222540/20848adb5cd2e4601a9978f6d4442b4b9a2d3fd7.jpg"
+    },
+    {
+      "id": "4094206",
+      "appid": 1222540,
+      "name": "Nanami, Guardian of the Water Fount",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1222540/0e9c23fc5075cd051af397019d5848ea8ac2e566.jpg"
+    },
+    {
+      "id": "4094205",
+      "appid": 1222540,
+      "name": "Sierra, Guardian of the Earth Fount",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1222540/03769efa1cf24d2224db9c4101139e0b229f1a3d.jpg"
+    },
+    {
+      "id": "4094204",
+      "appid": 1222540,
+      "name": "Isabelle, Guardian of the Spirit Fount",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1222540/20725a803ec25952b76154b56651ad81da832231.jpg"
+    },
+    {
+      "id": "4094203",
+      "appid": 1222540,
+      "name": "Felicity, Guardian of the Fire Fount",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1222540/d3c45700f3d15f1e1c032c06cd9178da31f32fb5.jpg"
+    },
+    {
+      "id": "4094201",
+      "appid": 1222540,
+      "name": "Nephelle, Guardian of the Gale Fount",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1222540/fee37e46b5ada8f46d1c2f42562dccc10ced27fc.jpg"
+    },
+    {
+      "id": "4094202",
+      "appid": 1222540,
+      "name": "Rosalia, Guardian of the Nature Fount",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1222540/bae7831e58f6f8a44874a55da662b0b61364fbbc.jpg"
+    },
+    {
+      "id": "4094209",
+      "appid": 1222540,
+      "name": "Sophia, The Former Guardian Witch",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1222540/475a05a24ec7ab1ded8d7f8cbc5f8f0cc1b3f47e.jpg"
+    },
+    {
+      "id": "4094200",
+      "appid": 1222540,
+      "name": "Gastova, The Guardian Witch of Arkana",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1222540/54f83c1a0d8dccaab92fc9913b0ed6f97ab49d96.jpg"
     },
     {
       "id": "4082195",
@@ -2510,6 +2874,30 @@
       "name": "Restricted Sector",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4737180/c470f3e5d5bfd0cdf2fdaadb3e142c91b664836a.jpg"
+    },
+    {
+      "id": "4094179",
+      "appid": 4831090,
+      "name": "Blue Runner",
+      "description": "Not only the alive can run",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4831090/1a56943a69a86ea043ad2ac661610318227dc35d.jpg"
+    },
+    {
+      "id": "4094177",
+      "appid": 4831090,
+      "name": "Grime",
+      "description": "Grimy and bloody",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4831090/2bc01a6bc28c18ca8ea65143637c8f8b71008e9d.jpg"
+    },
+    {
+      "id": "4094176",
+      "appid": 4831090,
+      "name": "Dusk",
+      "description": "Nice n' bloody",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4831090/860bd96f41400afe4fa84bf2b144182b78e6c861.jpg"
     },
     {
       "id": "4080452",
@@ -4150,6 +4538,30 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559840/627e885bbe78d32be98eca18a98fefc6d22b167a.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3559840/ff4c5818cef63041f4b24fb1304d193c4e385852.mp4",
       "animated": true
+    },
+    {
+      "id": "4094172",
+      "appid": 4831080,
+      "name": "Broken Crates",
+      "description": "BUT WHAT'S INSIDE???",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4831080/1d4453ddf98204f11f5e002e5053946148795524.jpg"
+    },
+    {
+      "id": "4094171",
+      "appid": 4831080,
+      "name": "Pizza n' Burgers",
+      "description": "mmm burgers",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4831080/3fc005b90470428fd5ad82c8040597ac607774fa.jpg"
+    },
+    {
+      "id": "4094173",
+      "appid": 4831080,
+      "name": "Cyber Lines",
+      "description": "Cool background cyber lines - a bit abstract but I still like it",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4831080/208b335fdd17bb4d7f579e4a87e0b6f9c8cb5060.jpg"
     },
     {
       "id": "4076788",

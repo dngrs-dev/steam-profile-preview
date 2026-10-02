@@ -2,15 +2,69 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3166,
-    "saved_count": 3166,
+    "total_count": 3172,
+    "saved_count": 3172,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-01T10:17:36.086631+00:00",
-    "next_cursor": "AoJ4nev7h5sDVoTUAQ=="
+    "updated_at": "2026-10-02T09:54:48.735055+00:00",
+    "next_cursor": "AoJw4dr2j5sDW9/XAQ=="
   },
   "data": [
+    {
+      "id": "4093969",
+      "appid": 2280520,
+      "name": "Velina (Pose)",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280520/538b0b23aa9704e45a936e9a38d0f5ce411db9f1.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280520/8cb482872767eefb5953cf14f1864def5620e550.jpg",
+      "animated": true
+    },
+    {
+      "id": "4093968",
+      "appid": 2280520,
+      "name": "Velina (Winter)",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280520/76ff8dd7ceb1cc3f639ad47300e53ceb79c846fd.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280520/27f02a27c5ae8542a7d7d04564f180216ce199d0.jpg",
+      "animated": true
+    },
+    {
+      "id": "4093967",
+      "appid": 2280520,
+      "name": "Velina (Walk)",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280520/4b00690683065812027fbb21aacfb9be34c04faa.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280520/44648ae2e2e9274d766113697b0190966b35850f.jpg",
+      "animated": true
+    },
+    {
+      "id": "4093966",
+      "appid": 2280520,
+      "name": "Velina (Side tail)",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280520/5099bba216f4e95dca8a63f024ada9c928ac4ead.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280520/5ea32c02d977af0839deebd79a59f58ef10dcd0d.jpg",
+      "animated": true
+    },
+    {
+      "id": "4093965",
+      "appid": 2280520,
+      "name": "Velina (School)",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280520/7792c34b51cc257ffb8414aff37d48d7b1bdf22a.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280520/6c038e4c59f60f15795e3e6d657fa9b66aa2a710.jpg",
+      "animated": true
+    },
+    {
+      "id": "4093964",
+      "appid": 2280520,
+      "name": "Velina (Title)",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280520/844df879c8d27e1c8213f0b4631a8aba96351986.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280520/9befdf38b2ac36fce23f1ef278eca1456dfc6dd2.jpg",
+      "animated": true
+    },
     {
       "id": "4089855",
       "appid": 3375110,

@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2105,
-    "saved_count": 2105,
+    "total_count": 2107,
+    "saved_count": 2107,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-01T10:17:36.313619+00:00",
-    "next_cursor": "AoJ4qqSSl5kDXpvKAQ=="
+    "updated_at": "2026-10-02T09:54:48.974657+00:00",
+    "next_cursor": "AoJ4pfmSl5kDUZzKAQ=="
   },
   "data": [
     {
@@ -72,6 +72,24 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/ce1f68fea6e948a113fac38cae9132ff1cc97be2.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/b0e0be3b8b0fbb8f7501da4700c5440494181a85.png",
+      "animated": true
+    },
+    {
+      "id": "4094158",
+      "appid": 4657600,
+      "name": "Dark Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/4ff15f66f2b17d43503d7b3b1646d3efaab147f2.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/791b8fd1fc9ab870e3e505b0bebdf1b1047f518a.png",
+      "animated": true
+    },
+    {
+      "id": "4094157",
+      "appid": 4657600,
+      "name": "Color Ring",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/b40c62c67d56e5773eccaf8892708d9b6bc59d73.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/3aaf805b58e470b2619ebaf3ef163b72f2d70f8e.png",
       "animated": true
     },
     {

@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1286,
-    "saved_count": 1286,
+    "total_count": 1288,
+    "saved_count": 1288,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-01T10:17:36.560127+00:00",
-    "next_cursor": "AoJ479C835EDUJ6ZAQ=="
+    "updated_at": "2026-10-02T09:54:49.265654+00:00",
+    "next_cursor": "AoJ49/e835EDU56ZAQ=="
   },
   "data": [
     {
@@ -39,6 +39,26 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/d20193b20a0e4d19e3d8aa648c7a8e634414df13.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/e2738a65c0a1eb78098e8bf11cc84711557d528d.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/95b8251df5005f423e769434992e3fe3be618f70.mp4",
+      "animated": true
+    },
+    {
+      "id": "4094162",
+      "appid": 4657600,
+      "name": "Barn Animated Miniback",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/923d5a47c71bb838bff45adede2f61814d9c6288.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/f293af8f3a1c6441a8bd8b3c8be8371027fc6f9c.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/15bd539207346d1a4359a8fac98fc33715f697f6.mp4",
+      "animated": true
+    },
+    {
+      "id": "4094160",
+      "appid": 4657600,
+      "name": "Farmgirl Animated Miniback",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/bf9174e1d30f1fbfca8f61674a37dd48cd7eec30.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/ab5a8c9850c4b9fa9d5f8c96ab2cae97de5f277f.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/31794d163521418ee94b98b57c3ebfcee2a3059b.mp4",
       "animated": true
     },
     {
