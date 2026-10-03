@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3172,
-    "saved_count": 3172,
+    "total_count": 3179,
+    "saved_count": 3179,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-02T09:54:48.735055+00:00",
-    "next_cursor": "AoJw4dr2j5sDW9/XAQ=="
+    "updated_at": "2026-10-03T09:16:56.098122+00:00",
+    "next_cursor": "AoJw3ovGmpsDW+zUAQ=="
   },
   "data": [
     {
@@ -75,6 +75,46 @@
       "animated": true
     },
     {
+      "id": "4095014",
+      "appid": 4951590,
+      "name": "Waifu 4 — Side Eye",
+      "description": "Nothing escapes that glance.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/969166abf2a32eb75f6597f6d3574121e9426b92.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/2d4ad12bb926a8bc398f5ab0e2dc299377614087.jpg",
+      "animated": true
+    },
+    {
+      "id": "4095013",
+      "appid": 4951590,
+      "name": "Waifu 3 — Quiet Smile",
+      "description": "A moment of composure.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/c5bd2f22bb2a0518f91689e3fb03437b140600fd.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/2552759c04513fd024bef19f85ea3fd473ef3e2a.jpg",
+      "animated": true
+    },
+    {
+      "id": "4095012",
+      "appid": 4951590,
+      "name": "Waifu 2 — Knowing Look",
+      "description": "She has already noticed.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/b56d9b42952a329b07ca7f8ee1dc77be1e57b9f6.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/978ff11f7dd11b8f539ec6d6508d0a34a3ef658c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4095011",
+      "appid": 4951590,
+      "name": "Waifu 1 — Class Glance",
+      "description": "Act natural.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/cee3b0c3f078c46a4a8b42b54deee25f83722d3a.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/c98a1b420b2b141618ea4112fbffdab8751348ee.jpg",
+      "animated": true
+    },
+    {
       "id": "4093766",
       "appid": 3421740,
       "name": "Cat On Yellow",
@@ -117,6 +157,33 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/37709a33820f4c64a5b279e075b8b68ef422837e.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/8875a96de951bb3d83544f87d1796f2313d80c96.jpg",
+      "animated": true
+    },
+    {
+      "id": "4094904",
+      "appid": 3219630,
+      "name": "Rabbit Glow",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/e09b053f308b14dba0a9ec58a7c7f2f5c4f4bd5b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/d1a55a8b27a0626cf82accfaad5c188577dcffdb.jpg",
+      "animated": true
+    },
+    {
+      "id": "4094903",
+      "appid": 3219630,
+      "name": "Pumpkin",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/84881d3b3436770da3b0d5be641d2c4c1db83f09.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/7061a215b5f91bb3d88e3b9179bfcec7d44a2038.jpg",
+      "animated": true
+    },
+    {
+      "id": "4094902",
+      "appid": 3219630,
+      "name": "Michael",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/afc1ecca13c6a1b817d36904802d06bd48289c8b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/b7378477192ea09f9fba46c489bde0a1c5ded990.jpg",
       "animated": true
     },
     {

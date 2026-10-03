@@ -2,15 +2,25 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2107,
-    "saved_count": 2107,
+    "total_count": 2109,
+    "saved_count": 2109,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-02T09:54:48.974657+00:00",
-    "next_cursor": "AoJ4pfmSl5kDUZzKAQ=="
+    "updated_at": "2026-10-03T09:16:56.476767+00:00",
+    "next_cursor": "AoJw3NPTnZkDUKnLAQ=="
   },
   "data": [
+    {
+      "id": "4095010",
+      "appid": 4951590,
+      "name": "Under Observation",
+      "description": "Keep an eye on your composure.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/800258e02139e99ef7783e8a97b6df49dbcac7cf.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/27920898d7b7d14e9ba9b26291c9329197f6e589.png",
+      "animated": true
+    },
     {
       "id": "4093772",
       "appid": 3421740,
@@ -90,6 +100,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/b40c62c67d56e5773eccaf8892708d9b6bc59d73.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/3aaf805b58e470b2619ebaf3ef163b72f2d70f8e.png",
+      "animated": true
+    },
+    {
+      "id": "4094901",
+      "appid": 3219630,
+      "name": "Shape Jump",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/9e6979de1c9759bbaa8f452ed2b224089b06f81a.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/a20642b12947353bcb86f350bdb8cbcb3cdb5905.png",
       "animated": true
     },
     {

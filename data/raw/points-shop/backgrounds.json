@@ -2,15 +2,49 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63751,
-    "saved_count": 63751,
+    "total_count": 63765,
+    "saved_count": 63765,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-02T09:54:47.776649+00:00",
-    "next_cursor": "AoJ4gYOToZ8DVrSiDQ=="
+    "updated_at": "2026-10-03T09:16:55.223452+00:00",
+    "next_cursor": "AoJ48Km/h6ADXYbFDw=="
   },
   "data": [
+    {
+      "id": "4095022",
+      "appid": 2473070,
+      "name": "Alien Night Camp",
+      "description": "A warm mug, a crackling fire, and a sky full of distant worlds. Even at the edge of the galaxy, a quiet break with friends feels like home.\r\nArtwork by ChatGPT.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2473070/a9e8b8048c3e12ce57d7ac4da2c59ad5838477de.jpg"
+    },
+    {
+      "id": "4095021",
+      "appid": 2473070,
+      "name": "Midnight Forest",
+      "description": "Fireflies drift across the quiet pond as three friends settle in for the night. Between soft moss and sleepy mushrooms, there’s a cozy little spot waiting for you.\r\nArtwork by ChatGPT.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2473070/f8a5ca2a6554fcd00df987fb058037c618c95717.jpg"
+    },
+    {
+      "id": "4095023",
+      "appid": 2473070,
+      "name": "Cavern Council",
+      "description": "Deep beneath the earth, a little blue light glimmers. Old friends gather, whisper plans, and enjoy a peaceful moment between adventures.\r\nArtwork by ChatGPT.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2473070/d9f967405437c075c5b060d8f4d75fdc3457a337.jpg"
+    },
+    {
+      "id": "4094896",
+      "appid": 3219630,
+      "name": "Welcome Home",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/31b14cae64ef35c9bc8fb931fc79ace8fa242b89.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/955c04adde426165271022213c55b45363dc3be9.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/df952455ac5fc14b8acafe550a288bc6b6a7025f.mp4",
+      "animated": true
+    },
     {
       "id": "4094012",
       "appid": 5308810,
@@ -72,6 +106,17 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2965680/9d82e42ad566f52317433ad8c58654bc892bce06.jpg"
     },
     {
+      "id": "4095008",
+      "appid": 4951590,
+      "name": "After Hours in Motion",
+      "description": "A quiet moment in the gym.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/6627d2bc1cc8f404014191f9502b390e310a90a4.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/a4197a17157490df0fa38d4eed9aa736a91370f0.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/25e9aa82cf817d04abfe367e2d6891ae1d1a2bb5.mp4",
+      "animated": true
+    },
+    {
       "id": "4094522",
       "appid": 2965680,
       "name": "Antonio",
@@ -98,6 +143,30 @@
       "name": "The Adventurer",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3729550/fb0b0f93a0cde7e7cb29feaff4a622d8de51a012.jpg"
+    },
+    {
+      "id": "4094577",
+      "appid": 5113530,
+      "name": "Neon Inventory",
+      "description": "Behind the cool glow, every gadget has found its place.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5113530/eec7919c14dc2a5d64ddda8e104b2e9d1c582a51.jpg"
+    },
+    {
+      "id": "4094575",
+      "appid": 5113530,
+      "name": "After the Last Customer",
+      "description": "The shutters rest, the lights soften, and the mall finally takes a breath.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5113530/a849748d17b2ecd09885d7c31c420061e8694b84.jpg"
+    },
+    {
+      "id": "4094576",
+      "appid": 5113530,
+      "name": "Midnight on the Shelves",
+      "description": "Warm lamplight, quiet aisles, and a thousand stories waiting for morning.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5113530/3c893e4833efb6d87b3b8408a527f8266312fcaf.jpg"
     },
     {
       "id": "4094356",
@@ -279,6 +348,30 @@
       "name": "Gorilla",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1890310/ce48871652b129e56e260abb66d51993aea32a26.jpg"
+    },
+    {
+      "id": "4095002",
+      "appid": 4951590,
+      "name": "Under Suspicion",
+      "description": "Two chairs and a recorder await your explanation.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/c83419a3219c99856d427dc90df43a712fd9c4b5.jpg"
+    },
+    {
+      "id": "4095001",
+      "appid": 4951590,
+      "name": "One Quiet Scoop",
+      "description": "A quiet moment between room checks.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/4c1b9e267829aa5d31957390ac472004c4cbba6d.jpg"
+    },
+    {
+      "id": "4095000",
+      "appid": 4951590,
+      "name": "After Hours",
+      "description": "The treadmill lane is finally quiet.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/cb9746f3c3a638e8aad76f07bb1c6213b368ede7.jpg"
     },
     {
       "id": "4092356",
@@ -896,6 +989,36 @@
       "name": "Drunken Rogue Peddler",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2836990/b2b209918bf0a626f4c278653bde22fc43a626d5.jpg"
+    },
+    {
+      "id": "4094894",
+      "appid": 3219630,
+      "name": "Now You See Me",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/47e860f1c123e941184acaa00b318c7d55de8775.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/892f5b805bd473854a3ad0b1755bb4aa6dea13e1.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/953c62bf6ad005d7c2c4b35019d6adc215fb037d.mp4",
+      "animated": true
+    },
+    {
+      "id": "4094895",
+      "appid": 3219630,
+      "name": "Wallace House",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/924cca7d98fe13a9b0ba1b907614bd434907f98a.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/f0226d454088996b7abc530ec9af4a209bf607dc.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/80a40465622da24a7e11aac0f1c53ec9a697972c.mp4",
+      "animated": true
+    },
+    {
+      "id": "4094893",
+      "appid": 3219630,
+      "name": "He Is The Darkness",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/c00567eec008b0dafb07800dbb731bbcf5828795.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/c704def4ce090fcf1d35a9543f436959c32f6522.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/9ef804aa38452b3660021a0fb700e18c9b9f5d9c.mp4",
+      "animated": true
     },
     {
       "id": "4088249",

@@ -2,15 +2,36 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1288,
-    "saved_count": 1288,
+    "total_count": 1293,
+    "saved_count": 1293,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-02T09:54:49.265654+00:00",
-    "next_cursor": "AoJ49/e835EDU56ZAQ=="
+    "updated_at": "2026-10-03T09:16:56.861128+00:00",
+    "next_cursor": "AoJw97CE7pEDV/GXAQ=="
   },
   "data": [
+    {
+      "id": "4094900",
+      "appid": 3219630,
+      "name": "Welcome Home",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/212df8de6aedbf22739dad919e5cbb7215ae2a84.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/ef538743acfa7b0aafbc1fb24a986a8c39f31fb2.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/327cfc18d82705e44b9b8896af5fd6bbec3b90f1.mp4",
+      "animated": true
+    },
+    {
+      "id": "4095009",
+      "appid": 4951590,
+      "name": "Quiet Scoop",
+      "description": "A gentle pause between room checks.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/b311a4f48ad0c34904db3020cb2e41269a8bc415.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/ce195ed4ef2380e83572775b8c5e7505aa51336d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/1ec4f26f921eb92022e05e42b3c09a039b46b461.mp4",
+      "animated": true
+    },
     {
       "id": "4093756",
       "appid": 3421740,
@@ -59,6 +80,36 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/bf9174e1d30f1fbfca8f61674a37dd48cd7eec30.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/ab5a8c9850c4b9fa9d5f8c96ab2cae97de5f277f.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/31794d163521418ee94b98b57c3ebfcee2a3059b.mp4",
+      "animated": true
+    },
+    {
+      "id": "4094899",
+      "appid": 3219630,
+      "name": "Wallace House",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/862a5d0cf4eeb982f38e12ec749a4c2c7a485342.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/619806b67fd1d9a1970eabb77294c0a089c16f4a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/466485b5e098fa72a2fce0ead499a486da26684c.mp4",
+      "animated": true
+    },
+    {
+      "id": "4094898",
+      "appid": 3219630,
+      "name": "Now You See Me",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/1f8c049fca7fd78f11c31168c7c290e5fa1fed74.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/4a6e874cbddb5ece5fd1ed0db4321225f757a024.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/5599c27ac5b192fa140f5b070fb666051b217134.mp4",
+      "animated": true
+    },
+    {
+      "id": "4094897",
+      "appid": 3219630,
+      "name": "He Is The Darkness",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/ee8f0aac8aaf25d5ec95765684b7aa8250ffd2da.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/c06ca01425a6f9e32b402f028204fd28b42a0da1.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/56ca7618b95c7fb91c6f3213f445be2ce6a10117.mp4",
       "animated": true
     },
     {
