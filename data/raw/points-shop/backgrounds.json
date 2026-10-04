@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63765,
-    "saved_count": 63765,
+    "total_count": 63778,
+    "saved_count": 63778,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-03T09:16:55.223452+00:00",
-    "next_cursor": "AoJ48Km/h6ADXYbFDw=="
+    "updated_at": "2026-10-04T09:56:29.725744+00:00",
+    "next_cursor": "AoJ41M/kiqADXebEDw=="
   },
   "data": [
     {
@@ -78,6 +78,37 @@
       "tiled": true
     },
     {
+      "id": "4095350",
+      "appid": 2555430,
+      "name": "Tradesman & Squad",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/b4f076e7e5892e84419de9dbda917bccfe813acd.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/a5143a54324aa3e449b1a2ba8b65dedee17ab497.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/e6eb37eb011153fab0aaf0b934f31b67eb6e1f32.mp4",
+      "animated": true
+    },
+    {
+      "id": "4095335",
+      "appid": 2555430,
+      "name": "Tradesman & Friends",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/7c1857b2c352afc7082741bf171767c7bd6e8c3b.jpg"
+    },
+    {
+      "id": "4095334",
+      "appid": 2555430,
+      "name": "Tradesman & Guardian",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/ee7cb9f66b66bb7cd0982613e7770cb9125b89d8.jpg"
+    },
+    {
+      "id": "4095333",
+      "appid": 2555430,
+      "name": "Tradesman & Jan",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/09f9590c4ecf139735b990eb0c98c3be17c6ac86.jpg"
+    },
+    {
       "id": "4094523",
       "appid": 2965680,
       "name": "Raphael",
@@ -122,6 +153,27 @@
       "name": "Antonio",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2965680/453b061e389c8caadec5cd2e0a2c54ca55e095a7.jpg"
+    },
+    {
+      "id": "4095564",
+      "appid": 5080400,
+      "name": "Garage",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5080400/f6fa40e30f30b747710f8fa4498ab0b26b32c8ae.jpg"
+    },
+    {
+      "id": "4095563",
+      "appid": 5080400,
+      "name": "ChequeredFlag",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5080400/f03f7653ffac478e66b8befe779d76bb09c88a43.jpg"
+    },
+    {
+      "id": "4095562",
+      "appid": 5080400,
+      "name": "Race Track",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5080400/eb7d46ffc52e6afdd980925568628161e58c439b.jpg"
     },
     {
       "id": "4094076",
@@ -438,6 +490,60 @@
       "name": "Meeples",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4353350/24e67c00762ad82e6e3a139ca8e0f9b69801a33c.jpg"
+    },
+    {
+      "id": "4095118",
+      "appid": 4539530,
+      "name": "Void Twirl",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/0ba7e1a6283cbc1ce1b1ecc09eff50182d33dfc4.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/cfe899303768f442053f9718a43845ea38cfa0f8.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/a495377610c7f787c4920908f426ed7c8d1d5925.mp4",
+      "animated": true
+    },
+    {
+      "id": "4095117",
+      "appid": 4539530,
+      "name": "Starry Disco",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/5a40f4ab6e645c1135e30526bbb82d2e6b3c1cfe.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/3d2c600e9f200ea6d729be7a9d5cdb884816326d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/a229374225e7ebee26146dc57aa874389cb931e4.mp4",
+      "animated": true
+    },
+    {
+      "id": "4095116",
+      "appid": 4539530,
+      "name": "Firefly Heather",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/379a29f7c369c021ab3cf7d98e443519c399f1af.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/dbcaafc5827e5e048f364889bdecf9667afa3a9a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/bb36cb6f8da66c97591cfa6deeca523eab78f5d0.mp4",
+      "animated": true
+    },
+    {
+      "id": "4095103",
+      "appid": 4539530,
+      "name": "Snowy Night",
+      "description": "Snow falls softly over a sleeping field. The cats are out anyway - somebody has to guard the snowdrifts.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/b0f1775fd594513aa0d52ce7959b9876311833f1.jpg"
+    },
+    {
+      "id": "4095102",
+      "appid": 4539530,
+      "name": "Autumn Dusk",
+      "description": "The field turns rust and shadow as the sun goes down. Two cats hide in the dry grass, waiting for the first star.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/682042db83a6abf001d5d44c688539fb6bb1ad38.jpg"
+    },
+    {
+      "id": "4095101",
+      "appid": 4539530,
+      "name": "Firefly Meadow",
+      "description": "Night settles over the meadow. Fireflies drift through the grass while two cats wait for the perfect shot.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/6c567d40cd22ad54cc0a3a267e332e727c88934b.jpg"
     },
     {
       "id": "4091800",

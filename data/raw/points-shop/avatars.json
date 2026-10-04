@@ -2,15 +2,33 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3179,
-    "saved_count": 3179,
+    "total_count": 3186,
+    "saved_count": 3186,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-03T09:16:56.098122+00:00",
-    "next_cursor": "AoJw3ovGmpsDW+zUAQ=="
+    "updated_at": "2026-10-04T09:56:30.466770+00:00",
+    "next_cursor": "AoJwjsa/opsDUZTXAQ=="
   },
   "data": [
+    {
+      "id": "4095115",
+      "appid": 4539530,
+      "name": "Nicole's Emotions",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/0669c0478d5826400011f681cc2473330756152c.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/161315065923c310a8984d58f21f30f0010119aa.jpg",
+      "animated": true
+    },
+    {
+      "id": "4095114",
+      "appid": 4539530,
+      "name": "Nyan Space",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/11cf7ccde580a95e9a98d8abf4ba192339ecb51f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/72428cfe1dd41786c8eb7beb14bd6d89252d5b0a.jpg",
+      "animated": true
+    },
     {
       "id": "4093969",
       "appid": 2280520,
@@ -115,6 +133,15 @@
       "animated": true
     },
     {
+      "id": "4095113",
+      "appid": 4539530,
+      "name": "Black Cat Blink",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/0f68626cb41c3ec1dd91522210210b937f8a08a7.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/83777e8decf9fc9f1bd7d11564ad050d64f676ca.jpg",
+      "animated": true
+    },
+    {
       "id": "4093766",
       "appid": 3421740,
       "name": "Cat On Yellow",
@@ -157,6 +184,42 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/37709a33820f4c64a5b279e075b8b68ef422837e.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/8875a96de951bb3d83544f87d1796f2313d80c96.jpg",
+      "animated": true
+    },
+    {
+      "id": "4095345",
+      "appid": 2555430,
+      "name": "Rombus The Cat",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/7513fdf94f7da83e9810a56bb44443d649cd4abc.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/faaeb4d80844525a7e1e95a836f24ac28eddb7b8.jpg",
+      "animated": true
+    },
+    {
+      "id": "4095344",
+      "appid": 2555430,
+      "name": "Gigatradesman",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/888ae6e79c79e57659d54aa154f94536cd50f5a0.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/712fa1dfee5d7a80c54aa5f72949683670a8a529.jpg",
+      "animated": true
+    },
+    {
+      "id": "4095343",
+      "appid": 2555430,
+      "name": "Ernest",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/86480e1f0428c548e1336237fcc27a08831408c7.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/22e82cad55ea5b29b35f8906db32215fcbd32af0.jpg",
+      "animated": true
+    },
+    {
+      "id": "4095342",
+      "appid": 2555430,
+      "name": "Dark knight",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/d359f6c889b48e18b31d079f9314b85c3b2093bf.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/2ec37b61b56e4d5f9d8683a16b50eb1c6e86278b.jpg",
       "animated": true
     },
     {

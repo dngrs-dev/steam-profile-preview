@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2109,
-    "saved_count": 2109,
+    "total_count": 2116,
+    "saved_count": 2116,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-03T09:16:56.476767+00:00",
-    "next_cursor": "AoJw3NPTnZkDUKnLAQ=="
+    "updated_at": "2026-10-04T09:56:30.799634+00:00",
+    "next_cursor": "AoJ4vrLmp5kDVqnLAQ=="
   },
   "data": [
     {
@@ -19,6 +19,33 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/800258e02139e99ef7783e8a97b6df49dbcac7cf.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/27920898d7b7d14e9ba9b26291c9329197f6e589.png",
+      "animated": true
+    },
+    {
+      "id": "4095112",
+      "appid": 4539530,
+      "name": "Cosmic Planets",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/79371a04545cb5971df791897825193faff8243a.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/1bf3eccde715aec44de37bef30df908932c24b65.png",
+      "animated": true
+    },
+    {
+      "id": "4095111",
+      "appid": 4539530,
+      "name": "Meadow Butterflies",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/602ea4c5cf3237390163e46af31d867c4481255c.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/3b90e895307d689210fd30b1c0d53bcd38d481f2.png",
+      "animated": true
+    },
+    {
+      "id": "4095110",
+      "appid": 4539530,
+      "name": "Polaroid Walk",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/217eb47f998671395a2a77f555cead0f7b7716a3.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/af57359e82c83ab80f935280c1c82f7587b4994a.png",
       "animated": true
     },
     {
@@ -82,6 +109,42 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/ce1f68fea6e948a113fac38cae9132ff1cc97be2.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/b0e0be3b8b0fbb8f7501da4700c5440494181a85.png",
+      "animated": true
+    },
+    {
+      "id": "4095349",
+      "appid": 2555430,
+      "name": "Wasteland",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/7e28024ed0c80f9d21f8f6bbf9a3b6c68c40c561.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/44e2146cd9b4dd1cf6a28f4fa2a267516df385e6.png",
+      "animated": true
+    },
+    {
+      "id": "4095348",
+      "appid": 2555430,
+      "name": "Snowfall",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/999e3cfaa136ec0fd9a67fea994462ef5d60af2d.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/947ba9288b61f3e565304cdc306a819c010d91ae.png",
+      "animated": true
+    },
+    {
+      "id": "4095347",
+      "appid": 2555430,
+      "name": "Graveyard",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/88c2947e69aa95568ba0c706fb7142877f06cabc.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/24b93c895441b1bc949ca864cb9657ca2ca3433f.png",
+      "animated": true
+    },
+    {
+      "id": "4095346",
+      "appid": 2555430,
+      "name": "Berezki",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/c4232ff4d14d13f1b63a9e8166872188fcf61098.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/de672449dc8c2f29f42d28ec2d80f0c8c56420b4.png",
       "animated": true
     },
     {

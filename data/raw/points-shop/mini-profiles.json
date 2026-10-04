@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1293,
-    "saved_count": 1293,
+    "total_count": 1297,
+    "saved_count": 1297,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-03T09:16:56.861128+00:00",
-    "next_cursor": "AoJw97CE7pEDV/GXAQ=="
+    "updated_at": "2026-10-04T09:56:31.019465+00:00",
+    "next_cursor": "AoJw1auU/ZEDWaKYAQ=="
   },
   "data": [
     {
@@ -53,6 +53,36 @@
       "animated": true
     },
     {
+      "id": "4095121",
+      "appid": 4539530,
+      "name": "Void Twirl",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/5370c3c0f50e14f59da374ad1243e4a33e7a63e7.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/cc3a06ad88c5eb7f40793625587e9eee99293b52.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/c768ad419514975e540fb2733d01d24a8ec277a7.mp4",
+      "animated": true
+    },
+    {
+      "id": "4095120",
+      "appid": 4539530,
+      "name": "Starry Disco",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/6b2a1a530f1facba08a7dadb537729e32b0bfd54.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/fc9adc4dc0e2e211defe078964e76697c3bf9dd4.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/cfa3723a8e8b3a838692033fbd0ed713de36e260.mp4",
+      "animated": true
+    },
+    {
+      "id": "4095119",
+      "appid": 4539530,
+      "name": "Firefly Heather",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/edc0e6d09660eb2f44b57fb2ee705d51420eaea7.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/f6494a5d0cee80185c003fdcfbc32f927db1a120.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4539530/d115d452609af7ec2b2c346f21843b11f04d634c.mp4",
+      "animated": true
+    },
+    {
       "id": "4093758",
       "appid": 3421740,
       "name": "Sparkly Night",
@@ -60,6 +90,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/d20193b20a0e4d19e3d8aa648c7a8e634414df13.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/e2738a65c0a1eb78098e8bf11cc84711557d528d.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/95b8251df5005f423e769434992e3fe3be618f70.mp4",
+      "animated": true
+    },
+    {
+      "id": "4095351",
+      "appid": 2555430,
+      "name": "Tradesman's Minimus",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/2537cef882467f4a27724246098ea3cb75770422.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/0aafaaea783c8329eb0c1fa8f1f2b15fef51ee63.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/1d1d89485453c959d250005ffe2c5443dcc92020.mp4",
       "animated": true
     },
     {
