@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63778,
-    "saved_count": 63778,
+    "total_count": 63783,
+    "saved_count": 63783,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-04T09:56:29.725744+00:00",
-    "next_cursor": "AoJ41M/kiqADXebEDw=="
+    "updated_at": "2026-10-05T10:39:25.136361+00:00",
+    "next_cursor": "AoJw6ZWn65cDX83JAQ=="
   },
   "data": [
     {
@@ -853,6 +853,22 @@
       "description": "At the far end of the hall, someone is standing still.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3106510/596bc681d310670aeaf31398d8ef7d60b8ed1990.jpg"
+    },
+    {
+      "id": "4090197",
+      "appid": 3106510,
+      "name": "Corridor",
+      "description": "The ninth floor, long after checkout.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3106510/6405ff57ebf95a98182a24f41c27bd81c41a35a5.jpg"
+    },
+    {
+      "id": "4090198",
+      "appid": 3106510,
+      "name": "Going Up",
+      "description": "The doors are open. They are always open.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3106510/8303de69475959823a73400ae2e13202ff102d72.jpg"
     },
     {
       "id": "4089602",
@@ -39521,6 +39537,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1263950/33efa73e582993f87e544d4774e53424ddcb14fe.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1263950/9394e4bf0c98d266e30520853a74c084e12293e0.webm",
       "animated": true
+    },
+    {
+      "id": "4095595",
+      "appid": 3098890,
+      "name": "The Mining",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3098890/a1cb75f53ea856373c04af2bf2151ada5e58fe66.jpg"
+    },
+    {
+      "id": "4095594",
+      "appid": 3098890,
+      "name": "The View",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3098890/74aa57ebd3729e5ae5dbeedc0a210883516ac394.jpg"
+    },
+    {
+      "id": "4095593",
+      "appid": 3098890,
+      "name": "The Forge",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3098890/41e5cc7ae41ff4ce4a5215b01f4b332e4d1ae44d.jpg"
     },
     {
       "id": "399625",
