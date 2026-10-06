@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63783,
-    "saved_count": 63783,
+    "total_count": 63805,
+    "saved_count": 63805,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-05T10:39:25.136361+00:00",
-    "next_cursor": "AoJw6ZWn65cDX83JAQ=="
+    "updated_at": "2026-10-06T10:32:38.190735+00:00",
+    "next_cursor": "AoJ4qJuQmZwDVfHaAQ=="
   },
   "data": [
     {
@@ -107,6 +107,17 @@
       "name": "Tradesman & Jan",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/09f9590c4ecf139735b990eb0c98c3be17c6ac86.jpg"
+    },
+    {
+      "id": "4096475",
+      "appid": 1416050,
+      "name": "Camp Beneath the Moon",
+      "description": "Settle in by the campfire beneath a moonlit sky, where Shovel Knight rests before the next descent into the well.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/963ca4f804feda271aa73f2d3235ebfe2aec48ef.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/6e1948df6af4468a888e8cad650d3ee0375539b5.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/11b686808734af63894c121b30352152d7810ded.mp4",
+      "animated": true
     },
     {
       "id": "4094523",
@@ -5066,6 +5077,17 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1883840/95be38986a6e1dd902321cdd1d044439d5e499f3.jpg"
     },
     {
+      "id": "4096480",
+      "appid": 1416050,
+      "name": "Endless Descent",
+      "description": "Shovel Knight plunges ever deeper into the twisting depths below.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/ca9e36c7980a5a8dcb5ba83a0e18336b44c1f6c7.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/79704777634625b31c440d12b2b3957552bfa435.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/5dd94ebc22a395b87d0a45f90943b336a0294e4e.mp4",
+      "animated": true
+    },
+    {
       "id": "4082735",
       "appid": 4027450,
       "name": "Torneko＆Dragon",
@@ -6523,6 +6545,14 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3534790/e01a8856fa3e8d1fa3a75c6dea968cf27d47a832.jpg"
     },
     {
+      "id": "4096478",
+      "appid": 1416050,
+      "name": "Stained Glass",
+      "description": "Purple light spills through towering stained glass, casting the depths in a quiet, fateful glow.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/cee1bb7dbebca41dcb7a18ccefab7e672825d325.jpg"
+    },
+    {
       "id": "3895157",
       "appid": 3534790,
       "name": "Spooky",
@@ -6909,6 +6939,46 @@
       "name": "Emi - Hop on Board!",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2524850/ac7c78942bcffc42ba59bec0b5c9b149f19cdee4.jpg"
+    },
+    {
+      "id": "4096485",
+      "appid": 1416050,
+      "name": "Grub Pit Gallop",
+      "description": "Deep in the Grub Pit, Shovel Knight pushes through a nest of hungry bugs and burrowing creatures.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/736a1261d6adc7899acdac67eb1d633f6c35befe.jpg"
+    },
+    {
+      "id": "4096486",
+      "appid": 1416050,
+      "name": "Knights of the Depths",
+      "description": "Shovel Knight and the many knights below gather in the depths, where every descent brings a new challenge.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/89314f327e00a7c888cda11dd341028c2cc9e85f.jpg"
+    },
+    {
+      "id": "4096479",
+      "appid": 1416050,
+      "name": "Hexcavator Sigils",
+      "description": "The marks of Drill Knight’s crew (and Shovel Knight!?) line the walls in a repeating underground pattern. Wherever the Hexcavators dig, trouble is never far behind.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/1fcc40fa233cae3a88a282b3d50e97d7d79885cc.jpg"
+    },
+    {
+      "id": "4096488",
+      "appid": 1416050,
+      "name": "Drill Knight's Castle",
+      "description": "At the gates of Drill Knight’s Castle, Shovel Knight and the Hexcavators close in on their final showdown.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/7a7f031aac71bb25b46fbc9ad3f0a90efbe15913.jpg"
+    },
+    {
+      "id": "4096487",
+      "appid": 1416050,
+      "name": "Mushroom Mines",
+      "description": "Shovel Knight descends into the Mushroom Mines, where strange fungi and lurking foes crowd the tunnels.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/579ea92695bc514db50e2d2f00cf2c75c499048d.jpg"
     },
     {
       "id": "3793878",
@@ -13338,6 +13408,30 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2352050/e8c0a2c594d651eef649722312493771695a8cbd.jpg"
     },
     {
+      "id": "4096612",
+      "appid": 2963240,
+      "name": "Taiga Cliffs",
+      "description": "Beautifully harsh landscapes, rebuilt aboard the Generation Ship as their Earth-bound counterparts dwindled.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2963240/a86915e4d92f43b5affee7b45753f766b665fa9b.jpg"
+    },
+    {
+      "id": "4096610",
+      "appid": 2963240,
+      "name": "Space Gallery",
+      "description": "A public space for crew to gather and contemplate their journey through the cosmos.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2963240/edbfc00aae32bfdfb19771a184e2fbe2eb7d8eeb.jpg"
+    },
+    {
+      "id": "4096611",
+      "appid": 2963240,
+      "name": "Grassland meadows",
+      "description": "Temperate areas with a gentle breeze, popular amongst crew who feel uneasy within the vast darkness of space.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2963240/1da10f854b987f9d03d1cf2c617c8e8beaa2d0fe.jpg"
+    },
+    {
       "id": "1691581",
       "appid": 1924070,
       "name": "Classroom",
@@ -16998,6 +17092,27 @@
       "name": "The Infection Spreads",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3954580/207ceb237c24df36fe933a626fe40348e865f876.jpg"
+    },
+    {
+      "id": "4096278",
+      "appid": 3043580,
+      "name": "Twig",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3043580/387d2d29d0d0b92345b4e37851999aa59e97f88b.jpg"
+    },
+    {
+      "id": "4096277",
+      "appid": 3043580,
+      "name": "The Forgotten Lighthouse",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3043580/d3ef0a678273e1eec30cee992cf68312a73aca8a.jpg"
+    },
+    {
+      "id": "4096272",
+      "appid": 3043580,
+      "name": "The Many Eyed Tree",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3043580/40997e11b3c82af31fa9ac50fa533c762c92e5ad.jpg"
     },
     {
       "id": "769582",
@@ -20721,6 +20836,62 @@
       "name": "NUTMEG! Match Day Background",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3590560/4a6cde7cbf3b6b8290b183acb428bd36beb2df32.jpg"
+    },
+    {
+      "id": "4096157",
+      "appid": 2738230,
+      "name": "Working Late",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2738230/cc08c8b8d3c29c01cd3803f1aa923b63adad7a03.jpg"
+    },
+    {
+      "id": "4096162",
+      "appid": 2738230,
+      "name": "Waterworks",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2738230/57c6f83ee4367cfdef5721a2cdb190829619fc16.jpg"
+    },
+    {
+      "id": "4096163",
+      "appid": 2738230,
+      "name": "Showroom",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2738230/ec2e48f93f777738ae5bdaa922a1129c226c24ab.jpg"
+    },
+    {
+      "id": "4096160",
+      "appid": 2738230,
+      "name": "Quiet Factory",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2738230/0ff9a3a797430c0e7a8e255461814974774c34ea.jpg"
+    },
+    {
+      "id": "4096156",
+      "appid": 2738230,
+      "name": "Patient Inventor",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2738230/372b5bb94d6c3a1160e25b9ac1db5689cc919b0d.jpg"
+    },
+    {
+      "id": "4096158",
+      "appid": 2738230,
+      "name": "Equine Inspiration",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2738230/862591dbe0635a118c39543e275180488eee6ff7.jpg"
+    },
+    {
+      "id": "4096159",
+      "appid": 2738230,
+      "name": "Brass and Copper",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2738230/e5c4ffcf225fd56d491602684138b96b9a48ad38.jpg"
+    },
+    {
+      "id": "4096161",
+      "appid": 2738230,
+      "name": "As in Egypt of Old So Today",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2738230/f66b8721297fbadf7eeddba3b4e1eb7a577890fb.jpg"
     },
     {
       "id": "451862",

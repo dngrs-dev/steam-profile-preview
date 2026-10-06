@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3186,
-    "saved_count": 3186,
+    "total_count": 3188,
+    "saved_count": 3188,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-04T09:56:30.466770+00:00",
-    "next_cursor": "AoJwjsa/opsDUZTXAQ=="
+    "updated_at": "2026-10-06T10:32:39.251502+00:00",
+    "next_cursor": "AoJ4h92/opsDVJTXAQ=="
   },
   "data": [
     {
@@ -940,6 +940,16 @@
       "animated": true
     },
     {
+      "id": "4096477",
+      "appid": 1416050,
+      "name": "Hoofman",
+      "description": "This fabulous equine merchant greets every delver with style, poise, and maybe even a quest or two.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/754ed3280fd35f72ce99c3d95872b332faac1e12.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/7f14655ffd8c29998eb7d03fb40c2d3de872fb70.jpg",
+      "animated": true
+    },
+    {
       "id": "4079490",
       "appid": 2350790,
       "name": "Puppet",
@@ -1127,6 +1137,16 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/135f9dbc40e6405a5d7ea1ff4e05c6e888187a72.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1041840/38b7c087dd2fc5defe80bab227491265bc38c45e.jpg",
+      "animated": true
+    },
+    {
+      "id": "4096476",
+      "appid": 1416050,
+      "name": "Lamp Lord",
+      "description": "A wicked wish-granter appears in a flash of magic and mischief from deep within the Well.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/6baee287918390649c24b00b04679b62e5623193.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/d1ee9d12bfcf694e564f6af6972f925c53b89b59.jpg",
       "animated": true
     },
     {

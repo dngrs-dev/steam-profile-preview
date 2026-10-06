@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1297,
-    "saved_count": 1297,
+    "total_count": 1300,
+    "saved_count": 1300,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-04T09:56:31.019465+00:00",
-    "next_cursor": "AoJw1auU/ZEDWaKYAQ=="
+    "updated_at": "2026-10-06T10:32:40.001108+00:00",
+    "next_cursor": "AoJ4jqDb/pEDXqCaAQ=="
   },
   "data": [
     {
@@ -487,6 +487,17 @@
       "animated": true
     },
     {
+      "id": "4096481",
+      "appid": 1416050,
+      "name": "Endless Descent",
+      "description": "Shovel Knight falls for a very long time. You'll never believe what happens when he reaches the bottom!",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/eb8747b2402d510ad5cb0739a580fe8c5b0f3214.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/055813f55656f73f0c2a472f7ceab7b5105eac85.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/6b047e36622723bbd0e156bd0ece0e4a69c44bd3.mp4",
+      "animated": true
+    },
+    {
       "id": "4066703",
       "appid": 4272270,
       "name": "Gentle wave mini profil anim [It's Chopping Time!]",
@@ -546,6 +557,28 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/174cb8b6360a876ec5505c192df351f30fb1aac6.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/203a767caf6502ef2fe5afdf1f277a90ba42a6c2.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2350790/bd844037ab7463bbca91eb76b53e7928065a8ba8.mp4",
+      "animated": true
+    },
+    {
+      "id": "4096489",
+      "appid": 1416050,
+      "name": "Shovel Knight Stands There",
+      "description": "Shovel Knight stands there at camp, just taking it all in I guess!",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/4005a0c0bc080db6c724925a9f01e0c7ea6b5ef0.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/1efa3373cb76335aab23fc319760c5836767628e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/bbee9554617983b9cf80998bb7745e387ac68f9d.mp4",
+      "animated": true
+    },
+    {
+      "id": "4096457",
+      "appid": 1416050,
+      "name": "Altius at Rest",
+      "description": "After a long day above the Well, Altius curls up at camp for a well-earned nap.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/e14fb5727788fc382b6a4d849fc5d63e4a93a049.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/749bb29692fe2146cc69aa3231e8b4acb447c07b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/dd80a2581255d9031735511f99728951ce5ab1b4.mp4",
       "animated": true
     },
     {

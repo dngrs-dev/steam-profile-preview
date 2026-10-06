@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2116,
-    "saved_count": 2116,
+    "total_count": 2119,
+    "saved_count": 2119,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-04T09:56:30.799634+00:00",
-    "next_cursor": "AoJ4vrLmp5kDVqnLAQ=="
+    "updated_at": "2026-10-06T10:32:39.638619+00:00",
+    "next_cursor": "AoJ4zuCvr5kDWdDKAQ=="
   },
   "data": [
     {
@@ -933,6 +933,36 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/22d71a413d998fda213e484b30c2d53b4ffcb2ee.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4162040/ee37dabd576d99f60dce15775b661642d33d8ee3.png",
+      "animated": true
+    },
+    {
+      "id": "4096484",
+      "appid": 1416050,
+      "name": "Mushroom Mines",
+      "description": "A profile frame inspired by the fungal tunnels and eerie growths of Shovel Knight Dig’s Mushroom Mines.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/d1cd4b5d5e3e0aea464c64368cf43d285541e86c.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/3e5802799b2e769a9aa08b66abd751697ec7d66f.png",
+      "animated": true
+    },
+    {
+      "id": "4096483",
+      "appid": 1416050,
+      "name": "Dialogue Box",
+      "description": "Frame your profile with a classic Shovel Knight Dig dialogue window.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/7fca04aea96234806ae0171622e9a4f78a2ed44c.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/3a7a713196dbcd7336d018b263a6e1422304e166.png",
+      "animated": true
+    },
+    {
+      "id": "4096482",
+      "appid": 1416050,
+      "name": "Spiked Passage",
+      "description": "Frame your profile with one of Shovel Knight Dig’s most perilous traps.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/692391cc508219b12427ae468e79420a1b10b275.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/2726698bc87bd85891f2086dbb4662cd77462bff.png",
       "animated": true
     },
     {
