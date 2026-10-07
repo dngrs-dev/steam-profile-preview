@@ -2,15 +2,36 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63805,
-    "saved_count": 63805,
+    "total_count": 63818,
+    "saved_count": 63818,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-06T10:32:38.190735+00:00",
-    "next_cursor": "AoJ4qJuQmZwDVfHaAQ=="
+    "updated_at": "2026-10-07T10:27:26.095637+00:00",
+    "next_cursor": "AoJ42eq3sNgCUP4T"
   },
   "data": [
+    {
+      "id": "4097358",
+      "appid": 2207100,
+      "name": "Sunset Over the Forgotten Ruins",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2207100/d6741ff95542ffab92b766c0d50e3f96cb1a6b7e.jpg"
+    },
+    {
+      "id": "4097360",
+      "appid": 2207100,
+      "name": "Sanctuary of the Great Tree",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2207100/533645482fdac7a4c1dfeb2a7ca6fd63709b45d5.jpg"
+    },
+    {
+      "id": "4097359",
+      "appid": 2207100,
+      "name": "Moonlit Ring of Ruins",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2207100/3ae0d2703b02dc1cd110de78086c8b8e23c6d5f0.jpg"
+    },
     {
       "id": "4095022",
       "appid": 2473070,
@@ -107,6 +128,27 @@
       "name": "Tradesman & Jan",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/09f9590c4ecf139735b990eb0c98c3be17c6ac86.jpg"
+    },
+    {
+      "id": "4097355",
+      "appid": 1854120,
+      "name": "Into the Abyss",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1854120/226baac71894691b1b6d7110f89cbc62f104fae9.jpg"
+    },
+    {
+      "id": "4097354",
+      "appid": 1854120,
+      "name": "Overgrown Ruins",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1854120/c9020fdd3088393c1a15709d4c524cb5face453c.jpg"
+    },
+    {
+      "id": "4097353",
+      "appid": 1854120,
+      "name": "The Forgotten Shrine",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1854120/9b32b321d3c1a02d978298495d037cd2f7443004.jpg"
     },
     {
       "id": "4096475",
@@ -64555,62 +64597,6 @@
       "name": "Glowing Torch",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2467810/c499c4a15f1c2604e16ce3124a8979e9b3a93e36.jpg"
-    },
-    {
-      "id": "329367",
-      "appid": 2479830,
-      "name": "Ridge",
-      "description": "Threads of conspiracy lead eastward, but the only road there goes through the Ridge. You are in for a tough journey through the snow-covered mountains.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/c4a2847747bc7fd4574a9a328a2cff4953c6bc49.jpg"
-    },
-    {
-      "id": "329363",
-      "appid": 2479830,
-      "name": "Graveyard",
-      "description": "Strange rumors have reached you that suspicious shadows are wandering the old graveyard. The graveyard keeper is terrified and begs for help with the looming disaster.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/c84dcc7f32b8a09c9c90244a398f7da79b39608f.jpg"
-    },
-    {
-      "id": "329364",
-      "appid": 2479830,
-      "name": "Mycelium",
-      "description": "Residents of the outskirts have reported an unprecedented mushroom harvest. Study this phenomenon, it might be connected to the research in the Laboratory.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/d51ea3d2792aeb9a3373eb8cf3bda1224b158e74.jpg"
-    },
-    {
-      "id": "329361",
-      "appid": 2479830,
-      "name": "Forest",
-      "description": "Once a peaceful forest has become a haven for bloodthirsty creatures. We must find the source of this evil and cleanse the area.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/e5aa1b63658a689fca24f4f3561be1e96813141a.jpg"
-    },
-    {
-      "id": "329362",
-      "appid": 2479830,
-      "name": "Laboratory",
-      "description": "The best scientists of Singoru gathered to solve the crop failure problem. They haven't sent any news for a long time. Investigate the matter.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/9033db462d35de33218802170aae384b109a430f.jpg"
-    },
-    {
-      "id": "329366",
-      "appid": 2479830,
-      "name": "Bran Castle",
-      "description": "Traces of conspiracy lead to Bran Castle. The owners of this place are particularly bloodthirsty and dangerous. It's time to shed light on the atrocities happening in Singoru.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/53a4d69ac69cb6f606fa52ac7c55abadaf7f46cb.jpg"
-    },
-    {
-      "id": "329365",
-      "appid": 2479830,
-      "name": "Dunes",
-      "description": "Traces of experiments lead to the Dunes. This place once housed a mighty empire, which perished in a cataclysm centuries ago.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/6375ddeec8dfd43f5a1a4a8662e7ab457709f6ad.jpg"
     },
     {
       "id": "333654",
@@ -204394,46 +204380,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/989550/301eddfb196753596b14d99b189345d235a27f76.jpg"
     },
     {
-      "id": "78039",
-      "appid": 1051200,
-      "name": "Glorkon’s World",
-      "description": "Population: 1 X 500,000 \r\nHistorical Fact: Was once a Orbs ‘R’ Us \r\nMotto: “What’s the deeeeal with clones?” - Jerry Clonefeld",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/8ce52826dbad76f6265b76c5da67bb5d89a29580.jpg"
-    },
-    {
-      "id": "78038",
-      "appid": 1051200,
-      "name": "Mix World",
-      "description": "Population: 2.9 billion and dying \r\nNumber One Export: Death\r\nMotto: “At least we’re not Detroit.”",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/b51f1b1bdfc7ca86c3da92e8728cfdccdcdc4e78.jpg"
-    },
-    {
-      "id": "78037",
-      "appid": 1051200,
-      "name": "Shroomia",
-      "description": "Population: It depends. Are we counting Rodger?\r\nInventions: Orange slices and casual Fridays\r\nMotto: “Let’s get naked!”",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/e3908572f01c731633a449b539e30a08a2c31d48.jpg"
-    },
-    {
-      "id": "78036",
-      "appid": 1051200,
-      "name": "Shleemy",
-      "description": "Population: More than 10 \r\nBird: The Shriveled Dinky Dinker \r\nMotto: “Why’d we pick this bird?”",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/acbf66c241e405d132f2526ed8bc2c16087f35c4.jpg"
-    },
-    {
-      "id": "78032",
-      "appid": 1051200,
-      "name": "Chairorpia",
-      "description": "Population: 5.6 billion dirty Chairorpians \r\nTree: The Chairy Blossom\r\nMotto: “Down in front.”",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/9896c951ed468ffc207a70903ff645c6755f6700.jpg"
-    },
-    {
       "id": "73284",
       "appid": 1083560,
       "name": "A Work-in-Progress Garage",
@@ -290414,14 +290360,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/454330/1fc609ffdf27a68d2c97e4d028c1bf3888015462.jpg"
     },
     {
-      "id": "46526",
-      "appid": 546170,
-      "name": "The Hammer of Purifying Flame",
-      "description": "The ultimate crafting tool of any Master of Gem Forge",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/f169c69df76f00f29ef797078b9b42b434dceaf5.jpg"
-    },
-    {
       "id": "90391",
       "appid": 455000,
       "name": "LOVE",
@@ -290436,30 +290374,6 @@
       "description": "Yue guang",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/455000/646fd545d571dfe593f0cb88be55de15e7cd28b1.JPG"
-    },
-    {
-      "id": "46506",
-      "appid": 546170,
-      "name": "The Forge of Vulcan",
-      "description": "Find legendary smithy of the god of fire",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/ca0a0d7ac22a154c85da48b05ca77ba571e5f168.jpg"
-    },
-    {
-      "id": "46432",
-      "appid": 546170,
-      "name": "The Royal Brilliant Recipe",
-      "description": "A recipe to craft a Royal Brilliant",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/39ad0aa5c4f3125a559bc78e8638d27e5dc88a55.jpg"
-    },
-    {
-      "id": "46471",
-      "appid": 546170,
-      "name": "The Perfect Ruby Recipe",
-      "description": "A recipe to craft a Perfect Ruby",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/a41e67787c14a437bdc02a5a9fecffea011caa60.jpg"
     },
     {
       "id": "97872",
@@ -316681,6 +316595,62 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/531640/3226c6782305bc1c7411c9644587020172ec07b1.jpg"
     },
     {
+      "id": "8142",
+      "appid": 293220,
+      "name": "Hostage Rescue",
+      "description": "Watch out for traps when saving the hostages!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/293220/81e058f09999670539d4f26e0fbd5358a6ce1816.jpg"
+    },
+    {
+      "id": "8137",
+      "appid": 293220,
+      "name": "WolfRun - Sniper Alert",
+      "description": "Keep your head down, boys!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/293220/2c98b709f7a53c99ffe33c3d1dde2b9db582405e.jpg"
+    },
+    {
+      "id": "8131",
+      "appid": 293220,
+      "name": "Stormy Night - Unaware",
+      "description": "Terrorist alert!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/293220/ea4f0952c8c6cd1974b105df4317eef9021e417b.jpg"
+    },
+    {
+      "id": "8127",
+      "appid": 293220,
+      "name": "Sismis - Hostage Hunt",
+      "description": "Looking for the hostages",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/293220/e76f4a993b5763c926263058314b0f94d9cd23e7.jpg"
+    },
+    {
+      "id": "8122",
+      "appid": 293220,
+      "name": "Temple - All clear!",
+      "description": "Move up men.  Clear!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/293220/b2b4e6450108c55d48afa54644c6d6b479bd90a8.jpg"
+    },
+    {
+      "id": "8119",
+      "appid": 293220,
+      "name": "Factory - Sneak attack",
+      "description": "Watch your six SOF!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/293220/5a034015171bc22c2a9cc14f1d4cb7f3ee04c991.jpg"
+    },
+    {
+      "id": "8116",
+      "appid": 293220,
+      "name": "WolfRun - Bomb Plant",
+      "description": "Can SOF recoup and stop the plant?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/293220/d9390ae86a8c1d6e2a7e65b0d76b6983ab574648.jpg"
+    },
+    {
       "id": "55530",
       "appid": 536320,
       "name": "Sunshine",
@@ -317057,6 +317027,134 @@
       "description": "unknown hostile organism",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/494600/ae5bbc087a04f63325274e3dcfab7316534e84de.jpg"
+    },
+    {
+      "id": "329367",
+      "appid": 2479830,
+      "name": "Ridge",
+      "description": "Threads of conspiracy lead eastward, but the only road there goes through the Ridge. You are in for a tough journey through the snow-covered mountains.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/c4a2847747bc7fd4574a9a328a2cff4953c6bc49.jpg"
+    },
+    {
+      "id": "329363",
+      "appid": 2479830,
+      "name": "Graveyard",
+      "description": "Strange rumors have reached you that suspicious shadows are wandering the old graveyard. The graveyard keeper is terrified and begs for help with the looming disaster.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/c84dcc7f32b8a09c9c90244a398f7da79b39608f.jpg"
+    },
+    {
+      "id": "329364",
+      "appid": 2479830,
+      "name": "Mycelium",
+      "description": "Residents of the outskirts have reported an unprecedented mushroom harvest. Study this phenomenon, it might be connected to the research in the Laboratory.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/d51ea3d2792aeb9a3373eb8cf3bda1224b158e74.jpg"
+    },
+    {
+      "id": "329361",
+      "appid": 2479830,
+      "name": "Forest",
+      "description": "Once a peaceful forest has become a haven for bloodthirsty creatures. We must find the source of this evil and cleanse the area.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/e5aa1b63658a689fca24f4f3561be1e96813141a.jpg"
+    },
+    {
+      "id": "329362",
+      "appid": 2479830,
+      "name": "Laboratory",
+      "description": "The best scientists of Singoru gathered to solve the crop failure problem. They haven't sent any news for a long time. Investigate the matter.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/9033db462d35de33218802170aae384b109a430f.jpg"
+    },
+    {
+      "id": "329366",
+      "appid": 2479830,
+      "name": "Bran Castle",
+      "description": "Traces of conspiracy lead to Bran Castle. The owners of this place are particularly bloodthirsty and dangerous. It's time to shed light on the atrocities happening in Singoru.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/53a4d69ac69cb6f606fa52ac7c55abadaf7f46cb.jpg"
+    },
+    {
+      "id": "329365",
+      "appid": 2479830,
+      "name": "Dunes",
+      "description": "Traces of experiments lead to the Dunes. This place once housed a mighty empire, which perished in a cataclysm centuries ago.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/6375ddeec8dfd43f5a1a4a8662e7ab457709f6ad.jpg"
+    },
+    {
+      "id": "78039",
+      "appid": 1051200,
+      "name": "Glorkon’s World",
+      "description": "Population: 1 X 500,000 \r\nHistorical Fact: Was once a Orbs ‘R’ Us \r\nMotto: “What’s the deeeeal with clones?” - Jerry Clonefeld",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/8ce52826dbad76f6265b76c5da67bb5d89a29580.jpg"
+    },
+    {
+      "id": "78038",
+      "appid": 1051200,
+      "name": "Mix World",
+      "description": "Population: 2.9 billion and dying \r\nNumber One Export: Death\r\nMotto: “At least we’re not Detroit.”",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/b51f1b1bdfc7ca86c3da92e8728cfdccdcdc4e78.jpg"
+    },
+    {
+      "id": "78037",
+      "appid": 1051200,
+      "name": "Shroomia",
+      "description": "Population: It depends. Are we counting Rodger?\r\nInventions: Orange slices and casual Fridays\r\nMotto: “Let’s get naked!”",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/e3908572f01c731633a449b539e30a08a2c31d48.jpg"
+    },
+    {
+      "id": "78036",
+      "appid": 1051200,
+      "name": "Shleemy",
+      "description": "Population: More than 10 \r\nBird: The Shriveled Dinky Dinker \r\nMotto: “Why’d we pick this bird?”",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/acbf66c241e405d132f2526ed8bc2c16087f35c4.jpg"
+    },
+    {
+      "id": "78032",
+      "appid": 1051200,
+      "name": "Chairorpia",
+      "description": "Population: 5.6 billion dirty Chairorpians \r\nTree: The Chairy Blossom\r\nMotto: “Down in front.”",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/9896c951ed468ffc207a70903ff645c6755f6700.jpg"
+    },
+    {
+      "id": "46526",
+      "appid": 546170,
+      "name": "The Hammer of Purifying Flame",
+      "description": "The ultimate crafting tool of any Master of Gem Forge",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/f169c69df76f00f29ef797078b9b42b434dceaf5.jpg"
+    },
+    {
+      "id": "46506",
+      "appid": 546170,
+      "name": "The Forge of Vulcan",
+      "description": "Find legendary smithy of the god of fire",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/ca0a0d7ac22a154c85da48b05ca77ba571e5f168.jpg"
+    },
+    {
+      "id": "46432",
+      "appid": 546170,
+      "name": "The Royal Brilliant Recipe",
+      "description": "A recipe to craft a Royal Brilliant",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/39ad0aa5c4f3125a559bc78e8638d27e5dc88a55.jpg"
+    },
+    {
+      "id": "46471",
+      "appid": 546170,
+      "name": "The Perfect Ruby Recipe",
+      "description": "A recipe to craft a Perfect Ruby",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/a41e67787c14a437bdc02a5a9fecffea011caa60.jpg"
     },
     {
       "id": "40954",
