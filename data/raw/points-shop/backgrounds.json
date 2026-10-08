@@ -2,15 +2,43 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63818,
-    "saved_count": 63818,
+    "total_count": 63833,
+    "saved_count": 63833,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-07T10:27:26.095637+00:00",
-    "next_cursor": "AoJ42eq3sNgCUP4T"
+    "updated_at": "2026-10-08T10:44:52.181129+00:00",
+    "next_cursor": "AoJ4qs7jjKADULDGDw=="
   },
   "data": [
+    {
+      "id": "4098071",
+      "appid": 3196850,
+      "name": "Las Vegas",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3196850/0c7d3b4bc19858486b122f04e1206c74d8e0e34f.jpg"
+    },
+    {
+      "id": "4098070",
+      "appid": 3196850,
+      "name": "San Francisco",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3196850/f1509ff14c5c9b504f37be092e4afeca57570ce4.jpg"
+    },
+    {
+      "id": "4098069",
+      "appid": 3196850,
+      "name": "Orlando",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3196850/3dbdf2273d005c04e6c8d843f24f9adb63b9724f.jpg"
+    },
+    {
+      "id": "4098085",
+      "appid": 3088670,
+      "name": "Lycoris",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3088670/1ed9df7b4fe1da39b91eaae9c336dff70662a1ce.jpg"
+    },
     {
       "id": "4097358",
       "appid": 2207100,
@@ -31,6 +59,20 @@
       "name": "Moonlit Ring of Ruins",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2207100/3ae0d2703b02dc1cd110de78086c8b8e23c6d5f0.jpg"
+    },
+    {
+      "id": "4098083",
+      "appid": 3088670,
+      "name": "Masks",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3088670/9c32bb9b43c3d680a978b21a3f53115c014cfa1d.jpg"
+    },
+    {
+      "id": "4098084",
+      "appid": 3088670,
+      "name": "Kitsune",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3088670/2159c1f48c0bb96f0074ae878def207e76d081d2.jpg"
     },
     {
       "id": "4095022",
@@ -55,6 +97,27 @@
       "description": "Deep beneath the earth, a little blue light glimmers. Old friends gather, whisper plans, and enjoy a peaceful moment between adventures.\r\nArtwork by ChatGPT.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2473070/d9f967405437c075c5b060d8f4d75fdc3457a337.jpg"
+    },
+    {
+      "id": "4097565",
+      "appid": 5204580,
+      "name": "esw_bg_c",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204580/5404474091fbe33e211759a13f68b76f6c89a3dd.jpg"
+    },
+    {
+      "id": "4097564",
+      "appid": 5204580,
+      "name": "esw_bg_b",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204580/6bc9f14f8f485a4072e08d94e5cafbc31c14e6ed.jpg"
+    },
+    {
+      "id": "4097563",
+      "appid": 5204580,
+      "name": "esw_bg_a",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204580/500d0742c2300cdb96eaf41bf56305d86454de3f.jpg"
     },
     {
       "id": "4094896",
@@ -160,6 +223,27 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/6e1948df6af4468a888e8cad650d3ee0375539b5.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1416050/11b686808734af63894c121b30352152d7810ded.mp4",
       "animated": true
+    },
+    {
+      "id": "4097548",
+      "appid": 5080420,
+      "name": "Throne Room",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5080420/2a71b58d2a1c86653cbe6f43aa1bd3cf94e95d69.jpg"
+    },
+    {
+      "id": "4097547",
+      "appid": 5080420,
+      "name": "Cave",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5080420/9bd7e57082e7fb93a9408dceebd41209cbc22086.jpg"
+    },
+    {
+      "id": "4097546",
+      "appid": 5080420,
+      "name": "Castle",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5080420/063461276aa92e10dc330caca4b0de9a7a09c1dd.jpg"
     },
     {
       "id": "4094523",
@@ -1803,6 +1887,30 @@
       "name": "The beginning of a wonderful day",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4249650/c4b1dfb9bad725061a6994936cd6d134d822799e.jpg"
+    },
+    {
+      "id": "4097521",
+      "appid": 1221950,
+      "name": "Madame Lux",
+      "description": "Mistress of light and shadow, magic and mischief.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1221950/3715e8b2a5acc3a39d263aa8025d57a6092e827d.jpg"
+    },
+    {
+      "id": "4097522",
+      "appid": 1221950,
+      "name": "Becca",
+      "description": "Underpaid, overworked bartender. The gal who gets you drunk.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1221950/9819b9ce10ea8a686486939589327da0f93e74e4.jpg"
+    },
+    {
+      "id": "4097523",
+      "appid": 1221950,
+      "name": "Maze",
+      "description": "Gentleman. Scholar. Con-artist.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1221950/948b67a8a123c162ea42d2bcb5095681e2ff4358.jpg"
     },
     {
       "id": "4086523",
