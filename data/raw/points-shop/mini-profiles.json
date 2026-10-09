@@ -2,15 +2,25 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1300,
-    "saved_count": 1300,
+    "total_count": 1301,
+    "saved_count": 1301,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-06T10:32:40.001108+00:00",
-    "next_cursor": "AoJ4jqDb/pEDXqCaAQ=="
+    "updated_at": "2026-10-09T10:43:55.175956+00:00",
+    "next_cursor": "AoJwotjb/pEDX6CaAQ=="
   },
   "data": [
+    {
+      "id": "4098453",
+      "appid": 3438100,
+      "name": "Candlelit Screen",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/d800f6718176b61809b1409b7b2cc17db10a628d.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/9a788b71e771d473093df38f7c9f42f5c58dcec5.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/f02cf184e4a19d0641061dc39e7a811b044b5993.mp4",
+      "animated": true
+    },
     {
       "id": "4094900",
       "appid": 3219630,

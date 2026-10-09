@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63833,
-    "saved_count": 63833,
+    "total_count": 63871,
+    "saved_count": 63871,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-08T10:44:52.181129+00:00",
-    "next_cursor": "AoJ4qs7jjKADULDGDw=="
+    "updated_at": "2026-10-09T10:43:53.239826+00:00",
+    "next_cursor": "AoJ4wKfBtZ8DV6rADw=="
   },
   "data": [
     {
@@ -40,6 +40,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3088670/1ed9df7b4fe1da39b91eaae9c336dff70662a1ce.jpg"
     },
     {
+      "id": "4098503",
+      "appid": 2770330,
+      "name": "Yuan Hongyu",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2770330/c8e4876e29283bb9f78311ae8e26c8a862fc4209.jpg"
+    },
+    {
+      "id": "4098501",
+      "appid": 2770330,
+      "name": "Victory to the Revolution",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2770330/0ca562c108f607d958953315387153aa4454f800.jpg"
+    },
+    {
+      "id": "4098502",
+      "appid": 2770330,
+      "name": "Lycurgus Corps",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2770330/72b6ac0574a52ff2ff70252e1eff4ca3be69de1c.jpg"
+    },
+    {
       "id": "4097358",
       "appid": 2207100,
       "name": "Sunset Over the Forgotten Ruins",
@@ -61,6 +82,40 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2207100/3ae0d2703b02dc1cd110de78086c8b8e23c6d5f0.jpg"
     },
     {
+      "id": "4098517",
+      "appid": 2799170,
+      "name": "Our Glorious Leader",
+      "description": "The smiling face of our beloved leader Maligno, proudly standing beside the flag of the State of Nowhere.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2799170/e6de2e8d53f3f30e21b0333456bf5654ba6f1f12.jpg"
+    },
+    {
+      "id": "4098516",
+      "appid": 2799170,
+      "name": "Nowhere's Flag",
+      "description": "The flag of the State of Nowhere waving in the wind.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2799170/9013af6914a28f44896602f7f9941032ced4813b.jpg"
+    },
+    {
+      "id": "4098515",
+      "appid": 2799170,
+      "name": "Maligno's Smile",
+      "description": "The exuberant smile of our beloved leader Maligno.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2799170/7f948dc037a14571190f12b3194bfa05c3187fef.jpg"
+    },
+    {
+      "id": "4098452",
+      "appid": 3438100,
+      "name": "After Hours Alive",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/b7d76ea08a6dcfe46acf31a1a31c539d38d18f82.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/153a5e622fb07f35d14aff2d603acfc92c182c09.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/f84f44b28a83fd82bb81b03ee70677d4ec2d0019.mp4",
+      "animated": true
+    },
+    {
       "id": "4098083",
       "appid": 3088670,
       "name": "Masks",
@@ -73,6 +128,30 @@
       "name": "Kitsune",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3088670/2159c1f48c0bb96f0074ae878def207e76d081d2.jpg"
+    },
+    {
+      "id": "4098443",
+      "appid": 3438100,
+      "name": "After Hours",
+      "description": "Evening settles over the studio’s folding screen and candlelit room.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/c4bfdc598965371c924029ef34f49065e8d3bcfc.jpg"
+    },
+    {
+      "id": "4098442",
+      "appid": 3438100,
+      "name": "Rose Marble Bath",
+      "description": "Soft reflections gather along the rose marble bath.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/248b96444652ef03e5ec387ce7e882681dcfe27e.jpg"
+    },
+    {
+      "id": "4098441",
+      "appid": 3438100,
+      "name": "The Treatment Room",
+      "description": "A quiet treatment space with ivory linen, walnut, and warm candlelight.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/bf6a7ef784aa53ece38dc877c6ce580968d39760.jpg"
     },
     {
       "id": "4095022",
@@ -191,6 +270,78 @@
       "name": "Tradesman & Jan",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2555430/09f9590c4ecf139735b990eb0c98c3be17c6ac86.jpg"
+    },
+    {
+      "id": "4098291",
+      "appid": 3867170,
+      "name": "Uesugi Kenshin",
+      "description": "The heavens bless us with prosperity, and I ask that you respect it.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3867170/e0f5ee377724d9d936e4af33fd5e35052dd23ff2.jpg"
+    },
+    {
+      "id": "4098287",
+      "appid": 3867170,
+      "name": "Suzume",
+      "description": "I'm the best kunoichi in Nippon, remember?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3867170/78ca155cf8714011a90a70b0570e18df1b386ae0.jpg"
+    },
+    {
+      "id": "4098289",
+      "appid": 3867170,
+      "name": "Sill Plain",
+      "description": "Master Rance, um... He means well.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3867170/59683f70866bf6dd5da4f47895f0bfa047f9dd0c.jpg"
+    },
+    {
+      "id": "4098286",
+      "appid": 3867170,
+      "name": "Rance",
+      "description": "Of course, because I'm the secret ruler.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3867170/ee872717211eeab58e3ef97ba6c0fab272d76db9.jpg"
+    },
+    {
+      "id": "4098292",
+      "appid": 3867170,
+      "name": "Ran Nanjou",
+      "description": "I'm only doing this for Souun.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3867170/3be03b6ac9e360d899c5a450a5e7772e19922144.jpg"
+    },
+    {
+      "id": "4098295",
+      "appid": 3867170,
+      "name": "Maria Custard",
+      "description": "I heard what you've been doing and just had to come.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3867170/da76ed4ee088fab7d03b344bc4f68d6e193cce2c.jpg"
+    },
+    {
+      "id": "4098288",
+      "appid": 3867170,
+      "name": "Kouhime & Nobunaga",
+      "description": "The official ruler of the Oda clan and his little sister.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3867170/e39112f68b9fde997c43458965bde2a5e387e9c4.jpg"
+    },
+    {
+      "id": "4098293",
+      "appid": 3867170,
+      "name": "Kanami Kentou",
+      "description": "I'm only here on Queen Lia's orders, okay?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3867170/d9c055d15ff9b8a33afa5d54f20aa12bc4b36c14.jpg"
+    },
+    {
+      "id": "4098290",
+      "appid": 3867170,
+      "name": "Isoroku Yamamoto",
+      "description": "I'm trying to restore the Yamamoto clan.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3867170/17ff8137d33d23f3ac4fe59e3c2875bccc29f1f2.jpg"
     },
     {
       "id": "4097355",
@@ -718,6 +869,69 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4353350/d432e34c2d1f644105970a9895d4b1f2da206639.jpg"
     },
     {
+      "id": "4098219",
+      "appid": 795040,
+      "name": "Blue Flip",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/0e4723dfaad4d7576e56cc0ee92473b57451eef1.jpg"
+    },
+    {
+      "id": "4098216",
+      "appid": 795040,
+      "name": "Gold Flip",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/82246764df52c2114c4249f1c51841cc9a70b9cd.jpg"
+    },
+    {
+      "id": "4098217",
+      "appid": 795040,
+      "name": "Pink Flip",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/b408bff3aeac9fc16dc8e28918a3c6b6dff2474b.jpg"
+    },
+    {
+      "id": "4098215",
+      "appid": 795040,
+      "name": "Purple Heart",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/568c9b165e8591b7784ec3f0fbd60f7bdc907e8d.jpg"
+    },
+    {
+      "id": "4098214",
+      "appid": 795040,
+      "name": "Green Heart",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/3a5362a4e2c1a010fc5641d02f5b1993623ee8a5.jpg"
+    },
+    {
+      "id": "4098218",
+      "appid": 795040,
+      "name": "Beige Heart",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/2262f28da8f44f6704a1a1de703228b52137e774.jpg"
+    },
+    {
+      "id": "4098207",
+      "appid": 795040,
+      "name": "Blue Spikes",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/d2ccbf32481294d5a9772c53037cb0b6a6a6e030.jpg"
+    },
+    {
+      "id": "4098206",
+      "appid": 795040,
+      "name": "Purple Spikes",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/683832c6c4829e08326b540f2a77980769d6dc8b.jpg"
+    },
+    {
+      "id": "4098205",
+      "appid": 795040,
+      "name": "Red Spikes",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/0462e2bbcde349ca945e0e50206d4f1adcd08e3a.jpg"
+    },
+    {
       "id": "4092762",
       "appid": 661500,
       "name": "Farming",
@@ -883,6 +1097,13 @@
       "name": "BG 2",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3623530/53c1497b668ce49660f0a71a2d28aafcc6d13ca9.jpg"
+    },
+    {
+      "id": "4098213",
+      "appid": 795040,
+      "name": "Pure Black",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/7c208cb72e9161ff587d4c5e6109b71f6b412548.jpg"
     },
     {
       "id": "4092847",
@@ -2018,6 +2239,20 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2586440/17c3643f2a7eb2408ad1f98f578f54f1fc92513d.jpg"
     },
     {
+      "id": "4096292",
+      "appid": 2184080,
+      "name": "Level",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2184080/f95133ec345bd668c77ea12fe69efab835e4132c.jpg"
+    },
+    {
+      "id": "4096294",
+      "appid": 2184080,
+      "name": "Glitch",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2184080/f16111bb18df2a5ee8105683c2604c931058d2f9.jpg"
+    },
+    {
       "id": "4083537",
       "appid": 3999940,
       "name": "Libby",
@@ -2037,6 +2272,13 @@
       "name": "MC Cool",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3999940/e50b410182678772c0a40274cea9290384bdc6f7.jpg"
+    },
+    {
+      "id": "4096293",
+      "appid": 2184080,
+      "name": "Weaver",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2184080/bad6a990fe491a6aef1acddcf18260e5af7b2bdb.jpg"
     },
     {
       "id": "4085549",
@@ -2954,6 +3196,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219630/eedc7a5222faa473f833dbbf18b0ef9fde7f74f0.jpg"
     },
     {
+      "id": "4098365",
+      "appid": 1408230,
+      "name": "Atlantis",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1408230/701b9d8b260682f188a10ed25cb36a1e38a2293c.jpg"
+    },
+    {
+      "id": "4098366",
+      "appid": 1408230,
+      "name": "Laser Lair",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1408230/aaf1e07690e76519a0781fe0ea2b18e7253d8f85.jpg"
+    },
+    {
+      "id": "4098367",
+      "appid": 1408230,
+      "name": "Olympus",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1408230/af79876b50f13b704bd6ca6c79b7c71ea7f7cab4.jpg"
+    },
+    {
       "id": "4078967",
       "appid": 4294490,
       "name": "Dark Koticia",
@@ -3827,6 +4090,20 @@
       "animated": true
     },
     {
+      "id": "4098658",
+      "appid": 2458980,
+      "name": "Zack's Place",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2458980/81888e79d97354b94f3238b83bd0386f135af4d8.jpg"
+    },
+    {
+      "id": "4098660",
+      "appid": 2458980,
+      "name": "Around Kishvar",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2458980/0439d413b5ac2c0f1f7dc2494b8dd4d1b8118794.jpg"
+    },
+    {
       "id": "4073343",
       "appid": 4855760,
       "name": "Little Sahur Island",
@@ -3874,6 +4151,13 @@
       "name": "Leaves",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3558600/16338cf2f771770b1964eccb73f6923aa68b87ed.jpg"
+    },
+    {
+      "id": "4098659",
+      "appid": 2458980,
+      "name": "Mansion Balcony",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2458980/c96c647d00669fad35b6ed1c9d1efb3b298d0d22.jpg"
     },
     {
       "id": "4073201",

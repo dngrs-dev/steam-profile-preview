@@ -2,15 +2,33 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2119,
-    "saved_count": 2119,
+    "total_count": 2121,
+    "saved_count": 2121,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-06T10:32:39.638619+00:00",
-    "next_cursor": "AoJ4zuCvr5kDWdDKAQ=="
+    "updated_at": "2026-10-09T10:43:54.742901+00:00",
+    "next_cursor": "AoJwyd3iuJkDUJzKAQ=="
   },
   "data": [
+    {
+      "id": "4098451",
+      "appid": 3438100,
+      "name": "Rose Marble Arch",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/8750981749f8c9773b120a3f45ce898a98ee605c.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/06187091e6c231cf01c6799225f21338c6b215bf.png",
+      "animated": true
+    },
+    {
+      "id": "4098450",
+      "appid": 3438100,
+      "name": "Brass Corners",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/7103f7b99d80d764d377ac6ce1ec17d0ca21a754.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/b0a518268e33c0b74ccf165e3f4bc678033cee5e.png",
+      "animated": true
+    },
     {
       "id": "4095010",
       "appid": 4951590,
