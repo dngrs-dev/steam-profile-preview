@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1301,
-    "saved_count": 1301,
+    "total_count": 1302,
+    "saved_count": 1302,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-09T10:43:55.175956+00:00",
-    "next_cursor": "AoJwotjb/pEDX6CaAQ=="
+    "updated_at": "2026-10-10T09:59:23.251654+00:00",
+    "next_cursor": "AoJ4nsTp/pEDWa2YAQ=="
   },
   "data": [
     {
@@ -130,6 +130,17 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/bf9174e1d30f1fbfca8f61674a37dd48cd7eec30.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/ab5a8c9850c4b9fa9d5f8c96ab2cae97de5f277f.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4657600/31794d163521418ee94b98b57c3ebfcee2a3059b.mp4",
+      "animated": true
+    },
+    {
+      "id": "4099042",
+      "appid": 3358360,
+      "name": "Skyline Horizon",
+      "description": "Rain-soaked towers under a restless night sky.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3358360/5a91ffa04108bff4165d453d1e6a1c6ca51d6493.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3358360/7f56ab9eb07bdc0b0b04df0e6b00d29f2f636871.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3358360/f26037114101abc078a6120c7cf6a703cfabaf85.mp4",
       "animated": true
     },
     {

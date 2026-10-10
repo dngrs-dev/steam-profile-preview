@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63871,
-    "saved_count": 63871,
+    "total_count": 63883,
+    "saved_count": 63883,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-09T10:43:53.239826+00:00",
-    "next_cursor": "AoJ4wKfBtZ8DV6rADw=="
+    "updated_at": "2026-10-10T09:59:21.851817+00:00",
+    "next_cursor": "AoJ41YWPnKADU6fGDw=="
   },
   "data": [
     {
@@ -176,6 +176,30 @@
       "description": "Deep beneath the earth, a little blue light glimmers. Old friends gather, whisper plans, and enjoy a peaceful moment between adventures.\r\nArtwork by ChatGPT.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2473070/d9f967405437c075c5b060d8f4d75fdc3457a337.jpg"
+    },
+    {
+      "id": "4099029",
+      "appid": 2400160,
+      "name": "Splattershot",
+      "description": "Fire globs of goo at your opponents to cripple and damage them.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2400160/f987ba012fd2e8368ff372bc0f6e7856222fa48a.jpg"
+    },
+    {
+      "id": "4099027",
+      "appid": 2400160,
+      "name": "Repeater",
+      "description": "Devastating weapon that fires a number of bullets in short bursts.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2400160/4c99a701aecbbd089b7e93891d332e23a59f4bcf.jpg"
+    },
+    {
+      "id": "4099028",
+      "appid": 2400160,
+      "name": "Heatray",
+      "description": "Devastating weapon that fires a number of bullets in short bursts.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2400160/dc147791fa67fba1cd98b88a9ba516288a3bf12f.jpg"
     },
     {
       "id": "4097565",
@@ -423,6 +447,62 @@
       "name": "Main Building (unseen world)",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2965680/9d82e42ad566f52317433ad8c58654bc892bce06.jpg"
+    },
+    {
+      "id": "4099311",
+      "appid": 2950790,
+      "name": "IRON NEST Background: The Operators",
+      "description": "A rare Steam background representing unwavering devotion to Castile and those who stand in its defense.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/dc7b5721ffba4d071ff57ad952f7df4c05671ae8.jpg"
+    },
+    {
+      "id": "4099310",
+      "appid": 2950790,
+      "name": "IRON NEST Background: The High Command",
+      "description": "A rare Steam background representing unwavering devotion to Castile and those who stand in its defense.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/7d8140f770aa7a699226ae9705acc26d645fb1d0.jpg"
+    },
+    {
+      "id": "4099309",
+      "appid": 2950790,
+      "name": "IRON NEST Background: The Turret",
+      "description": "An uncommon Steam background representing unwavering devotion to Castile and those who stand in its defense.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/172af95c0e701beac67a031c94b8d9e2edd70f39.jpg"
+    },
+    {
+      "id": "4099308",
+      "appid": 2950790,
+      "name": "IRON NEST Background: The Map",
+      "description": "A common Steam background representing unwavering devotion to Castile and those who stand in its defense.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/dee39fda75f8c7c40fdd9959b96304262a44e07e.jpg"
+    },
+    {
+      "id": "4098736",
+      "appid": 2254990,
+      "name": "The Beginning",
+      "description": "With a group of others, you make it through a mountain tunnel. But just as you see a way forward, an avalanche hits. You're left alone - no equipment, no food, and no way back.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2254990/e4461a9d984894d33be150c8ece593050b123e02.jpg"
+    },
+    {
+      "id": "4098737",
+      "appid": 2254990,
+      "name": "The Cataclysm",
+      "description": "We don’t want to hurt you. We only want you to look at the moon. To see its beauty. And weep for its shattered form.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2254990/6a252ff2951e321e63034545d93c334d943f12b0.jpg"
+    },
+    {
+      "id": "4098738",
+      "appid": 2254990,
+      "name": "The Collapse",
+      "description": "What the hell just happened? The bridge collapsed. You’re damn lucky you made it. Not everybody was, by the looks of it.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2254990/ed2506e8ce7376dbeafae997f12960f437421e06.jpg"
     },
     {
       "id": "4095008",
@@ -1205,6 +1285,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2380340/195d4a9453ef475b97fd8e980a070fe03dda8a2f.jpg"
     },
     {
+      "id": "4098889",
+      "appid": 2637940,
+      "name": "Exhaust Fumes",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2637940/8debffc7e3f348a615b7f5a3e1f4b1985a0381f2.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2637940/33e731866c852cf8c178648adaa3c5ea10fd195d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2637940/e9c8b1e04fce4a7856e4ae46e29a638e6acbcd5d.mp4",
+      "animated": true
+    },
+    {
       "id": "4090199",
       "appid": 3106510,
       "name": "She Is Waiting",
@@ -1229,12 +1319,47 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3106510/8303de69475959823a73400ae2e13202ff102d72.jpg"
     },
     {
+      "id": "4099050",
+      "appid": 3358360,
+      "name": "City Glow",
+      "description": "Underglow on wet asphalt.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3358360/3bc397a8d98d36df115d65195c0e7c25187601a0.jpg"
+    },
+    {
+      "id": "4099049",
+      "appid": 3358360,
+      "name": "Cold Run",
+      "description": "Headlight against the snow.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3358360/ab947d31fb5b03ab624a7ea6d3993a1264f1a0a8.jpg"
+    },
+    {
+      "id": "4099048",
+      "appid": 3358360,
+      "name": "Rain Run",
+      "description": "A lone rider in the rain.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3358360/ae84896f7bbb3e25e04adeada8a9d0c38ae63571.jpg"
+    },
+    {
       "id": "4089602",
       "appid": 2286760,
       "name": "Game Clear",
       "description": "The illustration used for the stained-glass image that appears in the background upon clearing the game.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2286760/8650b1beda04f2b0d1c494710d2e483c1674eaad.jpg"
+    },
+    {
+      "id": "4099041",
+      "appid": 3358360,
+      "name": "Midnight Skyline",
+      "description": "Storm clouds over an empty city highway.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3358360/5bca216dfa3a6e94d457dc43e5233796eaacfdc5.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3358360/e8ec3d8b4432e6b1182a94ea7a490609ad878def.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3358360/20c78bfba201b05c9c2e2162af9cb308291696ab.mp4",
+      "animated": true
     },
     {
       "id": "4089859",
@@ -484605,30 +484730,6 @@
       "description": "Protect your BBQ, and your sled!",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/216090/65ae05c6f78db83b6308b5ac74f1c5bbf80a6683.jpg"
-    },
-    {
-      "id": "130485",
-      "appid": 228440,
-      "name": "Waly and Ernie",
-      "description": "Background number 5 from Cubemen 2 that includes Waly and Ernie units",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/228440/16f85dff91f9bc4ca387a17ff8f8fcc435a70afe.jpg"
-    },
-    {
-      "id": "130109",
-      "appid": 228440,
-      "name": "Milo and Sid",
-      "description": "Background number 4 from Cubemen 2 that includes Milo and Sid units",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/228440/f0fe871d634e8c3fb59acc463352443963180f12.jpg"
-    },
-    {
-      "id": "129836",
-      "appid": 228440,
-      "name": "Larry and Laslo",
-      "description": "Background number 3 from Cubemen 2 that includes Larry and Laslo units",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/228440/e7c1f31b60ca2242fb56b8c3ea98ebd13d2c1ec0.jpg"
     }
   ]
 }
