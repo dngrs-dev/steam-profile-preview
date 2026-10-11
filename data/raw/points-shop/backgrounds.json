@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63883,
-    "saved_count": 63883,
+    "total_count": 63890,
+    "saved_count": 63890,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-10T09:59:21.851817+00:00",
-    "next_cursor": "AoJ41YWPnKADU6fGDw=="
+    "updated_at": "2026-10-11T10:09:09.426226+00:00",
+    "next_cursor": "AoJwzPCdnKADW6fGDw=="
   },
   "data": [
     {
@@ -176,6 +176,16 @@
       "description": "Deep beneath the earth, a little blue light glimmers. Old friends gather, whisper plans, and enjoy a peaceful moment between adventures.\r\nArtwork by ChatGPT.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2473070/d9f967405437c075c5b060d8f4d75fdc3457a337.jpg"
+    },
+    {
+      "id": "4099506",
+      "appid": 4870460,
+      "name": "Breach",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/355c3140c552e833e021f978aa228b6ac418bd5e.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/d7c251ecd36b438ff60063083310136bf4a387ba.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/3a720c99680f80149518e0659e0a87417b5e5ec3.mp4",
+      "animated": true
     },
     {
       "id": "4099029",
@@ -619,6 +629,27 @@
       "description": "Two most dangerous yet benevolent women warriors.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2444750/29fccc0f3edc851852247f39139b040e33e192a7.jpg"
+    },
+    {
+      "id": "4099501",
+      "appid": 4870460,
+      "name": "Execute AB35",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/70adee4cb9278cbda68c69a2a9fce7818c31c2c3.jpg"
+    },
+    {
+      "id": "4099500",
+      "appid": 4870460,
+      "name": "Comic Breed",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/7bb540c9a6c587eef631906428828b1bed129be1.jpg"
+    },
+    {
+      "id": "4099499",
+      "appid": 4870460,
+      "name": "Intex Systems",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/037e9785125dfc58556d5c6e81dfc20dfe7d6e7d.jpg"
     },
     {
       "id": "4092845",
@@ -2946,6 +2977,27 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3023620/8dbac07e65738747b2152906d5e0ae66ce0110da.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3023620/af036a887004eeb1a3825fc13fc4bb6d2edb520e.mp4",
       "animated": true
+    },
+    {
+      "id": "4099475",
+      "appid": 4911470,
+      "name": "Sisters' Den",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4911470/2807dec224f2960ee9b1a46634ba64f50029963f.jpg"
+    },
+    {
+      "id": "4099474",
+      "appid": 4911470,
+      "name": "Tea for Two",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4911470/0974f88e06449da707be86d2a3ba826a3c5b8af2.jpg"
+    },
+    {
+      "id": "4099473",
+      "appid": 4911470,
+      "name": "Studio Lights",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4911470/cd1c72fc34610272369e506c49840842b98dcc00.jpg"
     },
     {
       "id": "4086735",

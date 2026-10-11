@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2121,
-    "saved_count": 2121,
+    "total_count": 2125,
+    "saved_count": 2125,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-09T10:43:54.742901+00:00",
-    "next_cursor": "AoJwyd3iuJkDUJzKAQ=="
+    "updated_at": "2026-10-11T10:09:10.405736+00:00",
+    "next_cursor": "AoJ4n/+n1ZkDXbnMAQ=="
   },
   "data": [
     {
@@ -27,6 +27,42 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/7103f7b99d80d764d377ac6ce1ec17d0ca21a754.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/b0a518268e33c0b74ccf165e3f4bc678033cee5e.png",
+      "animated": true
+    },
+    {
+      "id": "4099505",
+      "appid": 4870460,
+      "name": "IPC RC12",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/64a93b6dbc0d8749278c4594bff76f652ee65b9e.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/4afda90525932039294b2241bb63b4499342f344.png",
+      "animated": true
+    },
+    {
+      "id": "4099503",
+      "appid": 4870460,
+      "name": "Intext Systems",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/84923cf04352cec8fdb95bf97f9a2550c8e5fcff.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/540feb85b08cebddb4a465b2409210311d9da5fd.png",
+      "animated": true
+    },
+    {
+      "id": "4099504",
+      "appid": 4870460,
+      "name": "Hitbox",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/26cb8fb6ba67c291516e721157bd6f4e9efa72ae.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/8605de0c263578d52b898f1a1426ed5239ee278f.png",
+      "animated": true
+    },
+    {
+      "id": "4099502",
+      "appid": 4870460,
+      "name": "Hive",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/2febeb245f39fc315de8d03c1666badda5660c75.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/2cff4de4e26e325977711c59a828da329f56c176.png",
       "animated": true
     },
     {

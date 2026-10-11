@@ -2,15 +2,25 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1302,
-    "saved_count": 1302,
+    "total_count": 1303,
+    "saved_count": 1303,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-10T09:59:23.251654+00:00",
-    "next_cursor": "AoJ4nsTp/pEDWa2YAQ=="
+    "updated_at": "2026-10-11T10:09:10.616334+00:00",
+    "next_cursor": "AoJwudDp/pEDWq2YAQ=="
   },
   "data": [
+    {
+      "id": "4099507",
+      "appid": 4870460,
+      "name": "Infestation",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/2ad809e9624ad9a6e9aae5c0440f919804db906f.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/fa8ef9bf912e5b572900e6373141ca5e22a35d97.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/a9904015354a4c1d74888ceb90cd8849a8ca3b0e.mp4",
+      "animated": true
+    },
     {
       "id": "4098453",
       "appid": 3438100,

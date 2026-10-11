@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3190,
-    "saved_count": 3190,
+    "total_count": 3194,
+    "saved_count": 3194,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-09T10:43:54.295399+00:00",
-    "next_cursor": "AoJ4xfK/opsDUJTXAQ=="
+    "updated_at": "2026-10-11T10:09:10.150526+00:00",
+    "next_cursor": "AoJwx6a9spsDU+fWAQ=="
   },
   "data": [
     {
@@ -108,6 +108,42 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/4fe9cfda1f5274ce822446efa45b0859c9e6cd0f.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/2cf5d8530f4f23c467b6ab53805970b12127ed0c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4099493",
+      "appid": 4870460,
+      "name": "Alien Soldier",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/8a4c7dc6d6225879dabce8c8e7a3ca2f3af0e8c8.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/636c377fcad4c8a6d5bb3e16817b160551c7a2d6.jpg",
+      "animated": true
+    },
+    {
+      "id": "4099492",
+      "appid": 4870460,
+      "name": "Alien Breed 3D",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/38abbed26dd884eb82c660d0f371d4f659c044ce.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/bf732b34fb091f60494a2ab4e2ef4bab4587c492.jpg",
+      "animated": true
+    },
+    {
+      "id": "4099491",
+      "appid": 4870460,
+      "name": "Breed on the loose",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/109888952e3e1da1422b706014a4b3ed3b6355a4.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/edda6b5a2994330d33b9c1c59eea5937e78bf750.jpg",
+      "animated": true
+    },
+    {
+      "id": "4099490",
+      "appid": 4870460,
+      "name": "Alien Breed II",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/661417fcded6ce64eec5fd7f2ba63ba7924fe6f5.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/d96c1b3f9409b294f3975bc2bae09703bedb2264.jpg",
       "animated": true
     },
     {
