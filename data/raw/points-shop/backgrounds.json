@@ -2,15 +2,36 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63890,
-    "saved_count": 63890,
+    "total_count": 63900,
+    "saved_count": 63900,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-11T10:09:09.426226+00:00",
-    "next_cursor": "AoJwzPCdnKADW6fGDw=="
+    "updated_at": "2026-10-12T11:05:04.328774+00:00",
+    "next_cursor": "AoJ4qqPlnqADVuzGDw=="
   },
   "data": [
+    {
+      "id": "4099927",
+      "appid": 1181000,
+      "name": "OXIDADO (8/10)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1181000/38bf9632e7aa134231cc83af5bdb99128c2fcd78.jpg"
+    },
+    {
+      "id": "4099925",
+      "appid": 1181000,
+      "name": "OXIDADO (6/10)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1181000/4397fa7bec1027c85577e79adbd20c68579739e1.jpg"
+    },
+    {
+      "id": "4099920",
+      "appid": 1181000,
+      "name": "OXIDADO (1/10)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1181000/b2b85e47b905109d699d7b0ed770604765d9a18c.jpg"
+    },
     {
       "id": "4098071",
       "appid": 3196850,
@@ -59,6 +80,55 @@
       "name": "Lycurgus Corps",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2770330/72b6ac0574a52ff2ff70252e1eff4ca3be69de1c.jpg"
+    },
+    {
+      "id": "4099924",
+      "appid": 1181000,
+      "name": "OXIDADO (5/10)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1181000/abcaeb72cc58b16fc95804abcdfd664b9a867949.jpg"
+    },
+    {
+      "id": "4099926",
+      "appid": 1181000,
+      "name": "OXIDADO (7/10)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1181000/60f060304b60271110fc56f112aca284c4f2b92b.jpg"
+    },
+    {
+      "id": "4099928",
+      "appid": 1181000,
+      "name": "OXIDADO (9/10)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1181000/d4c6778b8e4c761d22a9dd9da8f3a73e15d62d3c.jpg"
+    },
+    {
+      "id": "4099929",
+      "appid": 1181000,
+      "name": "OXIDADO (10/10)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1181000/07656599b0005d897cdeab8851263d8e468901bc.jpg"
+    },
+    {
+      "id": "4099923",
+      "appid": 1181000,
+      "name": "OXIDADO (4/10)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1181000/3b00e6858a9471a3c43ae50f189bbd4d40a8fc71.jpg"
+    },
+    {
+      "id": "4099922",
+      "appid": 1181000,
+      "name": "OXIDADO (3/10)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1181000/0081b6b411a14223b14651d396a945f089a8fd3e.jpg"
+    },
+    {
+      "id": "4099921",
+      "appid": 1181000,
+      "name": "OXIDADO (2/10)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1181000/bf39209a7cf22aa77fcdaf6717ea4dccb8eca72a.jpg"
     },
     {
       "id": "4097358",
