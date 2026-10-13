@@ -2,15 +2,24 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3194,
-    "saved_count": 3194,
+    "total_count": 3197,
+    "saved_count": 3197,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-11T10:09:10.150526+00:00",
-    "next_cursor": "AoJwx6a9spsDU+fWAQ=="
+    "updated_at": "2026-10-13T10:47:43.513380+00:00",
+    "next_cursor": "AoJ4/tK9spsDUefWAQ=="
   },
   "data": [
+    {
+      "id": "4100401",
+      "appid": 4197840,
+      "name": "Frog Chef",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197840/41f0c8fd477967c1d3f895e7ef69cdec177ccb8f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197840/166a3fc390d38bb96693ba83cff4f1362d2bbbde.jpg",
+      "animated": true
+    },
     {
       "id": "4098449",
       "appid": 3438100,
@@ -238,6 +247,24 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/37709a33820f4c64a5b279e075b8b68ef422837e.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/8875a96de951bb3d83544f87d1796f2313d80c96.jpg",
+      "animated": true
+    },
+    {
+      "id": "4100279",
+      "appid": 2713000,
+      "name": "Theseus",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/6635e27c99eb847ec37ab9ea5c949980b5e46221.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/94557e18f70152b34dbe12bababc8cdeac127831.jpg",
+      "animated": true
+    },
+    {
+      "id": "4100278",
+      "appid": 2713000,
+      "name": "Sophia",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/a5343737fa23cb2402a4fef70af3be10240cbf94.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/4b4d075e58547dc2fe6a9a385b197be83283104a.jpg",
       "animated": true
     },
     {

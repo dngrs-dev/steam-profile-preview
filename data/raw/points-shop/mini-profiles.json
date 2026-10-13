@@ -2,15 +2,35 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1303,
-    "saved_count": 1303,
+    "total_count": 1305,
+    "saved_count": 1305,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-11T10:09:10.616334+00:00",
-    "next_cursor": "AoJwudDp/pEDWq2YAQ=="
+    "updated_at": "2026-10-13T10:47:44.567201+00:00",
+    "next_cursor": "AoJ4oO3p/pEDXq2YAQ=="
   },
   "data": [
+    {
+      "id": "4100281",
+      "appid": 2713000,
+      "name": "Old Venice",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/a883400b76ac0edcb07439e0b092a3a71369b8d4.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/6bbf0a3f1ff5c5216a7e6db83faf7d27a11aff6a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/fdd149f7899496ed237d3f19ae686e80ac136e58.mp4",
+      "animated": true
+    },
+    {
+      "id": "4100280",
+      "appid": 2713000,
+      "name": "Minotaur's Island",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/cd5bc980b78266c090d3eb159af8b544d9503a86.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/50a7fc0749e638da7f72396ebda67f50dd63ed7d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/83550f11a1ef584cb1c229618ab6de621c478a00.mp4",
+      "animated": true
+    },
     {
       "id": "4099507",
       "appid": 4870460,

@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63900,
-    "saved_count": 63900,
+    "total_count": 63908,
+    "saved_count": 63908,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-12T11:05:04.328774+00:00",
-    "next_cursor": "AoJ4qqPlnqADVuzGDw=="
+    "updated_at": "2026-10-13T10:47:42.670488+00:00",
+    "next_cursor": "AoJwq/KXn6ADXrHHDw=="
   },
   "data": [
     {
@@ -54,6 +54,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3196850/3dbdf2273d005c04e6c8d843f24f9adb63b9724f.jpg"
     },
     {
+      "id": "4100276",
+      "appid": 2713000,
+      "name": "Old Venice",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/fb7126adb5519fbc0ef80b0f88e5e4a06b8c8e06.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/66a13ad39278bfa1fff31c1e4ee8645ca4b1749a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/706ab31f8890c0d65f547e2bce6ce1752e085871.mp4",
+      "animated": true
+    },
+    {
       "id": "4098085",
       "appid": 3088670,
       "name": "Lycoris",
@@ -80,6 +90,16 @@
       "name": "Lycurgus Corps",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2770330/72b6ac0574a52ff2ff70252e1eff4ca3be69de1c.jpg"
+    },
+    {
+      "id": "4100275",
+      "appid": 2713000,
+      "name": "Minotaur's Island",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/1aaae60d81a4df8720a677052e2140d4170e5ba8.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/810a98e9bb248ea88f55bbc8e04225a633f6bf21.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/ae1f7ac1f13d2e5abb76b4d45ff8c700759e4413.mp4",
+      "animated": true
     },
     {
       "id": "4099924",
@@ -2082,6 +2102,48 @@
       "name": "Studio Pass",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4602300/ba0a7abac61e8c038c9548b0a986995cf92f3b04.jpg"
+    },
+    {
+      "id": "4100429",
+      "appid": 1599600,
+      "name": "PlateUp! Dishes",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1599600/6aded73052d56b77a42d195030cb99cf65a699cf.jpg"
+    },
+    {
+      "id": "4100428",
+      "appid": 1599600,
+      "name": "PlateUp! Blueprint",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1599600/5f19145e2816a7c24999c96532dd0cb59c97c846.jpg"
+    },
+    {
+      "id": "4100430",
+      "appid": 1599600,
+      "name": "Waiter Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1599600/16864a67a65b0666de93a76887ce3de561ff20d1.jpg"
+    },
+    {
+      "id": "4100427",
+      "appid": 1599600,
+      "name": "Cleaner Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1599600/1685396050bea1a17b0e62631ee32f1573199396.jpg"
+    },
+    {
+      "id": "4100426",
+      "appid": 1599600,
+      "name": "Chef Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1599600/9ec14a5b868318936b69a69c36fe238630615392.jpg"
+    },
+    {
+      "id": "4100416",
+      "appid": 1599600,
+      "name": "Cat Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1599600/dbf1554d03dba232b53279b91c161e99986417a7.jpg"
     },
     {
       "id": "4085224",

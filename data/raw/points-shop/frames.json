@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2125,
-    "saved_count": 2125,
+    "total_count": 2127,
+    "saved_count": 2127,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-11T10:09:10.405736+00:00",
-    "next_cursor": "AoJ4n/+n1ZkDXbnMAQ=="
+    "updated_at": "2026-10-13T10:47:44.141031+00:00",
+    "next_cursor": "AoJwt+fd1ZkDVIbNAQ=="
   },
   "data": [
     {
@@ -27,6 +27,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/7103f7b99d80d764d377ac6ce1ec17d0ca21a754.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/b0a518268e33c0b74ccf165e3f4bc678033cee5e.png",
+      "animated": true
+    },
+    {
+      "id": "4100400",
+      "appid": 4197840,
+      "name": "Food Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197840/8a3aa76eebd0083609d3ed80c062adb19565915e.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197840/7769480fd1848092b0e2f924d21e6eef0426b031.png",
       "animated": true
     },
     {
@@ -163,6 +172,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/ce1f68fea6e948a113fac38cae9132ff1cc97be2.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/b0e0be3b8b0fbb8f7501da4700c5440494181a85.png",
+      "animated": true
+    },
+    {
+      "id": "4100277",
+      "appid": 2713000,
+      "name": "Labyrinth",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/522074e87eaaba8134e4a3298140725902528d10.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2713000/723dac5276dbdc393110d01c1835c1f36a4e5e0d.png",
       "animated": true
     },
     {
