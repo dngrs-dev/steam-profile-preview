@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63908,
-    "saved_count": 63908,
+    "total_count": 63925,
+    "saved_count": 63925,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-13T10:47:42.670488+00:00",
-    "next_cursor": "AoJwq/KXn6ADXrHHDw=="
+    "updated_at": "2026-10-14T08:52:46.253816+00:00",
+    "next_cursor": "AoJ49OL3gPgCWMI2"
   },
   "data": [
     {
@@ -689,6 +689,13 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5113530/3c893e4833efb6d87b3b8408a527f8266312fcaf.jpg"
     },
     {
+      "id": "4100844",
+      "appid": 2644100,
+      "name": "Bookshelf",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2644100/e158b41435167c18781b136ba132d5d1b832d56d.jpg"
+    },
+    {
       "id": "4094356",
       "appid": 2444750,
       "name": "Unrelenting Pursuit",
@@ -913,6 +920,34 @@
       "description": "The treadmill lane is finally quiet.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/cb9746f3c3a638e8aad76f07bb1c6213b368ede7.jpg"
+    },
+    {
+      "id": "4100847",
+      "appid": 2644100,
+      "name": "The Arch",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2644100/7db5f4d0d4b400b1d0c00b6c9c50720c6ab7a810.jpg"
+    },
+    {
+      "id": "4100843",
+      "appid": 2644100,
+      "name": "Canopy Moon",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2644100/853cc728d0cfa18684d8c4559c133e08f314b080.jpg"
+    },
+    {
+      "id": "4100846",
+      "appid": 2644100,
+      "name": "Moth Door",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2644100/04b9addda84b4211b3fdbffa8c370d75ca29c9c4.jpg"
+    },
+    {
+      "id": "4100845",
+      "appid": 2644100,
+      "name": "Flower Rock",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2644100/4178cb348802062d4ba5a155998b656c24c621c0.jpg"
     },
     {
       "id": "4092356",
@@ -1213,6 +1248,34 @@
       "description": "An illustration created to resemble the etching art technique.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2286760/794cc0ee98e93efd452f5ed8ec2787b236595ad7.jpg"
+    },
+    {
+      "id": "4100174",
+      "appid": 3219030,
+      "name": "Land",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/9b29026fe809f05ae28a539842591421ce807314.jpg"
+    },
+    {
+      "id": "4100173",
+      "appid": 3219030,
+      "name": "Avian",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/6777e79ed81a25345d7d90b305b988fc65b9fe6c.jpg"
+    },
+    {
+      "id": "4100172",
+      "appid": 3219030,
+      "name": "Aquatic",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/125a32f2c2c4851d9db9aecac9626832406cb591.jpg"
+    },
+    {
+      "id": "4100171",
+      "appid": 3219030,
+      "name": "Aquarium",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/f8693f4275c5fe6b5ee824b4aa5bad30e573ed69.jpg"
     },
     {
       "id": "4089010",
@@ -160441,6 +160504,70 @@
       "description": "American malaise at its finest.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/284160/8ebfba5fa4a40211c292fe30a475e778653dc512.jpg"
+    },
+    {
+      "id": "111836",
+      "appid": 1349120,
+      "name": "Dear nurse background",
+      "description": "Medical world.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/e880efc1a9ffac647258b263d04e18daba748dd7.jpg"
+    },
+    {
+      "id": "111838",
+      "appid": 1349120,
+      "name": "Her background in the park",
+      "description": "That day, I ran into her in a wedding dress.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/a5aab19066faecbb6d94e655ecd5b057c4a44711.jpg"
+    },
+    {
+      "id": "111839",
+      "appid": 1349120,
+      "name": "Tang Li  background",
+      "description": "She was entangled with ribbon.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/cd47cd4d4cb19f0fce1665ba51635225000d078c.jpg"
+    },
+    {
+      "id": "111829",
+      "appid": 1349120,
+      "name": "Ruan Ruan background",
+      "description": "She's not a stalker.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/c899c71247a644d7ea167c60005626f7773efafc.jpg"
+    },
+    {
+      "id": "111834",
+      "appid": 1349120,
+      "name": "Su Man Man background",
+      "description": "School idol.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/64985e61238c490b71dd8f214e6c88ea719e701d.jpg"
+    },
+    {
+      "id": "111837",
+      "appid": 1349120,
+      "name": "Shen Xing Chen background",
+      "description": "Stars are like me",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/49c154c1858bbb0ff8abe374ad627bdacf7be0a0.jpg"
+    },
+    {
+      "id": "111840",
+      "appid": 1349120,
+      "name": "corridor background",
+      "description": "Ruan Ruan is in the corridor.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/2c2ec71d069035e72400e821ef28b56679035832.jpg"
+    },
+    {
+      "id": "111835",
+      "appid": 1349120,
+      "name": "Ying Qian Qian background",
+      "description": "Wait for me after class.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1349120/432e6a63d2eb75c4f6f259c758e962fb406d15d3.jpg"
     },
     {
       "id": "110752",

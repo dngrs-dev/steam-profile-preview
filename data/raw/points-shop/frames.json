@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2127,
-    "saved_count": 2127,
+    "total_count": 2130,
+    "saved_count": 2130,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-13T10:47:44.141031+00:00",
-    "next_cursor": "AoJwt+fd1ZkDVIbNAQ=="
+    "updated_at": "2026-10-14T08:52:47.115072+00:00",
+    "next_cursor": "AoJwg6Le1ZkDUofNAQ=="
   },
   "data": [
     {
@@ -72,6 +72,33 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/2febeb245f39fc315de8d03c1666badda5660c75.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4870460/2cff4de4e26e325977711c59a828da329f56c176.png",
+      "animated": true
+    },
+    {
+      "id": "4100185",
+      "appid": 3219030,
+      "name": "Land",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/ff4fe64eb28aadcf781d4842d35ef2595321b633.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/a4516045963468fb7df862927c6cde894fdd998c.png",
+      "animated": true
+    },
+    {
+      "id": "4100184",
+      "appid": 3219030,
+      "name": "Avian",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/89dc4aaad8c99b4f8594c95b07f9af84faf5b815.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/d2249a4007d412e111f4b9a3aab01a9682846aba.png",
+      "animated": true
+    },
+    {
+      "id": "4100183",
+      "appid": 3219030,
+      "name": "Aquatic",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/f70a3f28b4580490b099f2e38012cdc968802b65.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/08ced8dee769290c4049db8af3953961870dd54d.png",
       "animated": true
     },
     {

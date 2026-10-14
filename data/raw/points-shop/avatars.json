@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3197,
-    "saved_count": 3197,
+    "total_count": 3201,
+    "saved_count": 3201,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-13T10:47:43.513380+00:00",
-    "next_cursor": "AoJ4/tK9spsDUefWAQ=="
+    "updated_at": "2026-10-14T08:52:46.845620+00:00",
+    "next_cursor": "AoJwxKOsxpsDXObWAQ=="
   },
   "data": [
     {
@@ -18,6 +18,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197840/41f0c8fd477967c1d3f895e7ef69cdec177ccb8f.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197840/166a3fc390d38bb96693ba83cff4f1362d2bbbde.jpg",
+      "animated": true
+    },
+    {
+      "id": "4101038",
+      "appid": 3219580,
+      "name": "Infinite Witch",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219580/0bb2c8bf8534a0553b36a331266e84adc92ee2b5.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219580/5561d2f3705d1aad612182e02c347767daa7a781.jpg",
       "animated": true
     },
     {
@@ -108,6 +117,33 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280520/844df879c8d27e1c8213f0b4631a8aba96351986.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280520/9befdf38b2ac36fce23f1ef278eca1456dfc6dd2.jpg",
+      "animated": true
+    },
+    {
+      "id": "4100181",
+      "appid": 3219030,
+      "name": "Tiger",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/cace65c6c59dcdc3757ebcb0414df81a111d2cd4.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/7997a1bae8131cef2589d730d9b77cb745e0063f.jpg",
+      "animated": true
+    },
+    {
+      "id": "4100182",
+      "appid": 3219030,
+      "name": "Turtle",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/826a1722db43ed930f8863a8e923615a79dafa26.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/0884298eb70c40b61bdb2a3b3034c310e02a7d5e.jpg",
+      "animated": true
+    },
+    {
+      "id": "4100180",
+      "appid": 3219030,
+      "name": "Shoebill",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/dfb8b3e4d5a1433768ff391577db7f5639e63bd9.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3219030/bf30c2a032e7f7d7cda550205c415b85ec5eef72.jpg",
       "animated": true
     },
     {
