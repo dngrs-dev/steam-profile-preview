@@ -2,15 +2,71 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63925,
-    "saved_count": 63925,
+    "total_count": 63943,
+    "saved_count": 63943,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-14T08:52:46.253816+00:00",
-    "next_cursor": "AoJ49OL3gPgCWMI2"
+    "updated_at": "2026-10-15T08:27:54.977807+00:00",
+    "next_cursor": "AoJwrbT/0v4CUNFL"
   },
   "data": [
+    {
+      "id": "4101597",
+      "appid": 1303670,
+      "name": "Waterloo Bridge - 1903 - Claude Monet",
+      "description": "Background animation based on Waterloo Bridge, Gray Day - 1903 - Claude Monet",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1303670/15ba24e866b443b8ea32d3b9b4edd778a04011c0.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1303670/3bea4d63df0b26d8241dff720ab3cebb1baaac47.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1303670/824ae7fc3e7a3ef164c7bf6cd0d4aaa19384a613.mp4",
+      "animated": true
+    },
+    {
+      "id": "4101364",
+      "appid": 4143100,
+      "name": "Un-bubble-ievable",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4143100/4bfa27b799f58af4099db1dbf49e801f656a7b4f.jpg"
+    },
+    {
+      "id": "4101363",
+      "appid": 4143100,
+      "name": "Hooked on Happiness",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4143100/c37247854fdd3d8c22a8297d49358e8d66df0d3d.jpg"
+    },
+    {
+      "id": "4101365",
+      "appid": 4143100,
+      "name": "Carp-ool Lane",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4143100/282ca09c8d6d894236530e5c3ee2a372763e0e2a.jpg"
+    },
+    {
+      "id": "4101616",
+      "appid": 1136160,
+      "name": "The Pawnbroker",
+      "description": "Old hardware, new deals. Everything has a price.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1136160/9de21bde62274ff2f964341dacfd14d6a3c191af.jpg"
+    },
+    {
+      "id": "4101617",
+      "appid": 1136160,
+      "name": "Neon Nights",
+      "description": "Beyond the café, the night is just getting started.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1136160/48e2689703dd3e9b2e6b938d5de188c1dbbdbfa7.jpg"
+    },
+    {
+      "id": "4101615",
+      "appid": 1136160,
+      "name": "Unexpected Visitor",
+      "description": "A familiar face from the neighborhood, always showing up when you least expect it.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1136160/065fc6c9a7356f1b9ea85934f13cbaf6f6e4eabc.jpg"
+    },
     {
       "id": "4099927",
       "appid": 1181000,
@@ -170,6 +226,30 @@
       "name": "Moonlit Ring of Ruins",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2207100/3ae0d2703b02dc1cd110de78086c8b8e23c6d5f0.jpg"
+    },
+    {
+      "id": "4098543",
+      "appid": 5067360,
+      "name": "Bigfoot and Microwave",
+      "description": "These two had a double act, but nobody in the audience could get to their seats before passing out.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5067360/fbe06434a4fece25713605b750268c89b0ae1880.jpg"
+    },
+    {
+      "id": "4098545",
+      "appid": 5067360,
+      "name": "Bus Driver and Lil Kid",
+      "description": "When Lil Kid grows up, they want to be just like our Bus Driver. But until then? Rules are for grown-ups.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5067360/cc1011a10ec2c64da4afecbc642f3e61a1f26757.jpg"
+    },
+    {
+      "id": "4098544",
+      "appid": 5067360,
+      "name": "Chicken and Skate Dude",
+      "description": "The Skate Dude has stopped playing chicken with the bus, and started hanging out with chickens out the bus. It's safer.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5067360/9195b861697e544834341d1b0568ebb9fd90e74f.jpg"
     },
     {
       "id": "4098517",
@@ -138006,6 +138086,62 @@
       "name": "Aliens in Siberia",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1792250/4e762157e98987e0ca8c9ca430f9d9f25a1fb542.jpg"
+    },
+    {
+      "id": "159280",
+      "appid": 1802860,
+      "name": "ZiJing Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/6f8ef4273b4e7bb52b4dc754a9541098496ebb72.jpg"
+    },
+    {
+      "id": "159276",
+      "appid": 1802860,
+      "name": "ZhaiMengXi Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/a48f7e8731dbb8d7523c5d7945a9250853b9756c.jpg"
+    },
+    {
+      "id": "159277",
+      "appid": 1802860,
+      "name": "XueMei Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/23a43bea35bf5c68c5bf62ef72c8cfdb290bccbc.jpg"
+    },
+    {
+      "id": "159281",
+      "appid": 1802860,
+      "name": "Ponytail ZiJing Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/47bd36abd0a1033b3cbf7e0c1454f21656a4b313.jpg"
+    },
+    {
+      "id": "159279",
+      "appid": 1802860,
+      "name": "Landlady Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/0737ddb333d1e2eb3ae90af8bd8bb6673958b4f9.jpg"
+    },
+    {
+      "id": "159283",
+      "appid": 1802860,
+      "name": "FangRan Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/09126f4fc10c1fe972f58b2f7da3e8cd4c0911ed.jpg"
+    },
+    {
+      "id": "159278",
+      "appid": 1802860,
+      "name": "Celili Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/05eab5c68424fc3fb8a01187fde938f9be96e7c3.jpg"
+    },
+    {
+      "id": "159282",
+      "appid": 1802860,
+      "name": "CaiZhaoYan Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1802860/97feb35c533f9d6fe01a12b0a55f99521992e9ea.jpg"
     },
     {
       "id": "156709",

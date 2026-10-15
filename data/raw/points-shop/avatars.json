@@ -2,15 +2,25 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3201,
-    "saved_count": 3201,
+    "total_count": 3202,
+    "saved_count": 3202,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-14T08:52:46.845620+00:00",
-    "next_cursor": "AoJwxKOsxpsDXObWAQ=="
+    "updated_at": "2026-10-15T08:27:55.856969+00:00",
+    "next_cursor": "AoJ4hrS/x5sDWbLWAQ=="
   },
   "data": [
+    {
+      "id": "4101598",
+      "appid": 1303670,
+      "name": "Hetman Stefan Czarniecki",
+      "description": "Hetman Stefan Czarniecki - 1863 - Leon Kaplinski - Polish",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1303670/6115902aa7aed27e03b064cb039865f01b55ac62.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1303670/a1948562964a611befd98cda9208727fcbff180a.jpg",
+      "animated": true
+    },
     {
       "id": "4100401",
       "appid": 4197840,
