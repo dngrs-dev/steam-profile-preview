@@ -2,15 +2,160 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63943,
-    "saved_count": 63943,
+    "total_count": 63995,
+    "saved_count": 63995,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-15T08:27:54.977807+00:00",
-    "next_cursor": "AoJwrbT/0v4CUNFL"
+    "updated_at": "2026-10-16T08:19:17.892375+00:00",
+    "next_cursor": "AoJw4ruJvZwDV+bcAQ=="
   },
   "data": [
+    {
+      "id": "4102205",
+      "appid": 1563180,
+      "name": "Open Late",
+      "description": "One more customer. One more hour.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1563180/d58e134bd61ca500c815fa5169973915e6a2c047.jpg"
+    },
+    {
+      "id": "4102204",
+      "appid": 1563180,
+      "name": "Backstreet Regulars",
+      "description": "Not every regular comes for the computers.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1563180/6c9f95ffebb319e934a5d576e89567798d40a56a.jpg"
+    },
+    {
+      "id": "4102203",
+      "appid": 1563180,
+      "name": "First Connection",
+      "description": "An old computer, a quiet corner, and the beginning of a cafe empire.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1563180/deaebd4674c21fb63c8c2739b98cf0e5d998ee5e.jpg"
+    },
+    {
+      "id": "4102327",
+      "appid": 3408410,
+      "name": "Quiet Abbey · Animated",
+      "description": "Ivy and golden cloth sway while leaves and mist drift through the abbey cloister.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/ceb8b676c765971ddf338e58b5a3596aae58e2eb.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/3984f48ec1b72352f8ea5f4e5c8ff1de33012abf.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/d63eb9d7999fb268501606aa94f416c40641cc3a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102326",
+      "appid": 3408410,
+      "name": "Lanternlit Market · Animated",
+      "description": "Lanterns swing and stall banners flutter as smoke and leaves cross the night market.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/dbf17f1784dfd39b3176a7ca1202fe1426594d88.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/e486baacbecd40744bf00c66c6776d07acb03431.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/f34a5249bcdd9264b4a6487299e4a5da9d17b67b.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102315",
+      "appid": 3408410,
+      "name": "Candlelit Tavern · Animated",
+      "description": "The wooden tavern rests after a long day, its quiet corners warmed by the last candles of the evening. Soft candlelight and warm motes drift slowly among the wooden beams.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/aa5791744fd8e93058220d6b44b51c6c74d17a49.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/242b10172cf96c43723ed84c516895f26e68849e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/992ccb4c4d30a4542278d16c990ade15ef5401eb.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102308",
+      "appid": 3408410,
+      "name": "Midnight Citadel",
+      "description": "Silver moonlight rests on ancient towers, and the sleeping citadel keeps its stories behind closed doors.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/ea7591b57c38eab153a4ec418799ae57f482fc93.jpg"
+    },
+    {
+      "id": "4102307",
+      "appid": 3408410,
+      "name": "Dragonblood Cavern",
+      "description": "Deep within the mountain, crimson crystals hold the memory of a fire that refuses to fade.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/1bd420e59feeac0670588a3ac03dd267d6a3eed5.jpg"
+    },
+    {
+      "id": "4102306",
+      "appid": 3408410,
+      "name": "Quiet Abbey",
+      "description": "Beyond the evening bells, a peaceful cloister offers a moment of shelter before the next journey.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/3789980719e60c18f7e83c67e01b8555cf6cce1c.jpg"
+    },
+    {
+      "id": "4102305",
+      "appid": 3408410,
+      "name": "Alchemical Study",
+      "description": "A quiet flask glows beside an unfinished recipe. Discovery begins where patience meets a little wonder.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/76e9e2712f3817d5ce616283bb260e5837b5a1b7.jpg"
+    },
+    {
+      "id": "4102304",
+      "appid": 3408410,
+      "name": "Lanternlit Market",
+      "description": "The last stalls close beneath the castle walls, while warm lanterns keep watch over tomorrow’s bargains.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/bf894e0e67957aadab93d926adfe40eeed22fbaf.jpg"
+    },
+    {
+      "id": "4102303",
+      "appid": 3408410,
+      "name": "Throne of Fate",
+      "description": "A silent throne overlooks a kingdom of possibility. The next coin has not yet fallen.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/b76ced0c3b00944357b12bb68889f8dffeef4d04.jpg"
+    },
+    {
+      "id": "4102302",
+      "appid": 3408410,
+      "name": "Clockwork Sanctum",
+      "description": "Brass wheels turn softly in the dark, measuring the distance between an idea and an invention.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/840fa01274c847ec4da7d609f441456c49f10123.jpg"
+    },
+    {
+      "id": "4102301",
+      "appid": 3408410,
+      "name": "Dungeon Vault",
+      "description": "Old stone guards a patient treasure. Somewhere in the darkness, one small glimmer remembers the light.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/2b5293485a24d445caab3bfc1edc6f3c6a61798c.jpg"
+    },
+    {
+      "id": "4102300",
+      "appid": 3408410,
+      "name": "Forest of Fortune",
+      "description": "Under the leaves, a winding path holds the promise of adventures and a coin or two forgotten along the way.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/9c842dbe4c1533f83eecdc518d158d9c6a2d947e.jpg"
+    },
+    {
+      "id": "4102299",
+      "appid": 3408410,
+      "name": "Candlelit Tavern",
+      "description": "The wooden tavern rests after a long day, its quiet corners warmed by the last candles of the evening.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/223df0d19e8c5ab579da5016794583f10cff7f37.jpg"
+    },
+    {
+      "id": "4102206",
+      "appid": 1295920,
+      "name": "Mother",
+      "description": "Such a prepared little boy.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1295920/03c5b3193b8a7f2d9ba56f6ce7f2907e78205e17.jpg"
+    },
     {
       "id": "4101597",
       "appid": 1303670,
@@ -21,6 +166,76 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1303670/3bea4d63df0b26d8241dff720ab3cebb1baaac47.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1303670/824ae7fc3e7a3ef164c7bf6cd0d4aaa19384a613.mp4",
       "animated": true
+    },
+    {
+      "id": "4102054",
+      "appid": 1867240,
+      "name": "Valkyra Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/a7786a4697b3bb76bba51878b576a7b292c9a48d.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/dce05fd1a2b41c9986d362f283e9ded4fa3a9dda.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/e1dae99ac00290a0f755caf239127c1c7fe1e2e5.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102053",
+      "appid": 1867240,
+      "name": "Lonestar Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/d7a644fa34b889eacdaa0cef8d5945f54f1c7748.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/6f5623b3de750e4d731920fee8b1e57cb463c587.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/ea241332b1ea9f68efdf60a95d550e45b66793a0.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102051",
+      "appid": 1867240,
+      "name": "Manticore Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/29c2863c1e2334ff7991470d1b2056e58ddf3909.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/611c42beb16a7879f8eff01fbe10d852df4c3abb.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/e3991f5b1546427c815fd1a7c86e3a034b17ab39.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102047",
+      "appid": 1867240,
+      "name": "Aimed Down Sights",
+      "description": "Lock n' Load",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/e0eaf9c2c14452e157ab1baf224c553aa3400886.jpg"
+    },
+    {
+      "id": "4102046",
+      "appid": 1867240,
+      "name": "Ghillies in the Mist",
+      "description": "One Shot, One Kill",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/a389f38393cf6e6774755596669b12f4a6656f22.jpg"
+    },
+    {
+      "id": "4102045",
+      "appid": 1867240,
+      "name": "Tower Raid Alt Art",
+      "description": "Tactical All Out Warfare",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/58cfec11b06fccf03e1e0d2126168867cbbdd0f7.jpg"
+    },
+    {
+      "id": "4102044",
+      "appid": 1867240,
+      "name": "Play Like You Used To",
+      "description": "WARDOGS | Play like you used to.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/260cd5aea818921b920374a0632a4981140afcf2.jpg"
+    },
+    {
+      "id": "4102043",
+      "appid": 1867240,
+      "name": "WARDOGS Key Art",
+      "description": "Early Access Key Art Branding for WARDOGS",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/42ef3ae7c68beb21d2e342091c3e895d473dc6bc.jpg"
     },
     {
       "id": "4101364",
@@ -42,6 +257,49 @@
       "name": "Carp-ool Lane",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4143100/282ca09c8d6d894236530e5c3ee2a372763e0e2a.jpg"
+    },
+    {
+      "id": "4102468",
+      "appid": 4753760,
+      "name": "Emerald Gilded Soirée",
+      "description": "Emerald and champagne shimmer together as silver-haired elegance awaits you in a gilded night.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/0dc9019f16050f6939dc5df6a566252d2c710e99.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/2bba7999460625a53c0592898292598d91249c90.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/b46a3b60f837a27c57396cbb5a9069a8e7a640c5.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102162",
+      "appid": 4833450,
+      "name": "Sororal Jungle",
+      "description": "The peninsular beauty of Sororal Quasisland.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4833450/90c80756b842342b6c1af55075279344ad423569.jpg"
+    },
+    {
+      "id": "4102160",
+      "appid": 4833450,
+      "name": "Sugar Mommy",
+      "description": "You look like a million bucks. In a ten-ounce swear jar.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4833450/3da2cd63b52637253e7ca8dd3d41f520b1a3c4be.jpg"
+    },
+    {
+      "id": "4102161",
+      "appid": 4833450,
+      "name": "Saints",
+      "description": "Lady St. Witness and Lady True Heart. Protect me.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4833450/f2c7f20fe4e70c840a3e4674054d0ecbf660d3d7.jpg"
+    },
+    {
+      "id": "4102159",
+      "appid": 4833450,
+      "name": "Dance for the Future",
+      "description": "Hope. I have no hope. I need something real.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4833450/8bf32557d0453a1e8723bc67a70b33ef231eaf2b.jpg"
     },
     {
       "id": "4101616",
@@ -66,6 +324,120 @@
       "description": "A familiar face from the neighborhood, always showing up when you least expect it.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1136160/065fc6c9a7356f1b9ea85934f13cbaf6f6e4eabc.jpg"
+    },
+    {
+      "id": "4102472",
+      "appid": 4753760,
+      "name": "Prismatic Poolside",
+      "description": "A luminous pool mirrors the seaside dusk as teal and violet-coral swimwear welcome a gentle summer night.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/e1aad5db8a0ae2163280f01ae799ad76e870def7.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/99d99b64c01faed6dbe10a46ac4ead71f972114c.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/16e4d2a468c702af20ff8ddd4f370b1a84763fff.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102471",
+      "appid": 4753760,
+      "name": "Burgundy Moonlight",
+      "description": "Ivory meets burgundy velvet, while moonlight holds an elegant smile within the night.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/8f7711c0a3cb90831443ee92b6ec8e98d8c8fff4.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/38608d52c668d3fd1c5eb7ee28807d5483d7390f.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/2ce208602e10a240a1cf86894281da2d3fc3aeba.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102470",
+      "appid": 4753760,
+      "name": "Neon Silver Wings",
+      "description": "Silver hair reflects the neon skyline as cyan light and jewel-toned fashion frame a futuristic night.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/80ffbbc566ac37380bcc41274cc57553c20671c9.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/38cc2e8664ecff1bbdf2dc219bafb72a597fe79f.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/f0d6289ef770a1b8d2f7cc47436ecaaa58e41cc1.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102469",
+      "appid": 4753760,
+      "name": "Crimson Bunny Ball",
+      "description": "Crimson and midnight gowns light up the ballroom, with playful bunny ears beneath a golden glow.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/ebcf1abfb1042e26a94faa2c48836b5a9873747b.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/3e9b6deb2a628442fbccf290dc85e428dce99e1a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/7cfd3caff429d59fea93cd84ed7b1ead87da0558.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102427",
+      "appid": 4753760,
+      "name": "YF BG 10",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/c9a6a1073281b450ae55c80efda5b63f2e7ce2fc.jpg"
+    },
+    {
+      "id": "4102426",
+      "appid": 4753760,
+      "name": "YF BG 09",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/50bb52f90d987eb1b9d9d2035e6051d8cfd43f7c.jpg"
+    },
+    {
+      "id": "4102425",
+      "appid": 4753760,
+      "name": "YF BG 08",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/301ac21d820730861e91e2cf2868ad2032ebbaf3.jpg"
+    },
+    {
+      "id": "4102424",
+      "appid": 4753760,
+      "name": "YF BG 07",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/7ed05c5f66b79429ff355050a2040be713cb5c13.jpg"
+    },
+    {
+      "id": "4102423",
+      "appid": 4753760,
+      "name": "YF BG 06",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/2692036c330f457bf630679af68e7b6e1f38727a.jpg"
+    },
+    {
+      "id": "4102422",
+      "appid": 4753760,
+      "name": "YF BG 05",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/652a98f5c14326317cbd0af997ff61f57422077a.jpg"
+    },
+    {
+      "id": "4102421",
+      "appid": 4753760,
+      "name": "YF BG 04",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/a934c2256df33520953c6ebd4e19ab4fd6c817e2.jpg"
+    },
+    {
+      "id": "4102420",
+      "appid": 4753760,
+      "name": "YF BG 03",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/788a2540638ec3ed9c02bec81377e40e25831920.jpg"
+    },
+    {
+      "id": "4102419",
+      "appid": 4753760,
+      "name": "YF BG 02",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/5e165a16207c44c91e809c3a1f2ac026f80ac089.jpg"
+    },
+    {
+      "id": "4102418",
+      "appid": 4753760,
+      "name": "YF BG 01",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/b6a8d77e3788a9807eb36b16e2b52f400b4a2f65.jpg"
     },
     {
       "id": "4099927",
@@ -2751,6 +3123,27 @@
       "name": "毕业典礼",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3021350/ff8286499dea86c20b4b7a9c0cf17e02a87653a9.jpg"
+    },
+    {
+      "id": "4093182",
+      "appid": 3755350,
+      "name": "Late at Night",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3755350/aa4d3627a6569ebaf02ecd2f606a79f743b6ebc1.jpg"
+    },
+    {
+      "id": "4093181",
+      "appid": 3755350,
+      "name": "Ophelia",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3755350/b5fea1b400e026aaa243ad333fb14b0142227496.jpg"
+    },
+    {
+      "id": "4093180",
+      "appid": 3755350,
+      "name": "Alice",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3755350/115d417e38325d1aa7de82b5e9aeae43a4cb854b.jpg"
     },
     {
       "id": "4092068",
@@ -17544,6 +17937,34 @@
       "animated": true
     },
     {
+      "id": "4102131",
+      "appid": 3419520,
+      "name": "Survivors",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/ab758cedab1c7c5f430b2d94812499f7c1dee60e.jpg"
+    },
+    {
+      "id": "4102132",
+      "appid": 3419520,
+      "name": "Major & Soldier",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/0a69b984d63366a953ef78ceb8b859474eb2f393.jpg"
+    },
+    {
+      "id": "4102133",
+      "appid": 3419520,
+      "name": "Georgie & Charlie",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/369d554c7c65988eff1fc6b7217f79a1583698a7.jpg"
+    },
+    {
+      "id": "4102134",
+      "appid": 3419520,
+      "name": "Biohazard Team",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/642061bdef15797fd6664d0f2f6fee2a520d8a86.jpg"
+    },
+    {
       "id": "1860664",
       "appid": 2566880,
       "name": "White Mood Background",
@@ -18265,6 +18686,16 @@
       "name": "Furret",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2147380/29fcfd25e13000bcfcc811089c19cc88bcb07713.jpg"
+    },
+    {
+      "id": "4102142",
+      "appid": 3419520,
+      "name": "Checkpoint",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/7810cf23f280a3351e25b1d1ac09c681da833403.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/bafa5a9704afaf2afaac2f709d502b8791745a43.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/b205bc6749808751acb3b098098e4b53d793afe2.mp4",
+      "animated": true
     },
     {
       "id": "1236468",

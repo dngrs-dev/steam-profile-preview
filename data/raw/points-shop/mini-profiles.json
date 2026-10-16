@@ -2,15 +2,210 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1305,
-    "saved_count": 1305,
+    "total_count": 1324,
+    "saved_count": 1324,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-13T10:47:44.567201+00:00",
-    "next_cursor": "AoJ4oO3p/pEDXq2YAQ=="
+    "updated_at": "2026-10-16T08:19:19.526434+00:00",
+    "next_cursor": "AoJwmJHjpJIDUd2fAQ=="
   },
   "data": [
+    {
+      "id": "4102332",
+      "appid": 3408410,
+      "name": "Midnight Citadel · Mini",
+      "description": "Bats flap across the citadel as long banners sway and thin clouds drift through moonlight.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/4599ae89232b96fc184d12b2df10fce2e45ea518.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/a422372c08fd7532ea53954c8ca276372b5261fd.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/137695d22afa757ea566789a8e12d2b8e892fe07.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102331",
+      "appid": 3408410,
+      "name": "Quiet Abbey · Mini",
+      "description": "Ivy and golden cloth sway while leaves and mist drift through the abbey cloister.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/212a138140e2cae464cdda4df6873cb8f61d053c.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/b989c4335b18afb060cc56400337989db9b33be0.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/9b6abcbd38a48d4b1308b0e3164a240c4d7b1625.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102330",
+      "appid": 3408410,
+      "name": "Lanternlit Market · Mini",
+      "description": "Lanterns swing and stall banners flutter as smoke and leaves cross the night market.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/904e254b9296e82094c7bb70b28e98aa54a2a3a9.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/fc500803b6fab11e989db6269e2da57274f479b8.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/43a04ccb911469a74971ac61bd1cc7fde1682791.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102329",
+      "appid": 3408410,
+      "name": "Clockwork Sanctum · Mini",
+      "description": "Great gears turn, the pendulum swings and clockwork rings trace the rhythm of fate.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/0f98e7d2ba83423858629c988ad32c1ac2ebdbbb.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/8159d134a187e0a7e0a5712c7c72fbf53ee5d7af.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/801945fa6d9075e3c1e8b14145f7b549e510bbd5.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102328",
+      "appid": 3408410,
+      "name": "Candlelit Tavern · Mini",
+      "description": "Hearth flames curl and dance while embers rise through the smoke. Steam drifts from a wooden mug, and warm candlelight fills the quiet tavern.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/12f0ddfe41678953de84370955e71d454685471c.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/92357db47630d51139fe1c3fc69b59567c8894b6.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/8575196d03248d82f92f41cd65edcb4c988d3316.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102048",
+      "appid": 1867240,
+      "name": "Lonestar Mini Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/1ddea662f35d78435fc1a368245880bc2102a737.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/bf0f9388ae375e7c8b9ff681aaf3c0e93f42207c.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/ca6f5559594b7a166e5ad0b8c046d69720839272.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102049",
+      "appid": 1867240,
+      "name": "Manticore Mini Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/d2e8eb421c63a97797b7fa63c462a2760a0e105f.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/fdc602d485c92a3439ddfe73ff426a81920dac1e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/b1d23a0d9db5315faf8d5fe9f5871842ab85cbb3.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102050",
+      "appid": 1867240,
+      "name": "Valkyra Mini Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/a94eaa0fa1eac64bf24a77c9683686723f2a084d.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/b4365e7e7a91fb05a947ea968665624a55c24701.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/af6028244f0dd9685a300f1048e3cf2f9137376e.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102473",
+      "appid": 4753760,
+      "name": "Emerald Soirée",
+      "description": "Candlelight fills the gilded hall as a silver-haired beauty brings a touch of emerald elegance to the evening.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/562a70725e2833eaac3192736c390f8a0883c83b.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/072df1705b8439e325fc3e26b7a546884ed2a62e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/d11e53fdc1f643fa347a3fa0a40c2a625f5aba6f.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102474",
+      "appid": 4753760,
+      "name": "Champagne Waltz",
+      "description": "A champagne gown catches the warm glow of the hall, as if the next waltz awaits your invitation.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/fa3c8c56069df53aff6366d791e4a88d852642c0.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/bff88e2f8e10ba6643f09877dcf41a9575850653.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/f5ee136b5fe55ffea8db2ff55e371f1cbcf3d776.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102482",
+      "appid": 4753760,
+      "name": "Rose Twilight",
+      "description": "Rose-colored twilight drifts across the water as her poolside glance lends a little warmth to the coming night.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/6584e9d872a9ce028b6f04cc8102bca031ee7d05.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/cf0edf19b7589cc0e2bd24b62b1e652e0952df81.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/28d3b9e6583e8c127bdba94a8c3e34f1202a2b1c.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102481",
+      "appid": 4753760,
+      "name": "Emerald Sunset",
+      "description": "Sunset colors the bay and pool as an emerald gown adds a graceful touch to the tranquil evening.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/bb903237114e192e563831b2fc78e18c6e739d09.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/351af8cf8903222e01bd78ece413aeecbdefcec7.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/a66f8dc359b7cdee116563eca008d0a965a590c9.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102480",
+      "appid": 4753760,
+      "name": "Burgundy Nocturne",
+      "description": "Moonlight rests on a burgundy gown, while curtains and blossoms frame a moment of quiet romance.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/f0bb69521fea9fb2c9eeca0698c92d5215adfa1a.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/3541a0d8f1400aef181f2a36ef90ff998790c9cb.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/2b3ca4128b870897a88151f22f88e7e77ab1afb4.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102479",
+      "appid": 4753760,
+      "name": "Moonlit Invitation",
+      "description": "Moonlight falls across flowers and arched windows as she waits in black and white for a gentle encounter.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/ee25b393372a3190e1c7eef1c88b11eff48f842a.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/0a1646552276e62e6b97acc327bfcb25e69702ed.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/5048e5e4761e3f9639ddc747f8fb1a90bfeed8b6.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102478",
+      "appid": 4753760,
+      "name": "Violet Wings",
+      "description": "A violet cape spreads like wings against the neon skyline, painting a dream in the colors of night.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/65168d3311459286a6692a32c160afa79825d679.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/30fbe691badfe4b5691ac5ae0d549d6c2b2ae633.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/3e7c5b36787655d9a889569bbdb4c8325d2863a7.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102477",
+      "appid": 4753760,
+      "name": "Silver Glow, Neon City",
+      "description": "Blue and violet neon illuminate the night, framing silver hair and a black-and-gold outfit in futuristic elegance.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/829f1dc6f5bd4e5126362ce8661954badcc2128b.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/ed6ae17579f153be5ae3fcde49144cb0aae6043b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/a4a780ffcc7652c7157b8ec1500ec36b96728909.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102476",
+      "appid": 4753760,
+      "name": "Midnight Bunny",
+      "description": "Playful bunny ears and a black evening outfit create an air of quiet mystery beneath the crimson lights.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/670b1d53e44b6b8a79ee3ae6f3853659735a9432.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/a20fc8a76d2ee4fe56960a897f851b10e738f5d8.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/7fe03458acc48c53218b5a6ee28ef716ff83d480.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102475",
+      "appid": 4753760,
+      "name": "Crimson Gala",
+      "description": "A crimson gown lights up the grand ballroom, and her glance makes the evening shine a little brighter.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/20ad3e3b61b964b98e5ea06519d5b9ab8ad0a9e6.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/0ebbce675b80c9ea4b00dc2414d428d2dd0f3bd1.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/d3f86ccce133f87bd3c88cb1cebe05c14c8f73cf.mp4",
+      "animated": true
+    },
     {
       "id": "4100281",
       "appid": 2713000,
@@ -1388,6 +1583,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4240090/33dd30df3455ede0bcd93e4f99d27aaf8f73dba9.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4240090/8385fee3963ce5e3809c1c09a439d952ac1fe6be.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4240090/d81ad1c4c2e360a0d395e2822479527e72832e8c.mp4",
+      "animated": true
+    },
+    {
+      "id": "4102141",
+      "appid": 3419520,
+      "name": "Checkpoint",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/69dffe5f14895796806a01f6f5c9ead6287a5d0e.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/e02bd1230fe334720445f7a7d3dd653212328c4f.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/d77e7aa666c9c0a1e2b32d25f92a23a25a4f803d.mp4",
       "animated": true
     },
     {

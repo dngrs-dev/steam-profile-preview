@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3202,
-    "saved_count": 3202,
+    "total_count": 3220,
+    "saved_count": 3220,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-15T08:27:55.856969+00:00",
-    "next_cursor": "AoJ4hrS/x5sDWbLWAQ=="
+    "updated_at": "2026-10-16T08:19:18.863900+00:00",
+    "next_cursor": "AoJwtJCA3JsDXKLYAQ=="
   },
   "data": [
     {
@@ -19,6 +19,133 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1303670/6115902aa7aed27e03b064cb039865f01b55ac62.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1303670/a1948562964a611befd98cda9208727fcbff180a.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102056",
+      "appid": 1867240,
+      "name": "Manticore Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/0a3772f34c54b383e3df84a2cfd31c48a0dac170.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/b3db65b4b95e03e7bd8cc89a8f5cc2ea8474e088.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102055",
+      "appid": 1867240,
+      "name": "Lonestar Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/f1736619ab5d00e289ae8f98f9abf205263aa68b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/f295cf2a2b695a6bd1e7d080ab87d792394733d7.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102052",
+      "appid": 1867240,
+      "name": "Valkyra Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/fa65ab632f22a06b639d44c5936bebae8097e2d7.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1867240/bf54ce717c8cea6fbc156f98ab8b76722f344b0e.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102459",
+      "appid": 4753760,
+      "name": "Behind the Glasses",
+      "description": "A fingertip rests on her glasses as white hair bounces with a playful smile.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/e35fe30c858674c22481807be6d2b2234c77fe92.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/0eec013c8a2395b363f3bdca659a51dff66ddb0a.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102467",
+      "appid": 4753760,
+      "name": "Elegance Offline",
+      "description": "Even elegance needs a nap. She nods off for a moment, then returns as if nothing happened.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/5bfd4138980945f4846387f84b55ea2fb27c6882.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/bc601840eb99046596680b230f79f074837b5889.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102466",
+      "appid": 4753760,
+      "name": "You Caught Me",
+      "description": "Caught stealing a glance, she hides a shy smile behind her fingertips while her blush gives her away.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/e46834a8d9622b25651b5bffada527a7991537d6.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/9b2793a0469fc57d2f24aaa006198b443d076e46.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102465",
+      "appid": 4753760,
+      "name": "Thoughts Loading",
+      "description": "Lost in thought, her ideas spin in little circles. Please wait—a bright idea is loading.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/e665ab11320c3023369e91b8bb6618477a8455a7.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/ad00bb5ccbd4d54d167ba3057d00c0d1b7da6c4e.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102464",
+      "appid": 4753760,
+      "name": "Summer Cheer",
+      "description": "A playful peace sign and a sunlit smile bring you a little summer cheer.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/41368e6053a139ba13dd2d6270d9505645a43e30.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/6b7ca6cc2354db37d39e0a2726af80bd01dcc5a9.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102463",
+      "appid": 4753760,
+      "name": "Moonlit Smile",
+      "description": "Silver hair dances in the moonlight as she tilts her head and closes her eyes with a gentle smile.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/d83ff8b90cbca9169db10099f56b490e285dee72.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/3665e63023fe6484f3be1e3035860e96daf60b0f.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102462",
+      "appid": 4753760,
+      "name": "Bunny Pout",
+      "description": "Puffed cheeks and a tiny huff turn into a smile she cannot hide.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/e0db6260372808eb075aed3217d8d1126a7aeb28.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/6266e7ece7f020e72d0e583ea12bf790bce16499.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102461",
+      "appid": 4753760,
+      "name": "A Kiss for You",
+      "description": "A playful wink and a blown kiss send a sparkling heart your way.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/72ee9b1fe239ab3cc5f3af61e7c703bf946597a9.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/c69b332972a8b26a9399f4827dfae6b8d5bfca45.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102460",
+      "appid": 4753760,
+      "name": "A Knowing Laugh",
+      "description": "A raised brow turns into a delighted laugh, with starlight dancing to her rhythm.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/257c6d80309477b86f90bbb60fc5c38d96fb5fa6.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/9a71256df4c1855e2aa8a971e93e23fb236c3497.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102458",
+      "appid": 4753760,
+      "name": "A Blush Gives It Away",
+      "description": "She looks away, but her blush gives her away. One more glance, and her smile reveals the secret.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/78c641866d2e353d909c62690b057f9d9762d7ca.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/bb550e92fd31e21698231fd5c7388bfcd4da13e4.jpg",
       "animated": true
     },
     {
@@ -446,6 +573,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/138b233fcf752ae7cc62b1f2e1070ede3df0c6db.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/5befe7b488cc454885a5b52bb43a56f68b7b703c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4093190",
+      "appid": 3755350,
+      "name": "Tomato",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3755350/fa481b04942efec395ab374bae513717e569b772.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3755350/979108d6978dec37193b79b1874b2d588b794a92.jpg",
       "animated": true
     },
     {
@@ -3401,6 +3537,42 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4130510/14a578a7f37a5a2f4bdc7556ea0587d4f10744cb.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4130510/aa493032ef292e850872d09c8cda1d6821f6beaf.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102140",
+      "appid": 3419520,
+      "name": "Male Survivor",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/5db0f185786689ee03e1ed43ba3ca08e6cdc350a.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/210449434776546ed479b023f3a049b664550c59.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102138",
+      "appid": 3419520,
+      "name": "Georgie",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/416a6b1d30b3b9b5989b38ebe80a978b49a41905.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/edac2217bb949e9322347b4905e4a4c57c367661.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102139",
+      "appid": 3419520,
+      "name": "Female Survivor",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/e9e7b738b9f540bf0be457786c609653fd9c2f9c.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/64b448e98460f20e22a28e5de53b3a500c8a48d7.jpg",
+      "animated": true
+    },
+    {
+      "id": "4102137",
+      "appid": 3419520,
+      "name": "Cat",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/736d4d32d3f7175bada53e88ac3596813a8b76fa.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/aa979e1ac5b3953d3b6329a3218b3f87428d98a5.jpg",
       "animated": true
     },
     {

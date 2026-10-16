@@ -2,15 +2,215 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2130,
-    "saved_count": 2130,
+    "total_count": 2152,
+    "saved_count": 2152,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-14T08:52:47.115072+00:00",
-    "next_cursor": "AoJwg6Le1ZkDUofNAQ=="
+    "updated_at": "2026-10-16T08:19:19.196934+00:00",
+    "next_cursor": "AoJwr6n+kpoDWtzQAQ=="
   },
   "data": [
+    {
+      "id": "4102325",
+      "appid": 3408410,
+      "name": "Midnight Silver",
+      "description": "Silver moonlight and carved stone bring a citadel’s stillness to your avatar.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/f4930ffc2f541756521f53c152e92e3a2813399e.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/902c818f45f971c3de42ac5338b9f3abbb3190b9.png",
+      "animated": true
+    },
+    {
+      "id": "4102324",
+      "appid": 3408410,
+      "name": "Dragonblood Facets",
+      "description": "Crimson crystals reflect slow-moving light along a dark border.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/029db8a31068d3deffab8f75fdfa2450ed180ac5.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/0380828b36c3fd5c3a25e1508e8c7d582eb4bbe1.png",
+      "animated": true
+    },
+    {
+      "id": "4102323",
+      "appid": 3408410,
+      "name": "Abbey Light",
+      "description": "Silver arches and soft amber light offer a moment of peace.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/dc20bf4d09ae68756bc79584d32fc527b79f0505.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/fd2df0938ef0b43bc3c2531e81ca57f7bd813c5e.png",
+      "animated": true
+    },
+    {
+      "id": "4102322",
+      "appid": 3408410,
+      "name": "Alchemical Aura",
+      "description": "Teal flasks and violet trim quietly brew a little good fortune.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/3f5da8f497e20a705911844d2588639e8fd11471.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/8e69bb257731ebba87165d898d19df27e3c7bc2f.png",
+      "animated": true
+    },
+    {
+      "id": "4102321",
+      "appid": 3408410,
+      "name": "Market Fortune",
+      "description": "Red and blue trim with coin accents celebrates a pleasant bargain.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/e8b622c3ad79d784e0bc3f6c6c299b603843b14e.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/9c1a891a143115481abe9c4435279444fbb48691.png",
+      "animated": true
+    },
+    {
+      "id": "4102320",
+      "appid": 3408410,
+      "name": "Tavern Lanterns",
+      "description": "Warm timber and small lanterns make every meeting feel like a tavern greeting.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/3ad380d41b744f99a28b579c9acf233b8c2dd516.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/5299d9f91ce30ad1dc88eea2888f518db900993a.png",
+      "animated": true
+    },
+    {
+      "id": "4102319",
+      "appid": 3408410,
+      "name": "Clockwork Precision",
+      "description": "Brass gears and fine teal light add an inventor’s touch.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/20b88e40471d975dba5d223bb99c87b5f7af6be0.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/0317cf8146bd829408f042916a0afda2fdafc31b.png",
+      "animated": true
+    },
+    {
+      "id": "4102318",
+      "appid": 3408410,
+      "name": "Vault Warden",
+      "description": "Old stone guards a muted coin gleam and keeps treasure close.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/0e83c346e8fd1672939f7f719af683a4242ac312.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/9fe9186c4547efed68a4feb4386d41af1f98fd18.png",
+      "animated": true
+    },
+    {
+      "id": "4102317",
+      "appid": 3408410,
+      "name": "Emerald Whispers",
+      "description": "Leaves and emerald glints trace a quiet blessing from the forest.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/35aebf0f9d35a7ebde6b5c91da5b9daa630fa4b8.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/2340f4404b68c48e69b4f82fabe064fef9706af7.png",
+      "animated": true
+    },
+    {
+      "id": "4102316",
+      "appid": 3408410,
+      "name": "Royal Gilt",
+      "description": "Sapphires and a golden crown frame your avatar with a slowly traveling gleam.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/6b637e0f7c1732b321c41c9e1e6496381effc0c7.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/733b01a1f9dd644a09e114f37ff5dc16b4ca7b81.png",
+      "animated": true
+    },
+    {
+      "id": "4102457",
+      "appid": 4753760,
+      "name": "Crimson Asura",
+      "description": "Crimson blades cut through the silence, announcing your arrival with an uncompromising edge.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/776029bc721a25639f541ce8e2916a20a5425f89.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/ca5f75fcf75add1b3d18b98ac6604487e16164a8.png",
+      "animated": true
+    },
+    {
+      "id": "4102456",
+      "appid": 4753760,
+      "name": "Stellar Awakening",
+      "description": "Starlight flows along orbital paths, gathering the vast cosmos around your avatar.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/2a5d8ec3799257e31041791d4e8f6b8de9f47abb.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/7f8c7bf0cecb486a9fe4a6afd76a6ba712a8645b.png",
+      "animated": true
+    },
+    {
+      "id": "4102455",
+      "appid": 4753760,
+      "name": "Neon Breakout",
+      "description": "Cyan and violet neon break the boundary, lighting your signal across the city of tomorrow.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/12ec8678812bc5f5de651bf9afe069314add5e13.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/4b09a88387f1f5d8d0ef593ec7985f9cec286730.png",
+      "animated": true
+    },
+    {
+      "id": "4102454",
+      "appid": 4753760,
+      "name": "Abyssal Dragonfire",
+      "description": "Dragon scales awaken in flame, forging an unmistakable presence from molten gold and embers.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/97868733d5da7de2efffd7aacd9a2789f694c9df.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/4e89607a1941f6fb7374abbcd45a7a3db3ed5c18.png",
+      "animated": true
+    },
+    {
+      "id": "4102453",
+      "appid": 4753760,
+      "name": "Thunder Overdrive",
+      "description": "Arcs tear through the dark, charging your arrival with blue-white thunder.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/51777638d134b6db2c56805e6d087cff97207e59.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/fe7e4c25d2d79f96852f0fd24ff0fb5088d4f587.png",
+      "animated": true
+    },
+    {
+      "id": "4102452",
+      "appid": 4753760,
+      "name": "Event Horizon",
+      "description": "Gold and blue ribbons bend spacetime, gathering gravity's edge around your avatar.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/99d2c808f878b3a7fe9169a401ad8b05c7707789.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/baa8c2ed2b376b1bcc59de7d7c87acc70738f5c6.png",
+      "animated": true
+    },
+    {
+      "id": "4102451",
+      "appid": 4753760,
+      "name": "Violet Dominion",
+      "description": "Obsidian contains restless violet energy, awakening a dangerous magnetism.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/66f677c251086a566052042a9b2d7a1509686381.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/9426e404c9fd5836c4a49bb82c2bd0bdcd883106.png",
+      "animated": true
+    },
+    {
+      "id": "4102450",
+      "appid": 4753760,
+      "name": "Quantum Fracture",
+      "description": "Cyan and magenta trails pierce fractured prisms, breaking dimensional boundaries with every arrival.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/8eb1e9ccf1608ec1cd060ff59b98259d84254543.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/ff5669a3388773dd8b1778d53de3e89bd11bca2c.png",
+      "animated": true
+    },
+    {
+      "id": "4102449",
+      "appid": 4753760,
+      "name": "Moonshadow Hunter",
+      "description": "Cold moonlight reveals silver blades as violet currents mark your next arrival.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/dbf34417ba89fc8ad22b920ea30afe3a1fe85332.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/782db3c1300187bb86071f06cab289efdfaf89d6.png",
+      "animated": true
+    },
+    {
+      "id": "4102448",
+      "appid": 4753760,
+      "name": "Crimson Midnight",
+      "description": "Crimson light traces black and gold edges, while a midnight rose conceals a dangerous allure.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/c3cd103824c5714da8d921afa6df74bdde4c8b4e.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/0d8841154782c3bb19a30940e721d9bfe9acaed0.png",
+      "animated": true
+    },
     {
       "id": "4098451",
       "appid": 3438100,
@@ -2342,6 +2542,24 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4130510/5c03995e892ed555076226e3426c3aff16aa790d.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4130510/651e0d92c9bbb7c0209bb3e0d710fd3429cdf232.png",
+      "animated": true
+    },
+    {
+      "id": "4102136",
+      "appid": 3419520,
+      "name": "Symptom Detector",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/c5fe86fe88520ccc2076d407ec41c21cb4b01622.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/19d9d07a0a301d1e3121446784ee42877f39791c.png",
+      "animated": true
+    },
+    {
+      "id": "4102135",
+      "appid": 3419520,
+      "name": "Barb Wire",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/4ec6be9290cad95ce6040144c2bde260ee28e8b9.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3419520/a0d1029fb61cebe1d80346ef23ed0b1bb1d4291d.png",
       "animated": true
     },
     {
