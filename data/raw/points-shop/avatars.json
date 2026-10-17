@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3220,
-    "saved_count": 3220,
+    "total_count": 3230,
+    "saved_count": 3230,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-16T08:19:18.863900+00:00",
-    "next_cursor": "AoJwtJCA3JsDXKLYAQ=="
+    "updated_at": "2026-10-17T07:55:22.690401+00:00",
+    "next_cursor": "AoJ40OSZ7JsDWbPcAQ=="
   },
   "data": [
     {
@@ -56,6 +56,96 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/e35fe30c858674c22481807be6d2b2234c77fe92.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/0eec013c8a2395b363f3bdca659a51dff66ddb0a.jpg",
+      "animated": true
+    },
+    {
+      "id": "4101797",
+      "appid": 2121510,
+      "name": "Vorax",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/8df5895f2f5cf385d5f40b1dc8b903aac16271ed.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/ad2d92161c7f90ad5c43c21fe8fbc5cd08346ba1.jpg",
+      "animated": true
+    },
+    {
+      "id": "4101796",
+      "appid": 2121510,
+      "name": "Vitria",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/760de6c04360dc48c20786feb6574a8ca249b405.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/b9310e6e7493fd78046062249ac3f94b88aaff66.jpg",
+      "animated": true
+    },
+    {
+      "id": "4101795",
+      "appid": 2121510,
+      "name": "Sanguis",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/3de6a93da1f481c39d90a98f68dd657dd535fc3f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/51bef983de0ebcbf468495ce52ebaf52234d58af.jpg",
+      "animated": true
+    },
+    {
+      "id": "4101794",
+      "appid": 2121510,
+      "name": "Obscuratus",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/f659ca7740d589eb48187bcb0a7d12b157957a71.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/02b1a7fc735355f8836067a64cd61f9a28dc852c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4101793",
+      "appid": 2121510,
+      "name": "Mozo",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/4d220fb3ea51b2abceaa7d64be29f68b2fae2d86.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/f4e67573d459986e183096b2bf0f630053576008.jpg",
+      "animated": true
+    },
+    {
+      "id": "4101792",
+      "appid": 2121510,
+      "name": "Julia",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/d561c39db08b1c107419d4e4843650e29ff156c3.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/fceb07b27497b972cd42b6794f380838b7cd4250.jpg",
+      "animated": true
+    },
+    {
+      "id": "4101791",
+      "appid": 2121510,
+      "name": "Ivan",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/c5b5fddc763266e7bc1a6215517595a96c37df29.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/dffcc686ff552bb33d6f590bdfa0950f16390b7f.jpg",
+      "animated": true
+    },
+    {
+      "id": "4101790",
+      "appid": 2121510,
+      "name": "Fumus",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/317f805a389a148a5ec5a598abb6bf077643a7f8.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/961c1dac790f5fafa25cdbf7fb131b36db67a9a9.jpg",
+      "animated": true
+    },
+    {
+      "id": "4101789",
+      "appid": 2121510,
+      "name": "Effingo",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/2ab15d1a5ae784017fbdeed0d8e2774a0ce05969.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/348028558ff28a3c3a22f26ceed471f83b9bab02.jpg",
+      "animated": true
+    },
+    {
+      "id": "4101788",
+      "appid": 2121510,
+      "name": "Carnito",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/15fe46461ee816e19b5c002004d591a95e2b65b4.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/b182c3f134e93e6c28671e8c61227841a23c5e75.jpg",
       "animated": true
     },
     {

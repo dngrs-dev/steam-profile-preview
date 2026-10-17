@@ -2,15 +2,137 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 63995,
-    "saved_count": 63995,
+    "total_count": 64031,
+    "saved_count": 64031,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-16T08:19:17.892375+00:00",
-    "next_cursor": "AoJw4ruJvZwDV+bcAQ=="
+    "updated_at": "2026-10-17T07:55:22.015979+00:00",
+    "next_cursor": "AoJw68GWlJoDVb3OAQ=="
   },
   "data": [
+    {
+      "id": "4102920",
+      "appid": 3681230,
+      "name": "The Western Front",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3681230/5fb01f8cfb77813ab54c5481532ba5ed6f70c011.jpg"
+    },
+    {
+      "id": "4102919",
+      "appid": 3681230,
+      "name": "Empires at Dusk",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3681230/4abd45055d5ca9e049504af97adf1c29169a30f3.jpg"
+    },
+    {
+      "id": "4102918",
+      "appid": 3681230,
+      "name": "Mustafa Kemal Ataturk",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3681230/7188478f868de1a51ae111342fe535988b8e374e.jpg"
+    },
+    {
+      "id": "4102961",
+      "appid": 1580820,
+      "name": "Celestial Forge",
+      "description": "A quiet forge lights one corner of the estate. Tomorrow's artifacts take shape through patient nights of craft.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1580820/d756442c05f8199c705e5c78b697b598fa60bcfb.jpg"
+    },
+    {
+      "id": "4102962",
+      "appid": 1580820,
+      "name": "Rain over the Estate",
+      "description": "Rain falls through bamboo, and a lantern lights the path home. For one quiet night, even the estate's arrays seem to breathe more softly.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1580820/c8dc369244e903f9e9dd0a0e6aed19bea202dfd8.jpg"
+    },
+    {
+      "id": "4102629",
+      "appid": 1977050,
+      "name": "An Unexpected Order",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1977050/2a466127edf6267cc8720dcdeb6238f9d14ca66b.jpg"
+    },
+    {
+      "id": "4102631",
+      "appid": 1977050,
+      "name": "Velvet Sorrow",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1977050/d888399d8a7d6f1621fc665a4082b8f0d7fce0f5.jpg"
+    },
+    {
+      "id": "4102630",
+      "appid": 1977050,
+      "name": "Maid in Dress",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1977050/bd3426e0648e408261f940397be0e278591a0c8a.jpg"
+    },
+    {
+      "id": "4102965",
+      "appid": 1580820,
+      "name": "Seven Spirits Reunited",
+      "description": "Axe, artifact, talisman, gauntlet, cold, bow and instrument: seven echoes meet again. Beyond the ancient chains, the scattered spirits recognize their kin.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1580820/5f18215d0e6897473b52b12fdc04858e32ce79ec.jpg"
+    },
+    {
+      "id": "4102964",
+      "appid": 1580820,
+      "name": "Cold Stars in the Sleeve",
+      "description": "The hidden weapon case opens, and cold stars move without a sound. Tang Lengleng follows the old seal's traces through Tianyuan.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1580820/6bad6f09bde3dbcdaa3cf177ade4d00acfafde91.jpg"
+    },
+    {
+      "id": "4102963",
+      "appid": 1580820,
+      "name": "Mountains, Flowing Water",
+      "description": "An old instrument rests by the mountain stream. The Instrument Spirit's long slumber still leaves a gentle echo in the flowing water.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1580820/16f2072c3c58a2ec3781d7eb201a40224cf41f48.jpg"
+    },
+    {
+      "id": "4102960",
+      "appid": 1580820,
+      "name": "Celestial Balance",
+      "description": "One sister guides artifacts; the other binds talismans. Shuowang Yang and Shuowang Yin bring light and darkness into balance above the Heavenly River.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1580820/8d43db9bf7a3d886fef022872dfaefcd04a9c4fa.jpg"
+    },
+    {
+      "id": "4102959",
+      "appid": 1580820,
+      "name": "Starlit Bowstring",
+      "description": "The old broken string is distant now, but Star Marks still join the night sky. A single flowing arrow answers the river of stars.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1580820/142dbc116f32de334689d9c03f4fab60e7d88677.jpg"
+    },
+    {
+      "id": "4102958",
+      "appid": 1580820,
+      "name": "Tianyuan Unbound",
+      "description": "The ancient celestial chains loosen. Echoes of sword, blade and spear cross Tianyuan, and the return of the Three Souls is written into the stars.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1580820/5393df4b167e599b4653de3cea625cd4e3fdbc60.jpg"
+    },
+    {
+      "id": "4102957",
+      "appid": 1580820,
+      "name": "Mountains in the Clouds",
+      "description": "Estate lights glow softly above a sea of clouds. Beyond a long day of cultivation, quiet mountains offer a moment of rest.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1580820/a5a41b70458c1cca6018f915c63c931f1df32eb2.jpg"
+    },
+    {
+      "id": "4102956",
+      "appid": 1580820,
+      "name": "Heavenly River Awakening",
+      "description": "After ten thousand years of sealed slumber, the Heavenly River still winds between the mountains. Ancient gates await the first step of those who return.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1580820/928a5fdd7383e7ab91ba088d13ded8226a1d87bb.jpg"
+    },
     {
       "id": "4102205",
       "appid": 1563180,
@@ -34,6 +156,62 @@
       "description": "An old computer, a quiet corner, and the beginning of a cafe empire.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1563180/deaebd4674c21fb63c8c2739b98cf0e5d998ee5e.jpg"
+    },
+    {
+      "id": "4102887",
+      "appid": 3930840,
+      "name": "Rosa",
+      "description": "Mature, beautiful, and the most influential person in Free Will",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3930840/9f418c5a49feebd3490b9ac2e8303ba5a1183042.jpg"
+    },
+    {
+      "id": "4102892",
+      "appid": 3930840,
+      "name": "Niki",
+      "description": "A little crazy, but once you win her over, she'll love you like no one else.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3930840/9a68148c8b913010826b4879ff20d3e845f5afdd.jpg"
+    },
+    {
+      "id": "4102889",
+      "appid": 3930840,
+      "name": "Lily",
+      "description": "The humble girl from your neighborhood.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3930840/26388f6cdb64b9057cf209ac4cd11da5849826ca.jpg"
+    },
+    {
+      "id": "4102894",
+      "appid": 3930840,
+      "name": "Kate",
+      "description": "Your college girlfriend who would jump into a fire with you.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3930840/2d8527a3aaf7b65221b7f2bd2593523c16fc9472.jpg"
+    },
+    {
+      "id": "4102891",
+      "appid": 3930840,
+      "name": "Flavia",
+      "description": "A wild girl who isn't afraid of anything.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3930840/715e591bb035f7e0517265e4f97514c7932b9973.jpg"
+    },
+    {
+      "id": "4102893",
+      "appid": 3930840,
+      "name": "Elyce",
+      "description": "A local beauty who likes to be treated as such.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3930840/b60c4f84fa46fd59a2efa719cabd67987e686c17.jpg"
+    },
+    {
+      "id": "4102888",
+      "appid": 3930840,
+      "name": "Candice",
+      "description": "The first love you thought you'd lost.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3930840/e2607a54495fb22bbb483904b21bb96613ec92f7.jpg"
     },
     {
       "id": "4102327",
@@ -149,12 +327,50 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/223df0d19e8c5ab579da5016794583f10cff7f37.jpg"
     },
     {
+      "id": "4101807",
+      "appid": 2121510,
+      "name": "Julia with Candles",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/1b9f5543f50a4ed88ebb638f23f4bf221372420b.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/9a2c4dbb14b767d09a3c4153829a29a1efff0bcd.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/db240e958cbc1fa12d9ac71be63ade3f62f0d5ed.mp4",
+      "animated": true
+    },
+    {
       "id": "4102206",
       "appid": 1295920,
       "name": "Mother",
       "description": "Such a prepared little boy.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1295920/03c5b3193b8a7f2d9ba56f6ce7f2907e78205e17.jpg"
+    },
+    {
+      "id": "4101806",
+      "appid": 2121510,
+      "name": "Candles",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/c9c0ad340bb02dd4132b4e0564e851f93bf4a02d.jpg"
+    },
+    {
+      "id": "4101805",
+      "appid": 2121510,
+      "name": "Tenebris Somnia",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/5ea4ffd1994b93340aff992570a4108db2a6ed6a.jpg"
+    },
+    {
+      "id": "4101804",
+      "appid": 2121510,
+      "name": "Julia and Effingo",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/dddf8b069340326116c43f79368cd5ead4527d0d.jpg"
+    },
+    {
+      "id": "4101803",
+      "appid": 2121510,
+      "name": "Vitria",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/9b490779fadf44e06f3a0eddcfbbc195751a58bb.jpg"
     },
     {
       "id": "4101597",
@@ -1996,6 +2212,41 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3358360/e8ec3d8b4432e6b1182a94ea7a490609ad878def.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3358360/20c78bfba201b05c9c2e2162af9cb308291696ab.mp4",
       "animated": true
+    },
+    {
+      "id": "4102767",
+      "appid": 1179080,
+      "name": "Jenyce",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/d4386b5eed308d5e3a31a520bc47a87477a542d1.jpg"
+    },
+    {
+      "id": "4102766",
+      "appid": 1179080,
+      "name": "Sutexii",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/ebde001ad3898a93dae6b9635238d1386788fbc7.jpg"
+    },
+    {
+      "id": "4102765",
+      "appid": 1179080,
+      "name": "Lacia",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/8a848cc875b204ef425ccbd0778d31e017236fe2.jpg"
+    },
+    {
+      "id": "4102764",
+      "appid": 1179080,
+      "name": "Jules Drawz",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/b3cd104a4b82956f0326e18add08bd891722155c.jpg"
+    },
+    {
+      "id": "4102763",
+      "appid": 1179080,
+      "name": "Day by Day",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1179080/f3207528eeaf309cae039cfa3c122c4c896fbda3.jpg"
     },
     {
       "id": "4089859",
@@ -29257,6 +29508,13 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1473350/6b4d6bda2eaa658007c423e5f2216a087dea6ef2.jpg"
     },
     {
+      "id": "4102783",
+      "appid": 2295060,
+      "name": "Events",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2295060/d595f46182abdefce9404f09ebdd1a5cbc667970.jpg"
+    },
+    {
       "id": "433040",
       "appid": 2250080,
       "name": "Hero",
@@ -31840,6 +32098,20 @@
       "name": "Of Ash and Steel - 01",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2893820/2624fa19f162aa5b406017bf7115ccf2f0c48ef2.jpg"
+    },
+    {
+      "id": "4102784",
+      "appid": 2295060,
+      "name": "Kewa in Space",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2295060/988e321a8451fc8d667c72dc0c7bb373b20f585f.jpg"
+    },
+    {
+      "id": "4102782",
+      "appid": 2295060,
+      "name": "Building Sketches",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2295060/a1551183c2b8deb9557d5fc96f9601283d12c4b3.jpg"
     },
     {
       "id": "428845",

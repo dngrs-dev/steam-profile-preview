@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2152,
-    "saved_count": 2152,
+    "total_count": 2157,
+    "saved_count": 2157,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-16T08:19:19.196934+00:00",
-    "next_cursor": "AoJwr6n+kpoDWtzQAQ=="
+    "updated_at": "2026-10-17T07:55:22.858697+00:00",
+    "next_cursor": "AoJwi9DCo5oDXbraAQ=="
   },
   "data": [
     {
@@ -109,6 +109,51 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/6b637e0f7c1732b321c41c9e1e6496381effc0c7.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/733b01a1f9dd644a09e114f37ff5dc16b4ca7b81.png",
+      "animated": true
+    },
+    {
+      "id": "4101802",
+      "appid": 2121510,
+      "name": "White Candles",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/1c8310285e6b916eef826192ca84d7f1d97b4c31.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/b929a23a9056ff16c5d7a7f11da8d13f97e37549.png",
+      "animated": true
+    },
+    {
+      "id": "4101801",
+      "appid": 2121510,
+      "name": "Green Candles",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/5c433f8a14922f82dd836af289e83b8c11dad1a5.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/e8ade901c66b3e88040194818c396ae5e32d4ea8.png",
+      "animated": true
+    },
+    {
+      "id": "4101800",
+      "appid": 2121510,
+      "name": "Blue Candles",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/0a59a0412f37fe63423f305ed18ff0c86fa44de2.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/caf11e135575890f4245950ddd9c95bf83989506.png",
+      "animated": true
+    },
+    {
+      "id": "4101799",
+      "appid": 2121510,
+      "name": "Red Candles",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/48c44ca406b0ac47729edb90180382f3b76e7e45.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/655b04800b7974f29e7197765f60755dd7c9879c.png",
+      "animated": true
+    },
+    {
+      "id": "4101798",
+      "appid": 2121510,
+      "name": "Inventory",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/a07fa71a73946bcfad117eb01ca96738b9f14056.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/f1516883cf42dca7d22b426816e2027b2eef852e.png",
       "animated": true
     },
     {
