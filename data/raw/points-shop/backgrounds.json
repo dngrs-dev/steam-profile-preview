@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64031,
-    "saved_count": 64031,
+    "total_count": 64034,
+    "saved_count": 64034,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-17T07:55:22.015979+00:00",
-    "next_cursor": "AoJw68GWlJoDVb3OAQ=="
+    "updated_at": "2026-10-18T08:09:40.403037+00:00",
+    "next_cursor": "AoJwj9W6uKADXaDJDw=="
   },
   "data": [
     {
@@ -245,6 +245,27 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/242b10172cf96c43723ed84c516895f26e68849e.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/992ccb4c4d30a4542278d16c990ade15ef5401eb.mp4",
       "animated": true
+    },
+    {
+      "id": "4103120",
+      "appid": 2954010,
+      "name": "Reesa",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2954010/984cda4bbdfec67fbc9b738ac549c8f388294303.jpg"
+    },
+    {
+      "id": "4103119",
+      "appid": 2954010,
+      "name": "Teacher",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2954010/f17117282f7f52bc9402e82b9d8188976da1fdec.jpg"
+    },
+    {
+      "id": "4103121",
+      "appid": 2954010,
+      "name": "Gados",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2954010/3d07415c8a2f24871c95dbd8fac287bed1d7461f.jpg"
     },
     {
       "id": "4102308",
