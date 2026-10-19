@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2157,
-    "saved_count": 2157,
+    "total_count": 2158,
+    "saved_count": 2158,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-17T07:55:22.858697+00:00",
-    "next_cursor": "AoJwi9DCo5oDXbraAQ=="
+    "updated_at": "2026-10-19T09:05:42.203453+00:00",
+    "next_cursor": "AoJ4tNHEo5oDXrraAQ=="
   },
   "data": [
     {
@@ -354,6 +354,16 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/800258e02139e99ef7783e8a97b6df49dbcac7cf.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4951590/27920898d7b7d14e9ba9b26291c9329197f6e589.png",
+      "animated": true
+    },
+    {
+      "id": "4103493",
+      "appid": 2091960,
+      "name": "The Utility Room Stone Frame Mount",
+      "description": "Used for mounting items in The Utility Room.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091960/70e2e261c0565744aa0fe9caaac7d725781b7fc9.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091960/e643bf04ceef31464d1175f57bc24ac768241c38.png",
       "animated": true
     },
     {

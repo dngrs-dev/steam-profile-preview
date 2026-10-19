@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64034,
-    "saved_count": 64034,
+    "total_count": 64046,
+    "saved_count": 64046,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-18T08:09:40.403037+00:00",
-    "next_cursor": "AoJwj9W6uKADXaDJDw=="
+    "updated_at": "2026-10-19T09:05:41.256914+00:00",
+    "next_cursor": "AoJ43Lfju6ADXI/PDw=="
   },
   "data": [
     {
@@ -68,6 +68,41 @@
       "name": "Maid in Dress",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1977050/bd3426e0648e408261f940397be0e278591a0c8a.jpg"
+    },
+    {
+      "id": "4103743",
+      "appid": 1669360,
+      "name": "Background \"Esperanto\"",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1669360/b0f53b592229151ac83b6b9007dadf767482db03.jpg"
+    },
+    {
+      "id": "4103740",
+      "appid": 1669360,
+      "name": "Background \"Revolutionary struggle\"",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1669360/38ab3f845eeebedb12a59756bc09702090115f1b.jpg"
+    },
+    {
+      "id": "4103741",
+      "appid": 1669360,
+      "name": "Background \"Monument Juche\"",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1669360/fb5b269d2e27a40c492cea4ae694cc884c1ac000.jpg"
+    },
+    {
+      "id": "4103744",
+      "appid": 1669360,
+      "name": "Background \"Red Monument\"",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1669360/7551a16ffafec92a74cef949abda46725237bd8b.jpg"
+    },
+    {
+      "id": "4103742",
+      "appid": 1669360,
+      "name": "Background \"Revolutionist\"",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1669360/bd80953003c32f01c239044ed314313e9dd4cdc2.jpg"
     },
     {
       "id": "4102965",
@@ -933,6 +968,22 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/bf6a7ef784aa53ece38dc877c6ce580968d39760.jpg"
     },
     {
+      "id": "4103484",
+      "appid": 2091960,
+      "name": "The View",
+      "description": "The View chapter from The Utility Room",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091960/a01ed7d8c9001b8458f3d150c808bccced84684e.jpg"
+    },
+    {
+      "id": "4103485",
+      "appid": 2091960,
+      "name": "The Run",
+      "description": "The Run chapter from The Utility Room.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091960/5a5c590203690f796e1632bb63b0b4460e12cad8.jpg"
+    },
+    {
       "id": "4095022",
       "appid": 2473070,
       "name": "Alien Night Camp",
@@ -1354,6 +1405,34 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3729550/fb0b0f93a0cde7e7cb29feaff4a622d8de51a012.jpg"
     },
     {
+      "id": "4103822",
+      "appid": 4165620,
+      "name": "Original",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4165620/9802ba17842d992e113be59957f943395b8f3bf0.jpg"
+    },
+    {
+      "id": "4103821",
+      "appid": 4165620,
+      "name": "R-90",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4165620/6f6340d9b4a64f7a79a64cb9ed28776a904a54de.jpg"
+    },
+    {
+      "id": "4103820",
+      "appid": 4165620,
+      "name": "Space",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4165620/9fa0ace343a57211c409285afe0989d4cdd7e805.jpg"
+    },
+    {
+      "id": "4103819",
+      "appid": 4165620,
+      "name": "Concept",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4165620/5a009d1c6eb4f3921eed36bf734ce3c4de7fa0e0.jpg"
+    },
+    {
       "id": "4094577",
       "appid": 5113530,
       "name": "Neon Inventory",
@@ -1665,6 +1744,14 @@
       "name": "START",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4529120/197e0cafbe0901c485ea612b9fa60bc9e974b6f4.jpg"
+    },
+    {
+      "id": "4103486",
+      "appid": 2091960,
+      "name": "Bin Man Background",
+      "description": "Bin Man is watching you.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091960/e5dc777e6578a9628f0b6a79e6a0bb0adf53fcf9.jpg"
     },
     {
       "id": "4091841",
