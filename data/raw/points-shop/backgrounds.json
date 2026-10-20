@@ -2,15 +2,118 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64046,
-    "saved_count": 64046,
+    "total_count": 64060,
+    "saved_count": 64060,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-19T09:05:41.256914+00:00",
-    "next_cursor": "AoJ43Lfju6ADXI/PDw=="
+    "updated_at": "2026-10-20T08:42:15.205492+00:00",
+    "next_cursor": "AoJw1NLLvqADWebJDw=="
   },
   "data": [
+    {
+      "id": "4098215",
+      "appid": 795040,
+      "name": "Purple Heart",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/b8c6388c734a45e44c37c06be766a3a3abfc9b19.jpg"
+    },
+    {
+      "id": "4098214",
+      "appid": 795040,
+      "name": "Green Heart",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/f561d4cab5aa0548fa150b9ecac6bdabbea1ecc2.jpg"
+    },
+    {
+      "id": "4098218",
+      "appid": 795040,
+      "name": "Beige Heart",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/4b430382c8b5a87c44e0483d90c333005c2ed715.jpg"
+    },
+    {
+      "id": "4104181",
+      "appid": 4397180,
+      "name": "Taking a Photo",
+      "description": "Your friend’s mom is taking a photo of the city on her phone.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4397180/43ad3a15045f392e960b232db9e1874c03523f26.jpg"
+    },
+    {
+      "id": "4104180",
+      "appid": 4397180,
+      "name": "Summer Day",
+      "description": "Your friend’s mom is eating ice cream in the city center.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4397180/5d662c7722d0b1b4759213d887360b649186503e.jpg"
+    },
+    {
+      "id": "4104179",
+      "appid": 4397180,
+      "name": "Always Close",
+      "description": "Your friend’s mom is surrounded by a soft purple glow.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4397180/79225ffdee7f4d0ab73a967c44733712b0e42b17.jpg"
+    },
+    {
+      "id": "4104173",
+      "appid": 4397180,
+      "name": "Garden at Dusk",
+      "description": "Your friend’s mom is spending the evening in the garden.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4397180/55bd53e4f4544f3b85d88e6510b5dad7afa7e5b1.jpg"
+    },
+    {
+      "id": "4104172",
+      "appid": 4397180,
+      "name": "At Home",
+      "description": "Your friend’s mom is relaxing on the sofa at home.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4397180/3f06410572aba88e7e897ea442cf40cf60266743.jpg"
+    },
+    {
+      "id": "4104171",
+      "appid": 4397180,
+      "name": "City Lights",
+      "description": "Your friend’s mom is enjoying the view from her balcony.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4397180/ccd77d7385653a36389798dc512e501e38a7b280.jpg"
+    },
+    {
+      "id": "4104359",
+      "appid": 946670,
+      "name": "Graduation Night",
+      "description": "Another class graduates. The fireworks were in the budget.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/946670/6ec8e41ae8f5f57dca10b0af6ca54e68aa57e314.jpg"
+    },
+    {
+      "id": "4104358",
+      "appid": 946670,
+      "name": "Library After Hours",
+      "description": "Somebody always forgets to switch off the last lamp.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/946670/345f3e9de7bd185c10a0d9b4b2231889a7f11dfe.jpg"
+    },
+    {
+      "id": "4104357",
+      "appid": 946670,
+      "name": "Campus at Night",
+      "description": "The halls are quiet and tomorrow's lessons are ready.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/946670/edd462dd4adeda4f877bcdaa8211f1b1fc427da6.jpg"
+    },
+    {
+      "id": "4104406",
+      "appid": 4916380,
+      "name": "Autumn",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4916380/c0fe4e5b263b8f17e9f39ad2cdbf4f39c1ae21eb.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4916380/48202159f0eaf23566b3b13a8779c0797b26515e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4916380/01c881ab06f5fdf7c7943d200dabcdb6548b0fbb.mp4",
+      "animated": true
+    },
     {
       "id": "4102920",
       "appid": 3681230,
@@ -47,6 +150,46 @@
       "description": "Rain falls through bamboo, and a lantern lights the path home. For one quiet night, even the estate's arrays seem to breathe more softly.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1580820/c8dc369244e903f9e9dd0a0e6aed19bea202dfd8.jpg"
+    },
+    {
+      "id": "4104289",
+      "appid": 1995870,
+      "name": "Night of the Reaper",
+      "description": "When the last survivor falls, Death comes to collect. Tonight, make him wait.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1995870/030cec5b1a57ee51627bbd5d5c1e42a228e0a8cd.jpg"
+    },
+    {
+      "id": "4104288",
+      "appid": 1995870,
+      "name": "Wendigo Woods",
+      "description": "Antlers in the fog, footsteps in the snow. Do not answer if it calls your name.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1995870/0e7845473adcf47e5f5acd7e5bb9a112ddc9d866.jpg"
+    },
+    {
+      "id": "4104287",
+      "appid": 1995870,
+      "name": "Throne of Bones",
+      "description": "The Skeleton King has ruled the crypts for a thousand years. He does not plan to stop now.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1995870/618d6e3faa1bf56f247b9314b238528d2b2d01cf.jpg"
+    },
+    {
+      "id": "4104286",
+      "appid": 1995870,
+      "name": "The Goblin King's Hoard",
+      "description": "Every coin in the kingdom ends up here eventually. The Goblin King makes sure of it.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1995870/0ea98f6c6eb180686a2aa3b0bc24adcd15a41b5a.jpg"
+    },
+    {
+      "id": "4104285",
+      "appid": 1995870,
+      "name": "Pumpkin Patch",
+      "description": "Something huge is growing in the old field, and it is grinning back at you.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1995870/f8900db479747e85ac4103d61ddf33502649a45f.jpg"
     },
     {
       "id": "4102629",
@@ -303,6 +446,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2954010/3d07415c8a2f24871c95dbd8fac287bed1d7461f.jpg"
     },
     {
+      "id": "4103882",
+      "appid": 3375110,
+      "name": "Tiny Gardener 2",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/f7e38de06deb89989133d862f1edd08dc028ded1.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/3d02d7fd72c1f69dee5435666203ccc32b0de44c.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/6194dd7512665e83115c586aec185cc841796e29.mp4",
+      "animated": true
+    },
+    {
       "id": "4102308",
       "appid": 3408410,
       "name": "Midnight Citadel",
@@ -399,6 +552,27 @@
       "description": "Such a prepared little boy.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1295920/03c5b3193b8a7f2d9ba56f6ce7f2907e78205e17.jpg"
+    },
+    {
+      "id": "4104405",
+      "appid": 4916380,
+      "name": "The Garden of Eternal Tea Drinking",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4916380/0b69d2fa30f9c5ae56bf26e50af22a0e4943a2cc.jpg"
+    },
+    {
+      "id": "4104404",
+      "appid": 4916380,
+      "name": "A Classic Witch's House",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4916380/40f1e502a20c17fa3ce32019f50f47b56205280b.jpg"
+    },
+    {
+      "id": "4104403",
+      "appid": 4916380,
+      "name": "black and white",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4916380/1f58ce425c62790f5d23ff907d7bae76145c0534.jpg"
     },
     {
       "id": "4101806",
@@ -1900,27 +2074,6 @@
       "name": "Pink Flip",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/b408bff3aeac9fc16dc8e28918a3c6b6dff2474b.jpg"
-    },
-    {
-      "id": "4098215",
-      "appid": 795040,
-      "name": "Purple Heart",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/568c9b165e8591b7784ec3f0fbd60f7bdc907e8d.jpg"
-    },
-    {
-      "id": "4098214",
-      "appid": 795040,
-      "name": "Green Heart",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/3a5362a4e2c1a010fc5641d02f5b1993623ee8a5.jpg"
-    },
-    {
-      "id": "4098218",
-      "appid": 795040,
-      "name": "Beige Heart",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/2262f28da8f44f6704a1a1de703228b52137e774.jpg"
     },
     {
       "id": "4098207",
@@ -485948,46 +486101,6 @@
       "description": "Their sleepovers are out of this world.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/218060/e1d75e9a12c99e804cc326548579f73e6405f191.jpg"
-    },
-    {
-      "id": "72008",
-      "appid": 216090,
-      "name": "Double Compy",
-      "description": "Double Compy, all the way!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/216090/a042bbdaf22184f3366f95d7ef995f658cbc06e9.jpg"
-    },
-    {
-      "id": "71983",
-      "appid": 216090,
-      "name": "Dinos vs. Gophers",
-      "description": "Stay away from our BBQ, dinos!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/216090/5ff06f001dac36f87b7370bd1b4366cf02e216d0.jpg"
-    },
-    {
-      "id": "71961",
-      "appid": 216090,
-      "name": "Gophorigin",
-      "description": "Gophorigin of the species.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/216090/ee0678802f850c1bb4f582ce4ad24eb9e60b114c.jpg"
-    },
-    {
-      "id": "71937",
-      "appid": 216090,
-      "name": "Falling BBQs",
-      "description": "Somebody catch the BBQs!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/216090/68f04bfb225f1de4a6fb3eb517ef0a0e1e74af7c.jpg"
-    },
-    {
-      "id": "71893",
-      "appid": 216090,
-      "name": "Gopher Sled",
-      "description": "Protect your BBQ, and your sled!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/216090/65ae05c6f78db83b6308b5ac74f1c5bbf80a6683.jpg"
     }
   ]
 }

@@ -2,15 +2,33 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3230,
-    "saved_count": 3230,
+    "total_count": 3232,
+    "saved_count": 3232,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-17T07:55:22.690401+00:00",
-    "next_cursor": "AoJ40OSZ7JsDWbPcAQ=="
+    "updated_at": "2026-10-20T08:42:15.981677+00:00",
+    "next_cursor": "AoJ4ysrG7psDXvTYAQ=="
   },
   "data": [
+    {
+      "id": "4104241",
+      "appid": 795040,
+      "name": "Blinking",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/3b95b2ba69ccc3ee2fac27cce45eac34c347f8b6.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/1c8a2f922800c858ca82fb6dc0803625c11358d6.jpg",
+      "animated": true
+    },
+    {
+      "id": "4104407",
+      "appid": 4916380,
+      "name": "Chelsea",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4916380/bd79c347ff3b8ef56ad7f3af6f222a651181b63f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4916380/c2937e1e23bb4b81940b38f0dba3d37029899af9.jpg",
+      "animated": true
+    },
     {
       "id": "4101598",
       "appid": 1303670,
