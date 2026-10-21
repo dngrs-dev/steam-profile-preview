@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3232,
-    "saved_count": 3232,
+    "total_count": 3236,
+    "saved_count": 3236,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-20T08:42:15.981677+00:00",
-    "next_cursor": "AoJ4ysrG7psDXvTYAQ=="
+    "updated_at": "2026-10-21T08:43:04.138138+00:00",
+    "next_cursor": "AoJ4s6jA8JsDXMXYAQ=="
   },
   "data": [
     {
@@ -18,6 +18,46 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/3b95b2ba69ccc3ee2fac27cce45eac34c347f8b6.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/1c8a2f922800c858ca82fb6dc0803625c11358d6.jpg",
+      "animated": true
+    },
+    {
+      "id": "4104749",
+      "appid": 3962040,
+      "name": "Long Day",
+      "description": "Even a rancher needs a rest under the desert sky.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/c285bfd5c5f364c1331e4617e13def3bb8db60a8.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/70201490231425d1201a71ef2dd6ca19ea21ffcb.jpg",
+      "animated": true
+    },
+    {
+      "id": "4104748",
+      "appid": 3962040,
+      "name": "Howdy",
+      "description": "A friendly tip of the hat beneath the desert sun.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/ea5b112ae3a0c809c98ba7754387bc72b0b04902.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/4103371a37fd4f5a805f906deaf3aa1f34ae2de2.jpg",
+      "animated": true
+    },
+    {
+      "id": "4104738",
+      "appid": 3962040,
+      "name": "Snack Time",
+      "description": "Keeping an eye on you between mouthfuls.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/5b208c10d88ace8700fdd742fac6964a39be38c5.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/00f162fbd2940dec7c2434a130761aa1ad19a2e3.jpg",
+      "animated": true
+    },
+    {
+      "id": "4104737",
+      "appid": 3962040,
+      "name": "Cowhand",
+      "description": "A wink from the herd.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/2b2492f0c7fbebf966beb3f1af372e44505d4aa2.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/4a6a1801cc35ca1f49568ac386689d6da878844d.jpg",
       "animated": true
     },
     {

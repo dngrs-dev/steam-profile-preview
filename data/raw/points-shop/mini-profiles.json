@@ -2,15 +2,37 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1324,
-    "saved_count": 1324,
+    "total_count": 1326,
+    "saved_count": 1326,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-16T08:19:19.526434+00:00",
-    "next_cursor": "AoJwmJHjpJIDUd2fAQ=="
+    "updated_at": "2026-10-21T08:43:04.615459+00:00",
+    "next_cursor": "AoJwlJCYtJIDU9ShAQ=="
   },
   "data": [
+    {
+      "id": "4104744",
+      "appid": 3962040,
+      "name": "Canyon Express",
+      "description": "Steel wheels, drifting steam, and a sunlit canyon.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/050058f755e0b27b5381f156a45266ee34095012.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/c93ddadd3bea9ba708f3647a2ae8d32f603d011e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/703e0ff48318514df420eb3f852fb1bce0e9db89.mp4",
+      "animated": true
+    },
+    {
+      "id": "4104743",
+      "appid": 3962040,
+      "name": "Ranch at Dusk",
+      "description": "Warm windows, a turning windmill, and the last light over the canyon.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/64f6784bd032df31e1d87ca327f51b6e375f963e.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/913024b05f728aaaccdacc6cd52f9c42688de8fe.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/b973951bb13919417e38d5177d60783e78315b11.mp4",
+      "animated": true
+    },
     {
       "id": "4102332",
       "appid": 3408410,

@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64060,
-    "saved_count": 64060,
+    "total_count": 64074,
+    "saved_count": 64074,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-20T08:42:15.205492+00:00",
-    "next_cursor": "AoJw1NLLvqADWebJDw=="
+    "updated_at": "2026-10-21T08:43:03.330015+00:00",
+    "next_cursor": "AoJ4pqXgwKADXfXJDw=="
   },
   "data": [
     {
@@ -31,6 +31,24 @@
       "name": "Beige Heart",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/4b430382c8b5a87c44e0483d90c333005c2ed715.jpg"
+    },
+    {
+      "id": "4104742",
+      "appid": 3962040,
+      "name": "Canyon Express",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/98c3e57bd8d56bd80c2177f77dd7869ca40f1448.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/9f6a0cdf0c7e92d1a5346cbe74106a04b06b51f0.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/f295c6cea2b45acc19d893220b2cbe5b04f0612b.mp4",
+      "animated": true
+    },
+    {
+      "id": "4104731",
+      "appid": 3962040,
+      "name": "Canyon Twilight",
+      "description": "The last light slips behind the canyon walls, and the frontier settles into silence.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/c7e7b11a779cff6bcad3676bb5f004a0abc98151.jpg"
     },
     {
       "id": "4104181",
@@ -81,6 +99,33 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4397180/ccd77d7385653a36389798dc512e501e38a7b280.jpg"
     },
     {
+      "id": "4104741",
+      "appid": 3962040,
+      "name": "Desert Wind",
+      "description": "A turning windmill at sunset.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/dab5d5879f9f98d08786660e0fff72b81ca9d33c.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/f753ea6db443df15fd3602c5c8c7d1769949d043.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/b5cffac71a818895ffe6ca716d3597dcbfcdaffa.mp4",
+      "animated": true
+    },
+    {
+      "id": "4104730",
+      "appid": 3962040,
+      "name": "Frontier Railway",
+      "description": "Steel wheels and rising steam bring the frontier town to life.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/bf461164c311e613b3ea682b300c1eac2a07554d.jpg"
+    },
+    {
+      "id": "4104729",
+      "appid": 3962040,
+      "name": "Desert Frontier",
+      "description": "Sunlit sandstone, open skies, and miles of untamed frontier.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/b714b967edd43df1e8097cb28389e9fe177f5daa.jpg"
+    },
+    {
       "id": "4104359",
       "appid": 946670,
       "name": "Graduation Night",
@@ -113,6 +158,27 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4916380/48202159f0eaf23566b3b13a8779c0797b26515e.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4916380/01c881ab06f5fdf7c7943d200dabcdb6548b0fbb.mp4",
       "animated": true
+    },
+    {
+      "id": "4104945",
+      "appid": 2967670,
+      "name": "Coin explosion",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2967670/73e4eb3e4286716e007f606249e2ba64533a3c45.jpg"
+    },
+    {
+      "id": "4104946",
+      "appid": 2967670,
+      "name": "The ring is over here",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2967670/b04cbafe8b3c19898481d4f7572affc0fd9ca926.jpg"
+    },
+    {
+      "id": "4104947",
+      "appid": 2967670,
+      "name": "Friends forever",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2967670/0cfdee43eae9e4fa2fac20acdbc3aa3de47e8142.jpg"
     },
     {
       "id": "4102920",
@@ -444,6 +510,27 @@
       "name": "Gados",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2954010/3d07415c8a2f24871c95dbd8fac287bed1d7461f.jpg"
+    },
+    {
+      "id": "4104992",
+      "appid": 5374730,
+      "name": "Bg3",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5374730/cd680b9b69f7db00a2454a1bd16f12a024b8df5f.jpg"
+    },
+    {
+      "id": "4104991",
+      "appid": 5374730,
+      "name": "Bg2",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5374730/6c4d7ce18a1a130e1a9dca8bacd269f54acd4dd1.jpg"
+    },
+    {
+      "id": "4104990",
+      "appid": 5374730,
+      "name": "Bg1",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5374730/e5ab99ac988241557d87e63aba65249d35a7a751.jpg"
     },
     {
       "id": "4103882",
@@ -884,6 +971,30 @@
       "name": "YF BG 01",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/b6a8d77e3788a9807eb36b16e2b52f400b4a2f65.jpg"
+    },
+    {
+      "id": "4104436",
+      "appid": 2862590,
+      "name": "Lily",
+      "description": "Lily the cutest fox maid!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2862590/8e85cb0a0e59b699fb74790f996134bf0b694eea.jpg"
+    },
+    {
+      "id": "4104438",
+      "appid": 2862590,
+      "name": "Two Lilys",
+      "description": "What is better a cute maid? Two cute maid!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2862590/fcba8ddedca28ddcff831454a400730ff3ea2053.jpg"
+    },
+    {
+      "id": "4104437",
+      "appid": 2862590,
+      "name": "Cooking Lily",
+      "description": "Are you hungry master?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2862590/e80ad6ce454ebfc0f23857b29d8f62fe87d9af61.jpg"
     },
     {
       "id": "4099927",
