@@ -2,31 +2,22 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2163,
-    "saved_count": 2163,
+    "total_count": 2165,
+    "saved_count": 2165,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-21T08:43:04.426485+00:00",
-    "next_cursor": "AoJwjZqjqpoDXLXRAQ=="
+    "updated_at": "2026-10-22T08:45:14.019273+00:00",
+    "next_cursor": "AoJ4j5OFt5oDU9PEDw=="
   },
   "data": [
     {
-      "id": "4104245",
+      "id": "4104240",
       "appid": 795040,
-      "name": "Pumping",
+      "name": "Squishy",
       "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/7b3b929ff2aac4b127cb2d47ff5d55846b5f6012.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/f53eaf194d785e38006dd4d5319ab29ce3fce8a4.png",
-      "animated": true
-    },
-    {
-      "id": "4104244",
-      "appid": 795040,
-      "name": "Mechanism",
-      "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/c6c9a47f7cfb2877f6d908afe134d2a57d4d5873.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/a2456810a1d7a054076f8f6b6c5a2aa3326aa4f3.png",
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/64ba7cd8d2dfdc73ab1860e8d9a4bf4bb2d5d480.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/c16b15436429eda426f3375c3d07d76530eeb044.png",
       "animated": true
     },
     {
@@ -34,17 +25,44 @@
       "appid": 795040,
       "name": "Shadowlike",
       "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/404ee6ee056b6dd0e6369d7f7c340158d3f37d0d.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/1b65ea3f608e1cff07436f7b3dd89fec334994e5.png",
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/9aa43334c3c68a0c50f9f7cc1305fde9f593c3ee.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/6a6ce07f30a7e0395fb8007ad85ebec61173df45.png",
       "animated": true
     },
     {
-      "id": "4104240",
+      "id": "4104245",
       "appid": 795040,
-      "name": "Squishy",
+      "name": "Pumping",
       "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/5f98f9ad42577cbba731d5c789c48277843c4cb3.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/ee4f8f8014dca7137ce08cf9a2bbb20b7134c6ed.png",
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/9aa43334c3c68a0c50f9f7cc1305fde9f593c3ee.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/6a6ce07f30a7e0395fb8007ad85ebec61173df45.png",
+      "animated": true
+    },
+    {
+      "id": "4104244",
+      "appid": 795040,
+      "name": "Mechanism",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/19d604ee881581c05aee3a36dc201826522fd748.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/39ddedc03d8ee8ac3eb3625426a9f619a3b10163.png",
+      "animated": true
+    },
+    {
+      "id": "4105298",
+      "appid": 4450550,
+      "name": "Circle Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/da9809cf63d57a8813c208257b7c346a1c915c7d.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/e70333ededd346964299f6484ef35935105d9994.png",
+      "animated": true
+    },
+    {
+      "id": "4105297",
+      "appid": 4450550,
+      "name": "Square Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/c0063a6e9f08b035d3236d7dd27d8924de90bbb1.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/6a58d85574db067b9b68b1ddfbb93dffa0aa5ff8.png",
       "animated": true
     },
     {

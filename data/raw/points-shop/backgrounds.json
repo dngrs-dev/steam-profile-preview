@@ -2,15 +2,64 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64074,
-    "saved_count": 64074,
+    "total_count": 64089,
+    "saved_count": 64089,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-21T08:43:03.330015+00:00",
-    "next_cursor": "AoJ4pqXgwKADXfXJDw=="
+    "updated_at": "2026-10-22T08:45:13.014291+00:00",
+    "next_cursor": "AoJwx92ew6ADUdHJDw=="
   },
   "data": [
+    {
+      "id": "4105440",
+      "appid": 714240,
+      "name": "ORE (6/7)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/714240/0079da8d4114b0ed6fead90c44f22ff24f194434.jpg"
+    },
+    {
+      "id": "4105441",
+      "appid": 714240,
+      "name": "ORE (7/7)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/714240/fbae7ea8581d468ac1157e0883527549aebc97d4.jpg"
+    },
+    {
+      "id": "4105439",
+      "appid": 714240,
+      "name": "ORE (5/7)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/714240/7b8c4fecf57c9e655c67e9844c9eb6b7bcec2c45.jpg"
+    },
+    {
+      "id": "4105438",
+      "appid": 714240,
+      "name": "ORE (4/7)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/714240/46f88ec894da6acdb74ec92771b02b888cab404a.jpg"
+    },
+    {
+      "id": "4105437",
+      "appid": 714240,
+      "name": "ORE (3/7)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/714240/a87162564c22ad1f67085725b961a208774d3d61.jpg"
+    },
+    {
+      "id": "4105436",
+      "appid": 714240,
+      "name": "ORE (2/7)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/714240/8c11bf49fdd3112859101c3ca74f1c1111bd5fa8.jpg"
+    },
+    {
+      "id": "4105435",
+      "appid": 714240,
+      "name": "ORE (1/7)",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/714240/4370facf534574210d1bf02aa9108543ec76873b.jpg"
+    },
     {
       "id": "4098215",
       "appid": 795040,
@@ -49,6 +98,47 @@
       "description": "The last light slips behind the canyon walls, and the frontier settles into silence.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/c7e7b11a779cff6bcad3676bb5f004a0abc98151.jpg"
+    },
+    {
+      "id": "4105300",
+      "appid": 4450550,
+      "name": "Studio Animated Back",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/1e4cc3b010b9a9e92f132f60c8b711aba9c80aff.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/42a6e86afe9c53fdde7ec33edcfed63ce729f637.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/9a16561221d83d8f96263a990ff6c851f4893a90.mp4",
+      "animated": true
+    },
+    {
+      "id": "4105299",
+      "appid": 4450550,
+      "name": "Gym Animated Back",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/2d8ad1f4846a75222b97f44fb87a34b39e277590.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/2f29b5cbaf9bee64e195673df46a3f4262933350.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/bc471d857ac43703113c84a27999c50603c62b9e.mp4",
+      "animated": true
+    },
+    {
+      "id": "4105291",
+      "appid": 4450550,
+      "name": "Stream Back",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/791ef897c45c4309050ccd95e7b0aa0cf7c5adac.jpg"
+    },
+    {
+      "id": "4105290",
+      "appid": 4450550,
+      "name": "Room Back",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/5fe4f2cfba487e66f80ef52824c646585c910903.jpg"
+    },
+    {
+      "id": "4105289",
+      "appid": 4450550,
+      "name": "Pool Back",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/410da2c14bcd9c79efab320cabf619be2ac346e4.jpg"
     },
     {
       "id": "4104181",
@@ -3400,6 +3490,27 @@
       "name": "Down Below",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3686940/f5c1480bf4a57afbe866e1390cfd78f75c7c64ec.jpg"
+    },
+    {
+      "id": "4105368",
+      "appid": 3486530,
+      "name": "Stupid Never Dies",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3486530/2a4edc3a6c9033cc778fd0ac852ae796b5efe19e.jpg"
+    },
+    {
+      "id": "4105367",
+      "appid": 3486530,
+      "name": "DJ Booth",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3486530/1916b38be547c836b5b7668c546c1735b98f3257.jpg"
+    },
+    {
+      "id": "4105366",
+      "appid": 3486530,
+      "name": "Shopping Mall",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3486530/bfd512ea75af2690571f58b0fca3fb916600ff90.jpg"
     },
     {
       "id": "4085006",

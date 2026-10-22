@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1326,
-    "saved_count": 1326,
+    "total_count": 1328,
+    "saved_count": 1328,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-21T08:43:04.615459+00:00",
-    "next_cursor": "AoJwlJCYtJIDU9ShAQ=="
+    "updated_at": "2026-10-22T08:45:14.200895+00:00",
+    "next_cursor": "AoJ4uomdtJIDUcSfAQ=="
   },
   "data": [
     {
@@ -20,6 +20,26 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/050058f755e0b27b5381f156a45266ee34095012.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/c93ddadd3bea9ba708f3647a2ae8d32f603d011e.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3962040/703e0ff48318514df420eb3f852fb1bce0e9db89.mp4",
+      "animated": true
+    },
+    {
+      "id": "4105302",
+      "appid": 4450550,
+      "name": "Gym animated Miniback",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/34de4a5a79e78c4593c4fa623039829b98d2bc08.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/9d4600ebe95bcb0062cd361a50183946e5832fd6.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/d797226e85a4c499c67920e35a532d320b094998.mp4",
+      "animated": true
+    },
+    {
+      "id": "4105301",
+      "appid": 4450550,
+      "name": "Studio Animated Miniback",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/cbdbfd0ea3d24d982e7e5983dfa7c0621a476b16.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/3986664d6ea629dea442e11b3d2f436d30896917.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/0f9dedbb227eae743a2f9be2f83a84d8cc744829.mp4",
       "animated": true
     },
     {
