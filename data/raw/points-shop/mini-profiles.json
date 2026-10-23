@@ -2,15 +2,35 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1328,
-    "saved_count": 1328,
+    "total_count": 1330,
+    "saved_count": 1330,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-22T08:45:14.200895+00:00",
-    "next_cursor": "AoJ4uomdtJIDUcSfAQ=="
+    "updated_at": "2026-10-23T08:41:08.770716+00:00",
+    "next_cursor": "AoJ40u3DxZIDU9CkAQ=="
   },
   "data": [
+    {
+      "id": "4105762",
+      "appid": 2592160,
+      "name": "Beef",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/b72e0fef5273b67e289ae7c7f74fffd74ab5e2f4.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/96be94e9f019e846e8fd16fd42342dacc6c70735.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/f1f9438cf4e68749bed3a18297d7498715490000.mp4",
+      "animated": true
+    },
+    {
+      "id": "4105739",
+      "appid": 2592160,
+      "name": "Housewarming Dance",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/58a7045aca09e7c254d6b29c2e5e1a77bbafe505.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/a2ce35ebc64568ffc7d833c749c1ebee177e2cbe.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/ae3c71f758fbe0f8b0ea98975816467302abe4cb.mp4",
+      "animated": true
+    },
     {
       "id": "4104744",
       "appid": 3962040,

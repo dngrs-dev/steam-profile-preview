@@ -2,15 +2,90 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64089,
-    "saved_count": 64089,
+    "total_count": 64109,
+    "saved_count": 64109,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-22T08:45:13.014291+00:00",
-    "next_cursor": "AoJwx92ew6ADUdHJDw=="
+    "updated_at": "2026-10-23T08:41:06.667814+00:00",
+    "next_cursor": "AoJw8LvLtp0DWZj/CQ=="
   },
   "data": [
+    {
+      "id": "4105776",
+      "appid": 636270,
+      "name": "Lighthouse",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/636270/e30b5d7a489ec95b4dd284f3e109b812f97a5a8d.jpg"
+    },
+    {
+      "id": "4105779",
+      "appid": 636270,
+      "name": "Favourite Cafe",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/636270/a2d48bdbd9f96382e3f9d080120b1db46468e4ff.jpg"
+    },
+    {
+      "id": "4105782",
+      "appid": 636270,
+      "name": "Twister",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/636270/02fcf6aae26d3a71c1c9e62546777c9cd9e0c583.jpg"
+    },
+    {
+      "id": "4105778",
+      "appid": 636270,
+      "name": "Arcadia Cafe",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/636270/e5f816ff35e81d4bdaa83e7f6dcb62a30e8b0357.jpg"
+    },
+    {
+      "id": "4105780",
+      "appid": 636270,
+      "name": "Corner",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/636270/fd54af23e3e0fb98e633d3da03e77139585d02d5.jpg"
+    },
+    {
+      "id": "4105781",
+      "appid": 636270,
+      "name": "Sport",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/636270/31f56c6973a4fd94b7307c1d4d9729033734e72d.jpg"
+    },
+    {
+      "id": "4105716",
+      "appid": 1061920,
+      "name": "Red",
+      "description": "Something's in the floor.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1061920/44bed88e501f2e3d6f82b2fe23982407189581be.jpg"
+    },
+    {
+      "id": "4105718",
+      "appid": 1061920,
+      "name": "The Room",
+      "description": "You aren't the first one down here.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1061920/3b1027f50f959f71d689707817667a5824f18797.jpg"
+    },
+    {
+      "id": "4105763",
+      "appid": 2592160,
+      "name": "Beef & Robert",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/850b5c8e8339195a85877b9c666dfff640307953.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/6b1ab3ebc0032d596e5b70ed97f74723468f0902.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/1f561c69b9984f8fc2c2b42297c493126e7534e6.mp4",
+      "animated": true
+    },
+    {
+      "id": "4105777",
+      "appid": 636270,
+      "name": "Dream",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/636270/0753f65a5e8c6705f6922cbd2431245a4bbd31ee.jpg"
+    },
     {
       "id": "4105440",
       "appid": 714240,
@@ -139,6 +214,16 @@
       "name": "Pool Back",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/410da2c14bcd9c79efab320cabf619be2ac346e4.jpg"
+    },
+    {
+      "id": "4105738",
+      "appid": 2592160,
+      "name": "Billboard",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/330647970d2701b0a7d89e51a35cd4f734126776.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/f74e29d226068ca5ed1e958079330884589b72ca.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/bb3d7e110ffb83ada412ea03ebb558cc1fac388b.mp4",
+      "animated": true
     },
     {
       "id": "4104181",
@@ -568,6 +653,22 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/e486baacbecd40744bf00c66c6776d07acb03431.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/f34a5249bcdd9264b4a6487299e4a5da9d17b67b.mp4",
       "animated": true
+    },
+    {
+      "id": "4105719",
+      "appid": 1061920,
+      "name": "Rot",
+      "description": "Something is inside the ground.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1061920/9eb85fed4c55967ce550673914f86f4e190fac83.jpg"
+    },
+    {
+      "id": "4105717",
+      "appid": 1061920,
+      "name": "Captured",
+      "description": "Alone underground.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1061920/4bcc89f51ec77a658c9191b04867e7ca5f202e72.jpg"
     },
     {
       "id": "4102315",
@@ -1436,6 +1537,30 @@
       "name": "esw_bg_a",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204580/500d0742c2300cdb96eaf41bf56305d86454de3f.jpg"
+    },
+    {
+      "id": "4105696",
+      "appid": 2085540,
+      "name": "Legally Binding",
+      "description": "The contract. Signed, sealed, and delivered. Did you read the termination clause?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2085540/eae903571b504d13025cd83efed4f2cc3d6fd182.jpg"
+    },
+    {
+      "id": "4105695",
+      "appid": 2085540,
+      "name": "Hostile Takeover",
+      "description": "So you've brutally displaced your way to the top? To defeat me, the Founder? Idiot. You must have forgotten... Founder's don't deal with consequences.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2085540/86a1a53c6b4fc06d097a6dc8a5de7fa245bd96e7.jpg"
+    },
+    {
+      "id": "4105694",
+      "appid": 2085540,
+      "name": "Coworkers",
+      "description": "Ah, coworkers. Always there to celebrate your achievements, awkwardly smile when you're down, and talk behind your back the day after you were too drunk at an office party. Don't worry, it happens to the most mediocre of us.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2085540/08478fd714791e51996af0c35854bc67b137cfe6.jpg"
     },
     {
       "id": "4094896",
@@ -16637,6 +16762,55 @@
       "name": "A Friendly Face",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3913480/2eb15a34ce9cdecfd9357bfc2cfd6c06cd19c89b.jpg"
+    },
+    {
+      "id": "4105810",
+      "appid": 3259780,
+      "name": "Fina & Archwitch Fina",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3259780/2bfab429a2b7ee759f7a02fcdd2a6359eabca463.jpg"
+    },
+    {
+      "id": "4105812",
+      "appid": 3259780,
+      "name": "Mysterious Girl & Black-Robed Witch",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3259780/8ed565b46f704e93565bffb9d148915e97558b43.jpg"
+    },
+    {
+      "id": "4105811",
+      "appid": 3259780,
+      "name": "Umbra & Lux",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3259780/171ce276bc89fb0ed0422402fa85756850913126.jpg"
+    },
+    {
+      "id": "4105809",
+      "appid": 3259780,
+      "name": "Nichol & Sakura",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3259780/a1ff8b707ea269a6d57af4e914f66ccab9e022a9.jpg"
+    },
+    {
+      "id": "4105808",
+      "appid": 3259780,
+      "name": "Lid & Jake",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3259780/865241a82cebbd88be9e9b39da65c091581c8d80.jpg"
+    },
+    {
+      "id": "4105803",
+      "appid": 3259780,
+      "name": "Rain & Lasswell",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3259780/f7e594d14abbda5b6dab8c7ab2d68a11acf3f8fb.jpg"
+    },
+    {
+      "id": "4105801",
+      "appid": 3259780,
+      "name": "Final Fantasy Resonance",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3259780/e08908afbdd63495322cf8b7acdc5fdea8a69a62.jpg"
     },
     {
       "id": "1368067",
@@ -486299,30 +486473,6 @@
       "description": "Polishes up real nice.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/209950/eb652060e2c8215d27cb741a2d7104fec3aed25b.jpg"
-    },
-    {
-      "id": "52916",
-      "appid": 218060,
-      "name": "Pipe Down",
-      "description": "The pipes are calling. Do you want me to take a message?",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/218060/3501a6855fa71bf1f427e636c6443f6050f665a8.jpg"
-    },
-    {
-      "id": "52700",
-      "appid": 218060,
-      "name": "Brooming with Mystery",
-      "description": "At the center of the world, there lies a broom closet.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/218060/e214abbd5934c299aa0f6f31bb54306b61321641.jpg"
-    },
-    {
-      "id": "52746",
-      "appid": 218060,
-      "name": "Friends Forever",
-      "description": "Their sleepovers are out of this world.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/218060/e1d75e9a12c99e804cc326548579f73e6405f191.jpg"
     }
   ]
 }

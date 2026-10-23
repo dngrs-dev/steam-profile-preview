@@ -2,15 +2,51 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3236,
-    "saved_count": 3236,
+    "total_count": 3240,
+    "saved_count": 3240,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-21T08:43:04.138138+00:00",
-    "next_cursor": "AoJ4s6jA8JsDXMXYAQ=="
+    "updated_at": "2026-10-23T08:41:07.760582+00:00",
+    "next_cursor": "AoJ4+P/lj5wDXZbfAQ=="
   },
   "data": [
+    {
+      "id": "4105761",
+      "appid": 2592160,
+      "name": "Chase",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/85abee23a6204c76bd4cabd5fddab3446fb2c9e6.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/739a1b351960d5b31291c6f0c2044a6ecc2976d9.jpg",
+      "animated": true
+    },
+    {
+      "id": "4105760",
+      "appid": 2592160,
+      "name": "Robert",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/30ef3404eb995b714430cfdb0e33cdd4d8f91886.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/918c6427e939fbb7a4b28bafbdff07ca81127b2b.jpg",
+      "animated": true
+    },
+    {
+      "id": "4105740",
+      "appid": 2592160,
+      "name": "Shroud",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/d841ea9e404fd3823bec718a629bea90b5afd839.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/bef8de67d53c2af5c4d5897be828082bd440dae4.jpg",
+      "animated": true
+    },
+    {
+      "id": "4105759",
+      "appid": 2592160,
+      "name": "Beef",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/552fe6e94a0072f52ea1c2032842a2a49184c1ff.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/b02861b5bb982b1154483b408e3592275ed564c6.jpg",
+      "animated": true
+    },
     {
       "id": "4104241",
       "appid": 795040,
