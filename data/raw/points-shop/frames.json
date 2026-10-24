@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2167,
-    "saved_count": 2167,
+    "total_count": 2172,
+    "saved_count": 2172,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-23T08:41:08.489863+00:00",
-    "next_cursor": "AoJwlreMvJoDX83QAQ=="
+    "updated_at": "2026-10-24T08:15:43.632932+00:00",
+    "next_cursor": "AoJ4lJaawpoDXrnMAQ=="
   },
   "data": [
     {
@@ -63,6 +63,56 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/207d1bf2d871dbb6a5e4253282ffb6b0801b94be.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/a1cbb30cd669405fd14afc8b2bf8b50abb21ae78.png",
+      "animated": true
+    },
+    {
+      "id": "4106320",
+      "appid": 4317790,
+      "name": "Crew Circle",
+      "description": "Four linked hands stretch together and keep the circle closed.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/452cc4c6648754caecb363d3841c6c799b7f3fa9.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/0f3f44f27fbfdb9ad95b3f852e9e2f6d8e3c32be.png",
+      "animated": true
+    },
+    {
+      "id": "4106319",
+      "appid": 4317790,
+      "name": "Do Not Turn Around",
+      "description": "Someone has joined your profile.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/b4bf8307ad8ecf7dd5fa1be594ed143d8014ccf2.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/7983b3aacb53d40512ffa373f14bc1d1bd90a4c8.png",
+      "animated": true
+    },
+    {
+      "id": "4106318",
+      "appid": 4317790,
+      "name": "Delayed Reply",
+      "description": "Your answer will be repeated shortly.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/73601252267a07e5948a6a2d3351a58aee1977f2.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/f7a7eaafa9a13c9d6e9a5b020f98968e7f2c711f.png",
+      "animated": true
+    },
+    {
+      "id": "4106317",
+      "appid": 4317790,
+      "name": "In Good Tentacles",
+      "description": "Safe in several pairs of hands.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/fc5c9285ac2904051b731f8277a1d6e95b92479f.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/9ab1c90c8fe707c831b8fe1a075abbc07e5013e5.png",
+      "animated": true
+    },
+    {
+      "id": "4106316",
+      "appid": 4317790,
+      "name": "Spare Life",
+      "description": "Keep your friends close and your spare trousers closer.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/803e69d17012086a5f706985f5f8b52e3a002485.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/8bfc678c6f40191acc2f20e3b48b74ee544da0d2.png",
       "animated": true
     },
     {

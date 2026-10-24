@@ -2,15 +2,39 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64109,
-    "saved_count": 64109,
+    "total_count": 64122,
+    "saved_count": 64122,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-23T08:41:06.667814+00:00",
-    "next_cursor": "AoJw8LvLtp0DWZj/CQ=="
+    "updated_at": "2026-10-24T08:15:42.276973+00:00",
+    "next_cursor": "AoJ4rbmMx6ADXI/KDw=="
   },
   "data": [
+    {
+      "id": "4106595",
+      "appid": 3878090,
+      "name": "Vengeful Night",
+      "description": "It drifts over the wall whenever the moon sinks low.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3878090/6d351fb62934b009d71a796edcc11a0eb9c849ce.jpg"
+    },
+    {
+      "id": "4106594",
+      "appid": 3878090,
+      "name": "Minotaur's Pass",
+      "description": "Nothing crosses the pass while the Minotaur stands guard.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3878090/eef2f6f10690a0c33d15cea1f69a79ec88c8670d.jpg"
+    },
+    {
+      "id": "4106593",
+      "appid": 3878090,
+      "name": "Spider Queen's Web",
+      "description": "She waits where the graves are thickest.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3878090/ff1e82a4f89231b1b355a1083e975e0de074ac93.jpg"
+    },
     {
       "id": "4105776",
       "appid": 636270,
@@ -214,6 +238,39 @@
       "name": "Pool Back",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/410da2c14bcd9c79efab320cabf619be2ac346e4.jpg"
+    },
+    {
+      "id": "4106312",
+      "appid": 4317790,
+      "name": "Loot Workout",
+      "description": "Every stolen coin adds weight to the next set.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/10b0b2534330a8154fc8233fcc4dbe3237ff15d6.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/377190e4f4b823a0db6d8c81d3647414f6982357.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/151e5809b510318c29b93c88a00d64af331f6e81.mp4",
+      "animated": true
+    },
+    {
+      "id": "4106311",
+      "appid": 4317790,
+      "name": "The Crew Is Home",
+      "description": "The boat is home. The sea is still on duty.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/42908af9e9ca4a050a9a1acaadc80f74ee976f2f.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/ae196977f86b19a9416518461b2347c657be5a78.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/a0fae3a06b84cfe984e13910cd36bc5235464f1b.mp4",
+      "animated": true
+    },
+    {
+      "id": "4106310",
+      "appid": 4317790,
+      "name": "Someone Answered",
+      "description": "The corridor answers in a familiar voice.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/516b134338d926b994300185581a657ba24fc316.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/fb43b937b66ee354eedd95844bdb8265f95040c2.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/53eec1ca4d9c7fad274a014a658cbddabb5abb38.mp4",
+      "animated": true
     },
     {
       "id": "4105738",
@@ -1164,6 +1221,38 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4753760/b6a8d77e3788a9807eb36b16e2b52f400b4a2f65.jpg"
     },
     {
+      "id": "4106300",
+      "appid": 4317790,
+      "name": "Mansion Heist",
+      "description": "Loot goes out the window. Trouble comes through the door.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/2ed17048fbf172fef000c6dcacc3100cc85fc989.jpg"
+    },
+    {
+      "id": "4106299",
+      "appid": 4317790,
+      "name": "Below Deck",
+      "description": "Every creak sounds expensive. Some of them are coming closer.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/2dc7ff138cb07a92c7012f3e98e3367f9335604c.jpg"
+    },
+    {
+      "id": "4106298",
+      "appid": 4317790,
+      "name": "Watching Hours",
+      "description": "Keep watching the doorway. The vase can wait.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/b39be388ac25ddf7ef257e63b922ba9e34f3d561.jpg"
+    },
+    {
+      "id": "4106297",
+      "appid": 4317790,
+      "name": "Quiet Quay",
+      "description": "The haul is aboard. Something in the water is still keeping watch.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/5576810cd504cbdc823a716009719cf1de53efaa.jpg"
+    },
+    {
       "id": "4104436",
       "appid": 2862590,
       "name": "Lily",
@@ -1285,11 +1374,32 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1181000/abcaeb72cc58b16fc95804abcdfd664b9a867949.jpg"
     },
     {
+      "id": "4106352",
+      "appid": 3960600,
+      "name": "The Sky Oak",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3960600/92373cde9b44c6d4369cc812da885daa68ee60d1.jpg"
+    },
+    {
       "id": "4099926",
       "appid": 1181000,
       "name": "OXIDADO (7/10)",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1181000/60f060304b60271110fc56f112aca284c4f2b92b.jpg"
+    },
+    {
+      "id": "4106353",
+      "appid": 3960600,
+      "name": "Whispering Copses",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3960600/b1161b2ee234d89b128b553b90d2edd62895d86a.jpg"
+    },
+    {
+      "id": "4106351",
+      "appid": 3960600,
+      "name": "The Gulping Mouth",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3960600/1e858d6f45751dad3fb55ddd23c0497525404a80.jpg"
     },
     {
       "id": "4099928",
@@ -1516,6 +1626,27 @@
       "description": "Devastating weapon that fires a number of bullets in short bursts.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2400160/dc147791fa67fba1cd98b88a9ba516288a3bf12f.jpg"
+    },
+    {
+      "id": "4106612",
+      "appid": 4018550,
+      "name": "Train Conductor",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4018550/1650dec250d71ae65b37cb2c605f3c0542da06bf.jpg"
+    },
+    {
+      "id": "4106613",
+      "appid": 4018550,
+      "name": "Cat Isle Evening",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4018550/23e8d91f96fe432b21d13653a1ca340f65963c83.jpg"
+    },
+    {
+      "id": "4106614",
+      "appid": 4018550,
+      "name": "Cat Isle Emoji",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4018550/9705c0c71c7175636bbafd20ff4c0d0e073b772a.jpg"
     },
     {
       "id": "4097565",
@@ -486449,30 +486580,6 @@
       "description": "Bears have very long memories, my friend. Very long...",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/209950/c4288083dffde6f917912a682ffac209de564795.jpg"
-    },
-    {
-      "id": "69918",
-      "appid": 209950,
-      "name": "Graffiti Bears",
-      "description": "It's no surprise that they might turn to hooliganism when hounded so.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/209950/802c15041871c79bcc4bd826ab58f201b82c918a.jpg"
-    },
-    {
-      "id": "69900",
-      "appid": 209950,
-      "name": "Giant Bear vs Ninja Bear",
-      "description": "It's all fun and games until a ninja bear shows up.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/209950/283cc35af0b0e81ef555c4730153fae4f419813c.jpg"
-    },
-    {
-      "id": "70195",
-      "appid": 209950,
-      "name": "Carbon and Chrome",
-      "description": "Polishes up real nice.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/209950/eb652060e2c8215d27cb741a2d7104fec3aed25b.jpg"
     }
   ]
 }

@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1330,
-    "saved_count": 1330,
+    "total_count": 1333,
+    "saved_count": 1333,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-23T08:41:08.770716+00:00",
-    "next_cursor": "AoJ40u3DxZIDU9CkAQ=="
+    "updated_at": "2026-10-24T08:15:44.004390+00:00",
+    "next_cursor": "AoJ406eZ5JIDWaGkAQ=="
   },
   "data": [
     {
@@ -19,6 +19,39 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/b72e0fef5273b67e289ae7c7f74fffd74ab5e2f4.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/96be94e9f019e846e8fd16fd42342dacc6c70735.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/f1f9438cf4e68749bed3a18297d7498715490000.mp4",
+      "animated": true
+    },
+    {
+      "id": "4106315",
+      "appid": 4317790,
+      "name": "Pocket Gym",
+      "description": "One bag, two arms, no plans to share.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/85221f0432d20371ec8f3a35d43d99ecb7c62375.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/9c69132aba3a36c5cd8ecf1a303854bed88f6fa6.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/878462939e7d5dbe0505b4699e7f66a53765d05a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4106314",
+      "appid": 4317790,
+      "name": "A Late Reply",
+      "description": "A small profile with twice the company.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/99d1cabd0b8b75678b1d3ff1233e393835d522c3.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/b88b19aa08c5086d86736bfd0ffeb1790caffcf9.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/d8f57fd6ef844835f265bcb8a73610ba864fee5c.mp4",
+      "animated": true
+    },
+    {
+      "id": "4106313",
+      "appid": 4317790,
+      "name": "mini_shore",
+      "description": "A little corner of the safest harbour.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/f34e8c3b767c597be526277d4381e9914f593881.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/9cfcb93fd0410796b96ee777b93224790f360881.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/919a11a02b30e1f645487a9e9f5d77fcb99aa9a5.mp4",
       "animated": true
     },
     {

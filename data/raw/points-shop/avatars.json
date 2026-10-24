@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3240,
-    "saved_count": 3240,
+    "total_count": 3245,
+    "saved_count": 3245,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-23T08:41:07.760582+00:00",
-    "next_cursor": "AoJ4+P/lj5wDXZbfAQ=="
+    "updated_at": "2026-10-24T08:15:43.188136+00:00",
+    "next_cursor": "AoJwroDnj5wDU5ffAQ=="
   },
   "data": [
     {
@@ -27,6 +27,56 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/30ef3404eb995b714430cfdb0e33cdd4d8f91886.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2592160/918c6427e939fbb7a4b28bafbdff07ca81127b2b.jpg",
+      "animated": true
+    },
+    {
+      "id": "4106325",
+      "appid": 4317790,
+      "name": "Coin Curl",
+      "description": "Fit Rat flexes for one more coin.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/ff2790d86c10d6e4ff0967e306a98fc12732d5f0.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/2f99be918abe9ab4725951f7c3bef5f164b07072.jpg",
+      "animated": true
+    },
+    {
+      "id": "4106324",
+      "appid": 4317790,
+      "name": "Bop and the Loot",
+      "description": "A very modest share of the loot.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/533b3234c4b602602f684b8ad468e05cf100ef05.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/2c4fd410990ee5f24908a49cde66598d3784b7bb.jpg",
+      "animated": true
+    },
+    {
+      "id": "4106323",
+      "appid": 4317790,
+      "name": "Got Your Collar",
+      "description": "One more hand. One more chance.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/4c3c39c39c98e057b5a8f468bd1d0f7cfd9492d5.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/626d0d41400a27eb21f939121dc6538e49a698f9.jpg",
+      "animated": true
+    },
+    {
+      "id": "4106322",
+      "appid": 4317790,
+      "name": "Almost Me",
+      "description": "That was definitely your voice. Probably.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/8de7bec724c21c2b693eebd8900f12027a4d44c6.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/b1ae1f7c445d60b2b3fc730488545f4610d270cc.jpg",
+      "animated": true
+    },
+    {
+      "id": "4106321",
+      "appid": 4317790,
+      "name": "Quota Accepted",
+      "description": "The largest crewmate approves.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/9491d77c497832a2663c17ceb117a4e8e59c9cbb.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/9d828e65980c14a472b89cf36f09a1775a04d754.jpg",
       "animated": true
     },
     {
