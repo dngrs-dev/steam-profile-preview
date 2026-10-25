@@ -2,15 +2,42 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2172,
-    "saved_count": 2172,
+    "total_count": 2175,
+    "saved_count": 2175,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-24T08:15:43.632932+00:00",
-    "next_cursor": "AoJ4lJaawpoDXrnMAQ=="
+    "updated_at": "2026-10-25T08:33:53.659259+00:00",
+    "next_cursor": "AoJwl8j+x5oDX6nSAQ=="
   },
   "data": [
+    {
+      "id": "4106677",
+      "appid": 795040,
+      "name": "Mashing",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/476882c45b8b21d4358c9949b3992a0b22929616.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/fb18d1e1b8d46dc3b0af88483701129b5e4a9cac.png",
+      "animated": true
+    },
+    {
+      "id": "4106676",
+      "appid": 795040,
+      "name": "Weaving",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/95f16793825fb732efcb8c73a236913b2a58a958.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/263a594b0027b896652e0bf271cf823588b23e5c.png",
+      "animated": true
+    },
+    {
+      "id": "4106675",
+      "appid": 795040,
+      "name": "Pulsing",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/9cf3a26cd7a2dfac5251663b7cb6df5abb76790f.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/1e86a0ab9cdcb7123f60b74a79481cc4363f3671.png",
+      "animated": true
+    },
     {
       "id": "4104243",
       "appid": 795040,

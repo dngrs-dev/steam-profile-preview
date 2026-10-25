@@ -2,15 +2,45 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64122,
-    "saved_count": 64122,
+    "total_count": 64128,
+    "saved_count": 64128,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-24T08:15:42.276973+00:00",
-    "next_cursor": "AoJ4rbmMx6ADXI/KDw=="
+    "updated_at": "2026-10-25T08:33:52.415049+00:00",
+    "next_cursor": "AoJ44IGZx6ADUZDMDw=="
   },
   "data": [
+    {
+      "id": "4106681",
+      "appid": 795040,
+      "name": "Compression",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/24c8a931f0f2e69feec166193604f38b97fee0e5.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/075c539d19b65a563c99b6cc3969d04f07c8927c.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/4651027f22ee8316e05853d8b17582dec68d18b9.mp4",
+      "animated": true
+    },
+    {
+      "id": "4106680",
+      "appid": 795040,
+      "name": "Pendulum",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/b9f817bac2a15f72572e5b4fced5b037b9c806cc.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/aa28831a2e308bee55056a4d18f28d237a1af976.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/8ddd01d53973864b6f7421d5ebba04e09dc5d7bf.mp4",
+      "animated": true
+    },
+    {
+      "id": "4106678",
+      "appid": 795040,
+      "name": "Descending",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/0b207f72e0957eab2373a822519ec6aa178b9849.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/52a4c2013b4319b3db8c2e79e6aea490bff2b59a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/a28b892229068d473f85e782e1ea4a2e410508bc.mp4",
+      "animated": true
+    },
     {
       "id": "4106595",
       "appid": 3878090,
@@ -869,6 +899,27 @@
       "description": "The wooden tavern rests after a long day, its quiet corners warmed by the last candles of the evening.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/223df0d19e8c5ab579da5016794583f10cff7f37.jpg"
+    },
+    {
+      "id": "4106823",
+      "appid": 4562940,
+      "name": "Key Art Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4562940/1e94bec049e04d0a06a66efd6104379417d3fbfb.jpg"
+    },
+    {
+      "id": "4106825",
+      "appid": 4562940,
+      "name": "Hope Exploring",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4562940/ea9b7b8c50fbc00e391bf4d5eb22566efe69b07e.jpg"
+    },
+    {
+      "id": "4106824",
+      "appid": 4562940,
+      "name": "Revolver Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4562940/d18c1242db322e7afe2a5be7c7e4d998d5deb53c.jpg"
     },
     {
       "id": "4101807",

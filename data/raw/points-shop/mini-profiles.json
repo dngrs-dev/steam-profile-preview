@@ -2,15 +2,45 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1333,
-    "saved_count": 1333,
+    "total_count": 1336,
+    "saved_count": 1336,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-24T08:15:44.004390+00:00",
-    "next_cursor": "AoJ406eZ5JIDWaGkAQ=="
+    "updated_at": "2026-10-25T08:33:53.993599+00:00",
+    "next_cursor": "AoJ4oLiZ5JIDWKGkAQ=="
   },
   "data": [
+    {
+      "id": "4106683",
+      "appid": 795040,
+      "name": "Compression",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/8741623b1f593b05c38b07cd52d5da3875b7b4ec.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/94d43673e1db9c0ee72d5dd342dd0e89e1cef06a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/e7074435b5e63381662538332cfea62904d04564.mp4",
+      "animated": true
+    },
+    {
+      "id": "4106682",
+      "appid": 795040,
+      "name": "Pendulum",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/6f04d00ccf1f3c5651201aaeb9bcb8b60255f299.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/f207455cd324d24d63059a963dca19c27f00ef92.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/1f998d3a96b8e8697f2d59e722dad28a129f8660.mp4",
+      "animated": true
+    },
+    {
+      "id": "4106679",
+      "appid": 795040,
+      "name": "Descending",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/7d85013ba08129c17a1f1d4a5662ed632a4844ac.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/5af99013e2ea55fd1a68b29b6c128796109573a9.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/d32562208ae8fbc5d3a2bd57a47dc994e7e471df.mp4",
+      "animated": true
+    },
     {
       "id": "4105762",
       "appid": 2592160,
