@@ -2,15 +2,47 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64128,
-    "saved_count": 64128,
+    "total_count": 64138,
+    "saved_count": 64138,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-25T08:33:52.415049+00:00",
-    "next_cursor": "AoJ44IGZx6ADUZDMDw=="
+    "updated_at": "2026-10-26T09:08:30.482152+00:00",
+    "next_cursor": "AoJw7r6VyKADV8nUDw=="
   },
   "data": [
+    {
+      "id": "4107232",
+      "appid": 3445640,
+      "name": "A simple marital bed",
+      "description": "Nothing complicated about it.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3445640/2ea91eeb6635a142d0b6fee91352686d50a0fdc8.jpg"
+    },
+    {
+      "id": "4107231",
+      "appid": 3445640,
+      "name": "Disappointed Beth",
+      "description": "You monster...",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3445640/e0f0ad5b0293cc26af97a5e0e4e6039ae798ec8d.jpg"
+    },
+    {
+      "id": "4107230",
+      "appid": 3445640,
+      "name": "Beth sleeping",
+      "description": "I wonder what she's dreaming about? Her husband, or...",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3445640/a79c552d5c74343b66da37dd797de1e84a0e4d36.jpg"
+    },
+    {
+      "id": "4107229",
+      "appid": 3445640,
+      "name": "Beth drinking",
+      "description": "Beth loves her wine.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3445640/8497e48b1b9c9a698ee344d94ecbcb6d61d83ece.jpg"
+    },
     {
       "id": "4106681",
       "appid": 795040,
@@ -64,6 +96,27 @@
       "description": "She waits where the graves are thickest.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3878090/ff1e82a4f89231b1b355a1083e975e0de074ac93.jpg"
+    },
+    {
+      "id": "4107001",
+      "appid": 3826670,
+      "name": "Flippy Looking Up",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3826670/a75f2c3c466db9fdc5c8a998b4eebfa722b37290.jpg"
+    },
+    {
+      "id": "4107008",
+      "appid": 3826670,
+      "name": "Cursed & Greedy",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3826670/1a60399e21238f9f4dc36e1b09d104e7553a0f2f.jpg"
+    },
+    {
+      "id": "4107007",
+      "appid": 3826670,
+      "name": "Archie",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3826670/7f0ef49bad76176ba2a2149bbab346a25ddab013.jpg"
     },
     {
       "id": "4105776",
@@ -359,6 +412,30 @@
       "description": "Your friend’s mom is enjoying the view from her balcony.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4397180/ccd77d7385653a36389798dc512e501e38a7b280.jpg"
+    },
+    {
+      "id": "4107326",
+      "appid": 4645360,
+      "name": "The Silent Horizon",
+      "description": "A profile silhouette gliding across the dark Atlantic waters under a starless sky.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4645360/1866c6d2aa6946ed16bb900bab03c7cb1bd499ae.jpg"
+    },
+    {
+      "id": "4107325",
+      "appid": 4645360,
+      "name": "The Grand Staircase",
+      "description": "Beneath the glass dome and clockwork, where Detective Arthur Morgan's investigation into Edward Sinclair's murder begins.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4645360/42472b2371bbedd8d100afe9f585885c01557b52.jpg"
+    },
+    {
+      "id": "4107324",
+      "appid": 4645360,
+      "name": "Titanic Departure",
+      "description": "The RMS Titanic leaving Southampton on April 10, 1912, unaware of the frozen fate waiting in the North Atlantic.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4645360/6e3e9c39253c370d8ab9ac73e48fd49bd8eebce7.jpg"
     },
     {
       "id": "4104741",
