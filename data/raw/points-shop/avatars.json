@@ -2,15 +2,24 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3245,
-    "saved_count": 3245,
+    "total_count": 3246,
+    "saved_count": 3246,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-24T08:15:43.188136+00:00",
-    "next_cursor": "AoJwroDnj5wDU5ffAQ=="
+    "updated_at": "2026-10-27T09:09:58.990738+00:00",
+    "next_cursor": "AoJw7JXnj5wDVJffAQ=="
   },
   "data": [
+    {
+      "id": "4107678",
+      "appid": 2194790,
+      "name": "Becky (Stressed)",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2194790/25f3f84b6c0460e572b01f48bfe540e7153b83d5.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2194790/6ac401f5b86080268c704268dadf6134cf717bd6.jpg",
+      "animated": true
+    },
     {
       "id": "4105761",
       "appid": 2592160,

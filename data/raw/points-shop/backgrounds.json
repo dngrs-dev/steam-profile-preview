@@ -2,15 +2,57 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64138,
-    "saved_count": 64138,
+    "total_count": 64169,
+    "saved_count": 64169,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-26T09:08:30.482152+00:00",
-    "next_cursor": "AoJw7r6VyKADV8nUDw=="
+    "updated_at": "2026-10-27T09:09:58.089633+00:00",
+    "next_cursor": "AoJw0cXt0KADWLzMDw=="
   },
   "data": [
+    {
+      "id": "4107008",
+      "appid": 3826670,
+      "name": "Cursed & Greedy",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3826670/1a60399e21238f9f4dc36e1b09d104e7553a0f2f.jpg"
+    },
+    {
+      "id": "4107007",
+      "appid": 3826670,
+      "name": "Archie",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3826670/7f0ef49bad76176ba2a2149bbab346a25ddab013.jpg"
+    },
+    {
+      "id": "4107001",
+      "appid": 3826670,
+      "name": "Flippy Looking Up",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3826670/a75f2c3c466db9fdc5c8a998b4eebfa722b37290.jpg"
+    },
+    {
+      "id": "4107719",
+      "appid": 3488890,
+      "name": "Sayaka Smile",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3488890/2d465741bd6901ebc2ff06520728c3f3b22b3c9e.jpg"
+    },
+    {
+      "id": "4107720",
+      "appid": 3488890,
+      "name": "Double sayaka",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3488890/7a6735e62c644ba582e4a7b48f20aaa7bb838925.jpg"
+    },
+    {
+      "id": "4107721",
+      "appid": 3488890,
+      "name": "Sayaka's photo with Zoey and Mumu",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3488890/6902ceefceb2eb16b5c6f29b22244e7092a7a318.jpg"
+    },
     {
       "id": "4107232",
       "appid": 3445640,
@@ -98,25 +140,46 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3878090/ff1e82a4f89231b1b355a1083e975e0de074ac93.jpg"
     },
     {
-      "id": "4107001",
-      "appid": 3826670,
-      "name": "Flippy Looking Up",
+      "id": "4107642",
+      "appid": 1380650,
+      "name": "Cian",
       "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3826670/a75f2c3c466db9fdc5c8a998b4eebfa722b37290.jpg"
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1380650/2b209d6fcad463b1dde3e9bba0cf622cc66a005f.jpg"
     },
     {
-      "id": "4107008",
-      "appid": 3826670,
-      "name": "Cursed & Greedy",
+      "id": "4107641",
+      "appid": 1380650,
+      "name": "Mona",
       "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3826670/1a60399e21238f9f4dc36e1b09d104e7553a0f2f.jpg"
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1380650/a27a2ed48fc21a9329f42224c97f90b8d68bd413.jpg"
     },
     {
-      "id": "4107007",
-      "appid": 3826670,
-      "name": "Archie",
+      "id": "4107640",
+      "appid": 1380650,
+      "name": "Jake",
       "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3826670/7f0ef49bad76176ba2a2149bbab346a25ddab013.jpg"
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1380650/663fbb6e29b7cbd551299fe43ab0748e5c9484db.jpg"
+    },
+    {
+      "id": "4107824",
+      "appid": 2010030,
+      "name": "Nightclub",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2010030/18861e70f6c3c46939c94548883d08d3dbc88e61.jpg"
+    },
+    {
+      "id": "4107825",
+      "appid": 2010030,
+      "name": "Off the Grid",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2010030/8dd7c399fa2ce5b4be717831134af6e17e39e3c2.jpg"
+    },
+    {
+      "id": "4107823",
+      "appid": 2010030,
+      "name": "Mountain View",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2010030/21be3b21ed0af037998eeb9034887f69f42d5ac5.jpg"
     },
     {
       "id": "4105776",
@@ -187,6 +250,27 @@
       "animated": true
     },
     {
+      "id": "4107496",
+      "appid": 2445260,
+      "name": "Fields",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2445260/18b0eb90da17f0af449aa175d615482251a598e7.jpg"
+    },
+    {
+      "id": "4107495",
+      "appid": 2445260,
+      "name": "Core",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2445260/c335e4502229d3d7f78d45cc979a88a9dc47d87c.jpg"
+    },
+    {
+      "id": "4107497",
+      "appid": 2445260,
+      "name": "Ranked",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2445260/cf72d6676c0dbef4cff3e537afca5bc9cf7fd1bc.jpg"
+    },
+    {
       "id": "4105777",
       "appid": 636270,
       "name": "Dream",
@@ -241,6 +325,48 @@
       "name": "ORE (1/7)",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/714240/4370facf534574210d1bf02aa9108543ec76873b.jpg"
+    },
+    {
+      "id": "4107423",
+      "appid": 4529700,
+      "name": "Azure Glow",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4529700/52bf0c0af8456961251d9c5a5d7e8ce690916df0.jpg"
+    },
+    {
+      "id": "4107422",
+      "appid": 4529700,
+      "name": "Elven Evening",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4529700/dfa2bb2233ebe6bb3fb36c6fd536b5e624eacc8a.jpg"
+    },
+    {
+      "id": "4107421",
+      "appid": 4529700,
+      "name": "Crimson Greeting",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4529700/c100db8ee114fd6c322a19be7ac733d4b8663731.jpg"
+    },
+    {
+      "id": "4107420",
+      "appid": 4529700,
+      "name": "Quiet Pasture",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4529700/bf6c61e8da4b293cf8740d764013332c337c127c.jpg"
+    },
+    {
+      "id": "4107419",
+      "appid": 4529700,
+      "name": "Moonlit Shadow",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4529700/9da433ea0dc999755fa58bec01bf77ec56bf0f93.jpg"
+    },
+    {
+      "id": "4107418",
+      "appid": 4529700,
+      "name": "Warrior's Rest",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4529700/dfaa72cc5a80c9c1ab97cf6171540658045a1681.jpg"
     },
     {
       "id": "4098215",
@@ -366,6 +492,54 @@
       "animated": true
     },
     {
+      "id": "4107836",
+      "appid": 890970,
+      "name": "T-rex",
+      "description": "Eight metric tons of absolute horror",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/890970/c8abc9f479dde7a3727b91b8c47b05dbf0331969.jpg"
+    },
+    {
+      "id": "4107838",
+      "appid": 890970,
+      "name": "Scratches",
+      "description": "Nothing says badass more than a few scars",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/890970/d3b02f520455bdfde5ffac5fb1ec0c038f001e1e.jpg"
+    },
+    {
+      "id": "4107837",
+      "appid": 890970,
+      "name": "Raptor",
+      "description": "Not the last thing we want to see",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/890970/97e45769f508b3fe099d7e1e3178cc2e1bba57a7.jpg"
+    },
+    {
+      "id": "4107845",
+      "appid": 1557220,
+      "name": "RC Weapon Pattern",
+      "description": "Weapon connoisseur.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1557220/370ae3dd3c4b4e9d71eaa4e3d8880957ed50169f.jpg"
+    },
+    {
+      "id": "4107844",
+      "appid": 1557220,
+      "name": "Spinosaurus",
+      "description": "That's one persistent dino.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1557220/54745e63d1cbf091ac3cef91a67e6556d228da55.jpg"
+    },
+    {
+      "id": "4107846",
+      "appid": 1557220,
+      "name": "Dino Pattern",
+      "description": "Dinos, dinos everywhere!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1557220/9db05230794b606e01ebd6ee825cd1b163181e87.jpg"
+    },
+    {
       "id": "4104181",
       "appid": 4397180,
       "name": "Taking a Photo",
@@ -436,6 +610,27 @@
       "description": "The RMS Titanic leaving Southampton on April 10, 1912, unaware of the frozen fate waiting in the North Atlantic.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4645360/6e3e9c39253c370d8ab9ac73e48fd49bd8eebce7.jpg"
+    },
+    {
+      "id": "4107449",
+      "appid": 2445590,
+      "name": "Inside a Whale",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2445590/17158f4b4642004229559f020a63fca6be922cd3.jpg"
+    },
+    {
+      "id": "4107448",
+      "appid": 2445590,
+      "name": "All Hands on Deck",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2445590/527829f8769192bfd3bf6d326acd63367abccfac.jpg"
+    },
+    {
+      "id": "4107454",
+      "appid": 2445590,
+      "name": "Deep Dive",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2445590/f05079cee05718bc407b6ac259f2c9e65550cdbd.jpg"
     },
     {
       "id": "4104741",
@@ -1965,6 +2160,48 @@
       "description": "I'm trying to restore the Yamamoto clan.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3867170/17ff8137d33d23f3ac4fe59e3c2875bccc29f1f2.jpg"
+    },
+    {
+      "id": "4104025",
+      "appid": 3010170,
+      "name": "Yeti",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3010170/09832eb84adc02386aef4f260f255a9dac427d10.jpg"
+    },
+    {
+      "id": "4104024",
+      "appid": 3010170,
+      "name": "Vampire",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3010170/e5cc6f7f0c0ec444663e77b068c427c771a44ee4.jpg"
+    },
+    {
+      "id": "4104026",
+      "appid": 3010170,
+      "name": "UFO",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3010170/4bc53f027d1d62791d8b1e3d724e99c18b5dccb2.jpg"
+    },
+    {
+      "id": "4104023",
+      "appid": 3010170,
+      "name": "Scarecrow",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3010170/f5653ac4c675257ada3057a40933007815075bc3.jpg"
+    },
+    {
+      "id": "4104022",
+      "appid": 3010170,
+      "name": "Giant",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3010170/82e305f53bfe7702ae93fa97596aca8a60ece8c7.jpg"
+    },
+    {
+      "id": "4104021",
+      "appid": 3010170,
+      "name": "Banshee",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3010170/6e865430891049b46df3cde602330e49372123f1.jpg"
     },
     {
       "id": "4097355",
@@ -486692,22 +486929,6 @@
       "description": "The forests of LOEK III are filled with Strawberry Fishes.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/210770/306ee60b6d177d6ab57abb3982aaa5e86204edec.jpg"
-    },
-    {
-      "id": "70210",
-      "appid": 209950,
-      "name": "Old School Triple Town",
-      "description": "Belongs on a hardcore gaming rig!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/209950/97d62f164ce92be41334f7d309602df12c1a3579.jpg"
-    },
-    {
-      "id": "69931",
-      "appid": 209950,
-      "name": "Into the Woods",
-      "description": "Bears have very long memories, my friend. Very long...",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/209950/c4288083dffde6f917912a682ffac209de564795.jpg"
     }
   ]
 }
