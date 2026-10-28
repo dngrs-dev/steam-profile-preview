@@ -2,15 +2,82 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64169,
-    "saved_count": 64169,
+    "total_count": 64193,
+    "saved_count": 64193,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-27T09:09:58.089633+00:00",
-    "next_cursor": "AoJw0cXt0KADWLzMDw=="
+    "updated_at": "2026-10-28T09:51:11.073071+00:00",
+    "next_cursor": "AoJwmo71658DWNrFDw=="
   },
   "data": [
+    {
+      "id": "4099311",
+      "appid": 2950790,
+      "name": "IRON NEST: The Operators",
+      "description": "A rare Steam background representing unwavering devotion to Castile and those who stand in its defense.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/dc7b5721ffba4d071ff57ad952f7df4c05671ae8.jpg"
+    },
+    {
+      "id": "4099310",
+      "appid": 2950790,
+      "name": "IRON NEST: The High Command",
+      "description": "A rare Steam background representing unwavering devotion to Castile and those who stand in its defense.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/7d8140f770aa7a699226ae9705acc26d645fb1d0.jpg"
+    },
+    {
+      "id": "4099309",
+      "appid": 2950790,
+      "name": "IRON NEST: The Turret",
+      "description": "An uncommon Steam background representing unwavering devotion to Castile and those who stand in its defense.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/172af95c0e701beac67a031c94b8d9e2edd70f39.jpg"
+    },
+    {
+      "id": "4099308",
+      "appid": 2950790,
+      "name": "IRON NEST: The Map",
+      "description": "A common Steam background representing unwavering devotion to Castile and those who stand in its defense.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/dee39fda75f8c7c40fdd9959b96304262a44e07e.jpg"
+    },
+    {
+      "id": "4108309",
+      "appid": 2712380,
+      "name": "God of Warfare",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2712380/1946d97614acb236a4bcc17a6c647387dd5f8fa3.jpg"
+    },
+    {
+      "id": "4108307",
+      "appid": 2712380,
+      "name": "God of Protection",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2712380/5eb5e1915cc5aa9b951d4c112c1fb80fda2e9c2d.jpg"
+    },
+    {
+      "id": "4108310",
+      "appid": 2712380,
+      "name": "God of Life",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2712380/d2c36784c8ce7d12c0421b9b4fbc5b40c68f8b1a.jpg"
+    },
+    {
+      "id": "4108311",
+      "appid": 2712380,
+      "name": "God of Knowledge",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2712380/8b2a5309af7375f14d211c0ed5457671170b69ef.jpg"
+    },
+    {
+      "id": "4108308",
+      "appid": 2712380,
+      "name": "God of Death",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2712380/06b2de0ddfe5473c3b0fb5b7c2969e3e8f8e3c7b.jpg"
+    },
     {
       "id": "4107008",
       "appid": 3826670,
@@ -106,6 +173,27 @@
       "animated": true
     },
     {
+      "id": "4108418",
+      "appid": 2207070,
+      "name": "The City That Obeys",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2207070/4156cef39256b2918b090e52b68bb61cf9d6851d.jpg"
+    },
+    {
+      "id": "4108417",
+      "appid": 2207070,
+      "name": "Block 17",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2207070/8eebe71340a2661f192f55506add357995a9beb0.jpg"
+    },
+    {
+      "id": "4108416",
+      "appid": 2207070,
+      "name": "The Hall of Unity",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2207070/e919099d77bc9e626638c8dc7a865d49267c5246.jpg"
+    },
+    {
       "id": "4106678",
       "appid": 795040,
       "name": "Descending",
@@ -114,6 +202,38 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/52a4c2013b4319b3db8c2e79e6aea490bff2b59a.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/a28b892229068d473f85e782e1ea4a2e410508bc.mp4",
       "animated": true
+    },
+    {
+      "id": "4108450",
+      "appid": 5001630,
+      "name": "Above the Rim",
+      "description": "Mambakang rises above the rim and finishes with a dunk.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5001630/5e3eff2f685c3eec4d6a2c73ff76686baee123f4.jpg"
+    },
+    {
+      "id": "4108449",
+      "appid": 5001630,
+      "name": "Midnight Arcade",
+      "description": "The last round is over. Jiaxin is not ready to admit defeat.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5001630/8c5216c30535679a4e3a08ea37e6e6e1d46bddd2.jpg"
+    },
+    {
+      "id": "4108448",
+      "appid": 5001630,
+      "name": "Rain at the Window",
+      "description": "Rain taps against the window. A book lies open beneath the warm lamplight.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5001630/6c2df22aba0edfc88295fcc48e8bae455879cae1.jpg"
+    },
+    {
+      "id": "4108447",
+      "appid": 5001630,
+      "name": "Nightfall Rooftop",
+      "description": "As the city settles into the night, Jiahao stays on his rooftop.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5001630/30fa4c1dd850f9b8d143b281682aaaa2622d0107.jpg"
     },
     {
       "id": "4106595",
@@ -682,6 +802,27 @@
       "description": "The halls are quiet and tomorrow's lessons are ready.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/946670/edd462dd4adeda4f877bcdaa8211f1b1fc427da6.jpg"
+    },
+    {
+      "id": "4108048",
+      "appid": 5423900,
+      "name": "The City Lights",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5423900/7803652c6645eea66aabc9b1b00de208c7979779.jpg"
+    },
+    {
+      "id": "4108047",
+      "appid": 5423900,
+      "name": "The Neon Lights",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5423900/661c0551a9f45539e7a56cd168a0d8f4671b864c.jpg"
+    },
+    {
+      "id": "4108046",
+      "appid": 5423900,
+      "name": "Rich Doggo",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5423900/f1ad717f63bf45e00a4a7a73979b867bd6728332.jpg"
     },
     {
       "id": "4104406",
@@ -1805,6 +1946,48 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5067360/9195b861697e544834341d1b0568ebb9fd90e74f.jpg"
     },
     {
+      "id": "4108024",
+      "appid": 3934250,
+      "name": "Villagers of Kagatsu 2",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3934250/9be124c25968229419ced0e3d25ea33b7d8fe66d.jpg"
+    },
+    {
+      "id": "4108023",
+      "appid": 3934250,
+      "name": "Villagers of Kagatsu 1",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3934250/9e0bfffff8aee2eb1ae8cef75474ff4bdec0550f.jpg"
+    },
+    {
+      "id": "4108022",
+      "appid": 3934250,
+      "name": "Barnyard Lineup",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3934250/a09810a0819af397ee04f3ad91951c1e9a9c27e9.jpg"
+    },
+    {
+      "id": "4108021",
+      "appid": 3934250,
+      "name": "The Farm at Sundown",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3934250/e9a6a00e58c5d8cb9e00535788dfa434f737bb09.jpg"
+    },
+    {
+      "id": "4108020",
+      "appid": 3934250,
+      "name": "Life in the Shade",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3934250/596c23a2b90d46b7ee6c4bb56b8fb8c1957e6c65.jpg"
+    },
+    {
+      "id": "4108019",
+      "appid": 3934250,
+      "name": "The Dark of This Night",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3934250/b93de740dc5e9a6705bfe8fdcb16db792d551d63.jpg"
+    },
+    {
       "id": "4098517",
       "appid": 2799170,
       "name": "Our Glorious Leader",
@@ -2283,38 +2466,6 @@
       "name": "Main Building (unseen world)",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2965680/9d82e42ad566f52317433ad8c58654bc892bce06.jpg"
-    },
-    {
-      "id": "4099311",
-      "appid": 2950790,
-      "name": "IRON NEST Background: The Operators",
-      "description": "A rare Steam background representing unwavering devotion to Castile and those who stand in its defense.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/dc7b5721ffba4d071ff57ad952f7df4c05671ae8.jpg"
-    },
-    {
-      "id": "4099310",
-      "appid": 2950790,
-      "name": "IRON NEST Background: The High Command",
-      "description": "A rare Steam background representing unwavering devotion to Castile and those who stand in its defense.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/7d8140f770aa7a699226ae9705acc26d645fb1d0.jpg"
-    },
-    {
-      "id": "4099309",
-      "appid": 2950790,
-      "name": "IRON NEST Background: The Turret",
-      "description": "An uncommon Steam background representing unwavering devotion to Castile and those who stand in its defense.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/172af95c0e701beac67a031c94b8d9e2edd70f39.jpg"
-    },
-    {
-      "id": "4099308",
-      "appid": 2950790,
-      "name": "IRON NEST Background: The Map",
-      "description": "A common Steam background representing unwavering devotion to Castile and those who stand in its defense.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/dee39fda75f8c7c40fdd9959b96304262a44e07e.jpg"
     },
     {
       "id": "4098736",
@@ -3993,6 +4144,27 @@
       "name": "Cat Background",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1599600/dbf1554d03dba232b53279b91c161e99986417a7.jpg"
+    },
+    {
+      "id": "4097557",
+      "appid": 5173550,
+      "name": "Completed building",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5173550/1a9bd5aa9dbbce08d8de1d57b6adfd49b907f873.jpg"
+    },
+    {
+      "id": "4097556",
+      "appid": 5173550,
+      "name": "Shell and core",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5173550/cf7c8b84256fbbf4fde60143ee106578fc94b4ea.jpg"
+    },
+    {
+      "id": "4097555",
+      "appid": 5173550,
+      "name": "Foundations",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5173550/eb93fe34d1558b7fc7ba75de70f4f319373a2c91.jpg"
     },
     {
       "id": "4085224",
@@ -6565,6 +6737,27 @@
       "name": "Arcade Lounge",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4010900/e56470d154c9223654f89bdd6367dacbecb21450.jpg"
+    },
+    {
+      "id": "4071239",
+      "appid": 4760480,
+      "name": "Cityscape",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4760480/6260f937471ea181c79b000d0bb70d2e45ddbfcc.jpg"
+    },
+    {
+      "id": "4071240",
+      "appid": 4760480,
+      "name": "The Tower",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4760480/ebff215e46664aefca35143652daba23b0a51e61.jpg"
+    },
+    {
+      "id": "4071238",
+      "appid": 4760480,
+      "name": "Kolhoz",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4760480/c1d46e8dd2b7108c38e2e7174e42d3e46a56dfee.jpg"
     },
     {
       "id": "4071639",
@@ -486905,30 +487098,6 @@
       "description": "The wizard did all he could to reach his goal.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/5995ee5dc4d0052fc68b5c7164b0fa400e24e14d.jpg"
-    },
-    {
-      "id": "3359",
-      "appid": 38600,
-      "name": "Autumn Woods",
-      "description": "The leaves are in perpetual color change.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/570bd3c5dad58995b6c81ae7bf16b6c8baa3c353.jpg"
-    },
-    {
-      "id": "130003",
-      "appid": 210770,
-      "name": "The Wilderness",
-      "description": "The wilderness is a dangerous place even with a gas mask to ward off the spores.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/210770/b9342999d8ed77616aabf619d504a17cbdd1c62a.jpg"
-    },
-    {
-      "id": "129196",
-      "appid": 210770,
-      "name": "Forests of LOEK III",
-      "description": "The forests of LOEK III are filled with Strawberry Fishes.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/210770/306ee60b6d177d6ab57abb3982aaa5e86204edec.jpg"
     }
   ]
 }
