@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64193,
-    "saved_count": 64193,
+    "total_count": 64215,
+    "saved_count": 64215,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-28T09:51:11.073071+00:00",
-    "next_cursor": "AoJwmo71658DWNrFDw=="
+    "updated_at": "2026-10-29T10:12:03.106625+00:00",
+    "next_cursor": "AoJ4yL+865wDU5+fBg=="
   },
   "data": [
     {
@@ -42,6 +42,30 @@
       "description": "A common Steam background representing unwavering devotion to Castile and those who stand in its defense.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/dee39fda75f8c7c40fdd9959b96304262a44e07e.jpg"
+    },
+    {
+      "id": "4108731",
+      "appid": 2134860,
+      "name": "The Family Room",
+      "description": "Bold wallpaper, a soft couch, and a coffee table that has heard too many arguments. This is where the future family was supposed to live.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2134860/84d7da94c46881afc0bf4e44e8152d4f7c095629.jpg"
+    },
+    {
+      "id": "4108729",
+      "appid": 2134860,
+      "name": "Late Night Thoughts",
+      "description": "The desk lamp is still on, the wine glass is empty, and the cursor keeps blinking. Some decisions can’t wait until morning.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2134860/a69279836ed3a88e3fe14ce8e23f83bd72777e72.jpg"
+    },
+    {
+      "id": "4108730",
+      "appid": 2134860,
+      "name": "Between the Shelves",
+      "description": "Psychology, romance, and a few books nobody admits to reading. Every shelf here holds someone’s secret.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2134860/25fc725f75954ce8ac34cc5be72146bbc72cdb44.jpg"
     },
     {
       "id": "4108309",
@@ -260,6 +284,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3878090/ff1e82a4f89231b1b355a1083e975e0de074ac93.jpg"
     },
     {
+      "id": "4109139",
+      "appid": 3851680,
+      "name": "The Red Room",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3851680/77446230f9d9beebc41ee41c6a7734e5d74af639.jpg"
+    },
+    {
+      "id": "4109138",
+      "appid": 3851680,
+      "name": "Dolls",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3851680/1572cf1dfa99bd58e7dde47a4b20b7f8b2ae29ff.jpg"
+    },
+    {
+      "id": "4109140",
+      "appid": 3851680,
+      "name": "Atelier Sento",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3851680/fb414116357241927f7b867632fa90793c27c831.jpg"
+    },
+    {
       "id": "4107642",
       "appid": 1380650,
       "name": "Cian",
@@ -321,6 +366,20 @@
       "name": "Twister",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/636270/02fcf6aae26d3a71c1c9e62546777c9cd9e0c583.jpg"
+    },
+    {
+      "id": "4108822",
+      "appid": 2279440,
+      "name": "Scary Jane and Brooke",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2279440/5816cd22378361a2465ff8d802c072276ae6c1e5.jpg"
+    },
+    {
+      "id": "4108821",
+      "appid": 2279440,
+      "name": "Jane and Brooke",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2279440/36dd396b6b4e3c81910e1f4b08bcdebdb734d54a.jpg"
     },
     {
       "id": "4105778",
@@ -445,6 +504,13 @@
       "name": "ORE (1/7)",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/714240/4370facf534574210d1bf02aa9108543ec76873b.jpg"
+    },
+    {
+      "id": "4109054",
+      "appid": 3052450,
+      "name": "K-0617",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3052450/044ffbce3546a713635f967fd28f5aa716c56635.jpg"
     },
     {
       "id": "4107423",
@@ -612,6 +678,20 @@
       "animated": true
     },
     {
+      "id": "4109056",
+      "appid": 3052450,
+      "name": "Voices in Your Mind",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3052450/71c174667976ada8c955f79c2647085b8a68f39d.jpg"
+    },
+    {
+      "id": "4109055",
+      "appid": 3052450,
+      "name": "Brain in A Vat",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3052450/a70aaa3d902c16db0eed75f8bade59457a8969ea.jpg"
+    },
+    {
       "id": "4107836",
       "appid": 890970,
       "name": "T-rex",
@@ -730,6 +810,27 @@
       "description": "The RMS Titanic leaving Southampton on April 10, 1912, unaware of the frozen fate waiting in the North Atlantic.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4645360/6e3e9c39253c370d8ab9ac73e48fd49bd8eebce7.jpg"
+    },
+    {
+      "id": "4108819",
+      "appid": 2279440,
+      "name": "Scary Mary and Lydia",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2279440/de0687576c7c559e42db4bbf439c30215879400a.jpg"
+    },
+    {
+      "id": "4108820",
+      "appid": 2279440,
+      "name": "Mary and Lydia Duality",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2279440/0864d970214e960593cbab3688758556e22c2760.jpg"
+    },
+    {
+      "id": "4108813",
+      "appid": 2279440,
+      "name": "Mary and Lydia",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2279440/57e2a367b9afd097852b43e8d1971650970e3a4f.jpg"
     },
     {
       "id": "4107449",
@@ -1944,6 +2045,30 @@
       "description": "The Skate Dude has stopped playing chicken with the bus, and started hanging out with chickens out the bus. It's safer.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5067360/9195b861697e544834341d1b0568ebb9fd90e74f.jpg"
+    },
+    {
+      "id": "4108931",
+      "appid": 2065800,
+      "name": "Ellie Background",
+      "description": "Ellie, your assistant and a potential girlfriend, from Defending Lydia Collier.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2065800/12cf9c0cf494ba91739d9340f31baffd32a7fa90.jpg"
+    },
+    {
+      "id": "4108932",
+      "appid": 2065800,
+      "name": "Vanessa Background",
+      "description": "Vanessa, a potential girlfriend, from Defending Lydia Collier.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2065800/45f103b13ef070eeb777c720069edd72c62322ae.jpg"
+    },
+    {
+      "id": "4108930",
+      "appid": 2065800,
+      "name": "Stephanie Background",
+      "description": "Stephanie, a potential girlfriend, from Defending Lydia Collier.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2065800/9f95828f01c5ab1e8e853b76c77f9f1a38591f62.jpg"
     },
     {
       "id": "4108024",
@@ -20716,6 +20841,13 @@
       "animated": true
     },
     {
+      "id": "4109200",
+      "appid": 3636620,
+      "name": "Under the roots",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3636620/f8b8eb747e7c7c87600cb16b8848984d5765d24b.jpg"
+    },
+    {
       "id": "4083734",
       "appid": 3759140,
       "name": "Dark",
@@ -20988,6 +21120,34 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2092840/8c3c94467ecead1136803c00dec0b0aa6d3d7247.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2092840/ea2abaa3354a01eff435b57040a9a7194f5e925a.mp4",
       "animated": true
+    },
+    {
+      "id": "4109199",
+      "appid": 3636620,
+      "name": "John Morley",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3636620/b529788ebd35144696c2346b72b53cfc5a963918.jpg"
+    },
+    {
+      "id": "4109201",
+      "appid": 3636620,
+      "name": "Lady Fordside",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3636620/02b901bf7d0cdf38636799d52d239cdc7b67d479.jpg"
+    },
+    {
+      "id": "4109203",
+      "appid": 3636620,
+      "name": "The Dark",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3636620/125e054b69b2d782d3f95a78d765e785cad03d9e.jpg"
+    },
+    {
+      "id": "4109202",
+      "appid": 3636620,
+      "name": "The Doc",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3636620/a0a12fcbc4eafe5ffebb87bb7102bc8ee1e2c72c.jpg"
     },
     {
       "id": "1773673",
