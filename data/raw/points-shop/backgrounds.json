@@ -2,15 +2,63 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64215,
-    "saved_count": 64215,
+    "total_count": 64231,
+    "saved_count": 64231,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-29T10:12:03.106625+00:00",
-    "next_cursor": "AoJ4yL+865wDU5+fBg=="
+    "updated_at": "2026-10-30T10:13:50.856256+00:00",
+    "next_cursor": "AoJ4jIXu16ADVpfODw=="
   },
   "data": [
+    {
+      "id": "4109737",
+      "appid": 2692280,
+      "name": "Behind the Club Lights",
+      "description": "Music thumps through the walls. Some come here to dance, some to forget, and some to close the deal of their life.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2692280/84ada30e2b90bd0ac6aaf9be6fe67492810615dc.jpg"
+    },
+    {
+      "id": "4109736",
+      "appid": 2692280,
+      "name": "A Walk to Clear the Head",
+      "description": "An empty path, a lonely bench, and a few minutes of peace before the next problem knocks on the door.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2692280/f9abd0c6eeaa934b5ebce5fae5e93cb4644781ae.jpg"
+    },
+    {
+      "id": "4109735",
+      "appid": 2692280,
+      "name": "The House We Fight For",
+      "description": "Description: The kitchen is quiet, the bills are on the table, and the mortgage won’t pay itself. Every room in this house is worth fighting for.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2692280/87d1715351449243ee64a92a010ddc9462568826.jpg"
+    },
+    {
+      "id": "4108731",
+      "appid": 2134860,
+      "name": "The Family Room",
+      "description": "Bold wallpaper, a soft couch, and a coffee table that has heard too many arguments. This is where the future family was supposed to live.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2134860/84d7da94c46881afc0bf4e44e8152d4f7c095629.jpg"
+    },
+    {
+      "id": "4108730",
+      "appid": 2134860,
+      "name": "Between the Shelves",
+      "description": "Psychology, romance, and a few books nobody admits to reading. Every shelf here holds someone’s secret.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2134860/25fc725f75954ce8ac34cc5be72146bbc72cdb44.jpg"
+    },
+    {
+      "id": "4108729",
+      "appid": 2134860,
+      "name": "Late Night Thoughts",
+      "description": "The desk lamp is still on, the wine glass is empty, and the cursor keeps blinking. Some decisions can’t wait until morning.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2134860/a69279836ed3a88e3fe14ce8e23f83bd72777e72.jpg"
+    },
     {
       "id": "4099311",
       "appid": 2950790,
@@ -42,30 +90,6 @@
       "description": "A common Steam background representing unwavering devotion to Castile and those who stand in its defense.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/dee39fda75f8c7c40fdd9959b96304262a44e07e.jpg"
-    },
-    {
-      "id": "4108731",
-      "appid": 2134860,
-      "name": "The Family Room",
-      "description": "Bold wallpaper, a soft couch, and a coffee table that has heard too many arguments. This is where the future family was supposed to live.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2134860/84d7da94c46881afc0bf4e44e8152d4f7c095629.jpg"
-    },
-    {
-      "id": "4108729",
-      "appid": 2134860,
-      "name": "Late Night Thoughts",
-      "description": "The desk lamp is still on, the wine glass is empty, and the cursor keeps blinking. Some decisions can’t wait until morning.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2134860/a69279836ed3a88e3fe14ce8e23f83bd72777e72.jpg"
-    },
-    {
-      "id": "4108730",
-      "appid": 2134860,
-      "name": "Between the Shelves",
-      "description": "Psychology, romance, and a few books nobody admits to reading. Every shelf here holds someone’s secret.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2134860/25fc725f75954ce8ac34cc5be72146bbc72cdb44.jpg"
     },
     {
       "id": "4108309",
@@ -326,6 +350,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1380650/663fbb6e29b7cbd551299fe43ab0748e5c9484db.jpg"
     },
     {
+      "id": "4109817",
+      "appid": 3771660,
+      "name": "Rare",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3771660/23ec2fe9266a1e79f76de4dd75ca0b8473887580.jpg"
+    },
+    {
+      "id": "4109818",
+      "appid": 3771660,
+      "name": "Uncommon",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3771660/a3439a12f7a97c602dad5ab8faf75a9ffde65e6e.jpg"
+    },
+    {
+      "id": "4109819",
+      "appid": 3771660,
+      "name": "Common",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3771660/97786354cf1a5be527cc12abb8894adcd840a93c.jpg"
+    },
+    {
       "id": "4107824",
       "appid": 2010030,
       "name": "Nightclub",
@@ -417,6 +462,46 @@
       "description": "You aren't the first one down here.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1061920/3b1027f50f959f71d689707817667a5824f18797.jpg"
+    },
+    {
+      "id": "4109451",
+      "appid": 2453160,
+      "name": "Key Art Vista",
+      "description": "Unique key art from Sword of the Sea",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2453160/dca80075ac8279f87e3668d313f76321483c6a67.jpg"
+    },
+    {
+      "id": "4109450",
+      "appid": 2453160,
+      "name": "Lost Grotto",
+      "description": "Cleansed Lost Grotto",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2453160/5b0015db11bc49b3f4dc6ab5cc6ed0f65eb7e710.jpg"
+    },
+    {
+      "id": "4109449",
+      "appid": 2453160,
+      "name": "Pufferfish",
+      "description": "Breathe in, breathe out",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2453160/f5beda550fb52155131549f28a8894addb41155a.jpg"
+    },
+    {
+      "id": "4109448",
+      "appid": 2453160,
+      "name": "Sunset Surf",
+      "description": "Soundtrack Album art from Sword of the Sea",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2453160/dffb69df1de4d8d945750b0cbc4f6596d6845dbc.jpg"
+    },
+    {
+      "id": "4109447",
+      "appid": 2453160,
+      "name": "Wraith Concept",
+      "description": "Some concept art from Sword of the Sea",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2453160/6bbb7efe0d047fa10d4b1447131062a5689e985b.jpg"
     },
     {
       "id": "4105763",
@@ -1452,6 +1537,41 @@
       "description": "Such a prepared little boy.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1295920/03c5b3193b8a7f2d9ba56f6ce7f2907e78205e17.jpg"
+    },
+    {
+      "id": "4109356",
+      "appid": 3026450,
+      "name": "Vampire and Penny",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3026450/41168fc55d15f13714297a5e19f0aa3f0f1e7cfa.jpg"
+    },
+    {
+      "id": "4109355",
+      "appid": 3026450,
+      "name": "Chicken and Sheriff",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3026450/b452398ecd5496fc54a4efd6239890726d18b08d.jpg"
+    },
+    {
+      "id": "4109354",
+      "appid": 3026450,
+      "name": "Survivor and Death",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3026450/b1728200c31814b17d4ee96fd7be7fe89ec53abf.jpg"
+    },
+    {
+      "id": "4109353",
+      "appid": 3026450,
+      "name": "The Carver and Bushy",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3026450/f47f91521e8a79b5f7ec7735b139058c67213177.jpg"
+    },
+    {
+      "id": "4109352",
+      "appid": 3026450,
+      "name": "Bananaperson and Astronaut",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3026450/2fbe9fe9099c200a10d7815cf265cc290ee77233.jpg"
     },
     {
       "id": "4104405",
