@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64231,
-    "saved_count": 64231,
+    "total_count": 64252,
+    "saved_count": 64252,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-30T10:13:50.856256+00:00",
-    "next_cursor": "AoJ4jIXu16ADVpfODw=="
+    "updated_at": "2026-10-31T09:49:01.370575+00:00",
+    "next_cursor": "AoJwu7mK3KADX6bTDw=="
   },
   "data": [
     {
@@ -58,6 +58,79 @@
       "description": "The desk lamp is still on, the wine glass is empty, and the cursor keeps blinking. Some decisions can’t wait until morning.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2134860/a69279836ed3a88e3fe14ce8e23f83bd72777e72.jpg"
+    },
+    {
+      "id": "4110342",
+      "appid": 3981100,
+      "name": "Fresco",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3981100/4b469c7b69fb498c228de0d5ed7aba40314ff6c4.jpg"
+    },
+    {
+      "id": "4110340",
+      "appid": 3981100,
+      "name": "Ancient Tree",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3981100/8be2c57155e37e50a8ec1730cf4b0af1745c5340.jpg"
+    },
+    {
+      "id": "4110339",
+      "appid": 3981100,
+      "name": "Castle & Sakura",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3981100/7193c722898b790a86b8ff2805d187eb06f5d0df.jpg"
+    },
+    {
+      "id": "4110341",
+      "appid": 3981100,
+      "name": "Squirells",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3981100/ca76bcf40af46a276650812ee1a1d9be7a01f4b9.jpg"
+    },
+    {
+      "id": "4110154",
+      "appid": 4859540,
+      "name": "Amber Hour",
+      "description": "Golden hour for wordsmiths: soft light, cozy colours, endless words.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4859540/ece7c46c9f789023eb7b8cb27d8522be865465ce.jpg"
+    },
+    {
+      "id": "4110153",
+      "appid": 4859540,
+      "name": "Teal Drift",
+      "description": "Cool teal light over the grid - perfect for one more puzzle.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4859540/8dd1e105a154a425b49e480c3e5ac101c7b4c58b.jpg"
+    },
+    {
+      "id": "4110152",
+      "appid": 4859540,
+      "name": "Midnight Letters",
+      "description": "A quiet night, a warm glow and a few stray tiles drifting by.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4859540/99b1da69c8c22eed67ae13f4d3aa3666233d3419.jpg"
+    },
+    {
+      "id": "4110263",
+      "appid": 3028290,
+      "name": "Hell Below",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3028290/61a8cc26cf4a8406b4cf961b14c9ac99dd11218e.jpg"
+    },
+    {
+      "id": "4110262",
+      "appid": 3028290,
+      "name": "The Core",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3028290/1a9d835a6213283bd8235fdc90c77b7ad2dabd30.jpg"
+    },
+    {
+      "id": "4110261",
+      "appid": 3028290,
+      "name": "Dead Sector",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3028290/daec4bb834007250dcbd6e55760ea5a505804562.jpg"
     },
     {
       "id": "4099311",
@@ -348,6 +421,30 @@
       "name": "Jake",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1380650/663fbb6e29b7cbd551299fe43ab0748e5c9484db.jpg"
+    },
+    {
+      "id": "4110234",
+      "appid": 5230220,
+      "name": "Gate of the End",
+      "description": "The festival ground of Yamata no Orochi beneath a blood moon: eight palisade gates, eight sake vats, and a red river under the night sky.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5230220/50b355986ee7d05a79db634ae050eada12dd8b0a.jpg"
+    },
+    {
+      "id": "4110233",
+      "appid": 5230220,
+      "name": "Prism Gallery",
+      "description": "Pink-violet prism pillars stand in ranks while refracted beams cross in the mist.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5230220/c256497e2ed8cebd9956193e906e83a9cb94c932.jpg"
+    },
+    {
+      "id": "4110232",
+      "appid": 5230220,
+      "name": "Starry Summit",
+      "description": "A starry night at the mountain summit, with snow peaks all around and a sea of clouds below.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5230220/a49f8be7e8cb164f94909df59916036ff708f47e.jpg"
     },
     {
       "id": "4109817",
@@ -775,6 +872,27 @@
       "name": "Brain in A Vat",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3052450/a70aaa3d902c16db0eed75f8bade59457a8969ea.jpg"
+    },
+    {
+      "id": "4105687",
+      "appid": 4339680,
+      "name": "Ragdolled",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4339680/650f1208fb775e84ec1fee2ed1a4c342a4b885d9.jpg"
+    },
+    {
+      "id": "4105686",
+      "appid": 4339680,
+      "name": "Hangin' Out",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4339680/bb02dbcec124dc45d2dc897bddd4b65ed924390a.jpg"
+    },
+    {
+      "id": "4105685",
+      "appid": 4339680,
+      "name": "Moon Blueprint",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4339680/e5bed106e84bed188f899ea4120ee6c344694287.jpg"
     },
     {
       "id": "4107836",
@@ -1723,6 +1841,27 @@
       "name": "Carp-ool Lane",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4143100/282ca09c8d6d894236530e5c3ee2a372763e0e2a.jpg"
+    },
+    {
+      "id": "4109890",
+      "appid": 4573090,
+      "name": "Astro Pibs",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4573090/1bcf86c336dbb142548edf912bc618b96a85bfdf.jpg"
+    },
+    {
+      "id": "4109889",
+      "appid": 4573090,
+      "name": "Expedition Pibs",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4573090/fcbe9e8ba11112c1bb7696689463d0a063f6236c.jpg"
+    },
+    {
+      "id": "4109887",
+      "appid": 4573090,
+      "name": "Pastel City Ruins",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4573090/6ed140c250a859293d820c205ce9f75aac9d666d.jpg"
     },
     {
       "id": "4102468",
@@ -2847,6 +2986,20 @@
       "description": "Warm lamplight, quiet aisles, and a thousand stories waiting for morning.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5113530/3c893e4833efb6d87b3b8408a527f8266312fcaf.jpg"
+    },
+    {
+      "id": "4109888",
+      "appid": 4573090,
+      "name": "Sunset City Ruins",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4573090/54477b21e36573c2cc79f77c24a3e07920ab4c41.jpg"
+    },
+    {
+      "id": "4109886",
+      "appid": 4573090,
+      "name": "Dark City Ruins",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4573090/f17043efae301c6b467a1a4c8b63f97d4bc83942.jpg"
     },
     {
       "id": "4100844",
