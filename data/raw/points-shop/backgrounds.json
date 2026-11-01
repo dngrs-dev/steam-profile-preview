@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64252,
-    "saved_count": 64252,
+    "total_count": 64257,
+    "saved_count": 64257,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-31T09:49:01.370575+00:00",
-    "next_cursor": "AoJwu7mK3KADX6bTDw=="
+    "updated_at": "2026-11-01T10:38:34.262105+00:00",
+    "next_cursor": "AoJw3oyg3aADWr7RDw=="
   },
   "data": [
     {
@@ -58,6 +58,34 @@
       "description": "The desk lamp is still on, the wine glass is empty, and the cursor keeps blinking. Some decisions can’t wait until morning.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2134860/a69279836ed3a88e3fe14ce8e23f83bd72777e72.jpg"
+    },
+    {
+      "id": "4110379",
+      "appid": 3514630,
+      "name": "Stamps",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3514630/f01d54970bc60104147c97c36f042616bebc2692.jpg"
+    },
+    {
+      "id": "4110378",
+      "appid": 3514630,
+      "name": "Roach Workers",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3514630/30e42301fa803db4a1f57cc5a94d74c9f3c40bab.jpg"
+    },
+    {
+      "id": "4110377",
+      "appid": 3514630,
+      "name": "Poly & Mino",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3514630/7500ae442b5f8965f27db43e750e9176a677d9c7.jpg"
+    },
+    {
+      "id": "4110376",
+      "appid": 3514630,
+      "name": "Boss",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3514630/1b421a4784035e7d0bc9d4eb236dd3f1577a546b.jpg"
     },
     {
       "id": "4110342",
@@ -131,6 +159,13 @@
       "name": "Dead Sector",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3028290/daec4bb834007250dcbd6e55760ea5a505804562.jpg"
+    },
+    {
+      "id": "4110375",
+      "appid": 3514630,
+      "name": "Workplace",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3514630/acba396dc2d70b943a41e538205364147a61550b.jpg"
     },
     {
       "id": "4099311",
