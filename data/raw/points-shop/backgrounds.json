@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64257,
-    "saved_count": 64257,
+    "total_count": 64268,
+    "saved_count": 64268,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-01T10:38:34.262105+00:00",
-    "next_cursor": "AoJw3oyg3aADWr7RDw=="
+    "updated_at": "2026-11-02T11:26:31.535456+00:00",
+    "next_cursor": "AoJw+d3z4aADVozPDw=="
   },
   "data": [
     {
@@ -138,6 +138,46 @@
       "description": "A quiet night, a warm glow and a few stray tiles drifting by.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4859540/99b1da69c8c22eed67ae13f4d3aa3666233d3419.jpg"
+    },
+    {
+      "id": "4110889",
+      "appid": 1412310,
+      "name": "The Café Concert",
+      "description": "The first-ever café concert sold out every seat. The crowd waved glow sticks and chanted \"Girls! Girls! Girls Cafe!\" until the maids came back for an encore.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1412310/ec122340023279ccf2e2eb0c349d115e4354ad89.jpg"
+    },
+    {
+      "id": "4110888",
+      "appid": 1412310,
+      "name": "Akihabara After Dark",
+      "description": "During the new manager's first week, Nanase followed him through Akihabara after work to make sure he wasn't a creep or a thief. He passed. Barely.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1412310/374042f16d52920fd6da974ffb2c49d14d8adecd.jpg"
+    },
+    {
+      "id": "4110887",
+      "appid": 1412310,
+      "name": "Welcome Home, Master!",
+      "description": "Sena has worked this floor for two years and still greets every guest with a bow. Take a seat by the window. Your order will be right out.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1412310/0a27b7bff03365f75fe1fb79cdfc59aa339aa3ff.jpg"
+    },
+    {
+      "id": "4110886",
+      "appid": 1412310,
+      "name": "Frosting of the Day",
+      "description": "In the café kitchen, Hayasaka pipes the frosting of the day with a steady hand. Nobody else on staff can match her detail work, and she'll happily remind you.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1412310/7c494de2d9fa90b79e0e144d62ccbe945e3b6132.jpg"
+    },
+    {
+      "id": "4110885",
+      "appid": 1412310,
+      "name": "Ayase's Jogging Route",
+      "description": "Ayase's favorite loop through the park starts at 6 a.m. sharp. The manager tried to keep up with her once and nearly fainted.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1412310/5dee21faaa556f5c3cf0b0329da2f92b1d43113f.jpg"
     },
     {
       "id": "4110263",
@@ -545,6 +585,36 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/636270/02fcf6aae26d3a71c1c9e62546777c9cd9e0c583.jpg"
     },
     {
+      "id": "4111128",
+      "appid": 5204830,
+      "name": "Lost, Then Mended (Light Mode)",
+      "description": "A perfect loop of floating items, some broken and some restored, drifting aimlessly around your profile in light mode.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/069602a5091e822a5ed381087d9357df0e08ba03.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/81f1f3a921d598509be9b901b866c01edcfc08d1.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/e425ffbe7cafa7282aa7714fa2400d60a1e3be04.mp4",
+      "animated": true
+    },
+    {
+      "id": "4111127",
+      "appid": 5204830,
+      "name": "Lost, Then Mended",
+      "description": "A perfect loop of floating items, some broken and some restored, drifting aimlessly around your profile.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/766696b6ca30785fb802fe6b9078c9af9fc23fdc.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/bcd954879e53dc8ba2df3579aca0d487e7d43a6b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/d4ed9c33f157844092cf626fc1b7b64e2c00a654.mp4",
+      "animated": true
+    },
+    {
+      "id": "4111125",
+      "appid": 5204830,
+      "name": "Featured user",
+      "description": "Your profile is this week's Featured user on The unOfficial Embercraft Wiki!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/c4b6a94411dc1b90fce58733b8eb605cfd641666.jpg"
+    },
+    {
       "id": "4108822",
       "appid": 2279440,
       "name": "Scary Jane and Brooke",
@@ -852,6 +922,14 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/410da2c14bcd9c79efab320cabf619be2ac346e4.jpg"
     },
     {
+      "id": "4111124",
+      "appid": 5204830,
+      "name": "Ashfen Marsh",
+      "description": "Where the river starts. Bring boots (they won't help, but it's more for the emotional comfort).",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/a9a266d4c77ad76fbd1d56afebb17028746ae1f1.jpg"
+    },
+    {
       "id": "4106312",
       "appid": 4317790,
       "name": "Loot Workout",
@@ -883,6 +961,22 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/fb43b937b66ee354eedd95844bdb8265f95040c2.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/53eec1ca4d9c7fad274a014a658cbddabb5abb38.mp4",
       "animated": true
+    },
+    {
+      "id": "4111123",
+      "appid": 5204830,
+      "name": "The Rimwall",
+      "description": "The world is not done. Neither are you.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/0f5b23b7b850bdbcde54755036dc425d0f960852.jpg"
+    },
+    {
+      "id": "4111122",
+      "appid": 5204830,
+      "name": "The Ashen Plains, After Dark",
+      "description": "Night is orange here. The wiki has an article on why.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/810adbc70b2f7097ba9e1af986f4afb5c4143da1.jpg"
     },
     {
       "id": "4105738",

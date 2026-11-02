@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1336,
-    "saved_count": 1336,
+    "total_count": 1338,
+    "saved_count": 1338,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-25T08:33:53.993599+00:00",
-    "next_cursor": "AoJ4oLiZ5JIDWKGkAQ=="
+    "updated_at": "2026-11-02T11:26:33.578308+00:00",
+    "next_cursor": "AoJ4zoex6ZIDX9yjAQ=="
   },
   "data": [
     {
@@ -123,6 +123,28 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/cbdbfd0ea3d24d982e7e5983dfa7c0621a476b16.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/3986664d6ea629dea442e11b3d2f436d30896917.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/0f9dedbb227eae743a2f9be2f83a84d8cc744829.mp4",
+      "animated": true
+    },
+    {
+      "id": "4111129",
+      "appid": 5204830,
+      "name": "Lost, Then Mended (Mini)",
+      "description": "A perfect loop of floating items, some broken and some restored, drifting aimlessly around your mini profile.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/22ed263f68e98156a494e6215a146746f2a26688.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/ffd8487b668bc1ee4c035291ac981306c58721c3.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/045a1de9e740bf5c776707b8c6984b6e68e761ea.mp4",
+      "animated": true
+    },
+    {
+      "id": "4111130",
+      "appid": 5204830,
+      "name": "Lost, Then Mended (Mini Light Mode)",
+      "description": "A perfect loop of floating items, some broken and some restored, drifting aimlessly around your mini profile in light mode.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/0fd1edaecd44febf8318ed3ca2c6779dcbafc146.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/4422ae07dbc702123863ef965a643e316c21e49f.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/630eaf9007936f79f2ecb12b889f2a6ba2635d96.mp4",
       "animated": true
     },
     {

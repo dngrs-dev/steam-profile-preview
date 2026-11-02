@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2175,
-    "saved_count": 2175,
+    "total_count": 2179,
+    "saved_count": 2179,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-10-25T08:33:53.659259+00:00",
-    "next_cursor": "AoJwl8j+x5oDX6nSAQ=="
+    "updated_at": "2026-11-02T11:26:33.041789+00:00",
+    "next_cursor": "AoJ4urWoy5oDWLjRAQ=="
   },
   "data": [
     {
@@ -158,6 +158,46 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/c0063a6e9f08b035d3236d7dd27d8924de90bbb1.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4450550/6a58d85574db067b9b68b1ddfbb93dffa0aa5ff8.png",
+      "animated": true
+    },
+    {
+      "id": "4111131",
+      "appid": 5204830,
+      "name": "The Vault Tile",
+      "description": "You restored your profile picture!",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/c71d5fcc5461e4bf0f35295ada54fb16e323eda1.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/c1f49e46aca39474a108f1e861e43d5fc005d7fc.png",
+      "animated": true
+    },
+    {
+      "id": "4111134",
+      "appid": 5204830,
+      "name": "Vandalised",
+      "description": "Your profile needs some tidying.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/0f32de65368cad72463e73cda20bdf74bee8cfb2.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/57cd6183c2102135bf4ab53fb7a352f0e3f5f10f.png",
+      "animated": true
+    },
+    {
+      "id": "4111133",
+      "appid": 5204830,
+      "name": "SortBot's Rounds",
+      "description": "SortBot is here to keep your profile tidy! He'll make sure your profile pic is in working order all the time!",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/8cce24ec8ebd8aebf583c376de7e43e3c2075845.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/770a88683dd2cb3a0be399682d481f390648b008.png",
+      "animated": true
+    },
+    {
+      "id": "4111132",
+      "appid": 5204830,
+      "name": "Opening page...",
+      "description": "Corvid Navigator 7 wrapped around you in a warm 2007's embrace. Now you can truly imagine how it would feel to wait 2 hours for one wiki page to load so you could download the walkthrough for that game you can't beat only to realize you loaded the wrong page and now have to wait another 2 hours but you know you can't do that cause mom will be mad since you told her it was the only page you needed for the whole day and she was planning to call her friend and now you have to decided if you want to beat the game more than you want to avoid being grounded.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/14d48c4ffc05a609e484a13edc67a8d11063aea4.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5204830/515dcf68c65de1925b3590e2f7c8aa9b27e16e96.png",
       "animated": true
     },
     {
