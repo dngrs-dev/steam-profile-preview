@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64268,
-    "saved_count": 64268,
+    "total_count": 64274,
+    "saved_count": 64274,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-02T11:26:31.535456+00:00",
-    "next_cursor": "AoJw+d3z4aADVozPDw=="
+    "updated_at": "2026-11-03T11:03:18.741709+00:00",
+    "next_cursor": "AoJ4oIKq5KADXrbNDw=="
   },
   "data": [
     {
@@ -1422,6 +1422,30 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1669360/bd80953003c32f01c239044ed314313e9dd4cdc2.jpg"
     },
     {
+      "id": "4111673",
+      "appid": 4412960,
+      "name": "A wonderful reality",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/789aafdffd3f45ece39aa676fe659ca25e6ef2ab.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/0f43538db90dd9af5909816883db5f8cdb09e4c1.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/74ad3f31dcc60004c1c3e9bfa542873810ded0bd.mp4",
+      "animated": true
+    },
+    {
+      "id": "4111672",
+      "appid": 4412960,
+      "name": "The parting in the dream",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/08d8eb63cac33a3403e60e7aea65954928368d7e.jpg"
+    },
+    {
+      "id": "4111670",
+      "appid": 4412960,
+      "name": "Run away from home",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/528225f6e22061ba8f5f76efb56efcbc395d2bc1.jpg"
+    },
+    {
       "id": "4102965",
       "appid": 1580820,
       "name": "Seven Spirits Reunited",
@@ -1604,6 +1628,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1061920/4bcc89f51ec77a658c9191b04867e7ca5f202e72.jpg"
     },
     {
+      "id": "4111479",
+      "appid": 4241920,
+      "name": "DaSilva/Mamadas",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4241920/a1066324b308ddcd07df15cf34a791e248231aab.jpg"
+    },
+    {
+      "id": "4111481",
+      "appid": 4241920,
+      "name": "DaSilva/Ronaldo",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4241920/1ddaa8a21ceac12e9c938dd6a66bc6cdb6a0e031.jpg"
+    },
+    {
+      "id": "4111480",
+      "appid": 4241920,
+      "name": "Ronaldo Overload",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4241920/f81073f74d4331f771859ad0f133a3b22e103813.jpg"
+    },
+    {
       "id": "4102315",
       "appid": 3408410,
       "name": "Candlelit Tavern · Animated",
@@ -1665,6 +1710,13 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/3d02d7fd72c1f69dee5435666203ccc32b0de44c.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/6194dd7512665e83115c586aec185cc841796e29.mp4",
       "animated": true
+    },
+    {
+      "id": "4111671",
+      "appid": 4412960,
+      "name": "Will we meet again",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/1374f08a2144759414a260e6b2eb0f36248018dc.jpg"
     },
     {
       "id": "4102308",
@@ -1745,6 +1797,20 @@
       "description": "The wooden tavern rests after a long day, its quiet corners warmed by the last candles of the evening.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3408410/223df0d19e8c5ab579da5016794583f10cff7f37.jpg"
+    },
+    {
+      "id": "4111669",
+      "appid": 4412960,
+      "name": "Flipperfish",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/777899e786929d8cf2d9e6deb287e261902e34f0.jpg"
+    },
+    {
+      "id": "4111668",
+      "appid": 4412960,
+      "name": "Lighthouse jellyfish",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/25352a56cc725e190ac04fa59fc1e8b803678d34.jpg"
     },
     {
       "id": "4106823",
@@ -487636,30 +487702,6 @@
       "description": "Zealous action driven by emotion often leads to unforeseen consequences.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/d1b05d02f634a11058452efe3769e93eaadb2f8c.jpg"
-    },
-    {
-      "id": "3448",
-      "appid": 38600,
-      "name": "Faerie Song",
-      "description": "Every faerie had their own song. A part to play in the verse.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/13145d8cf4f1547049d730e8db91f07ca3521c00.jpg"
-    },
-    {
-      "id": "3426",
-      "appid": 38600,
-      "name": "Fae's Power",
-      "description": "There was a greater threat still, but hoped at least this failure could be put to an end.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/f2c2e21087c691024726bc65be6b7795e4388c7b.jpg"
-    },
-    {
-      "id": "3401",
-      "appid": 38600,
-      "name": "Fae Illusion",
-      "description": "The wizard did all he could to reach his goal.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/5995ee5dc4d0052fc68b5c7164b0fa400e24e14d.jpg"
     }
   ]
 }

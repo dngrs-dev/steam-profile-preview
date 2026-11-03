@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3248,
-    "saved_count": 3248,
+    "total_count": 3257,
+    "saved_count": 3257,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-02T11:26:32.480032+00:00",
-    "next_cursor": "AoJ41bfwkJwDVpD/Ag=="
+    "updated_at": "2026-11-03T11:03:19.488620+00:00",
+    "next_cursor": "AoJ4rZmkl5wDXrXbAQ=="
   },
   "data": [
     {
@@ -182,6 +182,78 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4916380/bd79c347ff3b8ef56ad7f3af6f222a651181b63f.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4916380/c2937e1e23bb4b81940b38f0dba3d37029899af9.jpg",
+      "animated": true
+    },
+    {
+      "id": "4111482",
+      "appid": 4241920,
+      "name": "Ronaldo",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4241920/1395d1168cf989ef44c3eb50a7c63f21fd99af76.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4241920/f832261a05ba2b6fcbf5b43ba2f6549e6a4f8231.jpg",
+      "animated": true
+    },
+    {
+      "id": "4111474",
+      "appid": 4241920,
+      "name": "Só os Loucos Sabem",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4241920/f186c4bf33e63e850d8fec860c702ffffdc9d207.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4241920/fc68de5dbc0f42c26291574dd38ea744a8427ccd.jpg",
+      "animated": true
+    },
+    {
+      "id": "4111473",
+      "appid": 4241920,
+      "name": "Dois Caba Numa Moto",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4241920/80f806b02d59dcc935f542f653ae341d3537866c.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4241920/ddd7d94253c24f1bd94ffa71a9494d9fc1b2927e.jpg",
+      "animated": true
+    },
+    {
+      "id": "4111472",
+      "appid": 4241920,
+      "name": "Metranka",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4241920/6fb222cc0ade3738bf40ffccf704fd9f05ce8064.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4241920/af9f7545004ac435ad26dc83175d2bd50625c89c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4111677",
+      "appid": 4412960,
+      "name": "yuxin",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/4f173efc17903e35601452b27ba8326d0c101168.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/1ffbae37da69c6142f36332f0c268852701070e7.jpg",
+      "animated": true
+    },
+    {
+      "id": "4111676",
+      "appid": 4412960,
+      "name": "yulin",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/77cde940a28d334f6d1f846d6d59cffae7498e73.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/2de1d522c43700618f06565a3b16da3a40c6b954.jpg",
+      "animated": true
+    },
+    {
+      "id": "4111675",
+      "appid": 4412960,
+      "name": "chuheyu",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/9a4936b8cafb102803bc7fa82603beee5ef31cf7.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/1620520e65d081fcff888ae43650c3455cc23424.jpg",
+      "animated": true
+    },
+    {
+      "id": "4111674",
+      "appid": 4412960,
+      "name": "chuhebai",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/310ae32db1744f333c79f1b33d469222fdbce8d7.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4412960/875e356632cb82cc444ed7a89afbe547cb5338a0.jpg",
       "animated": true
     },
     {
@@ -1396,6 +1468,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197810/89405588bf2457c9cba2c891703de827bd709747.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197810/3a2a6b249ca28e8f0053e1462e555ce5167e45a6.jpg",
+      "animated": true
+    },
+    {
+      "id": "4111682",
+      "appid": 2881370,
+      "name": "A01-1",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2881370/5f578f20ab2be19cd91910e7791107e955195de2.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2881370/b69820ac720259efb83f68e5702ff2e1b24fd10c.jpg",
       "animated": true
     },
     {
