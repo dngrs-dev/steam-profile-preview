@@ -2,15 +2,26 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64274,
-    "saved_count": 64274,
+    "total_count": 64283,
+    "saved_count": 64283,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-03T11:03:18.741709+00:00",
-    "next_cursor": "AoJ4oIKq5KADXrbNDw=="
+    "updated_at": "2026-11-04T11:13:03.042730+00:00",
+    "next_cursor": "AoJwlerV5KADUsvMDw=="
   },
   "data": [
+    {
+      "id": "4112197",
+      "appid": 5309590,
+      "name": "Immersive Storylines Game Festival 2026 - Animated Profile Background",
+      "description": "Immersive Storylines Game Festival 2026 - Animated Profile Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/c7f7bcabf054575bd9226a61efad784fd789253a.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/bd24c59177da8fea50285eb5f37815854736d369.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/77d9db1a2d932343452e1ccc2b35685b0633cce2.mp4",
+      "animated": true
+    },
     {
       "id": "4109737",
       "appid": 2692280,
@@ -347,6 +358,41 @@
       "description": "Beth loves her wine.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3445640/8497e48b1b9c9a698ee344d94ecbcb6d61d83ece.jpg"
+    },
+    {
+      "id": "4112161",
+      "appid": 3115160,
+      "name": "There Is Only War",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3115160/de86539b5208ba34984ec969bb82d57cbd226933.jpg"
+    },
+    {
+      "id": "4112160",
+      "appid": 3115160,
+      "name": "Corrupt Core",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3115160/4b6df1e1ef40cf67fb4afbd26409b9f6585f1bbd.jpg"
+    },
+    {
+      "id": "4112158",
+      "appid": 3115160,
+      "name": "Frozen Terror",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3115160/80fb3038925816d16b28fd5cde5309eb80f05b93.jpg"
+    },
+    {
+      "id": "4112157",
+      "appid": 3115160,
+      "name": "Nurgle Nightmare",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3115160/7751171bd535b9221e3c9cb832b71f3a253bb8be.jpg"
+    },
+    {
+      "id": "4112159",
+      "appid": 3115160,
+      "name": "The Hive",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3115160/eb00a34660484f467ca70abf071010b03c451ba1.jpg"
     },
     {
       "id": "4106681",
@@ -2922,6 +2968,27 @@
       "description": "I'm trying to restore the Yamamoto clan.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3867170/17ff8137d33d23f3ac4fe59e3c2875bccc29f1f2.jpg"
+    },
+    {
+      "id": "4111964",
+      "appid": 3974110,
+      "name": "Bentô Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3974110/113926dcc33e39805ef0c7492ba311c4c0d7d2c6.jpg"
+    },
+    {
+      "id": "4111965",
+      "appid": 3974110,
+      "name": "Carry-On Cure",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3974110/5c4599b62e48ed6eb1b0ea2feba1f5b329311cc7.jpg"
+    },
+    {
+      "id": "4111966",
+      "appid": 3974110,
+      "name": "Overpacked",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3974110/85af2e2f17eb0ad1cb8ad413440301c99ff9c553.jpg"
     },
     {
       "id": "4104025",

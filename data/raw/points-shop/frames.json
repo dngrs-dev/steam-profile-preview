@@ -2,15 +2,25 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2179,
-    "saved_count": 2179,
+    "total_count": 2180,
+    "saved_count": 2180,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-02T11:26:33.041789+00:00",
-    "next_cursor": "AoJ4urWoy5oDWLjRAQ=="
+    "updated_at": "2026-11-04T11:13:04.326019+00:00",
+    "next_cursor": "AoJ4tdDizJoDX/rQAQ=="
   },
   "data": [
+    {
+      "id": "4112199",
+      "appid": 5309590,
+      "name": "Immersive Storylines Game Festival 2026 - Avatar Profile Frame",
+      "description": "Immersive Storylines Game Festival 2026 - Avatar Profile Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/5bf3baa7b7998c5a146313f7df5563c3634b6695.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/2965803432d60bfbd9aa7ab7f2d1a4fb2f989dea.png",
+      "animated": true
+    },
     {
       "id": "4106677",
       "appid": 795040,
@@ -1467,6 +1477,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/6b9ef91fc9867134ee9f607929d53be971629ba6.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091020/9ee1c66c9428990801798507b12e067092a4c866.png",
+      "animated": true
+    },
+    {
+      "id": "4111683",
+      "appid": 2881370,
+      "name": "Intelligent Head",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2881370/c8c89beefd2eabc12892d618ca514bed7ddc8924.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2881370/5056eacfbdd9a4b57e6d180f9e674c42c79ddb78.png",
       "animated": true
     },
     {
@@ -20074,13 +20093,6 @@
       "name": "TIE Fighter",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1222730/60f3c07a521a0a67ffa694b2e842861a348cfe21.png"
-    },
-    {
-      "id": "101038",
-      "appid": 1222730,
-      "name": "Vanguard X-Wing",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1222730/e81701db085735b48bfdae7c8a97393a02759bb5.png"
     }
   ]
 }

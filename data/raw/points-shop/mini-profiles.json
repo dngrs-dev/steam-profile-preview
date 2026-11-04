@@ -2,15 +2,26 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1338,
-    "saved_count": 1338,
+    "total_count": 1339,
+    "saved_count": 1339,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-02T11:26:33.578308+00:00",
-    "next_cursor": "AoJ4zoex6ZIDX9yjAQ=="
+    "updated_at": "2026-11-04T11:13:04.780933+00:00",
+    "next_cursor": "AoJ4hNfM8ZIDXtOjAQ=="
   },
   "data": [
+    {
+      "id": "4112198",
+      "appid": 5309590,
+      "name": "Immersive Storylines Game Festival 2026 - Mini Profile Background",
+      "description": "Immersive Storylines Game Festival 2026 - Mini Profile Background",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/99605403bb6a67df1c304c8b9a44795e3b738340.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/4c59fa85fb07afc12d7bd5f12a26a5e1e307e6f5.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/2f2e4e0a7a846a21dd6402b3bc59f6d6336b2845.mp4",
+      "animated": true
+    },
     {
       "id": "4106683",
       "appid": 795040,

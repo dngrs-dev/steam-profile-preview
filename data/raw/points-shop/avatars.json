@@ -2,15 +2,25 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3257,
-    "saved_count": 3257,
+    "total_count": 3258,
+    "saved_count": 3258,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-03T11:03:19.488620+00:00",
-    "next_cursor": "AoJ4rZmkl5wDXrXbAQ=="
+    "updated_at": "2026-11-04T11:13:04.004966+00:00",
+    "next_cursor": "AoJwvfykl5wDUbbbAQ=="
   },
   "data": [
+    {
+      "id": "4112200",
+      "appid": 5309590,
+      "name": "Immersive Storylines Game Festival 2026 - Animated Avatar",
+      "description": "Immersive Storylines Game Festival 2026 - Animated Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/b332dbd380b483807b5edb13bc5c5fffb59b75e1.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/ed68155bf9e3e3b010a18a04c0b400f819673ba4.jpg",
+      "animated": true
+    },
     {
       "id": "4111135",
       "appid": 5204830,
