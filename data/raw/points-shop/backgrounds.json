@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64283,
-    "saved_count": 64283,
+    "total_count": 64289,
+    "saved_count": 64289,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-04T11:13:03.042730+00:00",
-    "next_cursor": "AoJwlerV5KADUsvMDw=="
+    "updated_at": "2026-11-05T11:15:02.611164+00:00",
+    "next_cursor": "AoJ40+/P+9gCVIkZ"
   },
   "data": [
     {
@@ -2316,6 +2316,27 @@
       "description": "The haul is aboard. Something in the water is still keeping watch.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4317790/5576810cd504cbdc823a716009719cf1de53efaa.jpg"
+    },
+    {
+      "id": "4112662",
+      "appid": 1548180,
+      "name": "Dying World",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1548180/8882c6a7aac2db2ef688295465224993e1ffd410.jpg"
+    },
+    {
+      "id": "4112660",
+      "appid": 1548180,
+      "name": "Ulmira And Eleanor",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1548180/ebccaea00900a582d5ec7915e5c5887c8bda46d9.jpg"
+    },
+    {
+      "id": "4112661",
+      "appid": 1548180,
+      "name": "Akka Tribes",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1548180/0909278f7844f46e8185bb5d9c6623b28b7747a7.jpg"
     },
     {
       "id": "4104436",
@@ -224087,30 +224108,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/606800/ea5fafa9aeae98a7e13fb624674844559e086399.jpg"
     },
     {
-      "id": "68382",
-      "appid": 765870,
-      "name": "The Old Laboratory",
-      "description": "Recycling the leisure suit into future games!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/765870/4105f08a6c564732fddd40ae65f7efddfc9b09ea.jpg"
-    },
-    {
-      "id": "67878",
-      "appid": 765870,
-      "name": "New Lost Wages",
-      "description": "The city of New Lost Wages.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/765870/75ea0fac6c4feda8c15036295b0513c9f77dad02.jpg"
-    },
-    {
-      "id": "68476",
-      "appid": 765870,
-      "name": "Lefty's Bar",
-      "description": "Good old Lefty's Bar!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/765870/c7af170d2f5a6944a25feba2e0911c13c23fd09d.jpg"
-    },
-    {
       "id": "68281",
       "appid": 733790,
       "name": "Rooftop Background",
@@ -284085,13 +284082,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/562210/7b15a3f0268d8b319fd555bdaf256d7521751443.jpg"
     },
     {
-      "id": "85310",
-      "appid": 618200,
-      "name": "HomeLand",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/618200/08480ee71d7e18ba0d357c2f168606df5762a7a5.jpg"
-    },
-    {
       "id": "81986",
       "appid": 341040,
       "name": "Marshal",
@@ -284421,20 +284411,6 @@
       "name": "Futility",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/562260/f9d24cf2acf41a52ae08c11f27c20f4e53c3cab9.jpg"
-    },
-    {
-      "id": "85316",
-      "appid": 618200,
-      "name": "TOOLS",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/618200/ccabbd6b4cafe7c05435ed8ff91ae95171077b69.jpg"
-    },
-    {
-      "id": "85304",
-      "appid": 618200,
-      "name": "ISLAND",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/618200/739e53772707237ae421a6c5a9aeb107214f79ff.jpg"
     },
     {
       "id": "27381",
@@ -297454,27 +297430,6 @@
       "name": "The Clouds",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/562160/accbec2df763489e87bd37b43e7b03ff5a7ea76f.jpg"
-    },
-    {
-      "id": "54983",
-      "appid": 595550,
-      "name": "Mastema Poison",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/595550/dc79fd401d2bfe19c5b68af4ac3183d6bbb31433.jpg"
-    },
-    {
-      "id": "54976",
-      "appid": 595550,
-      "name": "Mastema Light",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/595550/26e9c1bcf6ba260753b6995e77f3e50a64b7b204.jpg"
-    },
-    {
-      "id": "54968",
-      "appid": 595550,
-      "name": "Mastema Fire",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/595550/98a4ec33c10b60edc1b44acc67d89ef09ae180db.jpg"
     },
     {
       "id": "96115",
@@ -311239,6 +311194,27 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/383790/d00e419477508a3a5c8f863ebb5769d348d57e8c.jpg"
     },
     {
+      "id": "4112542",
+      "appid": 570740,
+      "name": "CBD",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/570740/fda7b2fa318299591b89b50881954982675aa6f7.jpg"
+    },
+    {
+      "id": "4112541",
+      "appid": 570740,
+      "name": "Bar",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/570740/032d714e4cd2cae03828fbe31f05d199fa893638.jpg"
+    },
+    {
+      "id": "4112540",
+      "appid": 570740,
+      "name": "Park",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/570740/787f27e3f19f7f677793eca52f38ec86f68dfaaf.jpg"
+    },
+    {
       "id": "32882",
       "appid": 429020,
       "name": "The Nature",
@@ -313202,6 +313178,72 @@
       "name": "Waterworld",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/567860/16bee0850f7da4ea63ed5c6702da41bbfae9152b.jpg"
+    },
+    {
+      "id": "68382",
+      "appid": 765870,
+      "name": "The Old Laboratory",
+      "description": "Recycling the leisure suit into future games!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/765870/4105f08a6c564732fddd40ae65f7efddfc9b09ea.jpg"
+    },
+    {
+      "id": "67878",
+      "appid": 765870,
+      "name": "New Lost Wages",
+      "description": "The city of New Lost Wages.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/765870/75ea0fac6c4feda8c15036295b0513c9f77dad02.jpg"
+    },
+    {
+      "id": "68476",
+      "appid": 765870,
+      "name": "Lefty's Bar",
+      "description": "Good old Lefty's Bar!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/765870/c7af170d2f5a6944a25feba2e0911c13c23fd09d.jpg"
+    },
+    {
+      "id": "85310",
+      "appid": 618200,
+      "name": "HomeLand",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/618200/08480ee71d7e18ba0d357c2f168606df5762a7a5.jpg"
+    },
+    {
+      "id": "85316",
+      "appid": 618200,
+      "name": "TOOLS",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/618200/ccabbd6b4cafe7c05435ed8ff91ae95171077b69.jpg"
+    },
+    {
+      "id": "85304",
+      "appid": 618200,
+      "name": "ISLAND",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/618200/739e53772707237ae421a6c5a9aeb107214f79ff.jpg"
+    },
+    {
+      "id": "54983",
+      "appid": 595550,
+      "name": "Mastema Poison",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/595550/dc79fd401d2bfe19c5b68af4ac3183d6bbb31433.jpg"
+    },
+    {
+      "id": "54976",
+      "appid": 595550,
+      "name": "Mastema Light",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/595550/26e9c1bcf6ba260753b6995e77f3e50a64b7b204.jpg"
+    },
+    {
+      "id": "54968",
+      "appid": 595550,
+      "name": "Mastema Fire",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/595550/98a4ec33c10b60edc1b44acc67d89ef09ae180db.jpg"
     },
     {
       "id": "51339",

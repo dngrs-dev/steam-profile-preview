@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3258,
-    "saved_count": 3258,
+    "total_count": 3260,
+    "saved_count": 3260,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-04T11:13:04.004966+00:00",
-    "next_cursor": "AoJwvfykl5wDUbbbAQ=="
+    "updated_at": "2026-11-05T11:15:03.263386+00:00",
+    "next_cursor": "AoJ4xMLaoJwDX7jbAQ=="
   },
   "data": [
     {
@@ -401,6 +401,24 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/15fe46461ee816e19b5c002004d591a95e2b65b4.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2121510/b182c3f134e93e6c28671e8c61227841a23c5e75.jpg",
+      "animated": true
+    },
+    {
+      "id": "4112667",
+      "appid": 1548180,
+      "name": "Cheering Akka",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1548180/e4e82a43302bd3d901e0df6656493992980026c6.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1548180/119a480c59fbb44f4b1ac43212ac71161a9542ff.jpg",
+      "animated": true
+    },
+    {
+      "id": "4112666",
+      "appid": 1548180,
+      "name": "Follower Jam",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1548180/69d1bbcd74983cd65fca4d5c0193c0b3b5d9f271.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1548180/2c365d220be807e9ebbfaf8450fb20fff6beb093.jpg",
       "animated": true
     },
     {
