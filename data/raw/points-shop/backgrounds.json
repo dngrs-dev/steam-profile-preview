@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64289,
-    "saved_count": 64289,
+    "total_count": 64307,
+    "saved_count": 64307,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-05T11:15:02.611164+00:00",
-    "next_cursor": "AoJ40+/P+9gCVIkZ"
+    "updated_at": "2026-11-06T11:14:44.741259+00:00",
+    "next_cursor": "AoJwyarQpcICXPlA"
   },
   "data": [
     {
@@ -217,6 +217,62 @@
       "name": "Workplace",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3514630/acba396dc2d70b943a41e538205364147a61550b.jpg"
+    },
+    {
+      "id": "4112386",
+      "appid": 3546610,
+      "name": "Breath of the Dragon",
+      "description": "Feel the wrath of the dragon",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3546610/0d7b3b1c92c914bbb831b0c9b30bf781e5a1a3d2.jpg"
+    },
+    {
+      "id": "4112389",
+      "appid": 3546610,
+      "name": "Rider",
+      "description": "You're free once again, Rasc. Unleash your vengeance.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3546610/b4a123ea3b5452cf0d5cfab84d67fded12464389.jpg"
+    },
+    {
+      "id": "4112388",
+      "appid": 3546610,
+      "name": "Deep In The Marsh",
+      "description": "Bring back something useful. The Marsh will Provide.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3546610/d71d472e680324534ad7955edeee783d72448676.jpg"
+    },
+    {
+      "id": "4112387",
+      "appid": 3546610,
+      "name": "Portal",
+      "description": "The portal leads many places. First, back to the marsh where I found you. This time, you'll have Hunters by your side!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3546610/4074d245205b260059172a008eece3be7f8efe49.jpg"
+    },
+    {
+      "id": "4113164",
+      "appid": 3430330,
+      "name": "Moonlit Bay",
+      "description": "A quiet bay under the full moon, where Nami's song carries over the waves.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3430330/8109ebdf342caaa606d554d9d53372412d5582d6.jpg"
+    },
+    {
+      "id": "4113163",
+      "appid": 3430330,
+      "name": "Lantern Night",
+      "description": "The Sake Bar's porch after closing, its lamps still glowing.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3430330/c9788c83ff2be5bcceccdc1d51501efa986ce6f5.jpg"
+    },
+    {
+      "id": "4113162",
+      "appid": 3430330,
+      "name": "Meteor Shower",
+      "description": "Shooting stars over the hilltop where Hoshiko waits with her lantern.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3430330/c4efb8aaa3084e0975ac8228dc12514c6d3ce317.jpg"
     },
     {
       "id": "4099311",
@@ -2666,6 +2722,27 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/153a5e622fb07f35d14aff2d603acfc92c182c09.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3438100/f84f44b28a83fd82bb81b03ee70677d4ec2d0019.mp4",
       "animated": true
+    },
+    {
+      "id": "4113191",
+      "appid": 1476680,
+      "name": "Tari",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1476680/99632561b3a97dace7e7bf38b9f838755478ddfa.jpg"
+    },
+    {
+      "id": "4113190",
+      "appid": 1476680,
+      "name": "Forest",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1476680/feb6f8705f8b764f65242e502f0f827f89a1b056.jpg"
+    },
+    {
+      "id": "4113189",
+      "appid": 1476680,
+      "name": "Lynea",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1476680/e0a815dd7319195327898fd6e2a1ad656ccb9f6d.jpg"
     },
     {
       "id": "4098083",
@@ -5610,6 +5687,20 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3340810/eaa2cec08898eb8c30595159f6e87de0fce04abc.jpg"
     },
     {
+      "id": "4108668",
+      "appid": 3591900,
+      "name": "Castle Biome",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3591900/960de042d03dec69d68bc46ab7608b9bd782f614.jpg"
+    },
+    {
+      "id": "4108667",
+      "appid": 3591900,
+      "name": "Plateau Biome",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3591900/054ba0415ba9fc1e7118be99b065e669a3c5a7f1.jpg"
+    },
+    {
       "id": "4082772",
       "appid": 1784780,
       "name": "City house",
@@ -5629,6 +5720,27 @@
       "name": "Farm house",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1784780/1cf7f936d047e81f6f87488228384c31fa74dbe3.jpg"
+    },
+    {
+      "id": "4108666",
+      "appid": 3591900,
+      "name": "Tundra Biome",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3591900/3eec5e6cac67f7c96349efe812e2d889c2b71d3b.jpg"
+    },
+    {
+      "id": "4108665",
+      "appid": 3591900,
+      "name": "Dunes Biome",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3591900/92dd6d8c1fdab2f0f53e2d1d0e1d0a32d03f772a.jpg"
+    },
+    {
+      "id": "4108664",
+      "appid": 3591900,
+      "name": "Swamp Biome",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3591900/0b1880980f17da752420c382de51114593283399.jpg"
     },
     {
       "id": "4092063",
@@ -313180,72 +313292,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/567860/16bee0850f7da4ea63ed5c6702da41bbfae9152b.jpg"
     },
     {
-      "id": "68382",
-      "appid": 765870,
-      "name": "The Old Laboratory",
-      "description": "Recycling the leisure suit into future games!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/765870/4105f08a6c564732fddd40ae65f7efddfc9b09ea.jpg"
-    },
-    {
-      "id": "67878",
-      "appid": 765870,
-      "name": "New Lost Wages",
-      "description": "The city of New Lost Wages.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/765870/75ea0fac6c4feda8c15036295b0513c9f77dad02.jpg"
-    },
-    {
-      "id": "68476",
-      "appid": 765870,
-      "name": "Lefty's Bar",
-      "description": "Good old Lefty's Bar!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/765870/c7af170d2f5a6944a25feba2e0911c13c23fd09d.jpg"
-    },
-    {
-      "id": "85310",
-      "appid": 618200,
-      "name": "HomeLand",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/618200/08480ee71d7e18ba0d357c2f168606df5762a7a5.jpg"
-    },
-    {
-      "id": "85316",
-      "appid": 618200,
-      "name": "TOOLS",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/618200/ccabbd6b4cafe7c05435ed8ff91ae95171077b69.jpg"
-    },
-    {
-      "id": "85304",
-      "appid": 618200,
-      "name": "ISLAND",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/618200/739e53772707237ae421a6c5a9aeb107214f79ff.jpg"
-    },
-    {
-      "id": "54983",
-      "appid": 595550,
-      "name": "Mastema Poison",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/595550/dc79fd401d2bfe19c5b68af4ac3183d6bbb31433.jpg"
-    },
-    {
-      "id": "54976",
-      "appid": 595550,
-      "name": "Mastema Light",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/595550/26e9c1bcf6ba260753b6995e77f3e50a64b7b204.jpg"
-    },
-    {
-      "id": "54968",
-      "appid": 595550,
-      "name": "Mastema Fire",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/595550/98a4ec33c10b60edc1b44acc67d89ef09ae180db.jpg"
-    },
-    {
       "id": "51339",
       "appid": 567860,
       "name": "Jungle",
@@ -320777,134 +320823,6 @@
       "description": "unknown hostile organism",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/494600/ae5bbc087a04f63325274e3dcfab7316534e84de.jpg"
-    },
-    {
-      "id": "329367",
-      "appid": 2479830,
-      "name": "Ridge",
-      "description": "Threads of conspiracy lead eastward, but the only road there goes through the Ridge. You are in for a tough journey through the snow-covered mountains.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/c4a2847747bc7fd4574a9a328a2cff4953c6bc49.jpg"
-    },
-    {
-      "id": "329363",
-      "appid": 2479830,
-      "name": "Graveyard",
-      "description": "Strange rumors have reached you that suspicious shadows are wandering the old graveyard. The graveyard keeper is terrified and begs for help with the looming disaster.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/c84dcc7f32b8a09c9c90244a398f7da79b39608f.jpg"
-    },
-    {
-      "id": "329364",
-      "appid": 2479830,
-      "name": "Mycelium",
-      "description": "Residents of the outskirts have reported an unprecedented mushroom harvest. Study this phenomenon, it might be connected to the research in the Laboratory.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/d51ea3d2792aeb9a3373eb8cf3bda1224b158e74.jpg"
-    },
-    {
-      "id": "329361",
-      "appid": 2479830,
-      "name": "Forest",
-      "description": "Once a peaceful forest has become a haven for bloodthirsty creatures. We must find the source of this evil and cleanse the area.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/e5aa1b63658a689fca24f4f3561be1e96813141a.jpg"
-    },
-    {
-      "id": "329362",
-      "appid": 2479830,
-      "name": "Laboratory",
-      "description": "The best scientists of Singoru gathered to solve the crop failure problem. They haven't sent any news for a long time. Investigate the matter.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/9033db462d35de33218802170aae384b109a430f.jpg"
-    },
-    {
-      "id": "329366",
-      "appid": 2479830,
-      "name": "Bran Castle",
-      "description": "Traces of conspiracy lead to Bran Castle. The owners of this place are particularly bloodthirsty and dangerous. It's time to shed light on the atrocities happening in Singoru.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/53a4d69ac69cb6f606fa52ac7c55abadaf7f46cb.jpg"
-    },
-    {
-      "id": "329365",
-      "appid": 2479830,
-      "name": "Dunes",
-      "description": "Traces of experiments lead to the Dunes. This place once housed a mighty empire, which perished in a cataclysm centuries ago.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/6375ddeec8dfd43f5a1a4a8662e7ab457709f6ad.jpg"
-    },
-    {
-      "id": "78039",
-      "appid": 1051200,
-      "name": "Glorkon’s World",
-      "description": "Population: 1 X 500,000 \r\nHistorical Fact: Was once a Orbs ‘R’ Us \r\nMotto: “What’s the deeeeal with clones?” - Jerry Clonefeld",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/8ce52826dbad76f6265b76c5da67bb5d89a29580.jpg"
-    },
-    {
-      "id": "78038",
-      "appid": 1051200,
-      "name": "Mix World",
-      "description": "Population: 2.9 billion and dying \r\nNumber One Export: Death\r\nMotto: “At least we’re not Detroit.”",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/b51f1b1bdfc7ca86c3da92e8728cfdccdcdc4e78.jpg"
-    },
-    {
-      "id": "78037",
-      "appid": 1051200,
-      "name": "Shroomia",
-      "description": "Population: It depends. Are we counting Rodger?\r\nInventions: Orange slices and casual Fridays\r\nMotto: “Let’s get naked!”",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/e3908572f01c731633a449b539e30a08a2c31d48.jpg"
-    },
-    {
-      "id": "78036",
-      "appid": 1051200,
-      "name": "Shleemy",
-      "description": "Population: More than 10 \r\nBird: The Shriveled Dinky Dinker \r\nMotto: “Why’d we pick this bird?”",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/acbf66c241e405d132f2526ed8bc2c16087f35c4.jpg"
-    },
-    {
-      "id": "78032",
-      "appid": 1051200,
-      "name": "Chairorpia",
-      "description": "Population: 5.6 billion dirty Chairorpians \r\nTree: The Chairy Blossom\r\nMotto: “Down in front.”",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/9896c951ed468ffc207a70903ff645c6755f6700.jpg"
-    },
-    {
-      "id": "46526",
-      "appid": 546170,
-      "name": "The Hammer of Purifying Flame",
-      "description": "The ultimate crafting tool of any Master of Gem Forge",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/f169c69df76f00f29ef797078b9b42b434dceaf5.jpg"
-    },
-    {
-      "id": "46506",
-      "appid": 546170,
-      "name": "The Forge of Vulcan",
-      "description": "Find legendary smithy of the god of fire",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/ca0a0d7ac22a154c85da48b05ca77ba571e5f168.jpg"
-    },
-    {
-      "id": "46432",
-      "appid": 546170,
-      "name": "The Royal Brilliant Recipe",
-      "description": "A recipe to craft a Royal Brilliant",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/39ad0aa5c4f3125a559bc78e8638d27e5dc88a55.jpg"
-    },
-    {
-      "id": "46471",
-      "appid": 546170,
-      "name": "The Perfect Ruby Recipe",
-      "description": "A recipe to craft a Perfect Ruby",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/a41e67787c14a437bdc02a5a9fecffea011caa60.jpg"
     },
     {
       "id": "40954",
@@ -329175,22 +329093,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/517470/edd0fe20226becbd16f49da0d0f149e2015a0744.jpg"
     },
     {
-      "id": "43386",
-      "appid": 519870,
-      "name": "Pengy Skydiving",
-      "description": "Meet the penguin that loves extreme skydiving!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519870/f8d3121e59641e3dd6affc1ff20a9feb9e082a2b.jpg"
-    },
-    {
-      "id": "43493",
-      "appid": 519870,
-      "name": "Bats",
-      "description": "Two bats attacking",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519870/7c873ed7fb15583a9fbd0efdac9c1ed0d551a06f.jpg"
-    },
-    {
       "id": "43754",
       "appid": 451660,
       "name": "Third Background",
@@ -329786,22 +329688,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/428590/f0917acdcfd29f22995a1740e2d3d9205248dac9.jpg"
     },
     {
-      "id": "43469",
-      "appid": 519870,
-      "name": "Pengy with a ball",
-      "description": "Pengy uses basketball to hit the monsters",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519870/3d597e611b14376f6310d8564fa5d34f128465ff.jpg"
-    },
-    {
-      "id": "43438",
-      "appid": 519870,
-      "name": "Flying Monsters",
-      "description": "The Bee and the Bat - the flying monsters",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519870/c76cf1c2d95b1c74a4ae6b763b08cfdff7703201.jpg"
-    },
-    {
       "id": "27863",
       "appid": 434980,
       "name": "Onion Canyon",
@@ -329835,14 +329721,6 @@
       "name": "It's Snowing Onions",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/434980/8e75e9ca1122b9c55df868952a9272fe708f9e79.jpg"
-    },
-    {
-      "id": "43408",
-      "appid": 519870,
-      "name": "Pengy loves stars",
-      "description": "Pengy catches the star",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519870/da805610b7c65118034df36756f0519cc593243c.jpg"
     },
     {
       "id": "95202",
@@ -334470,27 +334348,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/513920/6bf6c5a2e458107d70c54434b50274297d6ecf59.jpg"
     },
     {
-      "id": "39184",
-      "appid": 526540,
-      "name": "Rollin' up",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/526540/f664d71f6bd68e3a581ecee639aa5045217ec1c9.jpg"
-    },
-    {
-      "id": "39173",
-      "appid": 526540,
-      "name": "Two Eights",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/526540/bfcc17667da63c08cece648d0e09a40ead424fff.jpg"
-    },
-    {
-      "id": "38787",
-      "appid": 526540,
-      "name": "Dark 8",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/526540/7536521d7e0e2150a0532f023c4ca73cbee4fad3.jpg"
-    },
-    {
       "id": "34239",
       "appid": 465520,
       "name": "piano and violin",
@@ -336552,30 +336409,6 @@
       "description": "Little Boxes on the warehouse.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/527340/39e27c5713de39807f1f1f342660c047ff31017d.jpg"
-    },
-    {
-      "id": "31811",
-      "appid": 517480,
-      "name": "VHSoverdose Background #3",
-      "description": "Almost there.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/517480/11c651960ccb607bc54f486fa00d6378623c8d48.jpg"
-    },
-    {
-      "id": "31788",
-      "appid": 517480,
-      "name": "VHSoverdose Background #2",
-      "description": "Ready to go!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/517480/64b7141a869fc1c90e153eaf2b022f5a38c4cfde.jpg"
-    },
-    {
-      "id": "31752",
-      "appid": 517480,
-      "name": "VHSoverdose Background #1",
-      "description": "Boxheadu-San was here.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/517480/a2538251f21c34f108bbbebc06edc8ec8582eb94.jpg"
     },
     {
       "id": "19291",
@@ -346124,13 +345957,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/491720/6ed1b8d98197a0e7c5ba4e34c0e0b49fe2251150.jpg"
     },
     {
-      "id": "46024",
-      "appid": 508170,
-      "name": "Medical",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/508170/a20fab4e2672058a759ee82021728761d9469e37.jpg"
-    },
-    {
       "id": "40764",
       "appid": 491720,
       "name": "Turtle",
@@ -346139,26 +345965,12 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/491720/0d1e9fa3b320847d08d1539c634a6fe79849b3b2.jpg"
     },
     {
-      "id": "46006",
-      "appid": 508170,
-      "name": "Medieval",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/508170/90c526c68de8391b38c621dda4523dfa6718c4da.jpg"
-    },
-    {
       "id": "40735",
       "appid": 491720,
       "name": "Shaman",
       "description": "With the ambitions Shaman has, he could probably be the King of the Universe. Unfortunately, he has decided to settle here.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/491720/75b7529e659d44d495a54f2b2524c6f4807a2658.jpg"
-    },
-    {
-      "id": "45982",
-      "appid": 508170,
-      "name": "Classic",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/508170/8a513b7c48a3e79e88a13849699500be453fc96e.jpg"
     },
     {
       "id": "40695",
@@ -376753,46 +376565,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/448560/f014b74e0b7b7e161c2861a267e0d3c11815ee8d.jpg"
     },
     {
-      "id": "21258",
-      "appid": 310950,
-      "name": "R. Mika",
-      "description": "R. Mika's stage",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/310950/0566abdccedf994f8506f9bf429404156a57b52f.jpg"
-    },
-    {
-      "id": "21197",
-      "appid": 310950,
-      "name": "Laura",
-      "description": "Laura's Stage",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/310950/199a586c3b3adff397b3aa70717f73eeb782966d.jpg"
-    },
-    {
-      "id": "21236",
-      "appid": 310950,
-      "name": "Karin",
-      "description": "Karin's stage",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/310950/81d291b0d9fc6cb5e66ef679b2e250ea5f064ea1.jpg"
-    },
-    {
-      "id": "21215",
-      "appid": 310950,
-      "name": "F.A.N.G",
-      "description": "F.A.N.G's stage",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/310950/ca5510db26ba8964a22860706697fabf22393a6f.jpg"
-    },
-    {
-      "id": "21280",
-      "appid": 310950,
-      "name": "Ryu",
-      "description": "Ryu's stage",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/310950/c38d69eb3d7b6ec40b230d519c72ed11935e04f9.jpg"
-    },
-    {
       "id": "38230",
       "appid": 447950,
       "name": "Spider Background",
@@ -395172,47 +394944,12 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/416310/d5b435934ba4092343cce02a21145bcfc991f5dd.jpg"
     },
     {
-      "id": "8133",
-      "appid": 360730,
-      "name": "Volcano Battle",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/360730/ce22927ee10ec7859596c1db9e6e7b95a9940f07.jpg"
-    },
-    {
-      "id": "8154",
-      "appid": 360730,
-      "name": "Grassland Battle",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/360730/efc99ad673ef48cc6570ba3e863ed7647093ae5a.jpg"
-    },
-    {
-      "id": "8148",
-      "appid": 360730,
-      "name": "Forest Battle",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/360730/3e3548c0874aeba0350511348996eb7299433b2e.jpg"
-    },
-    {
       "id": "39776",
       "appid": 416310,
       "name": "Skeletons",
       "description": "Winter is coming! Hurry! They won't die from a runny nose!",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/416310/3c78880173bc51cacf003ee9d3178ed20d980ec0.jpg"
-    },
-    {
-      "id": "8144",
-      "appid": 360730,
-      "name": "Desert Battle",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/360730/3ff085e38565727aaba2c31d490f8f8572f4f7af.jpg"
-    },
-    {
-      "id": "8166",
-      "appid": 360730,
-      "name": "Arena Battle",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/360730/1f3b601b4cb8d762fe8d11b018ff7c3183ed284a.jpg"
     },
     {
       "id": "48893",
@@ -440813,41 +440550,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/301640/2f0c6726af90357e63778ff33bc79349af0ef3a5.jpg"
     },
     {
-      "id": "22340",
-      "appid": 340220,
-      "name": "Soldier at Dusk",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/340220/998dc5fce1ca71965a2ac6b9c078ead6340e9a94.jpg"
-    },
-    {
-      "id": "22379",
-      "appid": 340220,
-      "name": "Russian Flag",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/340220/b9432b852edb1062aaa9b37a22377eebe34c7cf3.jpg"
-    },
-    {
-      "id": "22367",
-      "appid": 340220,
-      "name": "German Flag",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/340220/83f27050e02cba6319f7baa68f7d3b38c77bb4f1.jpg"
-    },
-    {
-      "id": "22356",
-      "appid": 340220,
-      "name": "The Soldier",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/340220/096435684723e126c8a9db9e4a9f930c201d0e68.jpg"
-    },
-    {
-      "id": "21763",
-      "appid": 340220,
-      "name": "Shadows",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/340220/01bf587da00fc14ea18ac97975cdb139dfad13a3.jpg"
-    },
-    {
       "id": "11929",
       "appid": 339500,
       "name": "Power",
@@ -448953,46 +448655,6 @@
       "name": "The Bricks",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/237850/a1da4f27098f3b2713192e7131cee2987daff90b.jpg"
-    },
-    {
-      "id": "72771",
-      "appid": 273110,
-      "name": "Choi Ji Yoon & Natasha",
-      "description": "Seen here are two of the many female characters you can play as in CSN:Z, each one with their own story for what brings them to the battlefield.\r\n",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/273110/1805fc2db62bf6796e9a3f6d675bab8e29b1d249.jpg"
-    },
-    {
-      "id": "72790",
-      "appid": 273110,
-      "name": "SEAL & SAS",
-      "description": "These here are some elite Counter-Terrorism forces. You can spot CTs in game by their many pockets and occasional knee pads.\r\n",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/273110/9ea12753792093a8697f225d3c0f0f70c6264955.jpg"
-    },
-    {
-      "id": "72838",
-      "appid": 273110,
-      "name": "Walter & Carlito",
-      "description": "The fight is not always about duty, honor, or justice: sometimes it's about money.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/273110/15fa43752de3613caccda36f110de112e49fcd6b.jpg"
-    },
-    {
-      "id": "72818",
-      "appid": 273110,
-      "name": "Light & Heavy",
-      "description": "Wait, are these two both wearing pajamas?",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/273110/11b7a560bfc0550c78ab55b19ece6442896852af.jpg"
-    },
-    {
-      "id": "72744",
-      "appid": 273110,
-      "name": "Banshee & Stamper",
-      "description": "Terrorists, hostages, zombies, virus infused monsters, rocket launching Kraken... and now resurrected witches with torturers. Good luck!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/273110/5a62f16f66065beee5806e16ddfd631ea7c7cfa4.jpg"
     },
     {
       "id": "2467",
@@ -458602,30 +458264,6 @@
       "name": "Demon",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/230230/732257927228e86647706dc6ef344eb8950f2604.jpg"
-    },
-    {
-      "id": "6371",
-      "appid": 263040,
-      "name": "Montreal Fire Department",
-      "description": "Robot assisted fire fighting in Montreal.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/263040/590341909120416f9d3411d8c2ee3f67aa11105c.jpg"
-    },
-    {
-      "id": "6367",
-      "appid": 263040,
-      "name": "Oil Rig",
-      "description": "Oil Rig of the coast of Agrihan Island",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/263040/a39a4c68d1e9ba33ce33ab0f64fd213061fecfbe.jpg"
-    },
-    {
-      "id": "6364",
-      "appid": 263040,
-      "name": "Arrival",
-      "description": "Agrihan Airport",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/263040/ee25bf98c166f3ed2cf3c3e0a06a89d6a2c97bc9.jpg"
     },
     {
       "id": "74809",
@@ -471732,46 +471370,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/257830/15db975048f82523c54581803001b87ed111d08f.jpg"
     },
     {
-      "id": "11537",
-      "appid": 217100,
-      "name": "A Witch Among Us",
-      "description": "She tries to hide in the shadows and mists of the land but her blood-lust is so strong that if you look close enough you can see the blood-red glow of her eyes just before it is too late...",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/217100/4a6159edefddb1d9c2fe5a277b3cffba0db637c6.jpg"
-    },
-    {
-      "id": "11524",
-      "appid": 217100,
-      "name": "It's all in the eyes...",
-      "description": "Don't get too close to these floating creatures unless you want to get covered in a fine slime mist.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/217100/5ee85d35b0f1fb53204fde9c4c073b84e2d3241e.jpg"
-    },
-    {
-      "id": "11508",
-      "appid": 217100,
-      "name": "Medical Malpractice",
-      "description": "What horrors were released from the head of William Redmoor during the Phase 1 treatments?!?",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/217100/99dd42c3ef9a7de071d09e4d9b4821e4e941df79.jpg"
-    },
-    {
-      "id": "11493",
-      "appid": 217100,
-      "name": "Colossal Roar",
-      "description": "When the Colossus roars reality crumbles around you. If you know what is best for you, you will RUN!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/217100/3ccb6e3476035395edfa40104806830c8733542e.jpg"
-    },
-    {
-      "id": "11481",
-      "appid": 217100,
-      "name": "A Lone Chest Maw",
-      "description": "These seemingly blind bumbling beasts will hone in on you and when you see one you can almost bet he won't be alone...",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/217100/455fbd9be582f95eb183fe0f7c1b0aedb58c1655.jpg"
-    },
-    {
       "id": "130740",
       "appid": 255370,
       "name": "Mei in the Sphere",
@@ -472460,6 +472058,28 @@
       "description": "The Amazon Citadel has never fallen in enemy hands.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/257970/214c01055c71971b2d9bc415571a24dd48cd180e.jpg"
+    },
+    {
+      "id": "7934",
+      "appid": 264240,
+      "name": "Global Operations Concept",
+      "description": "An early design of the global operations area of the Zenlil",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/264240/abcc9124cb11d1f2b1bb7ee7baccb204e1923d02.jpg"
+    },
+    {
+      "id": "7925",
+      "appid": 264240,
+      "name": "Spirit Of Consortium",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/264240/e7c57682dafc721d636c8f31b6593c2ade7b6f1a.jpg"
+    },
+    {
+      "id": "7929",
+      "appid": 264240,
+      "name": "Mission Operations Concept",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/264240/0421c13453f7d3ccbdbb2ecf4b0df0db0a990280.jpg"
     },
     {
       "id": "6892",
@@ -474394,6 +474014,520 @@
       "description": "Where has everyone gone?",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/258950/1687cac7632679e627a65e5a753597cf9d34166a.jpg"
+    },
+    {
+      "id": "68382",
+      "appid": 765870,
+      "name": "The Old Laboratory",
+      "description": "Recycling the leisure suit into future games!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/765870/4105f08a6c564732fddd40ae65f7efddfc9b09ea.jpg"
+    },
+    {
+      "id": "67878",
+      "appid": 765870,
+      "name": "New Lost Wages",
+      "description": "The city of New Lost Wages.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/765870/75ea0fac6c4feda8c15036295b0513c9f77dad02.jpg"
+    },
+    {
+      "id": "68476",
+      "appid": 765870,
+      "name": "Lefty's Bar",
+      "description": "Good old Lefty's Bar!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/765870/c7af170d2f5a6944a25feba2e0911c13c23fd09d.jpg"
+    },
+    {
+      "id": "85310",
+      "appid": 618200,
+      "name": "HomeLand",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/618200/08480ee71d7e18ba0d357c2f168606df5762a7a5.jpg"
+    },
+    {
+      "id": "85316",
+      "appid": 618200,
+      "name": "TOOLS",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/618200/ccabbd6b4cafe7c05435ed8ff91ae95171077b69.jpg"
+    },
+    {
+      "id": "85304",
+      "appid": 618200,
+      "name": "ISLAND",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/618200/739e53772707237ae421a6c5a9aeb107214f79ff.jpg"
+    },
+    {
+      "id": "54983",
+      "appid": 595550,
+      "name": "Mastema Poison",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/595550/dc79fd401d2bfe19c5b68af4ac3183d6bbb31433.jpg"
+    },
+    {
+      "id": "54976",
+      "appid": 595550,
+      "name": "Mastema Light",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/595550/26e9c1bcf6ba260753b6995e77f3e50a64b7b204.jpg"
+    },
+    {
+      "id": "54968",
+      "appid": 595550,
+      "name": "Mastema Fire",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/595550/98a4ec33c10b60edc1b44acc67d89ef09ae180db.jpg"
+    },
+    {
+      "id": "329367",
+      "appid": 2479830,
+      "name": "Ridge",
+      "description": "Threads of conspiracy lead eastward, but the only road there goes through the Ridge. You are in for a tough journey through the snow-covered mountains.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/c4a2847747bc7fd4574a9a328a2cff4953c6bc49.jpg"
+    },
+    {
+      "id": "329363",
+      "appid": 2479830,
+      "name": "Graveyard",
+      "description": "Strange rumors have reached you that suspicious shadows are wandering the old graveyard. The graveyard keeper is terrified and begs for help with the looming disaster.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/c84dcc7f32b8a09c9c90244a398f7da79b39608f.jpg"
+    },
+    {
+      "id": "329364",
+      "appid": 2479830,
+      "name": "Mycelium",
+      "description": "Residents of the outskirts have reported an unprecedented mushroom harvest. Study this phenomenon, it might be connected to the research in the Laboratory.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/d51ea3d2792aeb9a3373eb8cf3bda1224b158e74.jpg"
+    },
+    {
+      "id": "329361",
+      "appid": 2479830,
+      "name": "Forest",
+      "description": "Once a peaceful forest has become a haven for bloodthirsty creatures. We must find the source of this evil and cleanse the area.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/e5aa1b63658a689fca24f4f3561be1e96813141a.jpg"
+    },
+    {
+      "id": "329362",
+      "appid": 2479830,
+      "name": "Laboratory",
+      "description": "The best scientists of Singoru gathered to solve the crop failure problem. They haven't sent any news for a long time. Investigate the matter.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/9033db462d35de33218802170aae384b109a430f.jpg"
+    },
+    {
+      "id": "329366",
+      "appid": 2479830,
+      "name": "Bran Castle",
+      "description": "Traces of conspiracy lead to Bran Castle. The owners of this place are particularly bloodthirsty and dangerous. It's time to shed light on the atrocities happening in Singoru.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/53a4d69ac69cb6f606fa52ac7c55abadaf7f46cb.jpg"
+    },
+    {
+      "id": "329365",
+      "appid": 2479830,
+      "name": "Dunes",
+      "description": "Traces of experiments lead to the Dunes. This place once housed a mighty empire, which perished in a cataclysm centuries ago.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2479830/6375ddeec8dfd43f5a1a4a8662e7ab457709f6ad.jpg"
+    },
+    {
+      "id": "78039",
+      "appid": 1051200,
+      "name": "Glorkon’s World",
+      "description": "Population: 1 X 500,000 \r\nHistorical Fact: Was once a Orbs ‘R’ Us \r\nMotto: “What’s the deeeeal with clones?” - Jerry Clonefeld",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/8ce52826dbad76f6265b76c5da67bb5d89a29580.jpg"
+    },
+    {
+      "id": "78038",
+      "appid": 1051200,
+      "name": "Mix World",
+      "description": "Population: 2.9 billion and dying \r\nNumber One Export: Death\r\nMotto: “At least we’re not Detroit.”",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/b51f1b1bdfc7ca86c3da92e8728cfdccdcdc4e78.jpg"
+    },
+    {
+      "id": "78037",
+      "appid": 1051200,
+      "name": "Shroomia",
+      "description": "Population: It depends. Are we counting Rodger?\r\nInventions: Orange slices and casual Fridays\r\nMotto: “Let’s get naked!”",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/e3908572f01c731633a449b539e30a08a2c31d48.jpg"
+    },
+    {
+      "id": "78036",
+      "appid": 1051200,
+      "name": "Shleemy",
+      "description": "Population: More than 10 \r\nBird: The Shriveled Dinky Dinker \r\nMotto: “Why’d we pick this bird?”",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/acbf66c241e405d132f2526ed8bc2c16087f35c4.jpg"
+    },
+    {
+      "id": "78032",
+      "appid": 1051200,
+      "name": "Chairorpia",
+      "description": "Population: 5.6 billion dirty Chairorpians \r\nTree: The Chairy Blossom\r\nMotto: “Down in front.”",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1051200/9896c951ed468ffc207a70903ff645c6755f6700.jpg"
+    },
+    {
+      "id": "46526",
+      "appid": 546170,
+      "name": "The Hammer of Purifying Flame",
+      "description": "The ultimate crafting tool of any Master of Gem Forge",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/f169c69df76f00f29ef797078b9b42b434dceaf5.jpg"
+    },
+    {
+      "id": "46506",
+      "appid": 546170,
+      "name": "The Forge of Vulcan",
+      "description": "Find legendary smithy of the god of fire",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/ca0a0d7ac22a154c85da48b05ca77ba571e5f168.jpg"
+    },
+    {
+      "id": "46432",
+      "appid": 546170,
+      "name": "The Royal Brilliant Recipe",
+      "description": "A recipe to craft a Royal Brilliant",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/39ad0aa5c4f3125a559bc78e8638d27e5dc88a55.jpg"
+    },
+    {
+      "id": "46471",
+      "appid": 546170,
+      "name": "The Perfect Ruby Recipe",
+      "description": "A recipe to craft a Perfect Ruby",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/546170/a41e67787c14a437bdc02a5a9fecffea011caa60.jpg"
+    },
+    {
+      "id": "43386",
+      "appid": 519870,
+      "name": "Pengy Skydiving",
+      "description": "Meet the penguin that loves extreme skydiving!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519870/f8d3121e59641e3dd6affc1ff20a9feb9e082a2b.jpg"
+    },
+    {
+      "id": "43493",
+      "appid": 519870,
+      "name": "Bats",
+      "description": "Two bats attacking",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519870/7c873ed7fb15583a9fbd0efdac9c1ed0d551a06f.jpg"
+    },
+    {
+      "id": "43469",
+      "appid": 519870,
+      "name": "Pengy with a ball",
+      "description": "Pengy uses basketball to hit the monsters",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519870/3d597e611b14376f6310d8564fa5d34f128465ff.jpg"
+    },
+    {
+      "id": "43438",
+      "appid": 519870,
+      "name": "Flying Monsters",
+      "description": "The Bee and the Bat - the flying monsters",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519870/c76cf1c2d95b1c74a4ae6b763b08cfdff7703201.jpg"
+    },
+    {
+      "id": "43408",
+      "appid": 519870,
+      "name": "Pengy loves stars",
+      "description": "Pengy catches the star",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519870/da805610b7c65118034df36756f0519cc593243c.jpg"
+    },
+    {
+      "id": "39184",
+      "appid": 526540,
+      "name": "Rollin' up",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/526540/f664d71f6bd68e3a581ecee639aa5045217ec1c9.jpg"
+    },
+    {
+      "id": "39173",
+      "appid": 526540,
+      "name": "Two Eights",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/526540/bfcc17667da63c08cece648d0e09a40ead424fff.jpg"
+    },
+    {
+      "id": "38787",
+      "appid": 526540,
+      "name": "Dark 8",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/526540/7536521d7e0e2150a0532f023c4ca73cbee4fad3.jpg"
+    },
+    {
+      "id": "31811",
+      "appid": 517480,
+      "name": "VHSoverdose Background #3",
+      "description": "Almost there.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/517480/11c651960ccb607bc54f486fa00d6378623c8d48.jpg"
+    },
+    {
+      "id": "31788",
+      "appid": 517480,
+      "name": "VHSoverdose Background #2",
+      "description": "Ready to go!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/517480/64b7141a869fc1c90e153eaf2b022f5a38c4cfde.jpg"
+    },
+    {
+      "id": "31752",
+      "appid": 517480,
+      "name": "VHSoverdose Background #1",
+      "description": "Boxheadu-San was here.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/517480/a2538251f21c34f108bbbebc06edc8ec8582eb94.jpg"
+    },
+    {
+      "id": "46024",
+      "appid": 508170,
+      "name": "Medical",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/508170/a20fab4e2672058a759ee82021728761d9469e37.jpg"
+    },
+    {
+      "id": "46006",
+      "appid": 508170,
+      "name": "Medieval",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/508170/90c526c68de8391b38c621dda4523dfa6718c4da.jpg"
+    },
+    {
+      "id": "45982",
+      "appid": 508170,
+      "name": "Classic",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/508170/8a513b7c48a3e79e88a13849699500be453fc96e.jpg"
+    },
+    {
+      "id": "21258",
+      "appid": 310950,
+      "name": "R. Mika",
+      "description": "R. Mika's stage",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/310950/0566abdccedf994f8506f9bf429404156a57b52f.jpg"
+    },
+    {
+      "id": "21197",
+      "appid": 310950,
+      "name": "Laura",
+      "description": "Laura's Stage",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/310950/199a586c3b3adff397b3aa70717f73eeb782966d.jpg"
+    },
+    {
+      "id": "21236",
+      "appid": 310950,
+      "name": "Karin",
+      "description": "Karin's stage",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/310950/81d291b0d9fc6cb5e66ef679b2e250ea5f064ea1.jpg"
+    },
+    {
+      "id": "21215",
+      "appid": 310950,
+      "name": "F.A.N.G",
+      "description": "F.A.N.G's stage",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/310950/ca5510db26ba8964a22860706697fabf22393a6f.jpg"
+    },
+    {
+      "id": "21280",
+      "appid": 310950,
+      "name": "Ryu",
+      "description": "Ryu's stage",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/310950/c38d69eb3d7b6ec40b230d519c72ed11935e04f9.jpg"
+    },
+    {
+      "id": "8133",
+      "appid": 360730,
+      "name": "Volcano Battle",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/360730/ce22927ee10ec7859596c1db9e6e7b95a9940f07.jpg"
+    },
+    {
+      "id": "8154",
+      "appid": 360730,
+      "name": "Grassland Battle",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/360730/efc99ad673ef48cc6570ba3e863ed7647093ae5a.jpg"
+    },
+    {
+      "id": "8148",
+      "appid": 360730,
+      "name": "Forest Battle",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/360730/3e3548c0874aeba0350511348996eb7299433b2e.jpg"
+    },
+    {
+      "id": "8144",
+      "appid": 360730,
+      "name": "Desert Battle",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/360730/3ff085e38565727aaba2c31d490f8f8572f4f7af.jpg"
+    },
+    {
+      "id": "8166",
+      "appid": 360730,
+      "name": "Arena Battle",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/360730/1f3b601b4cb8d762fe8d11b018ff7c3183ed284a.jpg"
+    },
+    {
+      "id": "22340",
+      "appid": 340220,
+      "name": "Soldier at Dusk",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/340220/998dc5fce1ca71965a2ac6b9c078ead6340e9a94.jpg"
+    },
+    {
+      "id": "22379",
+      "appid": 340220,
+      "name": "Russian Flag",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/340220/b9432b852edb1062aaa9b37a22377eebe34c7cf3.jpg"
+    },
+    {
+      "id": "22367",
+      "appid": 340220,
+      "name": "German Flag",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/340220/83f27050e02cba6319f7baa68f7d3b38c77bb4f1.jpg"
+    },
+    {
+      "id": "22356",
+      "appid": 340220,
+      "name": "The Soldier",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/340220/096435684723e126c8a9db9e4a9f930c201d0e68.jpg"
+    },
+    {
+      "id": "21763",
+      "appid": 340220,
+      "name": "Shadows",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/340220/01bf587da00fc14ea18ac97975cdb139dfad13a3.jpg"
+    },
+    {
+      "id": "72771",
+      "appid": 273110,
+      "name": "Choi Ji Yoon & Natasha",
+      "description": "Seen here are two of the many female characters you can play as in CSN:Z, each one with their own story for what brings them to the battlefield.\r\n",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/273110/1805fc2db62bf6796e9a3f6d675bab8e29b1d249.jpg"
+    },
+    {
+      "id": "72790",
+      "appid": 273110,
+      "name": "SEAL & SAS",
+      "description": "These here are some elite Counter-Terrorism forces. You can spot CTs in game by their many pockets and occasional knee pads.\r\n",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/273110/9ea12753792093a8697f225d3c0f0f70c6264955.jpg"
+    },
+    {
+      "id": "72838",
+      "appid": 273110,
+      "name": "Walter & Carlito",
+      "description": "The fight is not always about duty, honor, or justice: sometimes it's about money.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/273110/15fa43752de3613caccda36f110de112e49fcd6b.jpg"
+    },
+    {
+      "id": "72818",
+      "appid": 273110,
+      "name": "Light & Heavy",
+      "description": "Wait, are these two both wearing pajamas?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/273110/11b7a560bfc0550c78ab55b19ece6442896852af.jpg"
+    },
+    {
+      "id": "72744",
+      "appid": 273110,
+      "name": "Banshee & Stamper",
+      "description": "Terrorists, hostages, zombies, virus infused monsters, rocket launching Kraken... and now resurrected witches with torturers. Good luck!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/273110/5a62f16f66065beee5806e16ddfd631ea7c7cfa4.jpg"
+    },
+    {
+      "id": "6371",
+      "appid": 263040,
+      "name": "Montreal Fire Department",
+      "description": "Robot assisted fire fighting in Montreal.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/263040/590341909120416f9d3411d8c2ee3f67aa11105c.jpg"
+    },
+    {
+      "id": "6367",
+      "appid": 263040,
+      "name": "Oil Rig",
+      "description": "Oil Rig of the coast of Agrihan Island",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/263040/a39a4c68d1e9ba33ce33ab0f64fd213061fecfbe.jpg"
+    },
+    {
+      "id": "6364",
+      "appid": 263040,
+      "name": "Arrival",
+      "description": "Agrihan Airport",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/263040/ee25bf98c166f3ed2cf3c3e0a06a89d6a2c97bc9.jpg"
+    },
+    {
+      "id": "11537",
+      "appid": 217100,
+      "name": "A Witch Among Us",
+      "description": "She tries to hide in the shadows and mists of the land but her blood-lust is so strong that if you look close enough you can see the blood-red glow of her eyes just before it is too late...",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/217100/4a6159edefddb1d9c2fe5a277b3cffba0db637c6.jpg"
+    },
+    {
+      "id": "11524",
+      "appid": 217100,
+      "name": "It's all in the eyes...",
+      "description": "Don't get too close to these floating creatures unless you want to get covered in a fine slime mist.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/217100/5ee85d35b0f1fb53204fde9c4c073b84e2d3241e.jpg"
+    },
+    {
+      "id": "11508",
+      "appid": 217100,
+      "name": "Medical Malpractice",
+      "description": "What horrors were released from the head of William Redmoor during the Phase 1 treatments?!?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/217100/99dd42c3ef9a7de071d09e4d9b4821e4e941df79.jpg"
+    },
+    {
+      "id": "11493",
+      "appid": 217100,
+      "name": "Colossal Roar",
+      "description": "When the Colossus roars reality crumbles around you. If you know what is best for you, you will RUN!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/217100/3ccb6e3476035395edfa40104806830c8733542e.jpg"
+    },
+    {
+      "id": "11481",
+      "appid": 217100,
+      "name": "A Lone Chest Maw",
+      "description": "These seemingly blind bumbling beasts will hone in on you and when you see one you can almost bet he won't be alone...",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/217100/455fbd9be582f95eb183fe0f7c1b0aedb58c1655.jpg"
     },
     {
       "id": "132998",
