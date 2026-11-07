@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64307,
-    "saved_count": 64307,
+    "total_count": 64310,
+    "saved_count": 64310,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-06T11:14:44.741259+00:00",
-    "next_cursor": "AoJwyarQpcICXPlA"
+    "updated_at": "2026-11-07T10:28:14.382657+00:00",
+    "next_cursor": "AoJ4stuohpcDV4a+AQ=="
   },
   "data": [
     {
@@ -44653,6 +44653,27 @@
       "name": "Zarkonians",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1189220/763759594cdb14f64307dbecf63964e0a3f4d915.jpg"
+    },
+    {
+      "id": "4113565",
+      "appid": 1200580,
+      "name": "The Boss Gate",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1200580/0e5b15a536744c0cb84a22bc699ed60e49765339.jpg"
+    },
+    {
+      "id": "4113564",
+      "appid": 1200580,
+      "name": "Mid-Firefight",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1200580/002851ffa1bb612b749bc358771f31be57c60c68.jpg"
+    },
+    {
+      "id": "4113563",
+      "appid": 1200580,
+      "name": "The Corridor",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1200580/adcedcd666b6b3a52ff5b31c3d324a2fcbaeb803.jpg"
     },
     {
       "id": "396382",
