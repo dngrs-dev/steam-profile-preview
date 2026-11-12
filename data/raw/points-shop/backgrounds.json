@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64310,
-    "saved_count": 64310,
+    "total_count": 64314,
+    "saved_count": 64314,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-07T10:28:14.382657+00:00",
-    "next_cursor": "AoJ4stuohpcDV4a+AQ=="
+    "updated_at": "2026-11-12T11:30:04.638715+00:00",
+    "next_cursor": "AoJwu6K76qADU+jZDw=="
   },
   "data": [
     {
@@ -97,6 +97,27 @@
       "name": "Boss",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3514630/1b421a4784035e7d0bc9d4eb236dd3f1577a546b.jpg"
+    },
+    {
+      "id": "4115550",
+      "appid": 3459100,
+      "name": "Logan in Space",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3459100/f7ce3207c057e45393f7f1ea2798ca2b1f322b46.jpg"
+    },
+    {
+      "id": "4115552",
+      "appid": 3459100,
+      "name": "Logan's Moment",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3459100/1efbef4a15664bcc03d0eb0ef0e50ba851d12526.jpg"
+    },
+    {
+      "id": "4115551",
+      "appid": 3459100,
+      "name": "Robots keep shooting up my ride",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3459100/316062acb4ca0756e217cd29776cec28c53fe340.jpg"
     },
     {
       "id": "4110342",
@@ -307,6 +328,53 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2950790/dee39fda75f8c7c40fdd9959b96304262a44e07e.jpg"
     },
     {
+      "id": "4114935",
+      "appid": 5495900,
+      "name": "Hidden Sanctuary",
+      "description": "Beyond the familiar garden paths rests a secluded paradise, where rare flowers bloom in perfect tranquility.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5495900/2067b8be12fa16433b7539b328f9fd406ce815cc.jpg"
+    },
+    {
+      "id": "4114934",
+      "appid": 5495900,
+      "name": "Southern Orchard",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5495900/ff934f27f3dd75c178fa1edf6fbb45ba58549281.jpg"
+    },
+    {
+      "id": "4114933",
+      "appid": 5495900,
+      "name": "Mushroom Hollow",
+      "description": "Beneath ancient trees lies a quiet woodland filled with hidden botanical wonders.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5495900/8c614fc72bdc7e5ef848aefc37e37ea5e896aa5c.jpg"
+    },
+    {
+      "id": "4114932",
+      "appid": 5495900,
+      "name": "Forgotten Fountain",
+      "description": "Once forgotten by time, this ancient fountain flows again among the flowers.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5495900/b47d479f553b20cd1a7308890af54f78d4eae95b.jpg"
+    },
+    {
+      "id": "4114931",
+      "appid": 5495900,
+      "name": "Flower Fields",
+      "description": "A colorful sea of blossoms where butterflies dance between the flowers.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5495900/9d83fb84052dfa9e3153b7e82859f241d67421e8.jpg"
+    },
+    {
+      "id": "4114930",
+      "appid": 5495900,
+      "name": "Starting Garden",
+      "description": "A peaceful little corner of the world where every gardening adventure begins.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5495900/c3aea5e06c206b2e734ff1373146a6e8736ba513.jpg"
+    },
+    {
       "id": "4108309",
       "appid": 2712380,
       "name": "God of Warfare",
@@ -361,6 +429,46 @@
       "name": "Flippy Looking Up",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3826670/a75f2c3c466db9fdc5c8a998b4eebfa722b37290.jpg"
+    },
+    {
+      "id": "4114691",
+      "appid": 4771880,
+      "name": "A Challenge to Heaven",
+      "description": "Spear in hand and the realm before him, Cao Cao challenges heaven with an ambition to rule the age.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4771880/c2668d9ffa973279f257817ede585616ece4f0ec.jpg"
+    },
+    {
+      "id": "4114690",
+      "appid": 4771880,
+      "name": "Master of the Court",
+      "description": "None dare challenge him at court. A single word from Dong Zhuo can sway the fate of the Han dynasty.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4771880/fc5dc760ccc32175cbf8c9455377377daf5fa879.jpg"
+    },
+    {
+      "id": "4114689",
+      "appid": 4771880,
+      "name": "Crossing with the People",
+      "description": "Amid war and chaos, Liu Bei refuses to abandon the people, choosing to share their hardship as they cross the river.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4771880/3c9f8b71af0401d59bd05a1242a14e8c1f9d4edb.jpg"
+    },
+    {
+      "id": "4114688",
+      "appid": 4771880,
+      "name": "A Remarkable Transformation",
+      "description": "The once-unlearned Lü Meng has become a different man. Sun Quan knows that a true general needs wisdom as well as courage.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4771880/bf3ad892f24b0b2bc10c09cd449b40344f6f179a.jpg"
+    },
+    {
+      "id": "4114687",
+      "appid": 4771880,
+      "name": "The Han Dynasty's Last Light",
+      "description": "The Han dynasty crumbles as war engulfs the realm. Though crowned emperor, Liu Xie cannot stem the fall of his kingdom. Beneath the imperial crown flickers the final light of an age.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4771880/093d9c983e8ccd8fc5953b52fe5144ca0592460f.jpg"
     },
     {
       "id": "4107719",
@@ -766,6 +874,30 @@
       "description": "You aren't the first one down here.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1061920/3b1027f50f959f71d689707817667a5824f18797.jpg"
+    },
+    {
+      "id": "4105255",
+      "appid": 3677850,
+      "name": "Moments in Time",
+      "description": "Photos taken on an old Polaroid camera found on a free pile at Fillmore and Hayes",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3677850/f63695edd8fb4f8b2fa8592e65b396a3d06b99b2.jpg"
+    },
+    {
+      "id": "4105254",
+      "appid": 3677850,
+      "name": "Jizo-san",
+      "description": "Watching over you on your journey",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3677850/0dd787cc7bb1da80d37489b1c0495be5becb3ed2.jpg"
+    },
+    {
+      "id": "4105253",
+      "appid": 3677850,
+      "name": "Stillwater Springs",
+      "description": "Step into the cleansing waters.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3677850/a30ef043461649d55a5aaeaa58f4c729de0c74a8.jpg"
     },
     {
       "id": "4109451",
@@ -1370,6 +1502,27 @@
       "animated": true
     },
     {
+      "id": "4116130",
+      "appid": 4699770,
+      "name": "The Tower of Babel",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4699770/3f4a1ace7e082de87dfbf689c0272985a733dbd7.jpg"
+    },
+    {
+      "id": "4116128",
+      "appid": 4699770,
+      "name": "Pixel City",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4699770/14cac38a520cdd95ad1c07343e78bb1337a08526.jpg"
+    },
+    {
+      "id": "4116129",
+      "appid": 4699770,
+      "name": "Civilization Builders",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4699770/960b2c567df12fa8a1101da2f28514dbb0597c6d.jpg"
+    },
+    {
       "id": "4104945",
       "appid": 2967670,
       "name": "Coin explosion",
@@ -1389,6 +1542,13 @@
       "name": "Friends forever",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2967670/0cfdee43eae9e4fa2fac20acdbc3aa3de47e8142.jpg"
+    },
+    {
+      "id": "4115569",
+      "appid": 4530370,
+      "name": "Tactical Command",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4530370/f69291dc15e393c8fae258cca98c21739a8c1f93.jpg"
     },
     {
       "id": "4102920",
@@ -1781,6 +1941,27 @@
       "name": "Gados",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2954010/3d07415c8a2f24871c95dbd8fac287bed1d7461f.jpg"
+    },
+    {
+      "id": "4115571",
+      "appid": 4530370,
+      "name": "Pure Celebration",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4530370/069b0564ad813f087b80a227677a0a4d54a6ac99.jpg"
+    },
+    {
+      "id": "4115572",
+      "appid": 4530370,
+      "name": "Match Day Identity",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4530370/fa19d2eb991d216f90d5dc1681e1bef442cce7dc.jpg"
+    },
+    {
+      "id": "4115570",
+      "appid": 4530370,
+      "name": "Master Motivator",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4530370/ea6144a6393e171beaeaf8f00122c80c15f56bae.jpg"
     },
     {
       "id": "4104992",
@@ -3657,6 +3838,13 @@
       "description": "Bin Man is watching you.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2091960/e5dc777e6578a9628f0b6a79e6a0bb0adf53fcf9.jpg"
+    },
+    {
+      "id": "4116099",
+      "appid": 4509300,
+      "name": "Hurrah!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4509300/4c803b8d09f380a92197ad60b46556e21aaaf5ab.jpg"
     },
     {
       "id": "4091841",
@@ -487808,164 +487996,6 @@
       "description": "Prepare to launch!",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/212680/039741bc650be61f363187bb09cb1fc9eb287279.jpg"
-    },
-    {
-      "id": "56390",
-      "appid": 212680,
-      "name": "FTL - Construction",
-      "description": "Powerful weaponry being constructed.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/212680/615fefed34e3595f2b88b9c5cc29de870c415fb4.jpg"
-    },
-    {
-      "id": "1169",
-      "appid": 550,
-      "name": "The Hand",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/550/c6c8e4b1abfa30b845be3c30a6db10807c4f9d2c.jpg"
-    },
-    {
-      "id": "1193",
-      "appid": 550,
-      "name": "Midnight Riders",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/550/1c425f526f8588b336c8f16d1957fa775fc2ecbb.jpg"
-    },
-    {
-      "id": "132437",
-      "appid": 234160,
-      "name": "Revenant",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/234160/e5e6f33942b938015ac942ee19935a0fba61fb42.jpg"
-    },
-    {
-      "id": "132592",
-      "appid": 234160,
-      "name": "Paladin",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/234160/da792d9b6f16ca863992feb0bcc2085b6844b9ec.jpg"
-    },
-    {
-      "id": "129360",
-      "appid": 210770,
-      "name": "Brightholme",
-      "description": "The once great Brightholme now lies broken and abandoned.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/210770/5270e039c957e23019a9f0f502b517907647f166.jpg"
-    },
-    {
-      "id": "129158",
-      "appid": 210770,
-      "name": "Research Facility",
-      "description": "The Research Facility K3-L on the outskirts of Elysion One.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/210770/1b141c7cb38237941a7504d5715abc170d547eab.jpg"
-    },
-    {
-      "id": "129503",
-      "appid": 234160,
-      "name": "Strike Suit",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/234160/404e8acf7c34caa6049f71035db201b713ee380b.jpg"
-    },
-    {
-      "id": "129222",
-      "appid": 234160,
-      "name": "Marauder",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/234160/0ee5e91d55baac6045c0da68a9e9aa486672afa1.jpg"
-    },
-    {
-      "id": "129739",
-      "appid": 234160,
-      "name": "Raptor",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/234160/21c00ccd4bf3a4248f134cb41d5f8619ea743eb4.jpg"
-    },
-    {
-      "id": "24088",
-      "appid": 201570,
-      "name": "Engine",
-      "description": "The heart of the engine.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/201570/60b25d24b91c2b67fdfc42a556425bdeeb4cdeb3.jpg"
-    },
-    {
-      "id": "1175",
-      "appid": 550,
-      "name": "Cemetery",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/550/93e84a836942801e3fa2b06f6ae2053dae2c5012.jpg"
-    },
-    {
-      "id": "1185",
-      "appid": 550,
-      "name": "4",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/550/d849915347b211687c260a019d5f16f06b0140f4.jpg"
-    },
-    {
-      "id": "1162",
-      "appid": 550,
-      "name": "The Quarter",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/550/0bbfa04b0b5b0247f5c01f3dcefac9f33aa7b87b.jpg"
-    },
-    {
-      "id": "22261",
-      "appid": 211260,
-      "name": "They Bleed Pixels - Pipes",
-      "description": "Houses built upon massive, moldering pipework. The air filled with steam.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/211260/785462b16b377ff8dee5a153be24e925fa804cd2.jpg"
-    },
-    {
-      "id": "22282",
-      "appid": 211260,
-      "name": "They Bleed Pixels - Lanterns",
-      "description": "Amidst the trees, paper lanterns float suspended.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/211260/48442ab9db66ffa2be0cac01af33cefacc90ce12.jpg"
-    },
-    {
-      "id": "130910",
-      "appid": 234900,
-      "name": "Anodyne - Space",
-      "description": "An interdimensional area in Anodyne!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/234900/17d5708c66348d4531a589fe169059b890d05f5f.jpg"
-    },
-    {
-      "id": "129895",
-      "appid": 234900,
-      "name": "Anodyne - The Nexus",
-      "description": "A large view of the Nexus, the hub area of Anodyne.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/234900/f3b8f840a12196dd3e610574c27c146e40567718.jpg"
-    },
-    {
-      "id": "52805",
-      "appid": 218060,
-      "name": "Night Terrors",
-      "description": "You'd be scared, too.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/218060/d4cab5dcc4b113f198298a83515d5067a8c06351.jpg"
-    },
-    {
-      "id": "52850",
-      "appid": 218060,
-      "name": "On a Cloudy Day",
-      "description": "I've got sunshine...",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/218060/e8734d66cb869fb2da1c38e0690917978859bdbb.jpg"
-    },
-    {
-      "id": "3439",
-      "appid": 38600,
-      "name": "Sudden Wake",
-      "description": "Zealous action driven by emotion often leads to unforeseen consequences.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/38600/d1b05d02f634a11058452efe3769e93eaadb2f8c.jpg"
     }
   ]
 }
