@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2180,
-    "saved_count": 2180,
+    "total_count": 2186,
+    "saved_count": 2186,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-04T11:13:04.326019+00:00",
-    "next_cursor": "AoJ4tdDizJoDX/rQAQ=="
+    "updated_at": "2026-11-13T11:15:16.625807+00:00",
+    "next_cursor": "AoJw/87v2poDVMnSAQ=="
   },
   "data": [
     {
@@ -19,6 +19,60 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/5bf3baa7b7998c5a146313f7df5563c3634b6695.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/2965803432d60bfbd9aa7ab7f2d1a4fb2f989dea.png",
+      "animated": true
+    },
+    {
+      "id": "4117002",
+      "appid": 3202030,
+      "name": "落寒鸦",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/cbc1a59e90098ab966255f78fde2a5cc2ce14b94.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/44290de510586d035727b0beb4b590582f90f6ee.png",
+      "animated": true
+    },
+    {
+      "id": "4117003",
+      "appid": 3202030,
+      "name": "星河渡",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/7dba2e34f4e739bce48a79307da9e80567d26f21.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/7b205cd7c6a2d0617d37ef9722242214bc49e8ae.png",
+      "animated": true
+    },
+    {
+      "id": "4117001",
+      "appid": 3202030,
+      "name": "云中鹤",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/46b1f9bf3941abafd0210b48cc302e47427c3f63.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/053f267ec97523754bf5a9786c5979a075c4bc96.png",
+      "animated": true
+    },
+    {
+      "id": "4117000",
+      "appid": 3202030,
+      "name": "风入竹",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/4a3de87e1e6bcc041768c67495d9e2a416333294.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/ffd5e7104c5ad2ed03490fe06b7968b5fb120baa.png",
+      "animated": true
+    },
+    {
+      "id": "4116999",
+      "appid": 3202030,
+      "name": "绯丝络",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/27cf34a3c6d2b28caf2842ac4d078d5c9fc21e14.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/492002a8fdf72e838117799a7a271786decafaa3.png",
+      "animated": true
+    },
+    {
+      "id": "4116998",
+      "appid": 3202030,
+      "name": "暗香萤",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/0dd0ea6320eff93a53f6b4a7533c1df746d932c7.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/93cf7e99bbb45fba2b4714043f20c200c09339f9.png",
       "animated": true
     },
     {

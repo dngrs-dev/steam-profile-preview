@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3260,
-    "saved_count": 3260,
+    "total_count": 3264,
+    "saved_count": 3264,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-05T11:15:03.263386+00:00",
-    "next_cursor": "AoJ4xMLaoJwDX7jbAQ=="
+    "updated_at": "2026-11-13T11:15:16.254771+00:00",
+    "next_cursor": "AoJwtcHgoZwDX+LbAQ=="
   },
   "data": [
     {
@@ -19,6 +19,42 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/b332dbd380b483807b5edb13bc5c5fffb59b75e1.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/ed68155bf9e3e3b010a18a04c0b400f819673ba4.jpg",
+      "animated": true
+    },
+    {
+      "id": "4116979",
+      "appid": 3202030,
+      "name": "林云裳",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/d320a4effe8f4933907592e54cdbe2f071a3420c.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/1eafc35f6aea3e6596c255ce22be9d95ffe7c3b6.jpg",
+      "animated": true
+    },
+    {
+      "id": "4116980",
+      "appid": 3202030,
+      "name": "张文馨",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/1b2e262b9b6b2a2ced6e0e099ff611f673531393.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/069556334558d67eb541ec6e76c1c888637d29bb.jpg",
+      "animated": true
+    },
+    {
+      "id": "4116977",
+      "appid": 3202030,
+      "name": "白云天",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/980a92662af90b77ce1ad1ea6cb346972fd40379.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/ef507fddf8164122c492477c201629c25ba99a02.jpg",
+      "animated": true
+    },
+    {
+      "id": "4116978",
+      "appid": 3202030,
+      "name": "姜婉",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/109984d943513db5d8af1c26dde040dd0f101d4d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/42365b9c6b48337adeb337f0f163635bc0c9bb07.jpg",
       "animated": true
     },
     {

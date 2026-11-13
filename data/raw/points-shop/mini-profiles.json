@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1339,
-    "saved_count": 1339,
+    "total_count": 1343,
+    "saved_count": 1343,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-04T11:13:04.780933+00:00",
-    "next_cursor": "AoJ4hNfM8ZIDXtOjAQ=="
+    "updated_at": "2026-11-13T11:15:16.905584+00:00",
+    "next_cursor": "AoJ49dvM8ZIDU9SjAQ=="
   },
   "data": [
     {
@@ -20,6 +20,46 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/99605403bb6a67df1c304c8b9a44795e3b738340.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/4c59fa85fb07afc12d7bd5f12a26a5e1e307e6f5.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/2f2e4e0a7a846a21dd6402b3bc59f6d6336b2845.mp4",
+      "animated": true
+    },
+    {
+      "id": "4116988",
+      "appid": 3202030,
+      "name": "竹林听雪",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/a28c937710cec628e14855547af9fd68110f3f3e.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/04c2b90704571255475dd116d3751cc40cd0230f.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/7151fa965af94815bf4f0bebe8eaeb1205de08a5.mp4",
+      "animated": true
+    },
+    {
+      "id": "4116987",
+      "appid": 3202030,
+      "name": "云海孤山",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/d76371e7a812dd063ccc6d07d8db81f6d2717357.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/efcee46dcfe4d4942c8bdb0373e63cc1b46a4664.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/8079b1c0df41b7261b99f957837004bed384e81a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4116986",
+      "appid": 3202030,
+      "name": "江南庭院",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/25c2281155fa321de4fc6058a62905247ae41b50.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/0bfa999f254b16855182aec10d05a2e41b3687d7.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/0b61b4f8beb12bbdae89c9cad476c59a46d3ae57.mp4",
+      "animated": true
+    },
+    {
+      "id": "4116985",
+      "appid": 3202030,
+      "name": "归舟晚渡",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/f5f43a1e78a0805862bb905ac796b0f8f2dce60b.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/770b5a4860a0eab4b6e7549792aa47d4e4d6102e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/713b9fd29c70e4602565176dac400553b99172db.mp4",
       "animated": true
     },
     {

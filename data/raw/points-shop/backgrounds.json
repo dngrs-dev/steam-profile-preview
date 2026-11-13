@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64314,
-    "saved_count": 64314,
+    "total_count": 64327,
+    "saved_count": 64327,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-12T11:30:04.638715+00:00",
-    "next_cursor": "AoJwu6K76qADU+jZDw=="
+    "updated_at": "2026-11-13T11:15:15.354025+00:00",
+    "next_cursor": "AoJw2KWG/ZwDX57gAQ=="
   },
   "data": [
     {
@@ -296,6 +296,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3430330/c4efb8aaa3084e0975ac8228dc12514c6d3ce317.jpg"
     },
     {
+      "id": "4116983",
+      "appid": 3202030,
+      "name": "云海孤山",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/60b8eab54b3f9398fdeb1a3fc35e1468ccab69ed.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/3f593fdbde499dc07aabf6b92de95f60a6716031.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/02cf39e188b31ce0fba05ed0d0d101944aba6d37.mp4",
+      "animated": true
+    },
+    {
       "id": "4099311",
       "appid": 2950790,
       "name": "IRON NEST: The Operators",
@@ -429,6 +439,36 @@
       "name": "Flippy Looking Up",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3826670/a75f2c3c466db9fdc5c8a998b4eebfa722b37290.jpg"
+    },
+    {
+      "id": "4116984",
+      "appid": 3202030,
+      "name": "竹林听雪",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/0ee4610116905bbcc074034474bdd6421bd932dc.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/193877594e1b86af69b3b04b9ee2cab6b2ab2c95.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/baa98dcdb9991ee8bdc9b9fe62b53ea13bb9afba.mp4",
+      "animated": true
+    },
+    {
+      "id": "4116982",
+      "appid": 3202030,
+      "name": "江南庭院",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/1608449aea532aca78afd38df2ecf7431ad365fd.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/5ac35487c87edfa5aaaf947c986b48cdaf9a39f8.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/1f67dc709b2f1d82f176b37abfa7771b0e36a3a9.mp4",
+      "animated": true
+    },
+    {
+      "id": "4116981",
+      "appid": 3202030,
+      "name": "归舟晚渡",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/d192b3dbb9608ffb7ac5713f8b266b81d7f9babe.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/4a923995e6da9489e09df1dca3f08b6455dbcd25.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/3c9ba517c7fb94223fcdb6e92cd6b4853c7838f9.mp4",
+      "animated": true
     },
     {
       "id": "4114691",
@@ -1909,6 +1949,27 @@
       "name": "Ronaldo Overload",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4241920/f81073f74d4331f771859ad0f133a3b22e103813.jpg"
+    },
+    {
+      "id": "4116872",
+      "appid": 5080410,
+      "name": "Cinema",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5080410/fc10091b85d11509e7a59ab0d0089a0270608087.jpg"
+    },
+    {
+      "id": "4116871",
+      "appid": 5080410,
+      "name": "Main Hall",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5080410/89c7acc67b5eb11efc33811e840f5f0a8cb5736f.jpg"
+    },
+    {
+      "id": "4116870",
+      "appid": 5080410,
+      "name": "Cinema Room",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5080410/8a16ce1926592e4e9c6a3b6b1cd269a0536d1509.jpg"
     },
     {
       "id": "4102315",
@@ -3847,6 +3908,13 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4509300/4c803b8d09f380a92197ad60b46556e21aaaf5ab.jpg"
     },
     {
+      "id": "4116098",
+      "appid": 4509300,
+      "name": "Playing Prinny Party",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4509300/84b03fc551d79c8c98ac1ffa7ddf866f7dee585c.jpg"
+    },
+    {
       "id": "4091841",
       "appid": 3777850,
       "name": "The Hub",
@@ -4445,6 +4513,13 @@
       "description": "A mischievous Halloween ghost is coming!",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1684610/d15590976cb5b72c8dd62888200fee9ba1aa45c4.jpg"
+    },
+    {
+      "id": "4116097",
+      "appid": 4509300,
+      "name": "Boardway Park's Mascot",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4509300/eed45f516f6221b229a69f2ac30371327c772ca5.jpg"
     },
     {
       "id": "4090184",
@@ -7718,27 +7793,6 @@
       "name": "Arcade Lounge",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4010900/e56470d154c9223654f89bdd6367dacbecb21450.jpg"
-    },
-    {
-      "id": "4071239",
-      "appid": 4760480,
-      "name": "Cityscape",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4760480/6260f937471ea181c79b000d0bb70d2e45ddbfcc.jpg"
-    },
-    {
-      "id": "4071240",
-      "appid": 4760480,
-      "name": "The Tower",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4760480/ebff215e46664aefca35143652daba23b0a51e61.jpg"
-    },
-    {
-      "id": "4071238",
-      "appid": 4760480,
-      "name": "Kolhoz",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4760480/c1d46e8dd2b7108c38e2e7174e42d3e46a56dfee.jpg"
     },
     {
       "id": "4071639",
@@ -21978,6 +22032,48 @@
       "animated": true
     },
     {
+      "id": "4117151",
+      "appid": 1765990,
+      "name": "Hotshot",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1765990/25a8088c0ae426502327bf2f543552f017d4fa71.jpg"
+    },
+    {
+      "id": "4117150",
+      "appid": 1765990,
+      "name": "Eagle",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1765990/180dafe4e0a0a8d8f8fa9044a7ad04e05f9b52e4.jpg"
+    },
+    {
+      "id": "4117149",
+      "appid": 1765990,
+      "name": "Dominator",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1765990/877d03ef18f6ba089cd5d388a7b1056d1f70114b.jpg"
+    },
+    {
+      "id": "4117148",
+      "appid": 1765990,
+      "name": "Captain Crown",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1765990/be7ae7aa351112fc1226f22941d428b2c64f9544.jpg"
+    },
+    {
+      "id": "4117147",
+      "appid": 1765990,
+      "name": "Bloodbath",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1765990/e992903ee45bb7f1952b6aba897a4dcf6f2d7140.jpg"
+    },
+    {
+      "id": "4117146",
+      "appid": 1765990,
+      "name": "Banker",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1765990/8478849126a26610dc649a4af5be11245b2643f2.jpg"
+    },
+    {
       "id": "4109199",
       "appid": 3636620,
       "name": "John Morley",
@@ -22281,6 +22377,27 @@
       "name": "Mizuki",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3628760/b00cf4f909e86f82f619b00e9f14571ce535a7bf.jpg"
+    },
+    {
+      "id": "4071239",
+      "appid": 4760480,
+      "name": "Cityscape",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4760480/6260f937471ea181c79b000d0bb70d2e45ddbfcc.jpg"
+    },
+    {
+      "id": "4071240",
+      "appid": 4760480,
+      "name": "The Tower",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4760480/ebff215e46664aefca35143652daba23b0a51e61.jpg"
+    },
+    {
+      "id": "4071238",
+      "appid": 4760480,
+      "name": "Kolhoz",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4760480/c1d46e8dd2b7108c38e2e7174e42d3e46a56dfee.jpg"
     },
     {
       "id": "459246",
@@ -487980,22 +488097,6 @@
       "description": "The successful Kestrel returns with an arsenal.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/212680/dca0c099625aca6c65a125cfc2d4c78971519b6c.jpg"
-    },
-    {
-      "id": "56397",
-      "appid": 212680,
-      "name": "FTL - Salvage",
-      "description": "The things we do for scrap...",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/212680/d17f4d9993ef1fcb2a90cc37fbd6061b02ff5077.jpg"
-    },
-    {
-      "id": "56318",
-      "appid": 212680,
-      "name": "FTL - Hangar Bay",
-      "description": "Prepare to launch!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/212680/039741bc650be61f363187bb09cb1fc9eb287279.jpg"
     }
   ]
 }
