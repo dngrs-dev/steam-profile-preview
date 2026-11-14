@@ -2,15 +2,50 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64327,
-    "saved_count": 64327,
+    "total_count": 64335,
+    "saved_count": 64335,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-13T11:15:15.354025+00:00",
-    "next_cursor": "AoJw2KWG/ZwDX57gAQ=="
+    "updated_at": "2026-11-14T10:40:32.636242+00:00",
+    "next_cursor": "AoJ4/qSV7aADWq/ODw=="
   },
   "data": [
+    {
+      "id": "4117497",
+      "appid": 3218570,
+      "name": "Tanuki: Night Shrine",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3218570/4471090989559d5fb48a984929b5932c3f4dd8cc.jpg"
+    },
+    {
+      "id": "4117496",
+      "appid": 3218570,
+      "name": "Tanuki: Peaceful Night",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3218570/303205984d947b7786a0bbde217462ebeff8ca8d.jpg"
+    },
+    {
+      "id": "4117495",
+      "appid": 3218570,
+      "name": "Tanuki: Idle Street",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3218570/ca20d84c4efc493dc1ea97b15c2eb0e10254e5b3.jpg"
+    },
+    {
+      "id": "4117494",
+      "appid": 3218570,
+      "name": "Tanuki: Post Office",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3218570/b9d9908009936c1e7cc246f9e3a2de060617fc81.jpg"
+    },
+    {
+      "id": "4117483",
+      "appid": 3218570,
+      "name": "Tanuki: Night in the Shrine",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3218570/b71211b0056b9e603f8cb3157113185b600f054f.jpg"
+    },
     {
       "id": "4112197",
       "appid": 5309590,
@@ -599,6 +634,22 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3115160/eb00a34660484f467ca70abf071010b03c451ba1.jpg"
     },
     {
+      "id": "4117374",
+      "appid": 2929250,
+      "name": "Expedition",
+      "description": "Sometimes all you need for an adventure is a couple of buddies and no sense of direction.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2929250/f394c4b4b49826d8a73bdc4195f7fa167b29f128.jpg"
+    },
+    {
+      "id": "4117375",
+      "appid": 2929250,
+      "name": "Algeria",
+      "description": "The sandy dunes and lush oases hold remnants of civilizations long past.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2929250/29870570bcf6bcf5dccbb03848997ca4dbc11900.jpg"
+    },
+    {
       "id": "4106681",
       "appid": 795040,
       "name": "Compression",
@@ -617,6 +668,14 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/aa28831a2e308bee55056a4d18f28d237a1af976.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/8ddd01d53973864b6f7421d5ebba04e09dc5d7bf.mp4",
       "animated": true
+    },
+    {
+      "id": "4117373",
+      "appid": 2929250,
+      "name": "The Valhallas",
+      "description": "The vast untamed landscape of the Canadian wilderness.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2929250/ed46051d87d83ebd0a7382004980fd53e1efed18.jpg"
     },
     {
       "id": "4108418",
