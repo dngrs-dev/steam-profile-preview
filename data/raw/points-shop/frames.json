@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2186,
-    "saved_count": 2186,
+    "total_count": 2196,
+    "saved_count": 2196,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-13T11:15:16.625807+00:00",
-    "next_cursor": "AoJw/87v2poDVMnSAQ=="
+    "updated_at": "2026-11-16T11:45:30.111515+00:00",
+    "next_cursor": "AoJwv5uG4JoDWv/SAQ=="
   },
   "data": [
     {
@@ -19,6 +19,96 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/5bf3baa7b7998c5a146313f7df5563c3634b6695.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/2965803432d60bfbd9aa7ab7f2d1a4fb2f989dea.png",
+      "animated": true
+    },
+    {
+      "id": "4118333",
+      "appid": 3095380,
+      "name": "Smoke Bomb",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/c3fb71f13ba73c8f8c60c4df147774520943ce61.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/d2571f11eccfa8d01716ede6537632fc8d2b5436.png",
+      "animated": true
+    },
+    {
+      "id": "4118324",
+      "appid": 3095380,
+      "name": "Sealing Talismans",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/3424eb22925db566d43234aaffc5cede94beb666.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/bf39514c41cb4b65dabf6b2cb0f3b3b589dec752.png",
+      "animated": true
+    },
+    {
+      "id": "4118323",
+      "appid": 3095380,
+      "name": "The Rift",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/9ec744c31209e1ea0d6bc4b6b633ce20feeb66a7.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/78cb37530c332c72e565d815a8e3ba3e5706c0c5.png",
+      "animated": true
+    },
+    {
+      "id": "4118322",
+      "appid": 3095380,
+      "name": "Sakura Drift",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/a4a09716fe470b5fd69ff0a440bbecc480373f08.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/c2a1527195d5febb380d922e018639203b60a3f6.png",
+      "animated": true
+    },
+    {
+      "id": "4118321",
+      "appid": 3095380,
+      "name": "Shuriken Storm",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/c53bd97840b1f8bab3219bc7ad2c6d07aade3c30.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/cd4db4441238cd65abcf9a253920f293daa342e3.png",
+      "animated": true
+    },
+    {
+      "id": "4118320",
+      "appid": 3095380,
+      "name": "Water Element Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/2ad0b9598237262ac470fa0eba7b377ea09d4600.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/2772c600eb00718231dbfede96aadfa607428f75.png",
+      "animated": true
+    },
+    {
+      "id": "4118319",
+      "appid": 3095380,
+      "name": "Earth Element Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/75c08513029d8e69018fa076f68fe9af9b926f7a.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/d50b62cf14b054b0261c101508a5b44b7d9e59a6.png",
+      "animated": true
+    },
+    {
+      "id": "4118318",
+      "appid": 3095380,
+      "name": "Wind Element Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/52346cf89aaf5fd56bc7ba532f875aca1d8c64a5.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/5e11db809dd4c16914017c7330f8d49e19392cfa.png",
+      "animated": true
+    },
+    {
+      "id": "4118316",
+      "appid": 3095380,
+      "name": "Fire Element Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/4f59a81cbebb89d074d1f9f38f814f97716a1027.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/3a806ef4e34a30bef5a8adbe91252c37c654b6df.png",
+      "animated": true
+    },
+    {
+      "id": "4118317",
+      "appid": 3095380,
+      "name": "Lightning Element Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/22a2e74f80530382e8268b5e5045cc0d384107f6.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/54a062b1cdccb74c9cbfdb8d3e0c45f95de10b58.png",
       "animated": true
     },
     {

@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1343,
-    "saved_count": 1343,
+    "total_count": 1353,
+    "saved_count": 1353,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-13T11:15:16.905584+00:00",
-    "next_cursor": "AoJ49dvM8ZIDU9SjAQ=="
+    "updated_at": "2026-11-16T11:45:30.486538+00:00",
+    "next_cursor": "AoJwkcG+n5MDVaGqAQ=="
   },
   "data": [
     {
@@ -20,6 +20,106 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/99605403bb6a67df1c304c8b9a44795e3b738340.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/4c59fa85fb07afc12d7bd5f12a26a5e1e307e6f5.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/2f2e4e0a7a846a21dd6402b3bc59f6d6336b2845.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118367",
+      "appid": 3095380,
+      "name": "Still Waters",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/0b2c66cc486823b93734116d73068ee92d05bbac.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/9951d2987d33c41878d06ead51b060e9542b46d3.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/8d5ecdb7a85847b538f6b91093ff7699facec310.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118366",
+      "appid": 3095380,
+      "name": "Falling Sakura",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/f84e76685550295c18adfdeb609262d683db81af.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/1228b925f8a7aa7e17dacb4a49ef92dddbc68b9e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/e8d5aab6ca093500e583ac408df5136f939cb6be.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118364",
+      "appid": 3095380,
+      "name": "Spiral Illusion",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/325f1e38c7634d147d03791e56ef28ab2776ffd6.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/7ce66a98a4562855e4d3eb29621e7c713e230fb7.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/d688608d1831581e0bd3f033fea6b8359f4811ac.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118365",
+      "appid": 3095380,
+      "name": "Serpent's Gaze",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/17983987301352f173ab0ccae4ea19bca9a5eaed.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/44ac11a6016b89372409f8fbc1028e7da6f8354e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/c22f1982ea83e193fdbdcc3ab5d3fa35373047db.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118350",
+      "appid": 3095380,
+      "name": "Watching Eyes",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/7c07ab8dac76930ce5cd786d673f1fcc721e6e5a.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/4551ae19ba024dd6380e3c19def2c4d538b4c7fc.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/ffa63467101f6e4d781473451195ae6438e9746e.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118349",
+      "appid": 3095380,
+      "name": "Calm Waters",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/2a78d59670a6244d11188b9b7131ac88244b7e29.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/f743c06c16ffed9ec3a292dafeac43b32ae28275.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/fd05128f69baf38d435d70226548ebd5300f326d.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118348",
+      "appid": 3095380,
+      "name": "Rising Stones",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/52ab5b8ec675169d4ca2b50a897b98ad5c7bfa04.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/f499ae151f22628646cdf32397d7c2aa736768e6.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/166d197d5b9bbf3b9b2338d02f50df319ad97d2b.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118347",
+      "appid": 3095380,
+      "name": "Green Gale",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/1fdfbaa89904c9010fc7b53d362ff6b82e7514ff.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/a6ce53ad7e97e6522948f3e22d4bf2daecd74be2.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/e944591ac8a684848c55f0d31e4430d6d48286c0.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118345",
+      "appid": 3095380,
+      "name": "Burning Rift",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/55a29c8a35e60dae6207001d0dfc215d011f86bd.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/996771387233de2b09e4780c0cc80abefcac9856.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/b5ec4c86b3ee31a96c6b1044fce6e71a400badd6.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118346",
+      "appid": 3095380,
+      "name": "Purple Storm",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/ff154c59ef2cdb78d688b39cd06eb48ed7ba91ae.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/26185abf8c3c052c89cfe29674fdcab0f987bd03.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/87c0bb09304235a40ec3ec9811331d83dccb9ddd.mp4",
       "animated": true
     },
     {

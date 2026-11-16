@@ -2,15 +2,39 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64335,
-    "saved_count": 64335,
+    "total_count": 64369,
+    "saved_count": 64369,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-14T10:40:32.636242+00:00",
-    "next_cursor": "AoJ4/qSV7aADWq/ODw=="
+    "updated_at": "2026-11-16T11:45:28.906750+00:00",
+    "next_cursor": "AoJwnNyb9KADXujTDw=="
   },
   "data": [
+    {
+      "id": "4118398",
+      "appid": 2986370,
+      "name": "Golden Hour",
+      "description": "Sun down over the bay, engine ticking as it cools. The best part of the shift.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2986370/62e7c87a98af404bbf726ad3c297f5be0ccab988.jpg"
+    },
+    {
+      "id": "4118397",
+      "appid": 2986370,
+      "name": "Last Order",
+      "description": "Diggity Dogs under the plaza lamps, still serving long after the burger places shut.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2986370/2c47d50281348b73e3d5e2946ed423f1c6e7585f.jpg"
+    },
+    {
+      "id": "4118396",
+      "appid": 2986370,
+      "name": "Night Shift",
+      "description": "The city goes quiet, the orders do not. Headlight on, one more run before bed.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2986370/a7c23f43599c25f442f4554591541534bb75625f.jpg"
+    },
     {
       "id": "4117497",
       "appid": 3218570,
@@ -56,6 +80,250 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/bd24c59177da8fea50285eb5f37815854736d369.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/77d9db1a2d932343452e1ccc2b35685b0633cce2.mp4",
       "animated": true
+    },
+    {
+      "id": "4118796",
+      "appid": 4768400,
+      "name": "Wyrm Hatchling",
+      "description": "A young wyrm guards a cache near the river.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4768400/71d618b479b6fa70eddc58340e9943bb584d63d8.jpg"
+    },
+    {
+      "id": "4118798",
+      "appid": 4768400,
+      "name": "The Drowned Titan",
+      "description": "It slept under the cold water before there were kings.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4768400/134354c8d675a7086db4d80a0507b4e66151f1fb.jpg"
+    },
+    {
+      "id": "4118797",
+      "appid": 4768400,
+      "name": "The Lich King",
+      "description": "Bone-crowned and patient. The deeper crypts are his.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4768400/5a80250a911c14fa39448c346c435d4354216119.jpg"
+    },
+    {
+      "id": "4118795",
+      "appid": 4768400,
+      "name": "The Grand Bazaar",
+      "description": "Bunting, striped awnings and the honest weight of the scales.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4768400/865728bb874fd6a21c879fd2c31f3ef78a703d38.jpg"
+    },
+    {
+      "id": "4118794",
+      "appid": 4768400,
+      "name": "The Harbor",
+      "description": "Fishing boats at first light, nets heavy with the day's catch.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4768400/bc3de2d0df4be6426f2c8058b5e522d8bac21a0e.jpg"
+    },
+    {
+      "id": "4118793",
+      "appid": 4768400,
+      "name": "The Forge",
+      "description": "Where ore becomes steel and steel becomes legend.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4768400/ff48ac0b1472ae2ae5310e6fa3976041f6809ed7.jpg"
+    },
+    {
+      "id": "4118792",
+      "appid": 4768400,
+      "name": "The Deep Mine",
+      "description": "Lantern-lit timbers and the glint of ore in the dark.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4768400/a8dac7d91674b3564982b2a2864897d4880370b5.jpg"
+    },
+    {
+      "id": "4118791",
+      "appid": 4768400,
+      "name": "The Holding",
+      "description": "Your seat at dusk. Smoke from every chimney, a light in every window.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4768400/4a74bcc4fd897ba9c78484a278f911c804d10d32.jpg"
+    },
+    {
+      "id": "4118374",
+      "appid": 3095380,
+      "name": "Amber Tide",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/db1d59afe669dc01518e38f665eb22cd81c7d14a.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/3e77f369786afea736aa6f6415204b9257fa72fa.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/c0953c33dbbfbd5e54c3c8d1880c52e9e833ccc0.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118373",
+      "appid": 3095380,
+      "name": "Crystal Rift",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/801e09ff3578562aab5b28ca9cdcdf60f4269236.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/c1c3c3eb40528fd1dba977699cac8655069f215f.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/e41055efdef627ec37c38494df2eb707bd772ad5.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118372",
+      "appid": 3095380,
+      "name": "Crimson Tempest",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/d96e2207248a170e3673029d49730eed84f1dc09.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/03f8fad08aae384c40eaa9f1933cbb2e3bdfe6a5.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/9ca000058a216bddb7c709d319285f292b4796d3.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118371",
+      "appid": 3095380,
+      "name": "Blue Spirit Fire",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/65d2200044710b99b090dcdc28350d439ee343a9.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/b1ce96b0d3ccaa60378de35600f851c1004f11c4.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/03eda62277cfb5b43b4568c81d9d53a38149fca3.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118370",
+      "appid": 3095380,
+      "name": "Sakura Wind",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/d5f7fb12eb122dfaca40c02baaf364a87a318ff6.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/ff262591364737230453345e229e45ebc3ad78d4.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/740711109312b1e90ef7e0f2e60d3efcaba0eba7.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118369",
+      "appid": 3095380,
+      "name": "Azure Currents",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/c23670e1a0edd95b272feddc0f87099b3cfceeb1.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/5a9df2c2a6a0645a5aaad23ed172d2e9a3e1d155.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/07fcd53569693c25d2317dcce2a535305cc4670f.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118368",
+      "appid": 3095380,
+      "name": "Molten Fissures",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/73f53405e0286f0b7271e0f902bb499944b33260.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/324c80f07fcc1e73e52223881cdb6835fcf62efe.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/fe270cb250c08ae4c715d154a4884e930c1c2f0a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118363",
+      "appid": 3095380,
+      "name": "Emerald Gale",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/715451e504ca18ceb6d6635bf2471bb5817d540c.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/1b3cd601fd81a8ac406e1823a70e5b44398e357d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/3759cb46b0ec73a07bb402620255b5e514e68f23.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118362",
+      "appid": 3095380,
+      "name": "Violet Tempest",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/b5ae17b5e6f4034737ee7b3d61dff7195c5b6c50.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/4ca7b4a0b4788f32ab807ddee4d48e128253aad2.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/871866d99524ae9a24693c6d00462e5ad2f7b2ea.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118361",
+      "appid": 3095380,
+      "name": "Rift Inferno",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/29b9df5ee4635f8d5643db4902a426e7f4d052ff.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/787ac548e79df54503f24e6daa090c9f4cea17cb.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/60533f0ac02cb597781a10cd70c6d03fb4e4edd6.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118344",
+      "appid": 3095380,
+      "name": "Ghost Courtyard",
+      "description": "All ghosts heed the two who wait in this courtyard.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/c1d48f51466abc7d8777356b9ce0afbf9d5fc895.jpg"
+    },
+    {
+      "id": "4118343",
+      "appid": 3095380,
+      "name": "Byakko's Hunting Ground",
+      "description": "Few escaped ninja have ever walked out of here.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/58b3285dd051fefa80cdc58e46e78c95626fa309.jpg"
+    },
+    {
+      "id": "4118342",
+      "appid": 3095380,
+      "name": "Stone Guardian's Hall",
+      "description": "Gedo Sessho Seki keeps watch over this hall.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/f863da9b68f18ff0d307583fc92a3aabd2245233.jpg"
+    },
+    {
+      "id": "4118341",
+      "appid": 3095380,
+      "name": "Third Laboratory Gate",
+      "description": "Yanki will not allow anyone past this point.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/f059f9580e6ab409764399a9614bfd17c439fd25.jpg"
+    },
+    {
+      "id": "4118340",
+      "appid": 3095380,
+      "name": "Ginkotsu Forest",
+      "description": "The best hunters in the forest between the Wind and Fire Villages live here.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/070f36c4c3b12819718df051de93e949035003ab.jpg"
+    },
+    {
+      "id": "4118309",
+      "appid": 3095380,
+      "name": "Battle Turtle Shore",
+      "description": "The Battle Turtle came from the north and settled on these shores.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/4cf18b1bce3dc82f252aab462dcd7d8c08105e74.jpg"
+    },
+    {
+      "id": "4118308",
+      "appid": 3095380,
+      "name": "Kojima's Laboratory",
+      "description": "Kojima's puppets are made here, far from the 5 great villages.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/5053259a521cf85e22467e9af5943c685885dc5a.jpg"
+    },
+    {
+      "id": "4118307",
+      "appid": 3095380,
+      "name": "Soul General's Keep",
+      "description": "Soul General Mutoh returned from the dead to guard this place.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/f6807d0f1d79db9e8a9bcf3544040289ba387394.jpg"
+    },
+    {
+      "id": "4118306",
+      "appid": 3095380,
+      "name": "Blood Moon Forest",
+      "description": "Where the Moon Princess and her Black Puppets wait for the hopeless.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/8b1ba7ee9c4e8ff89a4df965e59fd6adbe3ac9cc.jpg"
+    },
+    {
+      "id": "4118305",
+      "appid": 3095380,
+      "name": "Molten Rift",
+      "description": "The lair of the Calamity Serpent. The ground never stops burning.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/441ee5d079e4f3d27a1e2003842befcda0a34c91.jpg"
     },
     {
       "id": "4109737",
@@ -273,6 +541,27 @@
       "name": "Workplace",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3514630/acba396dc2d70b943a41e538205364147a61550b.jpg"
+    },
+    {
+      "id": "4118254",
+      "appid": 4304930,
+      "name": "Goblin?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4304930/d3f1228ef96a66da5054228e3409ec22130562ee.jpg"
+    },
+    {
+      "id": "4118252",
+      "appid": 4304930,
+      "name": "Chill Knight",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4304930/989167ccca734bc45b38742825b637d4f275c863.jpg"
+    },
+    {
+      "id": "4118253",
+      "appid": 4304930,
+      "name": "Chef Knight",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4304930/13fcef14ee2f5cb9def59f97f008ff1d2f5ba6ee.jpg"
     },
     {
       "id": "4112386",

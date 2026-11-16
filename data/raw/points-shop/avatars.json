@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3264,
-    "saved_count": 3264,
+    "total_count": 3274,
+    "saved_count": 3274,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-13T11:15:16.254771+00:00",
-    "next_cursor": "AoJwtcHgoZwDX+LbAQ=="
+    "updated_at": "2026-11-16T11:45:29.712218+00:00",
+    "next_cursor": "AoJ4yeOAo5wDWc3bAQ=="
   },
   "data": [
     {
@@ -19,6 +19,96 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/b332dbd380b483807b5edb13bc5c5fffb59b75e1.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/ed68155bf9e3e3b010a18a04c0b400f819673ba4.jpg",
+      "animated": true
+    },
+    {
+      "id": "4118330",
+      "appid": 3095380,
+      "name": "Shin the Tutor",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/9c71792dfa0e5588078c0963a0b722f21510b195.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/7d2b6ed34f5acdfeaa3da1722369ba9077096924.jpg",
+      "animated": true
+    },
+    {
+      "id": "4118332",
+      "appid": 3095380,
+      "name": "Vadar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/ad6e52d2a92397584ae88b6f8a603f92915f5c14.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/75d2cebb62dda12be4470dd75ad8607edaca0e89.jpg",
+      "animated": true
+    },
+    {
+      "id": "4118335",
+      "appid": 3095380,
+      "name": "Mantra",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/0103aecc642a11b8d5052c7f6278dfe909372539.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/cfac10cbaebc196ad62fd14ea17d77241f06820d.jpg",
+      "animated": true
+    },
+    {
+      "id": "4118334",
+      "appid": 3095380,
+      "name": "Genzu",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/c9fbd08bbd9221e73753c4f508b77e875170f7d9.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/041fffb47ff05a7c54fb23d535c2f66c31a7b882.jpg",
+      "animated": true
+    },
+    {
+      "id": "4118331",
+      "appid": 3095380,
+      "name": "Kojima",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/4be068597f28ae668aaa3dfd5ab19f57ff86f598.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/44f43ba869d64dc1de149a501f524b8b73d81038.jpg",
+      "animated": true
+    },
+    {
+      "id": "4118329",
+      "appid": 3095380,
+      "name": "Water Kage",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/d04e28dc5f965da95008d03e5fc407593f7bf74f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/f97d20a3599b8c9fc96d1d03c9e5cc9fdda9ee96.jpg",
+      "animated": true
+    },
+    {
+      "id": "4118328",
+      "appid": 3095380,
+      "name": "Earth Kage",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/7dac0b9c8268f25326cde0a236c0c114a49390c6.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/c7e7eeaa3f86055c38397ec07887745c0cfaf665.jpg",
+      "animated": true
+    },
+    {
+      "id": "4118327",
+      "appid": 3095380,
+      "name": "Wind Kage",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/574fc1ba65600c8a5099d3d0403017776c14a1d9.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/cf508785e65df47d0edf8b518bfe62f8acd15640.jpg",
+      "animated": true
+    },
+    {
+      "id": "4118326",
+      "appid": 3095380,
+      "name": "Lightning Kage",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/77d7bf73063da75b96d59bba2f56ad1cfb8c2aa1.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/67c49392a20494d264574302a14d2b994d654f41.jpg",
+      "animated": true
+    },
+    {
+      "id": "4118325",
+      "appid": 3095380,
+      "name": "Fire Kage",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/ff9340b1e93b441a0c4940f82e94241a1443f9d2.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/8fe0b6484253f4ade5e66778a318e6eb5ef14f6c.jpg",
       "animated": true
     },
     {
