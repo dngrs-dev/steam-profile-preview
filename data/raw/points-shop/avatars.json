@@ -2,15 +2,69 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3274,
-    "saved_count": 3274,
+    "total_count": 3279,
+    "saved_count": 3279,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-16T11:45:29.712218+00:00",
-    "next_cursor": "AoJ4yeOAo5wDWc3bAQ=="
+    "updated_at": "2026-11-25T13:12:02.436829+00:00",
+    "next_cursor": "AoJ4+b+ntJwDWpLcAQ=="
   },
   "data": [
+    {
+      "id": "4119110",
+      "appid": 4197900,
+      "name": "Battle Blob",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197900/3dd160d4c629523f3762f8857a7b8e3c31a5b28b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197900/6d7bc945ac766d3f5c348b960e097d32c8b88866.jpg",
+      "animated": true
+    },
+    {
+      "id": "4135928",
+      "appid": 1177980,
+      "name": "Kitty Hat Sunflower Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/4be25e72f813bf7b68ddce98f92f419c10ed8e7d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/82efc51fb51af3b8b234c9f7d9e7e7bc0160e386.jpg",
+      "animated": true
+    },
+    {
+      "id": "4135927",
+      "appid": 1177980,
+      "name": "Kitty Hat Shiba Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/4a32fd3603837cb959303b3c9a0a978d125cb739.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/c2699eca08fe753f392bd6ba6434e81a5fb30db7.jpg",
+      "animated": true
+    },
+    {
+      "id": "4135926",
+      "appid": 1177980,
+      "name": "Kitty Portal Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/9b53f44bde95e6513577df1dfef58e556448cb90.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/7bb8cdf5c3334c25523bb93b7657a25aa57527ff.jpg",
+      "animated": true
+    },
+    {
+      "id": "4135925",
+      "appid": 1177980,
+      "name": "Kitty Witch Hat Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/cb27c6f07ca9de4efbaf08d8b2ab576ce551ee89.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/c8306addc260ca915811cf483650ed66d5b29808.jpg",
+      "animated": true
+    },
+    {
+      "id": "4135924",
+      "appid": 1177980,
+      "name": "Kitty Frog Hat Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/fb00e2a115658eb0101d8ce5505cea96cecefdf0.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/69eef80847869ed9ea1f97eaf595f9e665835c3e.jpg",
+      "animated": true
+    },
     {
       "id": "4112200",
       "appid": 5309590,
@@ -30355,16 +30409,6 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1172470/b43ce607fb63b8712522675f2315b0701bbc7db9.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1172470/8bbf23233a9aaeba6ca805d82d8ba346293886bd.jpg",
-      "animated": true
-    },
-    {
-      "id": "101269",
-      "appid": 1442870,
-      "name": "Sonic Animated Avatar",
-      "description": "A retro style, animated avatar of Sonic the Hedgehog",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1442870/5c6d12fe965d46def2989e9fb74fc0b100765258.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1442870/996d62d29f7d987aa6430a668521840793075776.jpg",
       "animated": true
     }
   ]
