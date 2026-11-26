@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3279,
-    "saved_count": 3279,
+    "total_count": 3280,
+    "saved_count": 3280,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-25T13:12:02.436829+00:00",
-    "next_cursor": "AoJ4+b+ntJwDWpLcAQ=="
+    "updated_at": "2026-11-26T12:52:45.690567+00:00",
+    "next_cursor": "AoJwsY7VvZwDXpbfAQ=="
   },
   "data": [
     {
@@ -63,6 +63,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/fb00e2a115658eb0101d8ce5505cea96cecefdf0.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/69eef80847869ed9ea1f97eaf595f9e665835c3e.jpg",
+      "animated": true
+    },
+    {
+      "id": "4136021",
+      "appid": 4508340,
+      "name": "Elyms - Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/78433f3339d406185237b0f2f43353c76489440f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/ee4d160fb59201a997bb9b6a1b088bebd64faa7e.jpg",
       "animated": true
     },
     {
