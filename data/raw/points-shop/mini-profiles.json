@@ -2,15 +2,25 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1353,
-    "saved_count": 1353,
+    "total_count": 1354,
+    "saved_count": 1354,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-16T11:45:30.486538+00:00",
-    "next_cursor": "AoJwkcG+n5MDVaGqAQ=="
+    "updated_at": "2026-11-27T12:47:26.678371+00:00",
+    "next_cursor": "AoJw0oz3opMDWpamAQ=="
   },
   "data": [
+    {
+      "id": "4136023",
+      "appid": 4508340,
+      "name": "Elyms - Mini-Profile",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/d9f29006fd148638939bb1883abaa60f03eabb64.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/6c3d463cf4d0e87eae08d7e878c01ccbedaad106.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/e357073eb4bda731db19db82107574d6a446df76.mp4",
+      "animated": true
+    },
     {
       "id": "4112198",
       "appid": 5309590,
@@ -20,6 +30,16 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/99605403bb6a67df1c304c8b9a44795e3b738340.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/4c59fa85fb07afc12d7bd5f12a26a5e1e307e6f5.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/2f2e4e0a7a846a21dd6402b3bc59f6d6336b2845.mp4",
+      "animated": true
+    },
+    {
+      "id": "4118481",
+      "appid": 5329820,
+      "name": "Sunset Voyage",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5329820/c19ba395b21de61752a6a18b514fa34d8d759333.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5329820/bcc416a2503233a88a3c5190e8bc2e338fd2056f.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5329820/5da52634a9f484d4471cf3282f5884c0dfb85b72.mp4",
       "animated": true
     },
     {
@@ -13879,16 +13899,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/728880/4b380dce861e1eeb5dca10cec61224c42d8dff46.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/728880/968aa28ac317c1e2f901e428c135a6a3617ac8cf.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/728880/ffaaa704583338eb81943732f6efd0ecb794a005.mp4",
-      "animated": true
-    },
-    {
-      "id": "100607",
-      "appid": 1145360,
-      "name": "Hades",
-      "point_cost": 2000,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1145360/8d2cd2ab1e26be2befd447428be2310fdedd5cfd.jpg",
-      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1145360/7365fb4773becfba05150e127c9888ec152e7516.webm",
-      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1145360/9973f08c08e4d09edf4dd5147740b6b6cb30bc60.mp4",
       "animated": true
     }
   ]

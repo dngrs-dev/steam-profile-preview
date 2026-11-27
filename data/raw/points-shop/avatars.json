@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3280,
-    "saved_count": 3280,
+    "total_count": 3281,
+    "saved_count": 3281,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-26T12:52:45.690567+00:00",
-    "next_cursor": "AoJwsY7VvZwDXpbfAQ=="
+    "updated_at": "2026-11-27T12:47:25.954605+00:00",
+    "next_cursor": "AoJ4xNryv5wDWJzgAQ=="
   },
   "data": [
     {
@@ -82,6 +82,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/b332dbd380b483807b5edb13bc5c5fffb59b75e1.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/ed68155bf9e3e3b010a18a04c0b400f819673ba4.jpg",
+      "animated": true
+    },
+    {
+      "id": "4118480",
+      "appid": 5329820,
+      "name": "Cheerful Cabbage",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5329820/842799ebd2ed755732b57d9609cefce6cd3a5d8b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5329820/f54e625a000042252f5263a823ff50f63c489c4e.jpg",
       "animated": true
     },
     {
