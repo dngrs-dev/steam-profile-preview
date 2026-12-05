@@ -2,15 +2,114 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3281,
-    "saved_count": 3281,
+    "total_count": 3294,
+    "saved_count": 3294,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-27T12:47:25.954605+00:00",
-    "next_cursor": "AoJ4xNryv5wDWJzgAQ=="
+    "updated_at": "2026-12-05T12:15:50.956617+00:00",
+    "next_cursor": "AoJwl+z66JwDVOLgAQ=="
   },
   "data": [
+    {
+      "id": "433778",
+      "appid": 3380950,
+      "name": "Moo N. Landine",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/17033f8124bff4d717c05602d9d8cc2047da4bcc.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/6d782fac7145c03bdd0b143ee7d8b77c6cd8af68.jpg",
+      "animated": true
+    },
+    {
+      "id": "433777",
+      "appid": 3380950,
+      "name": "Arista",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/dc52e4cc76e2c247a35599af3ea7922ad4645a19.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/dc859f9b73ba98539cf06753cf63800d723c3633.jpg",
+      "animated": true
+    },
+    {
+      "id": "433776",
+      "appid": 3380950,
+      "name": "Eury",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/f2fbea959590ca822c83c50cb4c3b4e1c901e026.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/8e99af3de325f7754c0fc05b8bf5deb27abcd338.jpg",
+      "animated": true
+    },
+    {
+      "id": "4143969",
+      "appid": 4655130,
+      "name": "IsrafelCry",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/06fee3fdde71b3d98aa0da1b787fe0f9e3d2d510.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/c3cd63218cba244a4bc080a2e9c91d47a3acd493.jpg",
+      "animated": true
+    },
+    {
+      "id": "4143961",
+      "appid": 4655130,
+      "name": "UrielKnock",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/2bf62a261b171fa28824810f753fd33cfd10bdd8.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/f91e89c212389213c205e10f7c1621454a32e75e.jpg",
+      "animated": true
+    },
+    {
+      "id": "4143952",
+      "appid": 4655130,
+      "name": "SarielDance",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/2130fac464e11440e16cfdba3d1063217fbbb1b9.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/bf27bb7d00478497eb397ed61ada19f9c3f57677.jpg",
+      "animated": true
+    },
+    {
+      "id": "4143946",
+      "appid": 4655130,
+      "name": "MichaelEat",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/63a10d848ba0c95a36190c440cd8d3872fe4d444.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/86309e6c4140ace7fc33f2eaa1ce7d483cc8dc84.jpg",
+      "animated": true
+    },
+    {
+      "id": "4143936",
+      "appid": 4655130,
+      "name": "GabrielLaugh",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/0d330ba4d05f40d70d587b74ab3fd339c2dc38bf.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/2595584edca7a9bb45674d218c38f87f79676e8c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4143929",
+      "appid": 4655130,
+      "name": "AzraelShy",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/624de14c8334e5a63c851d76972c6e0468e94d6e.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/e2d8857d3fb3f8dd76f525bc2fe4243bfdd460fd.jpg",
+      "animated": true
+    },
+    {
+      "id": "4143918",
+      "appid": 4655130,
+      "name": "MammonAngry",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/5b8aa44e71a938d5a347f629fc5488526ba390ac.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/cd8c8b95609852c98641e1397e5c9a87a1f9b544.jpg",
+      "animated": true
+    },
+    {
+      "id": "4143903",
+      "appid": 4655130,
+      "name": "MammonLove",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/146bb0356a8c72a2d386824f9746770d58cdcbe6.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/cf8749aeb44a13b32c6d971814063e6b306c4b48.jpg",
+      "animated": true
+    },
     {
       "id": "4119110",
       "appid": 4197900,
@@ -181,6 +280,43 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/ff9340b1e93b441a0c4940f82e94241a1443f9d2.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/8fe0b6484253f4ade5e66778a318e6eb5ef14f6c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4143861",
+      "appid": 4190600,
+      "name": "天意侵蚀-刘备",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4190600/fbc4c5d23d02e45802ae21cf5bf58b2698da8800.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4190600/78bf0b7a0da714104a0912fe57bad0d3a94be02d.jpg",
+      "animated": true
+    },
+    {
+      "id": "4143847",
+      "appid": 4190600,
+      "name": "天意侵蚀-曹操",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4190600/64ac6a291bef616583f34e7ff407b4e4d45e1221.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4190600/82e1e892d10d7ec7618200c46e0e61cda61b29ce.jpg",
+      "animated": true
+    },
+    {
+      "id": "4138133",
+      "appid": 2068280,
+      "name": "Gnoki Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2068280/6ecf124637fffe58d7406a3b41e06fb91b640ec4.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2068280/d5206846fa1bb2b5607d7c972f15dce461ae53be.jpg",
+      "animated": true
+    },
+    {
+      "id": "4143923",
+      "appid": 3098070,
+      "name": "Popcorn Buddy",
+      "description": "The happiest bucket at the concession stand.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3098070/0b8278a726d802604c5266aa14ecc1104bdf5de3.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3098070/1bd8d51e2634de5bd250e37e4f468426b914facd.jpg",
       "animated": true
     },
     {
@@ -390,6 +526,42 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4916380/bd79c347ff3b8ef56ad7f3af6f222a651181b63f.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4916380/c2937e1e23bb4b81940b38f0dba3d37029899af9.jpg",
+      "animated": true
+    },
+    {
+      "id": "4138190",
+      "appid": 3989810,
+      "name": "Rene",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3989810/10faaeaae57652047d2a5832cad5a983e7797644.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3989810/53200d015942fa9ab87c766284251c0cd05f6176.jpg",
+      "animated": true
+    },
+    {
+      "id": "4138172",
+      "appid": 3989810,
+      "name": "Harley",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3989810/1dfbdbd8c30c41cccfb4504e395c4c8d603973e4.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3989810/d4419e065defb55ea70f0f1d03fcc8c7365642ca.jpg",
+      "animated": true
+    },
+    {
+      "id": "4138147",
+      "appid": 3989810,
+      "name": "Onyx",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3989810/a20c8806fbded291e029687bd9ae91c133428c71.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3989810/6fbd6d8459e1da77c9af7062624ea98eca7529d8.jpg",
+      "animated": true
+    },
+    {
+      "id": "4138120",
+      "appid": 3989810,
+      "name": "Leia",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3989810/e10a81749117411689ae6fd7d2d1f64713e37d4c.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3989810/e932920a1946610593946bf516d13538cd9fe2fa.jpg",
       "animated": true
     },
     {
@@ -5688,33 +5860,6 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3527290/71da9b47907f2bee818a732ab576a82af4da59cb.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3527290/3f8e68f9d725e777e69376d0b4e9059fcda22132.jpg",
-      "animated": true
-    },
-    {
-      "id": "433777",
-      "appid": 3380950,
-      "name": "Arista",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/dc52e4cc76e2c247a35599af3ea7922ad4645a19.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/dc859f9b73ba98539cf06753cf63800d723c3633.jpg",
-      "animated": true
-    },
-    {
-      "id": "433778",
-      "appid": 3380950,
-      "name": "Moo N. Landine",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/17033f8124bff4d717c05602d9d8cc2047da4bcc.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/6d782fac7145c03bdd0b143ee7d8b77c6cd8af68.jpg",
-      "animated": true
-    },
-    {
-      "id": "433776",
-      "appid": 3380950,
-      "name": "Eury",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/f2fbea959590ca822c83c50cb4c3b4e1c901e026.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/8e99af3de325f7754c0fc05b8bf5deb27abcd338.jpg",
       "animated": true
     },
     {
@@ -30400,33 +30545,6 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1172470/e8bb884860d3e0590b9a0680d3fa61a93be71d78.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1172470/1dd774cc6ad6b8a7371736fa81ecb37dcf0da7d5.jpg",
-      "animated": true
-    },
-    {
-      "id": "101544",
-      "appid": 1172470,
-      "name": "Rampart",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1172470/388f498324bb054d0959b3ea4b13149abc44d963.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1172470/4ea1e311ba6f6418f6bc070029c15976cd374f6f.jpg",
-      "animated": true
-    },
-    {
-      "id": "101543",
-      "appid": 1172470,
-      "name": "Crypto",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1172470/8d7e1d3ca3180df487a54e54a6ec969b981826fb.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1172470/aa387a786bcf47206865d8c1898ace0484a63998.jpg",
-      "animated": true
-    },
-    {
-      "id": "101541",
-      "appid": 1172470,
-      "name": "Octane",
-      "point_cost": 3000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1172470/b43ce607fb63b8712522675f2315b0701bbc7db9.gif",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1172470/8bbf23233a9aaeba6ca805d82d8ba346293886bd.jpg",
       "animated": true
     }
   ]
