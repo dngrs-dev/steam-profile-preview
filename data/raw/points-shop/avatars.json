@@ -2,15 +2,105 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3294,
-    "saved_count": 3294,
+    "total_count": 3306,
+    "saved_count": 3306,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-05T12:15:50.956617+00:00",
-    "next_cursor": "AoJwl+z66JwDVOLgAQ=="
+    "updated_at": "2026-12-07T13:51:28.318788+00:00",
+    "next_cursor": "AoJ49Or48ZwDXMTgAQ=="
   },
   "data": [
+    {
+      "id": "4148219",
+      "appid": 4103530,
+      "name": "Asexual",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/41e62943c53dfacee40c63c51fa7152f0a0a9852.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/b63e57d62690e1442f97ab2fe7eb3ddf4107f64e.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148218",
+      "appid": 4103530,
+      "name": "MLM",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/2c000f08428fe0529e2969f115f55da5b25a768d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/dfed133acd26ad824a838efe66b6690f56ce3e00.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148217",
+      "appid": 4103530,
+      "name": "Flame",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/2ebee7ab562915a0d66373a2a140ffac551df715.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/19c6dc8fe140cce62fadd2849f1212ecacf4267a.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148216",
+      "appid": 4103530,
+      "name": "Heart Bi",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/e673f3a4a3fb6481b046b322d5e5ee85608744e9.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/e8dfc8f59e6f16c2756d6eee63ef5ec794ca2966.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148215",
+      "appid": 4103530,
+      "name": "Heart LGBT",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/6ca2e72d40511327d0d45428bd7360a1fe9357e8.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/c719c08bca0c2986da672abed8af4601ef9c2508.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148214",
+      "appid": 4103530,
+      "name": "Heart Trans",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/d6faec2e0650f3e3084e037740c9e69f3cd9f55d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/e3adb7d448310ba7ffd6c80c7beae8daf6cc4623.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148213",
+      "appid": 4103530,
+      "name": "Jake",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/3fcb72699b79778ca6fff37615d1bb1a50a91b1e.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/ee149959d9d982d1f7644ef00d4ead72846a01ae.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148212",
+      "appid": 4103530,
+      "name": "Michael",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/282e226de49b515968e003c16d7b07818b1fe922.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/68a96267659295df37ad9d127c249e84738e6bed.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148211",
+      "appid": 4103530,
+      "name": "Sam",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/61489ad1fdf977c952d201ed6fe20953ad9b893d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/c95b38595426b7af247de98e82e6ea9d1f92f666.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148200",
+      "appid": 4103530,
+      "name": "Darius",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/3ed9d513cd976e6f05dc50f3145ad0341f7bf975.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/82ec340615cb7c23b5282041efe08f0228e01f6a.jpg",
+      "animated": true
+    },
     {
       "id": "433778",
       "appid": 3380950,
@@ -162,6 +252,24 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/fb00e2a115658eb0101d8ce5505cea96cecefdf0.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1177980/69eef80847869ed9ea1f97eaf595f9e665835c3e.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148359",
+      "appid": 4984870,
+      "name": "Lounging with Selkie",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4984870/f853930f2c36bbb9b35f1232b2dd15eb59d83fa0.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4984870/a1ebe2cdd1c26f60fac611cb4d133e2b237b2e9d.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148358",
+      "appid": 4984870,
+      "name": "Rebuilt by Selkie",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4984870/be47e99e5605db2b2280cb27b847f80a361e0fc2.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4984870/04fb8a619f70a679643f913235bd03d5de0b30bc.jpg",
       "animated": true
     },
     {

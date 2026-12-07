@@ -2,15 +2,132 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2196,
-    "saved_count": 2196,
+    "total_count": 2205,
+    "saved_count": 2205,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-11-16T11:45:30.111515+00:00",
-    "next_cursor": "AoJwv5uG4JoDWv/SAQ=="
+    "updated_at": "2026-12-07T13:51:28.560499+00:00",
+    "next_cursor": "AoJ4qJvq/poDV/3TAQ=="
   },
   "data": [
+    {
+      "id": "4148209",
+      "appid": 4103530,
+      "name": "Bi 2",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/63b762643804715a3a68d1cb53f78f4e103ebce6.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/eaa50bc195b6e98bb1d579e282d78d6b83f9ce96.png",
+      "animated": true
+    },
+    {
+      "id": "4148207",
+      "appid": 4103530,
+      "name": "Trans 2",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/8f93112b92a2517b495d59c901c2e875039acf98.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/b07c1bc5582de6c55e537463010660ea77e70537.png",
+      "animated": true
+    },
+    {
+      "id": "4148206",
+      "appid": 4103530,
+      "name": "LGBT 2",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/7a653224026235f522abcc79501df2fa9a46ff01.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/311a3793402bd60aa5e087156d1bb1d58f0083c1.png",
+      "animated": true
+    },
+    {
+      "id": "4148208",
+      "appid": 4103530,
+      "name": "Bear 2",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/7320ec42e3516640f24023ee660beeb076794e79.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/1ea87db0799185641fa3d32fa8a333320e89a447.png",
+      "animated": true
+    },
+    {
+      "id": "4148205",
+      "appid": 4103530,
+      "name": "Flame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/e8226c901b50b49c924a8d6c5ce5f88efff66bd6.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/a49a8da6eb5909abf746bc5137126a203a7b575d.png",
+      "animated": true
+    },
+    {
+      "id": "4148204",
+      "appid": 4103530,
+      "name": "MLM",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/4547d24347cd5f35da822b10efda021785143b54.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/f94e6a83218f2ab8c2e2159ff14a1abb441b4baf.png",
+      "animated": true
+    },
+    {
+      "id": "4148203",
+      "appid": 4103530,
+      "name": "Bi",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/039c1a851514aab3b40e203d7f5954ecb51efc62.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/369fb058d1c32e32c9960f48089d00c11428ef68.png",
+      "animated": true
+    },
+    {
+      "id": "4148202",
+      "appid": 4103530,
+      "name": "Trans",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/ff0be937f4d8a5dec9040cd8c2b038a41b99e49c.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/cc9ba9bab57e246694e60d4b37748de8545f6e18.png",
+      "animated": true
+    },
+    {
+      "id": "4148201",
+      "appid": 4103530,
+      "name": "LGBT",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/77ad33d3b1b90bf39caa5a16526d61c69a76f671.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/bc03c6788e82751f1dba7930af37abed927f61aa.png",
+      "animated": true
+    },
+    {
+      "id": "4148199",
+      "appid": 4103530,
+      "name": "Bear",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/ec4d8ff52fd6835a668c6bc287aaadd4e3309cd7.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/005bad06eb8f571b5744fe088326ef58d169bc87.png",
+      "animated": true
+    },
+    {
+      "id": "4136264",
+      "appid": 3107530,
+      "name": "Sense Sparkle Frame (Danchi Days)",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3107530/c4e2e13715a51d20e4ecf1cd9a754bb31de6417d.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3107530/263be9cae49d2ed389db7c55a0829d55a89035b9.png",
+      "animated": true
+    },
+    {
+      "id": "4119108",
+      "appid": 4197900,
+      "name": "Collectible Card",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197900/bf262c07b939ea73a4849f5dba2372e7907a0ff5.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197900/f429e22d3322f5e5a60a27a8fff48ecbe449179d.png",
+      "animated": true
+    },
+    {
+      "id": "4136022",
+      "appid": 4508340,
+      "name": "Elyms - Avatar Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/5b9186a25c36af1dd43c6a0537d1b5fbc19eb037.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/b1d79375e5adc4bcd0449dcf91ea141ce2ad6151.png",
+      "animated": true
+    },
     {
       "id": "4112199",
       "appid": 5309590,
@@ -19,6 +136,24 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/5bf3baa7b7998c5a146313f7df5563c3634b6695.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5309590/2965803432d60bfbd9aa7ab7f2d1a4fb2f989dea.png",
+      "animated": true
+    },
+    {
+      "id": "4118479",
+      "appid": 5329820,
+      "name": "Rope & Palms",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5329820/05c53386a2e6ffe2b1bf5e979f3768a149a19b57.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5329820/e97d18980669f0b7d2508bcb4277137a96fb0634.png",
+      "animated": true
+    },
+    {
+      "id": "4143824",
+      "appid": 4190600,
+      "name": "骄兵必败头像框",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4190600/da35404b5fe3b8c8fbc4dd06ddfccfdee9c3ea70.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4190600/1fb05d92f4e6698c8ca6d19189ce936b751f6eba.png",
       "animated": true
     },
     {
@@ -112,6 +247,55 @@
       "animated": true
     },
     {
+      "id": "4138229",
+      "appid": 3661790,
+      "name": "Endings",
+      "description": "The endings from Island Off Outer Darkness.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3661790/c767d8b603a79e1cded57cbac4e1f8f3aaf7d6a4.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3661790/e679c70f3e0ee61a73ea2f815bdcf21fe6db1fb0.png",
+      "animated": true
+    },
+    {
+      "id": "4138217",
+      "appid": 3661790,
+      "name": "Fish Wiggle",
+      "description": "Some wiggling fish from Island Off Outer Darkness.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3661790/10eb4c54dcb27680f4bc2a465c9da321b669da1d.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3661790/219b62e0b80af2002b41c1ad08b40e8c3c056b6b.png",
+      "animated": true
+    },
+    {
+      "id": "4143817",
+      "appid": 4190600,
+      "name": "自刎归天头像框",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4190600/a7ad7dbee24602d5cfe921fd787eb7ffd935f400.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4190600/803a36225d8e0d657a0ba785531fdd310e8e874b.png",
+      "animated": true
+    },
+    {
+      "id": "4138169",
+      "appid": 2068280,
+      "name": "Yggdrasil Frame",
+      "description": "A really cool and chill Yggdra frame!",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2068280/a79566d8c49626bdf26ea1e6c6e6a86bbdc0c8cf.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2068280/01451f7e4726c493de93e77577d0db91b3ac1e3a.png",
+      "animated": true
+    },
+    {
+      "id": "4138156",
+      "appid": 2068280,
+      "name": "Gnoki Frame",
+      "description": "A cool Gnoki frame to make you profile more Nordic Ashes like!",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2068280/919d25b2f275ae2fb29ca9c9f3d64540c5854427.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2068280/3fa13834b494b71345fbc6135184c91db2f3c49d.png",
+      "animated": true
+    },
+    {
       "id": "4117002",
       "appid": 3202030,
       "name": "落寒鸦",
@@ -163,6 +347,54 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/0dd0ea6320eff93a53f6b4a7533c1df746d932c7.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/93cf7e99bbb45fba2b4714043f20c200c09339f9.png",
+      "animated": true
+    },
+    {
+      "id": "4143908",
+      "appid": 3098070,
+      "name": "Popcorn Overflow",
+      "description": "One bucket was never going to be enough.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3098070/66d068454ae897f61786c7e31c80e3c24b790171.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3098070/be7c88798e5c7e89b29cca79f47b0da428848964.png",
+      "animated": true
+    },
+    {
+      "id": "4143890",
+      "appid": 3098070,
+      "name": "Curtain Call",
+      "description": "The curtains part for the main feature.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3098070/2e92f0d69a9aa2b4148bd7458b1cd41e8876455d.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3098070/1d237330ac2931844cb20b77fa1679ac02d79c94.png",
+      "animated": true
+    },
+    {
+      "id": "4143881",
+      "appid": 3098070,
+      "name": "Film Reel",
+      "description": "Your profile, now playing.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3098070/a24cd92427db0fe0078f28a44374e7b445ac7b7f.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3098070/64a4591432866840ddb3a1db810a2926377e4b07.png",
+      "animated": true
+    },
+    {
+      "id": "4138214",
+      "appid": 3989810,
+      "name": "Onyx",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3989810/ee27fb6cada6444b908a36b024d4cf085b5a2688.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3989810/1f65410f5724cdd7f2eccab2d8a442d33c2d8b45.png",
+      "animated": true
+    },
+    {
+      "id": "4138206",
+      "appid": 3989810,
+      "name": "Dancing cats",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3989810/81b5953a6a8a575e36ccf59ec5782ce7bd31e7ba.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3989810/69594079ff010f3ab5d2905dc839f122f8d86301.png",
       "animated": true
     },
     {
@@ -20098,145 +20330,6 @@
       "description": "You have Teiagre Castle, looking good!",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/503830/6efa47b5601d4705d47b3a9b629b8f59072da376.png"
-    },
-    {
-      "id": "102635",
-      "appid": 503830,
-      "name": "King Greather Frame",
-      "description": "Very Nice! King Greather!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/503830/f11982f49fc45890633921760df30d5aadee4ec4.png"
-    },
-    {
-      "id": "102636",
-      "appid": 503830,
-      "name": "Greather Sword Frame",
-      "description": "You have the sword Greather used, very nice.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/503830/f7bed8b74bed265a43b616158c5ac591701a4385.png"
-    },
-    {
-      "id": "102637",
-      "appid": 503830,
-      "name": "Captured Greather Frame",
-      "description": "Well, it looks like you got captured Greather. Better luck next time!",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/503830/420efee31f0b0a3fe39cb7409dbe9c3a3e0a0e3a.png"
-    },
-    {
-      "id": "103350",
-      "appid": 465200,
-      "name": "Comic Frame",
-      "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/465200/e89b3a70625c980c3d68869f5cdb1da9baa447f8.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/465200/3122c82f3669180feb43ae836127a856dfd7f25d.png",
-      "animated": true
-    },
-    {
-      "id": "102633",
-      "appid": 713380,
-      "name": "The Glowing Crown",
-      "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/713380/fce51c0a660979a0a78f24d4c231e96921aa9473.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/713380/f755e6c2cdf511eefb187d0789bdf0f24c648384.png",
-      "animated": true
-    },
-    {
-      "id": "103399",
-      "appid": 457140,
-      "name": "Wires",
-      "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/457140/08e67b11ba810aecf3250de7ee2193fa3bb153b3.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/457140/070ea24abaf73b4ad30de353574869ce928efd5b.png",
-      "animated": true
-    },
-    {
-      "id": "103398",
-      "appid": 457140,
-      "name": "Pipes",
-      "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/457140/23993b6666a8721ede7e8a809d1652777008a17c.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/457140/2311aff39a1a7111d07eea927ebde91a438e471b.png",
-      "animated": true
-    },
-    {
-      "id": "103396",
-      "appid": 457140,
-      "name": "Machine",
-      "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/457140/be6fedcf83ec8000ce69c29104622efc2bb02c9c.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/457140/23142a6d80f5218f1700de70fac30da353c62d45.png",
-      "animated": true
-    },
-    {
-      "id": "104005",
-      "appid": 651670,
-      "name": "Star Renegades: Neon",
-      "description": "Treat your avatar to a captivating neon frame which is sure to impress.",
-      "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/651670/f0dfecb7ea3b6b17b0bdcf545ba1f1fe7b77fdab.apng",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/651670/ec2c42f96d87163b3031d7fd553e2d194d276fcd.png",
-      "animated": true
-    },
-    {
-      "id": "107151",
-      "appid": 603010,
-      "name": "Maze",
-      "description": "Endless.",
-      "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/603010/15c0c1f1e1ceda548121f0663dfa0032c4f0c299.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/603010/84aafeea7cfa87f552e48233de843fe1ad5b9f1b.png",
-      "animated": true
-    },
-    {
-      "id": "102214",
-      "appid": 1465660,
-      "name": "Orange Leaves",
-      "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1465660/bd04ee3a8e6c35c39f8670c034a5ea7fd15ca3f1.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1465660/2def078bb9d550e4496e9b8ac1f7bca3d4b1ad99.png",
-      "animated": true
-    },
-    {
-      "id": "102213",
-      "appid": 1465660,
-      "name": "Yellow Leaves",
-      "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1465660/6b6bec4134f4b0419920b3ae6e344c214ad1c191.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1465660/a3e95ba0f0c7a69afe77c4f0be7611fa53423c22.png",
-      "animated": true
-    },
-    {
-      "id": "101687",
-      "appid": 1461450,
-      "name": "Steam Halloween 2020",
-      "description": "by Claire Hummel",
-      "point_cost": 2000,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1461450/61416d5e71b85a99bfd10239f7513c26c3a79871.png",
-      "animated": true
-    },
-    {
-      "id": "101270",
-      "appid": 1442870,
-      "name": "SEGA 60th Anniversary Frame",
-      "point_cost": 2000,
-      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1442870/53e6b33ff221c4243c85397eb53ed4d33d940166.png",
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1442870/722e24aa17dbdcffe10f14ede941d851314dfd37.png",
-      "animated": true
-    },
-    {
-      "id": "101089",
-      "appid": 728880,
-      "name": "Overcooked Moon Harvest",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/728880/48846c7c1a0e0255db5bcdf665ebfb1ccc11a103.png"
-    },
-    {
-      "id": "101039",
-      "appid": 1222730,
-      "name": "TIE Fighter",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1222730/60f3c07a521a0a67ffa694b2e842861a348cfe21.png"
     }
   ]
 }
