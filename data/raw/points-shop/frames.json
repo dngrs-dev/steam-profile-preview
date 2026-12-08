@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2205,
-    "saved_count": 2205,
+    "total_count": 2209,
+    "saved_count": 2209,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-07T13:51:28.560499+00:00",
-    "next_cursor": "AoJ4qJvq/poDV/3TAQ=="
+    "updated_at": "2026-12-08T14:40:43.493864+00:00",
+    "next_cursor": "AoJwt+6egpsDUbHUAQ=="
   },
   "data": [
     {
@@ -99,6 +99,42 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/ec4d8ff52fd6835a668c6bc287aaadd4e3309cd7.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/005bad06eb8f571b5744fe088326ef58d169bc87.png",
+      "animated": true
+    },
+    {
+      "id": "4148843",
+      "appid": 3734220,
+      "name": "Corruption",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/cef687cc078a9124b2c386072e0eafe3dbfab4ae.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/ac6ac1221debd5a04aeffb712883a2479a3dba04.png",
+      "animated": true
+    },
+    {
+      "id": "4148846",
+      "appid": 3734220,
+      "name": "Train",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/d204ff35c6dd96aaeb02001991332b83b8f443ed.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/da251510516ccdec2519a0ff66f8d7666efe9d31.png",
+      "animated": true
+    },
+    {
+      "id": "4148845",
+      "appid": 3734220,
+      "name": "Burning",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/e1dd7a144da800f9c79c09d38cedf4c4a9995695.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/1c480598a45a3b12e6685375b99a4fc085a6bc2f.png",
+      "animated": true
+    },
+    {
+      "id": "4148844",
+      "appid": 3734220,
+      "name": "Revolvers",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/a476199a6cb15572db4e5bcdf323c70e1ab1be2c.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/c9c98d833233e381a4aea0a711bd60df7abce69a.png",
       "animated": true
     },
     {

@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1361,
-    "saved_count": 1361,
+    "total_count": 1363,
+    "saved_count": 1363,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-07T13:51:29.077288+00:00",
-    "next_cursor": "AoJw7Y/X1ZMDUs2qAQ=="
+    "updated_at": "2026-12-08T14:40:43.852564+00:00",
+    "next_cursor": "AoJ4qaXs1ZMDXbKqAQ=="
   },
   "data": [
     {
@@ -120,6 +120,26 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1272160/96149ead4d1b609d949777304a4198e30d2bb879.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1272160/e80963d60ccdc137f1ac48d2cf1f6804bc374fba.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1272160/152acf27d4f661e1c5d5e44319ef1e225a6194a0.mp4",
+      "animated": true
+    },
+    {
+      "id": "4148856",
+      "appid": 3734220,
+      "name": "Swarm",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/fb25e406db303d17df8bad105c2174614c3b514b.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/ebde84ff46bcab2cbf8c36ce2e8e2cf61a7ac77e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/c0ad7ee19b408eb08a3df33d0f90de3918d7de5b.mp4",
+      "animated": true
+    },
+    {
+      "id": "4148857",
+      "appid": 3734220,
+      "name": "Old Church",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/2cec8384a1f3ce9b441f5202fe2073cfab15ecf4.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/48a7d6ee92badef6212cebc23ee856b06240bf63.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/05ba692fd4260d005f48d8ff477b24c854574f62.mp4",
       "animated": true
     },
     {

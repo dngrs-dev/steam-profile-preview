@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3306,
-    "saved_count": 3306,
+    "total_count": 3313,
+    "saved_count": 3313,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-07T13:51:28.318788+00:00",
-    "next_cursor": "AoJ49Or48ZwDXMTgAQ=="
+    "updated_at": "2026-12-08T14:40:43.039283+00:00",
+    "next_cursor": "AoJ49pD68ZwDU8XgAQ=="
   },
   "data": [
     {
@@ -99,6 +99,69 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/3ed9d513cd976e6f05dc50f3145ad0341f7bf975.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/82ec340615cb7c23b5282041efe08f0228e01f6a.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148847",
+      "appid": 3734220,
+      "name": "Gunslinger",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/3299b6d02f98caa01795029c82531dd1eed62e9b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/e182e95fd75d8dc21195f1bc53172686c1b6a88d.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148855",
+      "appid": 3734220,
+      "name": "Warrior",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/b0eb2673291bdc59ef0617a935f4d98478ba3946.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/8893755c46602e50a26ec1c377e3cbb36b66a58f.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148854",
+      "appid": 3734220,
+      "name": "Sheriff",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/66aeee6e87d76d9640770951e62a5daeeaec7689.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/77504df65d2209797d5a7d262c28e5563b075fbf.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148851",
+      "appid": 3734220,
+      "name": "Reverend",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/052b8746147c5c0ba19c41817c3bef77c6890ca2.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/406bc98a6addc012f2bc85a787c66040be188152.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148850",
+      "appid": 3734220,
+      "name": "Hunter",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/5b2863247ef9da20642b3e2265cd36c5b48d16d9.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/0f3972e43b8e110d7fce7f9cb599b83b1b3da296.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148849",
+      "appid": 3734220,
+      "name": "Deadeye",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/da8a6e651a9c1eb82b5df657560bd8dcc0b6f1d3.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/b1544e54174e2b4613070c9983421262fc76415a.jpg",
+      "animated": true
+    },
+    {
+      "id": "4148848",
+      "appid": 3734220,
+      "name": "Bokor",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/bac8a5c178702c7bd775b28bdbc4631da9fe879b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/0e7de75695897da4504f3245b946ad430ed8f22f.jpg",
       "animated": true
     },
     {
