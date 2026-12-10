@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3313,
-    "saved_count": 3313,
+    "total_count": 3322,
+    "saved_count": 3322,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-08T14:40:43.039283+00:00",
-    "next_cursor": "AoJ49pD68ZwDU8XgAQ=="
+    "updated_at": "2026-12-10T18:34:48.838297+00:00",
+    "next_cursor": "AoJ45KLDgp0DUKS+BQ=="
   },
   "data": [
     {
@@ -273,6 +273,42 @@
       "animated": true
     },
     {
+      "id": "4150664",
+      "appid": 4047530,
+      "name": "Tyra",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4047530/82cf505db42a88e0beaae30b37c54a1942960599.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4047530/14bc464acd986791ed1f1af92174b113dfbf9ec8.jpg",
+      "animated": true
+    },
+    {
+      "id": "4150663",
+      "appid": 4047530,
+      "name": "Izelle",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4047530/84c574e34381c0e196a581f7027f63b778388dbd.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4047530/248a5046c186d961ebfbb57fbfa9fa37e3e78c72.jpg",
+      "animated": true
+    },
+    {
+      "id": "4150662",
+      "appid": 4047530,
+      "name": "Tristan",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4047530/248323cc926061024271374ca549d12c63470537.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4047530/c4369a8b42db5b6c7f5d980b4fa91f2e18e21e8a.jpg",
+      "animated": true
+    },
+    {
+      "id": "4150661",
+      "appid": 4047530,
+      "name": "Pog",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4047530/ed136d5e5ea09c23532f72718e5c88cf445a6f67.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4047530/db95b3883d2953926d77f0b0c7b701f06a28db3e.jpg",
+      "animated": true
+    },
+    {
       "id": "4135928",
       "appid": 1177980,
       "name": "Kitty Hat Sunflower Avatar",
@@ -524,6 +560,51 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/109984d943513db5d8af1c26dde040dd0f101d4d.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3202030/42365b9c6b48337adeb337f0f163635bc0c9bb07.jpg",
+      "animated": true
+    },
+    {
+      "id": "4150631",
+      "appid": 3616780,
+      "name": "Shiro",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3616780/36772f09ee9b77ef9e4b9544a3087364d13af8ea.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3616780/7a99b87f3617861bb5c570f12a2661de10716980.jpg",
+      "animated": true
+    },
+    {
+      "id": "4150634",
+      "appid": 3616780,
+      "name": "Rick",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3616780/7bc11b9443d51fd4d32ff9c344274f749a8491a8.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3616780/ef3d81757790e5364247760903f15d1ead7ddf12.jpg",
+      "animated": true
+    },
+    {
+      "id": "4150633",
+      "appid": 3616780,
+      "name": "Karen",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3616780/e572a8780be6a7179ebb31ddb5ddded47d489f21.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3616780/0267ed25efdf8dc88ba0eceee7f98a3fb98f3465.jpg",
+      "animated": true
+    },
+    {
+      "id": "4150630",
+      "appid": 3616780,
+      "name": "Hiro",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3616780/bae269b9306223a4da897638c179c2e6a3f876ea.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3616780/0b76cea96a1e5f4ed272581444a4015a40fb1df0.jpg",
+      "animated": true
+    },
+    {
+      "id": "4150632",
+      "appid": 3616780,
+      "name": "Erik",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3616780/cad361f5b6009950b6a84fcf06e65472a0e02b54.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3616780/4588245725ed8178a21960b2f2bd1dc80e6331d5.jpg",
       "animated": true
     },
     {
