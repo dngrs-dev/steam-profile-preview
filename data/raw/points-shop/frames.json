@@ -2,15 +2,33 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2209,
-    "saved_count": 2209,
+    "total_count": 2213,
+    "saved_count": 2213,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-08T14:40:43.493864+00:00",
-    "next_cursor": "AoJwt+6egpsDUbHUAQ=="
+    "updated_at": "2026-12-11T19:51:40.182011+00:00",
+    "next_cursor": "AoJ4jvuzgpsDX4PUAQ=="
   },
   "data": [
+    {
+      "id": "4151341",
+      "appid": 519860,
+      "name": "Sickles",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/67bab4f6c930542fe2c6ae2f8be8af510c0839fb.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/58263f6b03ca43e0c666d1e307ed6bd43d6f1c0f.png",
+      "animated": true
+    },
+    {
+      "id": "4151208",
+      "appid": 3038580,
+      "name": "Neon Canvas",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3038580/ce4a6bfbd0776a41015f3769565ee6bfedd6c4b9.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3038580/f762f7d0e69667895e814a31b952a6c6a3badbb1.png",
+      "animated": true
+    },
     {
       "id": "4148209",
       "appid": 4103530,
@@ -153,6 +171,24 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197900/bf262c07b939ea73a4849f5dba2372e7907a0ff5.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197900/f429e22d3322f5e5a60a27a8fff48ecbe449179d.png",
+      "animated": true
+    },
+    {
+      "id": "4151207",
+      "appid": 3038580,
+      "name": "Fresh Paint",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3038580/7f5b243cc20b2af2b08bc8955be943763f1f2aac.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3038580/b031543b016367d523d099d2311b9d8d4f9a2a87.png",
+      "animated": true
+    },
+    {
+      "id": "4151206",
+      "appid": 3038580,
+      "name": "Gilded Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3038580/60b6ee09519cc14bf2bb97de90bb23572bf82055.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3038580/b70461e8e6ce220ca4f1394c8f945913be4c170f.png",
       "animated": true
     },
     {

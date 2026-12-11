@@ -2,15 +2,69 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3322,
-    "saved_count": 3322,
+    "total_count": 3328,
+    "saved_count": 3328,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-10T18:34:48.838297+00:00",
-    "next_cursor": "AoJ45KLDgp0DUKS+BQ=="
+    "updated_at": "2026-12-11T19:51:39.655546+00:00",
+    "next_cursor": "AoJ4pPmajZ0DXP/SDw=="
   },
   "data": [
+    {
+      "id": "4151340",
+      "appid": 519860,
+      "name": "Wendigo",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/28f051fd1bdce251ae42a2bad47d4eef68a7d4c0.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/371b9bbe65775bef87b2b4d6342fe8afcbe48202.jpg",
+      "animated": true
+    },
+    {
+      "id": "4151339",
+      "appid": 519860,
+      "name": "Leatherneck",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/411dba0171d9730bee7d44c1c06d328b618b1332.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/8aa235a94a627e063ed6ed0ba51f95b727626bc6.jpg",
+      "animated": true
+    },
+    {
+      "id": "4151338",
+      "appid": 519860,
+      "name": "Dusk Dude",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/3246e7442d663c6f16c10d9757ad01a6cdbbae33.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/f54979e2b735ff50026c65612f7513cb3476aa2b.jpg",
+      "animated": true
+    },
+    {
+      "id": "4151337",
+      "appid": 519860,
+      "name": "Jakob",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/b77c777ef879dc11bae8fbfa479d2fe12a5c87bb.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/7b99bba4032d1d3b7399d48d4670646711c6a5b9.jpg",
+      "animated": true
+    },
+    {
+      "id": "4151336",
+      "appid": 519860,
+      "name": "The Horror",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/f982797b442cdc74edec643e6c66145839b6483b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/8046d83acb680541b3029cd4cbd98bd776bcac7a.jpg",
+      "animated": true
+    },
+    {
+      "id": "4151335",
+      "appid": 519860,
+      "name": "Big John",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/c4c08790c13c91f44d66485cec691cc625ae9d02.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/1909cecf0170fe5a4e1ae98cd87f3d0655a97fea.jpg",
+      "animated": true
+    },
     {
       "id": "4148219",
       "appid": 4103530,
