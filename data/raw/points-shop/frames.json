@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2213,
-    "saved_count": 2213,
+    "total_count": 2214,
+    "saved_count": 2214,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-11T19:51:40.182011+00:00",
-    "next_cursor": "AoJ4jvuzgpsDX4PUAQ=="
+    "updated_at": "2026-12-12T18:34:05.882522+00:00",
+    "next_cursor": "AoJwp4D5g5sDWYzgAQ=="
   },
   "data": [
     {
@@ -18,6 +18,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/67bab4f6c930542fe2c6ae2f8be8af510c0839fb.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/58263f6b03ca43e0c666d1e307ed6bd43d6f1c0f.png",
+      "animated": true
+    },
+    {
+      "id": "4152268",
+      "appid": 4697950,
+      "name": "Fire-And-Water",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4697950/f70429fc44cd286fbebb20710ec26928adbef31f.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4697950/d886273985e61c73d0045cb73937113e7ba9e603.png",
       "animated": true
     },
     {
