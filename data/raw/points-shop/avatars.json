@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3328,
-    "saved_count": 3328,
+    "total_count": 3335,
+    "saved_count": 3335,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-11T19:51:39.655546+00:00",
-    "next_cursor": "AoJ4pPmajZ0DXP/SDw=="
+    "updated_at": "2026-12-14T19:41:35.233000+00:00",
+    "next_cursor": "AoJw3/Xukp0DVqfFAg=="
   },
   "data": [
     {
@@ -243,6 +243,24 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/f2fbea959590ca822c83c50cb4c3b4e1c901e026.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/8e99af3de325f7754c0fc05b8bf5deb27abcd338.jpg",
+      "animated": true
+    },
+    {
+      "id": "4153427",
+      "appid": 3201730,
+      "name": "Gamer",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/1fe1c2e4eb4f35dbffc78aae32bab9ebfea81d27.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/88505b99bc1b6067a0d4e36ef34119b12703d741.jpg",
+      "animated": true
+    },
+    {
+      "id": "4153426",
+      "appid": 3201730,
+      "name": "Cool Glasses",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/58466ffc344baa33fba619bb38bcaa644ddf6730.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/e876824576c9f82ee4901e0f7072ce8748a3e315.jpg",
       "animated": true
     },
     {
@@ -1459,6 +1477,51 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/37709a33820f4c64a5b279e075b8b68ef422837e.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3421740/8875a96de951bb3d83544f87d1796f2313d80c96.jpg",
+      "animated": true
+    },
+    {
+      "id": "4153414",
+      "appid": 3201730,
+      "name": "Tea Time",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/0ab6b47326c0895d6c1803e0aa16726ae5b90460.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/670875846a443356b6e9c159ac53b62cfa1b30b6.jpg",
+      "animated": true
+    },
+    {
+      "id": "4153413",
+      "appid": 3201730,
+      "name": "Pizza Coven",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/98261aac1b91f1a29e3b065e5d9fa7c10b20aa65.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/ac4bccaf2a061b39644258f55b7cfb4bbc59c22c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4153412",
+      "appid": 3201730,
+      "name": "Fragile Reptile",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/94b503208bf5b86175486eef88ac9970eefb9273.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/9f139497d205a5bb243acbb81ea192c56495b45c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4153411",
+      "appid": 3201730,
+      "name": "Bread",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/9c056f3e702e8b74f808dbd54984c0b41bc2ae6c.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/1f36cb1aba1e289c90655a4ffdf71b5b82260f2d.jpg",
+      "animated": true
+    },
+    {
+      "id": "4153410",
+      "appid": 3201730,
+      "name": "Eternal Flame",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/98a9838a748ac6cb4f703b5a13aa0ded3c940f5f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/f61c39b0e0254c124b93204a09e763af9335c29d.jpg",
       "animated": true
     },
     {
