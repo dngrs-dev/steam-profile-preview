@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3335,
-    "saved_count": 3335,
+    "total_count": 3342,
+    "saved_count": 3342,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-14T19:41:35.233000+00:00",
-    "next_cursor": "AoJw3/Xukp0DVqfFAg=="
+    "updated_at": "2026-12-16T14:37:03.018267+00:00",
+    "next_cursor": "AoJ4mcmOoJ0DVI7FAg=="
   },
   "data": [
     {
@@ -153,6 +153,24 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/3ed9d513cd976e6f05dc50f3145ad0341f7bf975.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/82ec340615cb7c23b5282041efe08f0228e01f6a.jpg",
+      "animated": true
+    },
+    {
+      "id": "4155683",
+      "appid": 4732690,
+      "name": "Endministrator (M)",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/1cbec0d6a6e62192d6b3908374ba4b67dde0e00e.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/9a94649b643d57958bd45ec365287393af9fc4e4.jpg",
+      "animated": true
+    },
+    {
+      "id": "4155684",
+      "appid": 4732690,
+      "name": "Endministrator (F)",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/fa37bc5acc22d9688e39c34ea8b3508a528940d8.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/e135e9acf6a64f913cfc377dcefaef42db9615d8.jpg",
       "animated": true
     },
     {
@@ -342,6 +360,51 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197900/3dd160d4c629523f3762f8857a7b8e3c31a5b28b.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197900/6d7bc945ac766d3f5c348b960e097d32c8b88866.jpg",
+      "animated": true
+    },
+    {
+      "id": "4155687",
+      "appid": 4732690,
+      "name": "Chen Qianyu",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/e3a57db6fcaca7543ed1a47684de4f107355245d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/fa93376356efed63ed4172d27b3073f51ffa0cb6.jpg",
+      "animated": true
+    },
+    {
+      "id": "4155689",
+      "appid": 4732690,
+      "name": "Si",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/09019eed6c93d5d2556d78622b9992644e866ca8.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/a7e715c805992fafe1acc8caf850fbfe0c1af777.jpg",
+      "animated": true
+    },
+    {
+      "id": "4155685",
+      "appid": 4732690,
+      "name": "Rossi",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/49f940f634da14bd07e7a6faed9e06df8609e533.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/810b144655ce9ab71db873ae96d7d56df50d7e4e.jpg",
+      "animated": true
+    },
+    {
+      "id": "4155686",
+      "appid": 4732690,
+      "name": "Typhoeus",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/224a547c063d89312428edfc2c92d84012840bcd.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/55fd29363218c469bbdc8dd44c3535eefbbaf5f9.jpg",
+      "animated": true
+    },
+    {
+      "id": "4155688",
+      "appid": 4732690,
+      "name": "Perlica",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/dcb1c7244b1bc6bf987297a75e5cf18c4a918326.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/8a748f73caac39b3d85b871488b232a4b7fd1891.jpg",
       "animated": true
     },
     {

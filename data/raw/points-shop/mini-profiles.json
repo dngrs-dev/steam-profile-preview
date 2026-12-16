@@ -2,13 +2,13 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1363,
-    "saved_count": 1363,
+    "total_count": 1365,
+    "saved_count": 1365,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-08T14:40:43.852564+00:00",
-    "next_cursor": "AoJ4qaXs1ZMDXbKqAQ=="
+    "updated_at": "2026-12-16T14:37:04.309587+00:00",
+    "next_cursor": "AoJ4t77w1ZMDX8yqAQ=="
   },
   "data": [
     {
@@ -109,6 +109,26 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/3f476a025d62cf450432818edf9af4739fefaff1.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/20b9142cd605693320dc15c7cd453a98306f456c.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/365db06a9834b1be900df038245deab2a0786d5e.mp4",
+      "animated": true
+    },
+    {
+      "id": "4155682",
+      "appid": 4732690,
+      "name": "Rossi",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/65b7aa9f4bcf39f9e41f08999a8d7cb6b79a83e7.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/3ffb17a8cfeee2dd3176ed132a8c95e5ae84196c.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/d1436dfb029fb637191bd9dd5ca663d8d4a477da.mp4",
+      "animated": true
+    },
+    {
+      "id": "4155679",
+      "appid": 4732690,
+      "name": "Si",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/45c14a8f1dd46685f44d697c0feb8ff549418ff1.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/d35aad9c2351924b610f721988b22d4f4536db23.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/93319ce2bf0d8b678d43e1c7d682f94a9479021d.mp4",
       "animated": true
     },
     {

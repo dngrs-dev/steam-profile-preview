@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64377,
-    "saved_count": 64377,
+    "total_count": 64380,
+    "saved_count": 64380,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-15T23:28:05.271946+00:00",
-    "next_cursor": "AoJ42tq7r6EDWcjWDw=="
+    "updated_at": "2026-12-16T14:37:02.157029+00:00",
+    "next_cursor": "AoJ4yaq/r6EDVcLUDw=="
   },
   "data": [
     {
@@ -103,6 +103,27 @@
       "description": "Two galaxies, unassimilated",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4665590/dcc2dbae745c7df57a9547f9f20eb5e2b6aee864.jpg"
+    },
+    {
+      "id": "4155681",
+      "appid": 4732690,
+      "name": "Arknights: Endfield",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/6bc0bc50d892e6687a8b0e88c635c2b10905fd0d.jpg"
+    },
+    {
+      "id": "4155697",
+      "appid": 4732690,
+      "name": "Si",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/19aac489d75bcea165d163f57f4e0b08dd45f951.jpg"
+    },
+    {
+      "id": "4155698",
+      "appid": 4732690,
+      "name": "Rossi",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/9bb5d3138f9803594cd7e9f03898b7dd2e6c3152.jpg"
     },
     {
       "id": "4147440",

@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2216,
-    "saved_count": 2216,
+    "total_count": 2217,
+    "saved_count": 2217,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-14T19:41:35.680088+00:00",
-    "next_cursor": "AoJw8ZH5g5sDV4zgAQ=="
+    "updated_at": "2026-12-16T14:37:03.429775+00:00",
+    "next_cursor": "AoJw1pr5g5sDVozgAQ=="
   },
   "data": [
     {
@@ -156,6 +156,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/ec4d8ff52fd6835a668c6bc287aaadd4e3309cd7.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/005bad06eb8f571b5744fe088326ef58d169bc87.png",
+      "animated": true
+    },
+    {
+      "id": "4155690",
+      "appid": 4732690,
+      "name": "Chubby Lung",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/d1552db2578a164d650f04aa473d69917707855e.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/fad0aa4503e2491330c9e7a9443320e7def160a4.png",
       "animated": true
     },
     {
