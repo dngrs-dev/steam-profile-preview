@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64380,
-    "saved_count": 64380,
+    "total_count": 64386,
+    "saved_count": 64386,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-16T14:37:02.157029+00:00",
-    "next_cursor": "AoJ4yaq/r6EDVcLUDw=="
+    "updated_at": "2026-12-17T10:08:27.649054+00:00",
+    "next_cursor": "AoJwl7fjr6EDV7HXDw=="
   },
   "data": [
     {
@@ -194,6 +194,27 @@
       "name": "Gold Pattern",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/0f99b7faa7427e05cd43429629b20b19183e5670.jpg"
+    },
+    {
+      "id": "4156560",
+      "appid": 4017820,
+      "name": "Memory",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4017820/a7a4e48fc34e34a880d06b4add31c49ea56daf57.jpg"
+    },
+    {
+      "id": "4156559",
+      "appid": 4017820,
+      "name": "Day Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4017820/418796720a8bf9b3361400d7d4d7253c59e3d69a.jpg"
+    },
+    {
+      "id": "4156558",
+      "appid": 4017820,
+      "name": "Background Night",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4017820/507838b9a9ba9a5946fcc1c9606a835cc07eca1a.jpg"
     },
     {
       "id": "4152260",
@@ -2885,6 +2906,62 @@
       "description": "Ayase's favorite loop through the park starts at 6 a.m. sharp. The manager tried to keep up with her once and nearly fainted.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1412310/5dee21faaa556f5c3cf0b0329da2f92b1d43113f.jpg"
+    },
+    {
+      "id": "4156366",
+      "appid": 4818880,
+      "name": "Naoya & Kana",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4818880/8590ff709442f65b9fa39a8473641435249f7c31.jpg"
+    },
+    {
+      "id": "4156365",
+      "appid": 4818880,
+      "name": "Naoya & Fridmann",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4818880/bfe40c1e236fe072a9a5d0b902afa8a8479a53f3.jpg"
+    },
+    {
+      "id": "4156364",
+      "appid": 4818880,
+      "name": "Makoto Toritani",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4818880/8ddb0d8cffad15704334b17dce3c2948b521c701.jpg"
+    },
+    {
+      "id": "4156363",
+      "appid": 4818880,
+      "name": "Yumi Kawachino",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4818880/55ffbf54e1a6874a5a5fe4ce2d8708346215a583.jpg"
+    },
+    {
+      "id": "4156362",
+      "appid": 4818880,
+      "name": "Rin Misakura",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4818880/36ef0324f5e4364345b37db607eaa2dad43dee9e.jpg"
+    },
+    {
+      "id": "4156361",
+      "appid": 4818880,
+      "name": "Rina Hikawa",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4818880/99c91117b764e3d978f45a3267b35367a89c45b9.jpg"
+    },
+    {
+      "id": "4156360",
+      "appid": 4818880,
+      "name": "Shizuku Natsume",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4818880/2aadbefe4b092047eb8468a6cdc9813caf70de04.jpg"
+    },
+    {
+      "id": "4156359",
+      "appid": 4818880,
+      "name": "Ai Natsume",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4818880/5a4c85228dd921fd8eae89356a82f79819330f4b.jpg"
     },
     {
       "id": "4137960",
@@ -488423,42 +488500,6 @@
       "description": "The Blade of Ahrah, one of the great swords of Elysium.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/236090/05e772418564ee2713a3a24e7d31daea81cf3145.jpg"
-    },
-    {
-      "id": "2530",
-      "appid": 236090,
-      "name": "The Sorrowing Meadow",
-      "description": "Once a place of tranquility, the Sorrowing Meadow is now controlled by a terrible demonic presence.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/236090/336bbbe63dd9472757ab15968a23b77bf73d19cf.jpg"
-    },
-    {
-      "id": "1280",
-      "appid": 8870,
-      "name": "Lutece Twins",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/8870/36236e1b064b649c2581adc7bba937d9c507c655.jpg"
-    },
-    {
-      "id": "1260",
-      "appid": 8870,
-      "name": "Boys of Silence",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/8870/5cb19cf1e5817b99c4587d668b500febd8f291d1.jpg"
-    },
-    {
-      "id": "1265",
-      "appid": 8870,
-      "name": "Church",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/8870/64fb4ad45a7d2d79fb2d3e275e0775746c32566a.jpg"
-    },
-    {
-      "id": "1251",
-      "appid": 8870,
-      "name": "Vitruvian Songbird",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/8870/bf9b69d17466a9ecfa7c9c95355d6ec1ad2a0efb.jpg"
     }
   ]
 }
