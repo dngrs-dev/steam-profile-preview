@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3342,
-    "saved_count": 3342,
+    "total_count": 3362,
+    "saved_count": 3362,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-16T14:37:03.018267+00:00",
-    "next_cursor": "AoJ4mcmOoJ0DVI7FAg=="
+    "updated_at": "2026-12-18T09:51:42.527733+00:00",
+    "next_cursor": "AoJ4y9XEx50DWbSCBA=="
   },
   "data": [
     {
@@ -63,6 +63,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/c4c08790c13c91f44d66485cec691cc625ae9d02.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/1909cecf0170fe5a4e1ae98cd87f3d0655a97fea.jpg",
+      "animated": true
+    },
+    {
+      "id": "4157603",
+      "appid": 3946810,
+      "name": "Our First Christmas",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/6bda7e469d440cd5001c981a50923f0797d98afd.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/70d84abb8859232f64c3398e97ad04390e351fea.jpg",
       "animated": true
     },
     {
@@ -171,6 +180,51 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/fa37bc5acc22d9688e39c34ea8b3508a528940d8.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/e135e9acf6a64f913cfc377dcefaef42db9615d8.jpg",
+      "animated": true
+    },
+    {
+      "id": "4157505",
+      "appid": 4958460,
+      "name": "Marisa Kirisame",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/1c7b38a25ca24eb1d81ccba4b27df72907dffe99.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/f068406e849c74baf426b67a9f7945bedc85fa5f.jpg",
+      "animated": true
+    },
+    {
+      "id": "4157503",
+      "appid": 4958460,
+      "name": "Sakuya Izayoi",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/989bf66b4b3d229c439e720d8d6fabdfb48c1ac1.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/c295b9b73f5f16dc2d7fbbf21dd98f119c38aa9d.jpg",
+      "animated": true
+    },
+    {
+      "id": "4157493",
+      "appid": 4958460,
+      "name": "Reimu Hakurei",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/7ce2f0f420ee37f7c70353db1778c62db7a31377.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/91e2a8bb190e3bf412414cbe3116c05029cbe5ee.jpg",
+      "animated": true
+    },
+    {
+      "id": "4156751",
+      "appid": 3176850,
+      "name": "Asphodene",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3176850/8c077129c6644b2c71751178f4a42f8271c1ecd5.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3176850/338b324a3f7c320e3a43c22e2381fcc07796dfa4.jpg",
+      "animated": true
+    },
+    {
+      "id": "4156752",
+      "appid": 3176850,
+      "name": "Eridani",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3176850/ccfddff7e7d50e826a9abafd8b1008de41717664.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3176850/ed80aa32c3be899981f75b802ce79837e68d663f.jpg",
       "animated": true
     },
     {
@@ -405,6 +459,42 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/dcb1c7244b1bc6bf987297a75e5cf18c4a918326.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/8a748f73caac39b3d85b871488b232a4b7fd1891.jpg",
+      "animated": true
+    },
+    {
+      "id": "4157183",
+      "appid": 2691470,
+      "name": "lisa investigate Lisa TI",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/6ad1b4426164961dfb39c3fadedd99a2316c5b57.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/499efdbf4e6f23f799b721227702ea4e921cd6f9.jpg",
+      "animated": true
+    },
+    {
+      "id": "4157184",
+      "appid": 2691470,
+      "name": "lisa bride Lisa TI",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/5feac1cc8f91859a5766f4a86fc1068aaff833ae.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/6daa334c9cbd30d7f700609f98dec08b3cfd45b9.jpg",
+      "animated": true
+    },
+    {
+      "id": "4157182",
+      "appid": 2691470,
+      "name": "audrey smile Lisa TI",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/ed1f4b347bace641437ebc16b6575286b279803d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/a38658f1c21de13ded557b663441c223c048a182.jpg",
+      "animated": true
+    },
+    {
+      "id": "4157185",
+      "appid": 2691470,
+      "name": "audrey collar Lisa TI",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/b6731ff87126e57a83b1f4e037c885104e89ed2c.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/55f2ad7183b7ab50797cd03c471bacca1aa1db47.jpg",
       "animated": true
     },
     {
@@ -759,6 +849,56 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2194790/25f3f84b6c0460e572b01f48bfe540e7153b83d5.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2194790/6ac401f5b86080268c704268dadf6134cf717bd6.jpg",
+      "animated": true
+    },
+    {
+      "id": "4156963",
+      "appid": 4092940,
+      "name": "Mr Lucky - Frown",
+      "description": "Half-lidded and unimpressed. Mr Lucky expected better.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/0b0185a08cebf88ba878b1d4f6111ac20e4211de.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/3cbf7211cce97a2aa3abfde435b22a2455e5ff79.jpg",
+      "animated": true
+    },
+    {
+      "id": "4156962",
+      "appid": 4092940,
+      "name": "Mr Lucky - Cry",
+      "description": "Tears streaming down. Mr Lucky’s luck has run out.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/18479ae881316def5e067dbdad51b6be1b077406.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/d2cba28f03c13709e9d1c715c7a0f9adf7137321.jpg",
+      "animated": true
+    },
+    {
+      "id": "4156961",
+      "appid": 4092940,
+      "name": "Mr Lucky - Rage",
+      "description": "Mr Lucky boiling red after a missed shot.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/85e57326548ed0cc685807d5035010c02f97de3b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/a28d03c1e3f5866d7ead9475778f70eda6527849.jpg",
+      "animated": true
+    },
+    {
+      "id": "4156960",
+      "appid": 4092940,
+      "name": "Mr Lucky - Money",
+      "description": "Dollar-sign eyes and a drool. Mr Lucky smells a jackpot.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/653b26cbcd451f1baed7702e10874581ab5741a6.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/6f870a4d57862d96390728e421f1deffd3391747.jpg",
+      "animated": true
+    },
+    {
+      "id": "4156959",
+      "appid": 4092940,
+      "name": "Mr Lucky - Smile",
+      "description": "Mr Lucky beaming. The odds are in your favour.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/6e8544cd8d4819722932d176308167546e49bbb2.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/43d7207b0590c53447d2ae7040caacb3bbb352d2.jpg",
       "animated": true
     },
     {
@@ -1962,6 +2102,51 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/383e67e7e12f5f066a7cf74c7d32b1c200f5c71b.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3375110/2d908e21951cfc9ef6dac60267b00bb1124f7763.jpg",
+      "animated": true
+    },
+    {
+      "id": "4157096",
+      "appid": 3633750,
+      "name": "Dorothy_Avi",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/a98521651f33308f0d6e382a7e9df9530789238e.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/96016b252deec8c403bfbc31e175bd3d12d3bf87.jpg",
+      "animated": true
+    },
+    {
+      "id": "4157092",
+      "appid": 3633750,
+      "name": "Eli_Avi",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/6f0adb9994f8b6b319b8700d4685964f9fb230a8.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/53d232fae3ef69f0e2b5b958e17ad1723e191944.jpg",
+      "animated": true
+    },
+    {
+      "id": "4157094",
+      "appid": 3633750,
+      "name": "Moira_Avi",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/0c9434cccca3ad2f560e027ec9889366df063d0f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/9a030fde3089da1441c6f4d17ba5b6e0686e274c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4157095",
+      "appid": 3633750,
+      "name": "Sabrina_Avi",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/8c58f60557115ac3bf1cc598fda54e859e77d16b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/4fae9ddf0394df5eeaba6a383723c7bb66b30a25.jpg",
+      "animated": true
+    },
+    {
+      "id": "4157093",
+      "appid": 3633750,
+      "name": "Tracy_Avi",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/977f4b5c3f6b25ad75a7cdedaba150723ce7625b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/e2a601e78cc3efc3182d5b34ecabb93e77d8164d.jpg",
       "animated": true
     },
     {

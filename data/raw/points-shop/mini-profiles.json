@@ -2,15 +2,35 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1365,
-    "saved_count": 1365,
+    "total_count": 1380,
+    "saved_count": 1380,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-16T14:37:04.309587+00:00",
-    "next_cursor": "AoJ4t77w1ZMDX8yqAQ=="
+    "updated_at": "2026-12-18T09:51:43.218182+00:00",
+    "next_cursor": "AoJwz8L1/pMDXPWsAQ=="
   },
   "data": [
+    {
+      "id": "4157484",
+      "appid": 4958460,
+      "name": "Marisa Kirisame",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/0e6f1185f421b3474693f4abd3b9312451872823.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/34f42ef3143f04b809e17b67a1aa1b877c873c12.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/f18d43cfd28f814b96a7773ef6c8b916d25e4f38.mp4",
+      "animated": true
+    },
+    {
+      "id": "4157478",
+      "appid": 4958460,
+      "name": "Reimu Hakurei",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/c4bd8c49352ebaeebc3e1281eb981ef20b990832.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/86f5d4fc579294c63279b2277e56c0d3e6e70051.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/b820dc0d831df0324fa562a855ff2396c69d7819.mp4",
+      "animated": true
+    },
     {
       "id": "4148249",
       "appid": 4103530,
@@ -143,6 +163,16 @@
       "animated": true
     },
     {
+      "id": "4156753",
+      "appid": 3176850,
+      "name": "View of the Starfarer's Sea",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3176850/0842f33b5e52c5314347dc2ef79bc552cdfddc1c.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3176850/9523c765b93f8448160e8af73bc7be884aefb35e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3176850/d9f9d4d622f5ac53acfeb607cb12351476ad2c9a.mp4",
+      "animated": true
+    },
+    {
       "id": "4148856",
       "appid": 3734220,
       "name": "Swarm",
@@ -170,6 +200,72 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/d9f29006fd148638939bb1883abaa60f03eabb64.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/6c3d463cf4d0e87eae08d7e878c01ccbedaad106.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4508340/e357073eb4bda731db19db82107574d6a446df76.mp4",
+      "animated": true
+    },
+    {
+      "id": "4156948",
+      "appid": 4092940,
+      "name": "Luckypunk - Boss (Mini)",
+      "description": "The night city goes red alert. Billboards glitch and a holo tower hums above the streets.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/09e2fa536b7b5da5937c5f4d9d27a983e791146c.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/ba3ffd99933d1f532c35f292c4ac6376d574047b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/b3b2fee0cdbe15bd72f4ad2a9bc4c29e49209458.mp4",
+      "animated": true
+    },
+    {
+      "id": "4156947",
+      "appid": 4092940,
+      "name": "Luckywave - Boss (Mini)",
+      "description": "The synth sun burns gold in a blood-red sky as the wireframe mountains ripple and roll.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/b50ce91abf8e5cf1e33fec7c76be1e522ea6c268.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/07b16479315b554c60ac3ced04a5fbb1dc05a48a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/31a4a3cc0ecb4d78cd07e2876b8a642b44b37ad2.mp4",
+      "animated": true
+    },
+    {
+      "id": "4156944",
+      "appid": 4092940,
+      "name": "LuckyOS - Boss (Mini)",
+      "description": "LuckyOS has crashed. A blue error screen fills the sky and error pop-ups keep stacking up over the hills.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/a0d9d2703ba40ed116f11e3acaa17d89a1067608.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/61c70276ec90763033ef72f4c6937f762d546e63.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/7f04f610cbe608b34895aeeb75bed76f29267de6.mp4",
+      "animated": true
+    },
+    {
+      "id": "4156946",
+      "appid": 4092940,
+      "name": "Lucky Strike - Boss (Mini)",
+      "description": "The dusty map at sundown, with crates on fire and smoke rolling into an orange sky.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/6dcf249fedec558f76fef4c13922e2b72ea88076.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/0c5fc3820f38642e3ad477cab377cab7ab24e281.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/4cc14fd664e638255af3b16c8ace80d6a1d7e36e.mp4",
+      "animated": true
+    },
+    {
+      "id": "4156943",
+      "appid": 4092940,
+      "name": "Lucky Hunt - Boss (Mini)",
+      "description": "Night falls on the hunting ground. Stars come out and fireflies drift over the tall grass.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/9a01d83e5fe56250502eeaadfcd2e58f4b532484.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/ec909cc3cb3cc3cd35f557f6218613bf4ce94bcf.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/290aac5db5f43f714f39d78b188f3f1a17842b84.mp4",
+      "animated": true
+    },
+    {
+      "id": "4156945",
+      "appid": 4092940,
+      "name": "House of the Lucky - Boss (Mini)",
+      "description": "The mansion’s boss round. A blood-red moon glows through the round window as a ritual circle crackles to life on the floor.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/d87c41b230c2ca1e65cb6d20ca1c5f14d89ba4ef.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/b0fe03e6307da03bcb3b5183407930898ad4725c.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/7fd0a4f756160f6d5f22bb92da58bce08fceba69.mp4",
       "animated": true
     },
     {
@@ -371,6 +467,17 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/7d85013ba08129c17a1f1d4a5662ed632a4844ac.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/5af99013e2ea55fd1a68b29b6c128796109573a9.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/d32562208ae8fbc5d3a2bd57a47dc994e7e471df.mp4",
+      "animated": true
+    },
+    {
+      "id": "4156949",
+      "appid": 4092940,
+      "name": "Main Menu (Mini)",
+      "description": "Lucky Shot’s main menu: a sea of neon-outlined blocks pulses and ripples under a dotted purple haze.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/a7ffafedd01320d1181e310347f319a5bed16c9e.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/cdcc7b7341f14d439c281b57473eb55d5ad9b0d7.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/f9db6cae9175204a4dd0faef01876de0caff2eda.mp4",
       "animated": true
     },
     {
@@ -885,6 +992,56 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/2c7efd63d81a829dd71d2a01e6212e9acc0dc004.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/cb6b3b1885c734c3400f0f96d51283044bf4cf84.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5176350/d53ffd8723e93883509bebd100ea8957a35a7e6a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4157106",
+      "appid": 3633750,
+      "name": "Dorothy_profile",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/204c5239475159b71866a845c86aa738da21d55e.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/3c5fd51386929a27ecdd527a0ed6f9158d367dc1.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/a09cd230be22a5886ffc3fa16b29a81dd5fc3163.mp4",
+      "animated": true
+    },
+    {
+      "id": "4157105",
+      "appid": 3633750,
+      "name": "Sabrina_profile",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/3a455d89abe6a47b79883abcf048b4483fb13aa5.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/604315a8e1769447ea094b7b68c63387c606b69b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/0fb0078cacd2f120108caaacbb13eeedf0095ddc.mp4",
+      "animated": true
+    },
+    {
+      "id": "4157104",
+      "appid": 3633750,
+      "name": "Moira_profile",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/378b77698fe22991dbdb3135f0db3a319142c0df.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/b66601375e97a2a7539b1c719d7e31eba820b49d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/7fa1ab2d37425e6fa94e86c660299519e0568a40.mp4",
+      "animated": true
+    },
+    {
+      "id": "4157103",
+      "appid": 3633750,
+      "name": "Eli_profile",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/fb82645c3ac22533699ecb57072ed89a58b1bf7d.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/600bd1048aab0cbb712de85f95fa7dcd7153b238.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/98f39092a02fdba617c414ea099107a7a72d7212.mp4",
+      "animated": true
+    },
+    {
+      "id": "4157102",
+      "appid": 3633750,
+      "name": "Tracy_profile",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/7408cff59ea173ffa8a01d7e5d4c4be1f4f95a16.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/d43c3892ccec805cd93c72ad93f5570ba7effd8b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3633750/24bf6b0d87bdc23d0b90afe4a84ae9f805cba968.mp4",
       "animated": true
     },
     {

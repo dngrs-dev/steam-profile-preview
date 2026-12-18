@@ -2,15 +2,24 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2217,
-    "saved_count": 2217,
+    "total_count": 2234,
+    "saved_count": 2234,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-16T14:37:03.429775+00:00",
-    "next_cursor": "AoJw1pr5g5sDVozgAQ=="
+    "updated_at": "2026-12-18T09:51:42.818007+00:00",
+    "next_cursor": "AoJwtfHonJsDVuHUAQ=="
   },
   "data": [
+    {
+      "id": "4157604",
+      "appid": 3946810,
+      "name": "Jingling Through Seven Days",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/bbaeab81a5f1596de108458ef1b2fc8147cde9f1.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/51c2c3bddce81c28ccf4e88f4affa0276a4ede3f.png",
+      "animated": true
+    },
     {
       "id": "4151341",
       "appid": 519860,
@@ -18,6 +27,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/67bab4f6c930542fe2c6ae2f8be8af510c0839fb.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/519860/58263f6b03ca43e0c666d1e307ed6bd43d6f1c0f.png",
+      "animated": true
+    },
+    {
+      "id": "4156754",
+      "appid": 3176850,
+      "name": "The Golden Disk",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3176850/882280ce34677f7c3007361544c269c187f90f6d.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3176850/8efd4c150cc97fe8f6e2cea1aee7061d15d6b627.png",
       "animated": true
     },
     {
@@ -159,6 +177,42 @@
       "animated": true
     },
     {
+      "id": "4157488",
+      "appid": 4958460,
+      "name": "Scarlet Gold",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/ba4a224ad5df4961e5b0d60b97d6c40b78fc7a7a.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/ea075f94b3ca5c57054d5265718498d50a67702e.png",
+      "animated": true
+    },
+    {
+      "id": "4157483",
+      "appid": 4958460,
+      "name": "Moonlit Silver",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/78b08183724bcfc3c7d691fecfc6a743ae21ddac.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/5e8e01a89ad58ac971d5e8628a81e2bd70b52ce4.png",
+      "animated": true
+    },
+    {
+      "id": "4157477",
+      "appid": 4958460,
+      "name": "Shrine Vermilion",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/36e8272b9a9f38aaef4f3a3ca0ebff46a583c8ac.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/110d71093b4623d22a28300a6f0e3195993b52fe.png",
+      "animated": true
+    },
+    {
+      "id": "4157186",
+      "appid": 2691470,
+      "name": "frame_on_air_224",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/a62b5a8c8720ecbf1b952b4a27a21832bb8f0664.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/db9c5f1b3669ada589178464fa8c01de67688829.png",
+      "animated": true
+    },
+    {
       "id": "4155690",
       "appid": 4732690,
       "name": "Chubby Lung",
@@ -219,6 +273,33 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197900/bf262c07b939ea73a4849f5dba2372e7907a0ff5.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4197900/f429e22d3322f5e5a60a27a8fff48ecbe449179d.png",
+      "animated": true
+    },
+    {
+      "id": "4157189",
+      "appid": 2691470,
+      "name": "investigation Lisa TI",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/62ac423cb5c61bf5c2c617190f91550601f21bd7.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/22c77b0ea982b42b8c96de8de0f45a486cb5a036.png",
+      "animated": true
+    },
+    {
+      "id": "4157188",
+      "appid": 2691470,
+      "name": "Choker Lisa TI",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/815fce1ede6650e86a552a02201f71e23506923d.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/6056746a9af34272740abeb4cb6688214fa003f1.png",
+      "animated": true
+    },
+    {
+      "id": "4157187",
+      "appid": 2691470,
+      "name": "Frame Bride LisaTI",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/af5093b9a37f237fcdfa62d9439a3f3c6ca64ce1.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2691470/e6b627d3812127c14f7583feee78b7f2f6378917.png",
       "animated": true
     },
     {
@@ -578,6 +659,86 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/19d604ee881581c05aee3a36dc201826522fd748.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/39ddedc03d8ee8ac3eb3625426a9f619a3b10163.png",
+      "animated": true
+    },
+    {
+      "id": "4156957",
+      "appid": 4092940,
+      "name": "Splitter Target",
+      "description": "The bubbly lime outline of Splitter targets, which burst into two smaller targets when hit.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/da25f8778a9b2da3ba6c667c4602d255436e9aaa.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/3e03c81820ac6bddaad83bac9825d8158152ce53.png",
+      "animated": true
+    },
+    {
+      "id": "4156956",
+      "appid": 4092940,
+      "name": "Shiny Target",
+      "description": "A glittering gold halftone outline from Shiny targets, which pays out $1 when you break them.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/414645e7e08565295157a51c8fa63d2df367bd60.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/72f2120c64f644ddeeccbaab26ce8ada5533551a.png",
+      "animated": true
+    },
+    {
+      "id": "4156955",
+      "appid": 4092940,
+      "name": "Reload Target",
+      "description": "The glowing orange outline of Reload targets, which refill your magazine when you break them.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/bb1578247e7db3bf7262fe1d4933583fc9e21e41.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/961ac2fd73cff54778caaffae8dfd321f6c703a1.png",
+      "animated": true
+    },
+    {
+      "id": "4156954",
+      "appid": 4092940,
+      "name": "Overclock Target",
+      "description": "A dark, warping outline from Overclock targets, which speed up your reloads for the rest of the round.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/8fa6d73dcd18ad2b4e381a36fe050e8ee144ea1a.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/cebba3f19b0b3debf48d00cd8a721b620eb0d7bf.png",
+      "animated": true
+    },
+    {
+      "id": "4156953",
+      "appid": 4092940,
+      "name": "Magic Target",
+      "description": "The wavy violet outline of Magic targets, worth double points.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/708ddf9e685b40cb8be048bb822b7df8b5a3a259.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/cfc9f9dfc6c36bc13b36b72cb1e80fac778bfcf1.png",
+      "animated": true
+    },
+    {
+      "id": "4156952",
+      "appid": 4092940,
+      "name": "Giga Target",
+      "description": "The hot-red outline of Giga targets, each one giving double your streak bonus.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/c9496c66b70e3cf7b4354f78c45f5595077618cd.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/2519554eec647b5defcd608c4c61bc61b1648ac6.png",
+      "animated": true
+    },
+    {
+      "id": "4156951",
+      "appid": 4092940,
+      "name": "Freeze Target",
+      "description": "An icy cyan outline with frosty teeth, from the Freeze targets that slow everything down.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/28c4bc374d8eabc32668b38c09dee8bc05ff3bad.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/66716ca99152ed6fa62864e2e6ee5bbaedc459fd.png",
+      "animated": true
+    },
+    {
+      "id": "4156950",
+      "appid": 4092940,
+      "name": "Chrono Target",
+      "description": "The mint outline of Chrono targets, each one worth an extra second on the clock.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/e24b14056ffac53ae60122d29249d356b22f00f4.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4092940/5ddd131f40993a8075c45f9b2116b7764b13a96b.png",
       "animated": true
     },
     {
