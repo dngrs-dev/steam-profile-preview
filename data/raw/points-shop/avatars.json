@@ -2,15 +2,25 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3362,
-    "saved_count": 3362,
+    "total_count": 3363,
+    "saved_count": 3363,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-18T09:51:42.527733+00:00",
-    "next_cursor": "AoJ4y9XEx50DWbSCBA=="
+    "updated_at": "2026-12-19T09:26:27.866753+00:00",
+    "next_cursor": "AoJw3N31yp0DV7SCBA=="
   },
   "data": [
+    {
+      "id": "4158290",
+      "appid": 2835780,
+      "name": "Gem Miner",
+      "description": "A little miner from the depths of Gem Miner TD.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2835780/b79fa7dca179878e268ee3b4eefa066132b5cdc6.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2835780/65c6f928e74b0b934937c817b8a089731a53715c.jpg",
+      "animated": true
+    },
     {
       "id": "4151340",
       "appid": 519860,

@@ -2,15 +2,36 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64488,
-    "saved_count": 64488,
+    "total_count": 64509,
+    "saved_count": 64509,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-18T09:51:41.723975+00:00",
-    "next_cursor": "AoJ495Lr86ADX7vkDw=="
+    "updated_at": "2026-12-19T09:26:27.150695+00:00",
+    "next_cursor": "AoJ4y+qlw6EDWrztDw=="
   },
   "data": [
+    {
+      "id": "4158293",
+      "appid": 2835780,
+      "name": "Crystal Depths",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2835780/36158bcf69c980c5a95eb8911b4662e3ed719b2c.jpg"
+    },
+    {
+      "id": "4158292",
+      "appid": 2835780,
+      "name": "Prismatic Expanse",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2835780/d5158267b73bcbdbbf1a572e544d688feb510943.jpg"
+    },
+    {
+      "id": "4158291",
+      "appid": 2835780,
+      "name": "Lava Cave",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2835780/0184f5ce898ec3305c764c60afe31ef9211f39aa.jpg"
+    },
     {
       "id": "4157062",
       "appid": 5612210,
@@ -99,6 +120,27 @@
       "animated": true
     },
     {
+      "id": "4157932",
+      "appid": 2666840,
+      "name": "Enemies",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2666840/3c72c64688d5a5ecdd5a510bfd19998f0e5344a2.jpg"
+    },
+    {
+      "id": "4157931",
+      "appid": 2666840,
+      "name": "Empty batteries",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2666840/b0a987e042b17e1db5758bc8dd9488965494116c.jpg"
+    },
+    {
+      "id": "4157929",
+      "appid": 2666840,
+      "name": "Battery Robot",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2666840/75409634f5085695678dddddce58b42ea7ccb312.jpg"
+    },
+    {
       "id": "4153075",
       "appid": 3492120,
       "name": "Alan Cotton",
@@ -129,6 +171,27 @@
       "description": "The Mascot",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3492120/64a476f1de7d95c17db48edc6908e299dda5e275.jpg"
+    },
+    {
+      "id": "4158242",
+      "appid": 3231480,
+      "name": "Twilight Fortress",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3231480/9951484388a11fbc3456e11ac1f3fb8ee973fd84.jpg"
+    },
+    {
+      "id": "4158235",
+      "appid": 3231480,
+      "name": "The Waking World",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3231480/c594c88023c4193ef0b2f4b69a970de17fc7cca8.jpg"
+    },
+    {
+      "id": "4158241",
+      "appid": 3231480,
+      "name": "Dreamrealm",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3231480/c1ac263ccb36180f5d2021e5ee94c3c0bbcda43c.jpg"
     },
     {
       "id": "4148923",
@@ -838,6 +901,41 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/0f11b75c26ba54222d2701f30061a785809af43e.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1876280/f7559ac0383cded047ae57dea14a443f8b59508d.mp4",
       "animated": true
+    },
+    {
+      "id": "4157961",
+      "appid": 5239830,
+      "name": "Dead End Road",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5239830/aaaf3aaced865c38d8fa664054db827480c0567d.jpg"
+    },
+    {
+      "id": "4157960",
+      "appid": 5239830,
+      "name": "Something Out There",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5239830/d660a38f158bac9e0296da2b22524a8a0a400bdb.jpg"
+    },
+    {
+      "id": "4157958",
+      "appid": 5239830,
+      "name": "Blood Moon Ridge",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5239830/fae3fd22a1898ac96717484fcb197f23d377cd3d.jpg"
+    },
+    {
+      "id": "4157962",
+      "appid": 5239830,
+      "name": "Supplies",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5239830/20f423c7e7b0bfce261b3e80d5f0b59df3023c03.jpg"
+    },
+    {
+      "id": "4157959",
+      "appid": 5239830,
+      "name": "Morning Mist",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5239830/4d7b5415df65ad80b5923122d3d9797687258a28.jpg"
     },
     {
       "id": "4148253",
@@ -1602,6 +1700,34 @@
       "description": "Ash Under the Gate",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5013290/0b7791928acef1e83fd91131e0357c5ae2293418.jpg"
+    },
+    {
+      "id": "4157878",
+      "appid": 4932460,
+      "name": "background_4_worldrise",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4932460/3099f890b5b48c1b133f4c6ef9ba4adb17e7d8d0.jpg"
+    },
+    {
+      "id": "4157877",
+      "appid": 4932460,
+      "name": "background_3_dawn",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4932460/8a679f7c92f446ca5326e61a861fee39cc1e4658.jpg"
+    },
+    {
+      "id": "4157876",
+      "appid": 4932460,
+      "name": "background_2_night",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4932460/b9c9e12d155962163af50bdb5e35edc82aa76b70.jpg"
+    },
+    {
+      "id": "4157875",
+      "appid": 4932460,
+      "name": "background_1_blue",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4932460/7954ef9bc89289847f584365cd39c6c22dff3f8c.jpg"
     },
     {
       "id": "4152206",
@@ -2514,6 +2640,27 @@
       "name": "Auction Night",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3038580/d51287d262cdb34528a8a6bdfb650d0855022de5.jpg"
+    },
+    {
+      "id": "4157986",
+      "appid": 3884860,
+      "name": "Faith",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3884860/89f5e0aa99b77da7306454cb906ae8b840d7ccb6.jpg"
+    },
+    {
+      "id": "4157985",
+      "appid": 3884860,
+      "name": "The Business Office",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3884860/39a901f81cbe4fe545085b0728306aa3688d763d.jpg"
+    },
+    {
+      "id": "4157984",
+      "appid": 3884860,
+      "name": "The back alley",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3884860/0a788a2f3da8dea18e33f6a4bca313641f2574c6.jpg"
     },
     {
       "id": "4137093",
