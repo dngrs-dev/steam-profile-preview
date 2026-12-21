@@ -2,15 +2,47 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64531,
-    "saved_count": 64531,
+    "total_count": 64539,
+    "saved_count": 64539,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-20T09:34:40.078010+00:00",
-    "next_cursor": "AoJwq7CqoKADX+DGDw=="
+    "updated_at": "2026-12-21T10:54:35.192302+00:00",
+    "next_cursor": "AoJ4seLtxKEDWYLXDw=="
   },
   "data": [
+    {
+      "id": "4108448",
+      "appid": 5001630,
+      "name": "Rain at the Window",
+      "description": "Rain taps against the window. A book lies open beneath the warm lamplight.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5001630/6c2df22aba0edfc88295fcc48e8bae455879cae1.jpg"
+    },
+    {
+      "id": "4108450",
+      "appid": 5001630,
+      "name": "Above the Rim",
+      "description": "Mambakang rises above the rim and finishes with a dunk.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5001630/5e3eff2f685c3eec4d6a2c73ff76686baee123f4.jpg"
+    },
+    {
+      "id": "4108449",
+      "appid": 5001630,
+      "name": "Midnight Arcade",
+      "description": "The last round is over. Jiaxin is not ready to admit defeat.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5001630/8c5216c30535679a4e3a08ea37e6e6e1d46bddd2.jpg"
+    },
+    {
+      "id": "4108447",
+      "appid": 5001630,
+      "name": "Nightfall Rooftop",
+      "description": "As the city settles into the night, Jiahao stays on his rooftop.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5001630/30fa4c1dd850f9b8d143b281682aaaa2622d0107.jpg"
+    },
     {
       "id": "4158293",
       "appid": 2835780,
@@ -192,6 +224,34 @@
       "name": "Dreamrealm",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3231480/c1ac263ccb36180f5d2021e5ee94c3c0bbcda43c.jpg"
+    },
+    {
+      "id": "4159257",
+      "appid": 5090060,
+      "name": "The Watchmaster",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5090060/f5c3c3e1e33234cdb7c72d88490882ee3ff26833.jpg"
+    },
+    {
+      "id": "4159256",
+      "appid": 5090060,
+      "name": "Veyl and Rend",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5090060/e803355467c948d802210293b6dede717806d395.jpg"
+    },
+    {
+      "id": "4159255",
+      "appid": 5090060,
+      "name": "Orin and Halvad",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5090060/cbf55d0bb2c47106f1e3ba92836101e39ad64725.jpg"
+    },
+    {
+      "id": "4159254",
+      "appid": 5090060,
+      "name": "Voss and Reeve",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5090060/0708f91ebb9be33e7c9071a3b8d7db09940ed7f5.jpg"
     },
     {
       "id": "4148923",
@@ -3553,6 +3613,22 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1957300/449c08f230fa02db4add9490462408add8b2d632.jpg"
     },
     {
+      "id": "4148377",
+      "appid": 1957300,
+      "name": "The Bathysphere and the Facility",
+      "description": "What could the purpose of this Facility be?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1957300/b117f2a61d97ca74cf2ab43c3af44359daf690af.jpg"
+    },
+    {
+      "id": "4148376",
+      "appid": 1957300,
+      "name": "The Broken Bathysphere",
+      "description": "This is inconvenient.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1957300/2977bdc23455708a68ec76bf35d96e83031c2d41.jpg"
+    },
+    {
       "id": "4118344",
       "appid": 3095380,
       "name": "Ghost Courtyard",
@@ -3591,6 +3667,22 @@
       "description": "The best hunters in the forest between the Wind and Fire Villages live here.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3095380/070f36c4c3b12819718df051de93e949035003ab.jpg"
+    },
+    {
+      "id": "4148375",
+      "appid": 1957300,
+      "name": "The Living Quarters",
+      "description": "Looks like it's from the 1980s, or '90s.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1957300/dcd6a80c177f279ed8b33d1a1ec88821eef7ffc5.jpg"
+    },
+    {
+      "id": "4148374",
+      "appid": 1957300,
+      "name": "The Storage Room",
+      "description": "Boxes and doors.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1957300/71ca18ce10d350432b0c575dbe17bdc21e0756d3.jpg"
     },
     {
       "id": "4118309",
@@ -4659,38 +4751,6 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/52a4c2013b4319b3db8c2e79e6aea490bff2b59a.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/795040/a28b892229068d473f85e782e1ea4a2e410508bc.mp4",
       "animated": true
-    },
-    {
-      "id": "4108450",
-      "appid": 5001630,
-      "name": "Above the Rim",
-      "description": "Mambakang rises above the rim and finishes with a dunk.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5001630/5e3eff2f685c3eec4d6a2c73ff76686baee123f4.jpg"
-    },
-    {
-      "id": "4108449",
-      "appid": 5001630,
-      "name": "Midnight Arcade",
-      "description": "The last round is over. Jiaxin is not ready to admit defeat.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5001630/8c5216c30535679a4e3a08ea37e6e6e1d46bddd2.jpg"
-    },
-    {
-      "id": "4108448",
-      "appid": 5001630,
-      "name": "Rain at the Window",
-      "description": "Rain taps against the window. A book lies open beneath the warm lamplight.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5001630/6c2df22aba0edfc88295fcc48e8bae455879cae1.jpg"
-    },
-    {
-      "id": "4108447",
-      "appid": 5001630,
-      "name": "Nightfall Rooftop",
-      "description": "As the city settles into the night, Jiahao stays on his rooftop.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5001630/30fa4c1dd850f9b8d143b281682aaaa2622d0107.jpg"
     },
     {
       "id": "4106595",
