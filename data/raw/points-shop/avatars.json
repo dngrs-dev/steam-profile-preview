@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3363,
-    "saved_count": 3363,
+    "total_count": 3374,
+    "saved_count": 3374,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-19T09:26:27.866753+00:00",
-    "next_cursor": "AoJw3N31yp0DV7SCBA=="
+    "updated_at": "2026-12-22T10:30:42.059654+00:00",
+    "next_cursor": "AoJ4i7HQzp0DWeSpBQ=="
   },
   "data": [
     {
@@ -472,6 +472,60 @@
       "animated": true
     },
     {
+      "id": "4159855",
+      "appid": 3629430,
+      "name": "Railstalker",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/950a9bf7e1bf34fd5cb5ca66ef367ea419a1147a.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/8bdd9837064f1f93a0fa10f669d17d044bbfcefc.jpg",
+      "animated": true
+    },
+    {
+      "id": "4159853",
+      "appid": 3629430,
+      "name": "Gill and Bozur",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/ee125e8fa71f1aa5ea47514193d51a288a5aeb54.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/7c1e4a06a8fa6215ad8e2e1662e4f14db3fb5754.jpg",
+      "animated": true
+    },
+    {
+      "id": "4159852",
+      "appid": 3629430,
+      "name": "Dam-Building Beaver",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/39006b7cf2a9b74d3b6abe197a8d0481e5f97b28.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/6f03c1c73594809ddd684ad1be8d297b9908a312.jpg",
+      "animated": true
+    },
+    {
+      "id": "4159857",
+      "appid": 3629430,
+      "name": "Liligator",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/9f20ae779f8d5751a8f9b5c8db7bfd60d77caf80.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/b630ba258c157202641c79de91d63a9b4d6b0af0.jpg",
+      "animated": true
+    },
+    {
+      "id": "4159856",
+      "appid": 3629430,
+      "name": "Jacqueline",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/66184a5df81582a015b4a0e4c2629514e52161fd.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/5e7de0c2d156ccbb0a7bb72c8f9bb20aaf73e3a3.jpg",
+      "animated": true
+    },
+    {
+      "id": "4159854",
+      "appid": 3629430,
+      "name": "Engineer",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/2c714e176e34a651bc5616fd7939bead05ddb90f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/987f56075aba7b84b3ff808e3daf66ede6c9f422.jpg",
+      "animated": true
+    },
+    {
       "id": "4157183",
       "appid": 2691470,
       "name": "lisa investigate Lisa TI",
@@ -840,6 +894,51 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3616780/cad361f5b6009950b6a84fcf06e65472a0e02b54.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3616780/4588245725ed8178a21960b2f2bd1dc80e6331d5.jpg",
+      "animated": true
+    },
+    {
+      "id": "4160075",
+      "appid": 3393110,
+      "name": "Asmodian",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/01538ffa5224c75d438c4216dcb559e836c3b30a.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/6bd139a44dcb6816da7b363df1b5785e18e0c273.jpg",
+      "animated": true
+    },
+    {
+      "id": "4160074",
+      "appid": 3393110,
+      "name": "Elyos",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/9617ec117392104aa4f6d5c6f6bee801b2b17d49.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/8a34b2d80ae0863190f81a9e2386545157425862.jpg",
+      "animated": true
+    },
+    {
+      "id": "4160076",
+      "appid": 3393110,
+      "name": "Atreia",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/f59f27bf91c8b62faf32e93b21690ec606e02c81.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/2c6b249de169e585a33a1c748b10f05ce9957cd5.jpg",
+      "animated": true
+    },
+    {
+      "id": "4160078",
+      "appid": 3393110,
+      "name": "ElyosSigil",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/f6b8941a13fa767c24b143cba4bd5bce0c2a28de.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/3c4e2b20b5208c19ecfcc158d974bbf075fba6af.jpg",
+      "animated": true
+    },
+    {
+      "id": "4160077",
+      "appid": 3393110,
+      "name": "AsmodianSigil",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/d89d4c2d17d6eb40e3ec1225db0e44861891a4a8.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/b75459420559d3c521ce2113925776544a484035.jpg",
       "animated": true
     },
     {

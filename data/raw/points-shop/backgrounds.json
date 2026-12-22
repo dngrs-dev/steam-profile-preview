@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64539,
-    "saved_count": 64539,
+    "total_count": 64562,
+    "saved_count": 64562,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-21T10:54:35.192302+00:00",
-    "next_cursor": "AoJ4seLtxKEDWYLXDw=="
+    "updated_at": "2026-12-22T10:30:41.103489+00:00",
+    "next_cursor": "AoJw/cSmzKEDV8npDw=="
   },
   "data": [
     {
@@ -641,6 +641,29 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4017820/507838b9a9ba9a5946fcc1c9606a835cc07eca1a.jpg"
     },
     {
+      "id": "4160308",
+      "appid": 3948580,
+      "name": "Arcade Glow",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3948580/5cbc3f6ead25503cdd3d9a58fd96d58742910032.jpg"
+    },
+    {
+      "id": "4160310",
+      "appid": 3948580,
+      "name": "Tarot Table",
+      "description": "The arcade deck spreads out under faint starlight.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3948580/399216f237e75b0ca842d9715350ec782777093c.jpg"
+    },
+    {
+      "id": "4160309",
+      "appid": 3948580,
+      "name": "Payout Lanes",
+      "description": "The last row of the arcade cabinet glows.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3948580/85d56ef27e8e3d574f15570f1b70abfd6f0433f7.jpg"
+    },
+    {
       "id": "4158858",
       "appid": 3894850,
       "name": "Airport Exit",
@@ -1262,6 +1285,34 @@
       "name": "Darius",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4103530/fe1de7e156668750728926ed875ae0a55b201bd8.jpg"
+    },
+    {
+      "id": "4159782",
+      "appid": 1406780,
+      "name": "The Somniavits",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1406780/6073e2b035cd88ac82a10a4975a883cbee81c1a4.jpg"
+    },
+    {
+      "id": "4159781",
+      "appid": 1406780,
+      "name": "The Return Trip",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1406780/793de8ea681f5fc9f6904155042780bda26f14d9.jpg"
+    },
+    {
+      "id": "4159780",
+      "appid": 1406780,
+      "name": "The Potter's Field",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1406780/ea4b11903983e9a2eea3fe7d11f46a74f3ca6004.jpg"
+    },
+    {
+      "id": "4159779",
+      "appid": 1406780,
+      "name": "The Dinner",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1406780/a656e080d5137c7630386253c4e7d999ce48b023.jpg"
     },
     {
       "id": "4156731",
@@ -2399,6 +2450,46 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/2b9b868a853e20dfe7d0a060b6636a1f62469417.jpg"
     },
     {
+      "id": "4160082",
+      "appid": 3393110,
+      "name": "Elyos and Asmodian",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/4821f0ab35f0e1ba553c56c0ee7a7a0ebd037584.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/e9e6af2b792c23ab80edeccc786cf6470d7ced22.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/c924c6ba635ce89011957e304e9cad6454d3f63b.mp4",
+      "animated": true
+    },
+    {
+      "id": "4160088",
+      "appid": 3393110,
+      "name": "Elyos Wings",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/97528f2b35dcb1b06a58ab3830088aa022447b98.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/31381827ef3b244d3a1d5b2fc7ae8c63c306f645.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/4e6c7d144fee5e8a7e87ca4d979eea64a78f8280.mp4",
+      "animated": true
+    },
+    {
+      "id": "4160089",
+      "appid": 3393110,
+      "name": "Asmodian Wings",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/8186ac280a74bbaa888fd87866758fa476991cac.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/3c796d62161b533970b07ea10f4a56b6c2fcaf1e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/38a45eb7ec26ecaf0127e45e7795548b62692726.mp4",
+      "animated": true
+    },
+    {
+      "id": "4160087",
+      "appid": 3393110,
+      "name": "Atreia",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/bcd1df8d49b461dde5044416954d4f490e762428.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/bb5f7fc2cb8f728eccfe3c4f99800598aba1b05a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/15904d22cb36919ab0e1cd4ef1c7a929f02da9cd.mp4",
+      "animated": true
+    },
+    {
       "id": "4138222",
       "appid": 4557340,
       "name": "Regolith Town",
@@ -2584,6 +2675,26 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5404010/dd8f538285dd016534bf6a588412be6286b60ac9.jpg"
     },
     {
+      "id": "4159858",
+      "appid": 3629430,
+      "name": "Moonlit Beacon",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/c96006122a58d0a576c732cd9a623eb437932ba7.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/e04d7d3a123a024f3bcb95d018641eab5b2edf81.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/4d5d247ccab94d962b4b8640ad563db99cadb2d5.mp4",
+      "animated": true
+    },
+    {
+      "id": "4159859",
+      "appid": 3629430,
+      "name": "Still Waters",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/bb35bbb0d01cacb528b9cad432287372a25910a3.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/6fd2d6d0857fecb7d9fff8882f34a800b0246b8b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3629430/1371ba74a5812273a5e1a51ae77b4a9353287204.mp4",
+      "animated": true
+    },
+    {
       "id": "4138230",
       "appid": 2953170,
       "name": "male Slimey & Cole & Spike",
@@ -2722,6 +2833,86 @@
       "name": "Cash is King! Logo",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4140700/949cb451c281b6f92b88eac2384109dd56f07113.jpg"
+    },
+    {
+      "id": "4160099",
+      "appid": 3393110,
+      "name": "Zumion Village",
+      "description": "A village established by humans and Daeva fleeing Balaur rule. Located on an ancient ruin exposed during the war between the Elyos, Asmodians, and Balaur, the village is decorated with statues of the hero who halted the spread of Meslamtaeda's poisonous blood.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/52861a366cd68bca36df7c219a7e23a852e77164.jpg"
+    },
+    {
+      "id": "4160093",
+      "appid": 3393110,
+      "name": "Verteron",
+      "description": "A temperate region of marshes, forests, and rugged gorges. Pollution from the Balaur and Drana is altering the environment. Since the resistance against the Balaur was wiped out, humans live under Balaur rule or in hiding, while Daeva conceal their identities and avoid each other.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/918b6f4c595e043ca4c359b5f7f26589cbba8f87.jpg"
+    },
+    {
+      "id": "4160095",
+      "appid": 3393110,
+      "name": "Safe Haven​",
+      "description": "A village established by humans in the northern part of Altgard. In the past, it had been retreat for fugitives fleeing the law, but after crash of the Dredgion, it became a safe place to hide from Balaur attacks.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/6f8528ff186e1df4cb855b870196b394dc21a07b.jpg"
+    },
+    {
+      "id": "4160097",
+      "appid": 3393110,
+      "name": "Purifying Forest​",
+      "description": "A mysterious forest protected by the great Sacred Tree Grisilla. As Grisilla grows weaker because of Fafnir's poisonous blood, so too do the purifying powers of the forest.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/f7b038d57735bdd5a0273ea20f4670593a73fdce.jpg"
+    },
+    {
+      "id": "4160096",
+      "appid": 3393110,
+      "name": "Nameless Cemetery​",
+      "description": "A cemetery where those who died in the war against the Balaur are buried. Due to the sheer amount of casualties, many graves are without names or tombstones, and the spirits of many Daeva who could not return to the flow of Odyle still linger. Remnants of an ossuary and crypt that were destroyed during the Karas massacres still stand.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/02b5b9155c176fd6e579476fdd2077cc75e65a69.jpg"
+    },
+    {
+      "id": "4160094",
+      "appid": 3393110,
+      "name": "Garden of the Illusion God​",
+      "description": "A garden that is home to the Ardus Shrine, a temple to Kaisinel. After Kaisinel perished, it became a dangerous area with spirits running wild and uncontrolled. His High Priestess, Reda, guards Kaisinel's Core where none may obtain it without her help.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/939641a7a1065454cf667d474fb1a88f97c19dea.jpg"
+    },
+    {
+      "id": "4160092",
+      "appid": 3393110,
+      "name": "Dredgion Crash Site​",
+      "description": "The site of a crashed Fafnir Brigade Dredgion in the canyon. The area was completely incinerated by the crash, and leaking Drakana contaminated the soil. The locale is becoming increasingly isolated due to how difficult it has become to travel through the area.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/2d59017a5cceaf3b02f1748bfc1152c4f339c091.jpg"
+    },
+    {
+      "id": "4160090",
+      "appid": 3393110,
+      "name": "Dream of Torment",
+      "description": "A divine realm in which all beings of Atreia are connected. An artifact is preserved here, through which all knowledge of the past, present, and future flows. Only those who possess the power of AION may enter.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/b4d16616cb9f9f96fe412e3f212a459abe613359.jpg"
+    },
+    {
+      "id": "4160091",
+      "appid": 3393110,
+      "name": "Dream Crossroad​",
+      "description": "The place where Asahr views the dreams of AION and watches over the Arch Daeva.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/dff086266ec5d8bd61b36ad426d59c4d67aa2fa1.jpg"
+    },
+    {
+      "id": "4160098",
+      "appid": 3393110,
+      "name": "Altamia Canyon",
+      "description": "An area of canyons in the eastern part of Verteron. It is the site of Zumion Temple, which sank underwater after the battle against Meslamtaeda, but resurfaced due to tectonic activity. The Notos Legion is stationed at outposts to monitor the canyon.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3393110/34349fe249c89eaf78252bf50054d46eea48b1e1.jpg"
     },
     {
       "id": "4137094",
