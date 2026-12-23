@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3374,
-    "saved_count": 3374,
+    "total_count": 3376,
+    "saved_count": 3376,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-22T10:30:42.059654+00:00",
-    "next_cursor": "AoJ4i7HQzp0DWeSpBQ=="
+    "updated_at": "2026-12-23T10:29:10.664455+00:00",
+    "next_cursor": "AoJw9/ru1p0DX8PCBA=="
   },
   "data": [
     {
@@ -469,6 +469,24 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/dcb1c7244b1bc6bf987297a75e5cf18c4a918326.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/8a748f73caac39b3d85b871488b232a4b7fd1891.jpg",
+      "animated": true
+    },
+    {
+      "id": "4161366",
+      "appid": 4813850,
+      "name": "Fuyuka",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4813850/ef8cda3f0e36d87e66988db94cadf656a40035c7.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4813850/55c72b49f7a33c1471fb66208bfff74e770e5c7a.jpg",
+      "animated": true
+    },
+    {
+      "id": "4161365",
+      "appid": 4813850,
+      "name": "Chitose",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4813850/d7c08e87867949fb5b2d9172a36ce78f379e2d86.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4813850/7fd40fad607eb678ed0ed2bc5dcdb83ba8371a4d.jpg",
       "animated": true
     },
     {

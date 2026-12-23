@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64562,
-    "saved_count": 64562,
+    "total_count": 64565,
+    "saved_count": 64565,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-22T10:30:41.103489+00:00",
-    "next_cursor": "AoJw/cSmzKEDV8npDw=="
+    "updated_at": "2026-12-23T10:29:09.786563+00:00",
+    "next_cursor": "AoJ4n/KozKEDVvTaDw=="
   },
   "data": [
     {
@@ -859,6 +859,30 @@
       "name": "Moon Jumper",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1035110/17e22924081381a552cfce00db95a552972f598b.jpg"
+    },
+    {
+      "id": "4161356",
+      "appid": 4813850,
+      "name": "The Ghost Ship Haunts the Deep",
+      "description": "Amidst the summer heat, the New Star Guild visits a coastal town to investigate the \"ghost ship\" legend.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4813850/f65e7e9666f1aaef20151e9fe71c1c9841156242.jpg"
+    },
+    {
+      "id": "4161354",
+      "appid": 4813850,
+      "name": "Memory of Stella",
+      "description": "Tales of Love and Hope Await!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4813850/44e7656dfda36df63f5e94f898c6120d4873a1c3.jpg"
+    },
+    {
+      "id": "4161355",
+      "appid": 4813850,
+      "name": "Flavio",
+      "description": "The entertainment city wrapped in dangerous allure and mist-Flavio!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4813850/ab82f91715f8d9d815ad1863aa839cf4774c996c.jpg"
     },
     {
       "id": "4151138",
