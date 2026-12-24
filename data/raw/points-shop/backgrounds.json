@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64565,
-    "saved_count": 64565,
+    "total_count": 64568,
+    "saved_count": 64568,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-23T10:29:09.786563+00:00",
-    "next_cursor": "AoJ4n/KozKEDVvTaDw=="
+    "updated_at": "2026-12-24T10:42:24.608861+00:00",
+    "next_cursor": "AoJw1eatzKEDWMnpDw=="
   },
   "data": [
     {
@@ -410,6 +410,27 @@
       "name": "Hina Background",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4838460/9ad944dfaf3b2be2d663647ccbcb8395f481f2fd.jpg"
+    },
+    {
+      "id": "4162198",
+      "appid": 4390080,
+      "name": "Sunset Nap",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4390080/d5e7f6bc5cb892c69ff3598d0ea5e5db1d9b9dd3.jpg"
+    },
+    {
+      "id": "4162197",
+      "appid": 4390080,
+      "name": "Twilight Chill",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4390080/f1c343756b6a36f248ea3fad1a7ba582fa0395e1.jpg"
+    },
+    {
+      "id": "4162196",
+      "appid": 4390080,
+      "name": "Morning Buzz",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4390080/2cf305192b63c072b2fbb344a7fa42bc45e207be.jpg"
     },
     {
       "id": "4157180",
