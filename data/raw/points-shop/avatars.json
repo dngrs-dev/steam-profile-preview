@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3376,
-    "saved_count": 3376,
+    "total_count": 3387,
+    "saved_count": 3387,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-23T10:29:10.664455+00:00",
-    "next_cursor": "AoJw9/ru1p0DX8PCBA=="
+    "updated_at": "2026-12-25T10:50:23.113551+00:00",
+    "next_cursor": "AoJwsa/t2J0DW/y5Bg=="
   },
   "data": [
     {
@@ -82,6 +82,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/6bda7e469d440cd5001c981a50923f0797d98afd.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3946810/70d84abb8859232f64c3398e97ad04390e351fea.jpg",
+      "animated": true
+    },
+    {
+      "id": "4162680",
+      "appid": 5416430,
+      "name": "Cleric",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/6379780f87fe86f62f02c2ad97d14bd699592fca.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/6f2e2172832396e1b2b546df3c6de53f1de08804.jpg",
       "animated": true
     },
     {
@@ -415,6 +424,97 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/146bb0356a8c72a2d386824f9746770d58cdcbe6.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4655130/cf8749aeb44a13b32c6d971814063e6b306c4b48.jpg",
+      "animated": true
+    },
+    {
+      "id": "4162684",
+      "appid": 5416430,
+      "name": "Whirlwind",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/86eacb597fdbbb3ea2e4e746fbfd3be4a9596a62.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/683dbf4ec5e85b15aace7b6b6c57cfe65c3f0b54.jpg",
+      "animated": true
+    },
+    {
+      "id": "4162683",
+      "appid": 5416430,
+      "name": "Guardian: Shield Ram",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/bc9742e91c5fe2fc126b89f7ba71345d8f6a2e51.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/5f722f623d0f2a1f9eb61c1ba9323220ccd1f3e4.jpg",
+      "animated": true
+    },
+    {
+      "id": "4162682",
+      "appid": 5416430,
+      "name": "Arbalist",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/0fadc8e5b87f5dde59d43170fdc720c54dee2176.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/4c94db4a18171d9c253e97f17c1a56613d6af64d.jpg",
+      "animated": true
+    },
+    {
+      "id": "4162681",
+      "appid": 5416430,
+      "name": "Binder",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/d91fd0337703bcd6a5a5ce15bd45ba9d8c455fac.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/6056c612b45ce503f8012a89020a09174350bb2c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4162679",
+      "appid": 5416430,
+      "name": "Mage",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/f1cc02c0e93e13a5014c3998fcbb2c0064d00395.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/6150affc950dc7dc48cfea7151fb39acd9b04bce.jpg",
+      "animated": true
+    },
+    {
+      "id": "4162678",
+      "appid": 5416430,
+      "name": "Ranger",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/5d3a87b130de95fda045b2e7c6723764abb83acc.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/248ffa7c05b8f136ca3d50591ebf444b52a0b75f.jpg",
+      "animated": true
+    },
+    {
+      "id": "4162677",
+      "appid": 5416430,
+      "name": "Warrior",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/69c623fd401d77e0a701c6f85ee50781f443e8a3.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/d2cf76bf1da86d79a7aa83189682a2518f1c5cee.jpg",
+      "animated": true
+    },
+    {
+      "id": "4162676",
+      "appid": 5416430,
+      "name": "Barbarian: Leap Slam",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/bd0a7336bec70f9bb65cafd0d769f9ff664e7d59.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/ca29696041565ecc59725b424cd5cddbf7e89ed9.jpg",
+      "animated": true
+    },
+    {
+      "id": "4162675",
+      "appid": 5416430,
+      "name": "Barbarian",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/4e99e527f697dea20f20569da2d85ac869fa9043.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/9fcef9e0622399f6c59367f41cf0e248575f638c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4162359",
+      "appid": 4950600,
+      "name": "Rene",
+      "description": "On air with a smile, as always.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4950600/969ddf1f9a872cd7ed24e8c0e9a0bbffe7ae076b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4950600/cbc072fcc476f9d5ae5f0e60c697c944319c01fe.jpg",
       "animated": true
     },
     {

@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64568,
-    "saved_count": 64568,
+    "total_count": 64580,
+    "saved_count": 64580,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-24T10:42:24.608861+00:00",
-    "next_cursor": "AoJw1eatzKEDWMnpDw=="
+    "updated_at": "2026-12-25T10:50:22.500961+00:00",
+    "next_cursor": "AoJ4zK/gzaEDV5DbDw=="
   },
   "data": [
     {
@@ -355,6 +355,162 @@
       "name": "Rossi",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/9bb5d3138f9803594cd7e9f03898b7dd2e6c3152.jpg"
+    },
+    {
+      "id": "4162686",
+      "appid": 5416430,
+      "name": "Heroes on the March",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/68bce51f5339e7fe050fe6b63eb7b697d9fecd1a.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/0fa13f353c720da76b424e2bc2b6950568227775.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/f82c908b4dd9a2336e7d85108c4cd8643fc92184.mp4",
+      "animated": true
+    },
+    {
+      "id": "4162660",
+      "appid": 5416430,
+      "name": "The Mirefen",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/e2d4c86c06781bda8be1a28a89403afb28d420f9.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/cd9af0075719a2c269bc50efa8c9dc90781a5242.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/f3b01cda5ba0d62bb4785410b40c6364a2a7badd.mp4",
+      "animated": true
+    },
+    {
+      "id": "4162685",
+      "appid": 5416430,
+      "name": "The Homestead at Night",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/f447974d974a47474ecf5b0112267f75dc36d28b.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/51a70d24b774a057da962f8ec1524f973fd8d8a7.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/31c0cfcb31d5781f7bf8ecd0bbd2bb6c3512b420.mp4",
+      "animated": true
+    },
+    {
+      "id": "4162659",
+      "appid": 5416430,
+      "name": "Hadrun, the Stag Lord",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/3fb9503a3c2ce4542de836018f1914dba04efa90.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/8f147abe530a09e8a659d7472ff9635b95267d5f.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/c55b6d2321c0dbd1a00ab6ad79ad0d24443a8d4a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4162662",
+      "appid": 5416430,
+      "name": "The Frostpeaks",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/0503f31824df50f37f47ef0a242a858c9718b8a7.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/b24e6c6674c785275a1de754a5dc13d0e4960585.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/7b71fdcb775c0a30d219ef6c99262aa0607ac78a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4162658",
+      "appid": 5416430,
+      "name": "Ysolde, the Fallen Saint",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/7e908690542eda2f25edf4e6d3f68645bef58d7e.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/ed5e22ea91057017303254e0e8b96ff644bc47b9.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/d4fe0960a2c035f4799dbe917ded171054ea2713.mp4",
+      "animated": true
+    },
+    {
+      "id": "4162661",
+      "appid": 5416430,
+      "name": "Emberwick",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/99e8669d7cd7ce3ced3c006f09959b8b61dbcc00.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/2cf7444d3cb2c9387cafc302bebb3f5bf496a115.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/10664cb8969ebf47f2327dfe6462269d57793132.mp4",
+      "animated": true
+    },
+    {
+      "id": "4162657",
+      "appid": 5416430,
+      "name": "The Dark Forest",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/bb859c5a9f8590bd64daf2e367b2cd2b428abe0e.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/922c9cfb9ce391f2eb6f1967822b3eb50f607ca1.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/3d5fc4fbc3dd397f1ac64bee626e57e2d6aebd8c.mp4",
+      "animated": true
+    },
+    {
+      "id": "4162663",
+      "appid": 5416430,
+      "name": "The Binder's Army",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/fd131c5f2fe85030eec1a9b8f60c3f4462f3d523.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/7c38c139219607f8c844c688490e4cc05804c01c.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/68e5bf414dc7d5ab1ff40c7d929e147ba8d8b615.mp4",
+      "animated": true
+    },
+    {
+      "id": "4162656",
+      "appid": 5416430,
+      "name": "The Ashlands",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/2c505fff23ab435ee998f52bc32f5199a665a934.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/de4eb5a0a948fd06e5c1eef5d612770260f38ba7.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/e997a6da77e2c1f173b0c7091059d36e4c539764.mp4",
+      "animated": true
+    },
+    {
+      "id": "4162632",
+      "appid": 5416430,
+      "name": "The Mirefen",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/e2d4c86c06781bda8be1a28a89403afb28d420f9.jpg"
+    },
+    {
+      "id": "4162631",
+      "appid": 5416430,
+      "name": "Hadrun, the Stag Lord",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/3fb9503a3c2ce4542de836018f1914dba04efa90.jpg"
+    },
+    {
+      "id": "4162634",
+      "appid": 5416430,
+      "name": "The Frostpeaks",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/0503f31824df50f37f47ef0a242a858c9718b8a7.jpg"
+    },
+    {
+      "id": "4162630",
+      "appid": 5416430,
+      "name": "Ysolde, the Fallen Saint",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/7e908690542eda2f25edf4e6d3f68645bef58d7e.jpg"
+    },
+    {
+      "id": "4162633",
+      "appid": 5416430,
+      "name": "Emberwick",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/99e8669d7cd7ce3ced3c006f09959b8b61dbcc00.jpg"
+    },
+    {
+      "id": "4162629",
+      "appid": 5416430,
+      "name": "The Dark Forest",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/bb859c5a9f8590bd64daf2e367b2cd2b428abe0e.jpg"
+    },
+    {
+      "id": "4162635",
+      "appid": 5416430,
+      "name": "The Binder's Army",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/fd131c5f2fe85030eec1a9b8f60c3f4462f3d523.jpg"
+    },
+    {
+      "id": "4162628",
+      "appid": 5416430,
+      "name": "The Ashlands",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/2c505fff23ab435ee998f52bc32f5199a665a934.jpg"
     },
     {
       "id": "4157485",
@@ -489839,54 +489995,6 @@
       "description": "Vasari Kultorask Titan Exodus Profile Background",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/204880/ed4bb0787dcb7b4ce2541c3b789d6bdda56490bc.jpg"
-    },
-    {
-      "id": "25051",
-      "appid": 204880,
-      "name": "Coronata",
-      "description": "Coronata Profile Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/204880/9206e1fdc8565724ec6729a77453789f2a92a130.jpg"
-    },
-    {
-      "id": "24662",
-      "appid": 204880,
-      "name": "TEC Rebel Battle",
-      "description": "TEC Rebel / Pirate Battle Profile Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/204880/dd9c8741eeb1cc964b3f6f0ad1b4109355dc1d69.jpg"
-    },
-    {
-      "id": "2418",
-      "appid": 236730,
-      "name": "Wire Tapped",
-      "description": "While choosing a setting each of us imagined it differently but the vision of destroyed NYC in everlasting winter was something that we agreed upon almost instantly.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/236730/05774127bd831ab49245bc97f685c330dea183e3.jpg"
-    },
-    {
-      "id": "2419",
-      "appid": 236730,
-      "name": "Welcome to Rio",
-      "description": "One of designers thought that we got to go (for research purposes) to places that we will put in the game so he proposed Rio. That didn't work out this time...",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/236730/916f01adaf52d1702ed846e4743171d555a0fbbd.jpg"
-    },
-    {
-      "id": "2425",
-      "appid": 236730,
-      "name": "Tactical Turn",
-      "description": "Many may not noticed it but we introduced a number of controls improvement in Anomaly 2 including: keyboard shortcuts and drag-and-drop. Those features together with the \"RMB-drop\" method may be used interchangeably throughout the game.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/236730/6e6567e1701dd219e7ffb94ee2bb955a6b268fd3.jpg"
-    },
-    {
-      "id": "2414",
-      "appid": 236730,
-      "name": "New Neighbors",
-      "description": "In Anomaly 2 we got to know that aliens are not only mechanical creatures. That there may be something greater behind them pulling the strings.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/236730/b6c0699afe43e26b7a08081a3200a8bb5aa28e06.JPG"
     }
   ]
 }

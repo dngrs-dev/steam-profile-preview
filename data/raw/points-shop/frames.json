@@ -2,13 +2,13 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2241,
-    "saved_count": 2241,
+    "total_count": 2252,
+    "saved_count": 2252,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-22T10:30:42.404746+00:00",
-    "next_cursor": "AoJ4ytbztJsDX9OHDQ=="
+    "updated_at": "2026-12-25T10:50:23.521484+00:00",
+    "next_cursor": "AoJ448WXz5sDUYDXAQ=="
   },
   "data": [
     {
@@ -54,6 +54,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3038580/ce4a6bfbd0776a41015f3769565ee6bfedd6c4b9.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3038580/f762f7d0e69667895e814a31b952a6c6a3badbb1.png",
+      "animated": true
+    },
+    {
+      "id": "4162360",
+      "appid": 4950600,
+      "name": "Studio774",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4950600/8592b85a6a51aa6f1f9d326b3c09f772b222c704.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4950600/d6f2873803310a6a70e6fc124725553d0f6e0d57.png",
       "animated": true
     },
     {
@@ -255,6 +264,96 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/a476199a6cb15572db4e5bcdf323c70e1ab1be2c.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3734220/c9c98d833233e381a4aea0a711bd60df7abce69a.png",
+      "animated": true
+    },
+    {
+      "id": "4162695",
+      "appid": 5416430,
+      "name": "Energy Shield",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/e7daf560407a030824302c3e14181a5cf37355a2.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/5959e6da04a6156a78d595cd322ac61d310daea8.png",
+      "animated": true
+    },
+    {
+      "id": "4162694",
+      "appid": 5416430,
+      "name": "Cinder",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/0db3cfea6126aafdb50268325a4a627109730caa.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/af1d18aa3412ec5a3956a43a3f490ced80443451.png",
+      "animated": true
+    },
+    {
+      "id": "4162693",
+      "appid": 5416430,
+      "name": "Hoard",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/94dd55aae2685ed3a7a33aeb183b5d09c75472f3.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/e7f3b2dd62c05a91f057cfb66cb358b8e1b959a1.png",
+      "animated": true
+    },
+    {
+      "id": "4162692",
+      "appid": 5416430,
+      "name": "Ember Rift",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/dba5ae68fe45b6a9b884ffec1e3908835107f589.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/9b7f28363c22f4e7639565606a424354fa7baf1e.png",
+      "animated": true
+    },
+    {
+      "id": "4162691",
+      "appid": 5416430,
+      "name": "Hearth",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/87e166b705f5924bc0d02aefb6eb48304afd281d.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/7c76c78d9abec7976699461121fe589dfc7b2a40.png",
+      "animated": true
+    },
+    {
+      "id": "4162690",
+      "appid": 5416430,
+      "name": "Souls",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/cdb327fd5f774c2514457245801abf26ebf9ca96.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/71093396584d758461a17ea59677a16776286f4d.png",
+      "animated": true
+    },
+    {
+      "id": "4162674",
+      "appid": 5416430,
+      "name": "Boss",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/09b12faea962b0dfc5e288d4bb87cb5cd1f53b45.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/5b214d3e96ead1f3889f03de0a5efef15cc77f08.png",
+      "animated": true
+    },
+    {
+      "id": "4162673",
+      "appid": 5416430,
+      "name": "Rift",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/f1fead3cd5a108b1c87b15c2ad921ec536f2ec2c.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/f09b05479b9acd0902a7dd1ca59bed3456db5413.png",
+      "animated": true
+    },
+    {
+      "id": "4162672",
+      "appid": 5416430,
+      "name": "Ember",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/ead7241e8ad5f5776212bffdc840292a28429efd.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/8414feea6acb4f4a854c423f3bb3ce1a636bbc2c.png",
+      "animated": true
+    },
+    {
+      "id": "4162671",
+      "appid": 5416430,
+      "name": "Homestead",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/323654551ea52e256bdb38096b56d2301ee03f55.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/9dfbed7b547116a900903acc0f898d68b30f19d5.png",
       "animated": true
     },
     {
