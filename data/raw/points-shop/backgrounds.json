@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64580,
-    "saved_count": 64580,
+    "total_count": 64588,
+    "saved_count": 64588,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-25T10:50:22.500961+00:00",
-    "next_cursor": "AoJ4zK/gzaEDV5DbDw=="
+    "updated_at": "2026-12-26T10:20:38.431847+00:00",
+    "next_cursor": "AoJw06aFzqEDWcHkDw=="
   },
   "data": [
     {
@@ -2691,6 +2691,38 @@
       "animated": true
     },
     {
+      "id": "4155985",
+      "appid": 5434720,
+      "name": "The Cave",
+      "description": "Where bears are meant to sleep through winter.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5434720/5c7a10afff9467cb6a5ccc7ef18672b1fb9f7cc8.jpg"
+    },
+    {
+      "id": "4155983",
+      "appid": 5434720,
+      "name": "Ice Spires",
+      "description": "Where the bear takes off.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5434720/46e82c4d84215e3f7a99d6d7b0faaeb8664e313a.jpg"
+    },
+    {
+      "id": "4155980",
+      "appid": 5434720,
+      "name": "Snow Fields",
+      "description": "Wide open, nowhere to hide.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5434720/36a4213ec47ae4913953d0496305702c8c416d79.jpg"
+    },
+    {
+      "id": "4155978",
+      "appid": 5434720,
+      "name": "Pine Hills",
+      "description": "Snow on the trees, choppers in the sky.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5434720/2f2c6c76b26ad526dfb66ba6bf298d8b86f95ca8.jpg"
+    },
+    {
       "id": "4138222",
       "appid": 4557340,
       "name": "Regolith Town",
@@ -2785,6 +2817,38 @@
       "description": "The city goes quiet, the orders do not. Headlight on, one more run before bed.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2986370/a7c23f43599c25f442f4554591541534bb75625f.jpg"
+    },
+    {
+      "id": "4155982",
+      "appid": 5434710,
+      "name": "Bare Trees",
+      "description": "Pumpkin country.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5434710/23c4d8f9c5143c7f7c5cd7f30e627737d3c6ab4b.jpg"
+    },
+    {
+      "id": "4155981",
+      "appid": 5434710,
+      "name": "Windmill Hills",
+      "description": "Nice and peaceful, apart from the eggs.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5434710/a20cdf7fe8941f350cc0332c7be1ff4163a86123.jpg"
+    },
+    {
+      "id": "4155979",
+      "appid": 5434710,
+      "name": "Pine Valley",
+      "description": "A quiet place to shoot bees.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5434710/18df621235c7f975f07b1099f04aca41e1322fde.jpg"
+    },
+    {
+      "id": "4155977",
+      "appid": 5434710,
+      "name": "Autumn Trees",
+      "description": "Where the invasion starts.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5434710/01f298b6dd8efc0d7888f5cbcd3048a9bd6d6e15.jpg"
     },
     {
       "id": "4138030",
