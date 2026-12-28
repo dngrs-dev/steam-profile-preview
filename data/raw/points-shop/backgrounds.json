@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64588,
-    "saved_count": 64588,
+    "total_count": 64591,
+    "saved_count": 64591,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-26T10:20:38.431847+00:00",
-    "next_cursor": "AoJw06aFzqEDWcHkDw=="
+    "updated_at": "2026-12-28T11:55:30.351134+00:00",
+    "next_cursor": "AoJ4m+qzzqEDUvzaDw=="
   },
   "data": [
     {
@@ -511,6 +511,27 @@
       "name": "The Ashlands",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/2c505fff23ab435ee998f52bc32f5199a665a934.jpg"
+    },
+    {
+      "id": "4165517",
+      "appid": 4589000,
+      "name": "Void Horizon",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4589000/d2539af8d619ae193c402fcb7eb93a9bf9bea4bd.jpg"
+    },
+    {
+      "id": "4165518",
+      "appid": 4589000,
+      "name": "Shattered Sky",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4589000/6f4800ae63b8f17792d71bfe3753c9768aad1744.jpg"
+    },
+    {
+      "id": "4165511",
+      "appid": 4589000,
+      "name": "Ring Corridor",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4589000/bd1fe845a17e16ef84557f71d7e960ef0d13f6a3.jpg"
     },
     {
       "id": "4157485",
