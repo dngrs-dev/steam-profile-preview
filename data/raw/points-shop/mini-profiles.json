@@ -2,15 +2,35 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1394,
-    "saved_count": 1394,
+    "total_count": 1399,
+    "saved_count": 1399,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-25T10:50:23.875521+00:00",
-    "next_cursor": "AoJwqduLxZQDWc+vAQ=="
+    "updated_at": "2026-12-29T11:21:02.901910+00:00",
+    "next_cursor": "AoJw8snyx5QDXM+vAQ=="
   },
   "data": [
+    {
+      "id": "4165991",
+      "appid": 3327470,
+      "name": "Movie Night",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/2b9193238c9bf43c11700c6f5e88e6a4d9e8a2c6.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/c4984f139829d0f942b4b9fe4832f265ab1eac6e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/a232e2b2c103e78cfba29fd7748a33958a4ce557.mp4",
+      "animated": true
+    },
+    {
+      "id": "4165990",
+      "appid": 3327470,
+      "name": "Popcorn Drift",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/124dde59cebec98ac4098215e7e6742586401986.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/526c8fdb4be40fc6ba5f15b4789e6d7dc9a9982c.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/70b5bd790beb467a1b74a867ed6b407f3f3ef37d.mp4",
+      "animated": true
+    },
     {
       "id": "4162688",
       "appid": 5416430,
@@ -129,6 +149,39 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/c4bd8c49352ebaeebc3e1281eb981ef20b990832.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/86f5d4fc579294c63279b2277e56c0d3e6e70051.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/b820dc0d831df0324fa562a855ff2396c69d7819.mp4",
+      "animated": true
+    },
+    {
+      "id": "4166259",
+      "appid": 5099290,
+      "name": "Marquee",
+      "description": "Top billing. Velvet, gold, and every bulb on the block.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/35ede19513388aa7d7409b851e5719fe66f6a392.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/d956fa628c83788084e6c83bc02ea4405f00b393.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/54faa279735fde47bb8a86109e42949ea2e10da4.mp4",
+      "animated": true
+    },
+    {
+      "id": "4166257",
+      "appid": 5099290,
+      "name": "Neon Waves",
+      "description": "This is what your voice looks like when nobody tells you to stop.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/f9d65e3a02aa356f7833597cc1a78eafcc90592d.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/a270c5a0888f46102c37fb241e1a64a00a33c73d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/ab559865a42a7b9d5b59ef8c01a74ec39df8dd45.mp4",
+      "animated": true
+    },
+    {
+      "id": "4166241",
+      "appid": 5099290,
+      "name": "Spotlight",
+      "description": "One warm pool of light on an empty stage. Your move.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/8ad83c512302fde55e356102d7c76a033cc1eeda.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/56613c42d275ca9978e42a49d29c6698aca96dd8.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/94bf6351ad19fd4e80ac8098f5b60e6d774db0a0.mp4",
       "animated": true
     },
     {

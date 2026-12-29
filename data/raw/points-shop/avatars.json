@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3387,
-    "saved_count": 3387,
+    "total_count": 3391,
+    "saved_count": 3391,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-25T10:50:23.113551+00:00",
-    "next_cursor": "AoJwsa/t2J0DW/y5Bg=="
+    "updated_at": "2026-12-29T11:21:02.332028+00:00",
+    "next_cursor": "AoJw1oT14p0DXPa2BQ=="
   },
   "data": [
     {
@@ -91,6 +91,46 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/6379780f87fe86f62f02c2ad97d14bd699592fca.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/6f2e2172832396e1b2b546df3c6de53f1de08804.jpg",
+      "animated": true
+    },
+    {
+      "id": "4166255",
+      "appid": 5099290,
+      "name": "Trophy Mic",
+      "description": "A golden trophy microphone that turns in the spotlight.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/4e13aae89c983daea089722c41d12b0cb310055b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/b9ce6116d68cff3172cd325a053b2e30634b32d7.jpg",
+      "animated": true
+    },
+    {
+      "id": "4166254",
+      "appid": 5099290,
+      "name": "Recording",
+      "description": "Studio headphones around a glowing red record light.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/dd611b7765f1afe708caf19f01f65f79704af259.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/ea4e1a6f6d152ab3c2444d676e1aa9bb8a976432.jpg",
+      "animated": true
+    },
+    {
+      "id": "4166253",
+      "appid": 5099290,
+      "name": "Live Mic",
+      "description": "A live microphone sending cyan and pink sound waves into the room.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/e564175ddb3e375ff1c7e5941b3d06046dc69d64.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/738416199f7a4a75bb0044701ca2e487204ac4d7.jpg",
+      "animated": true
+    },
+    {
+      "id": "4166243",
+      "appid": 5099290,
+      "name": "Host Portrait",
+      "description": "THE HOST himself, microphone at the ready, under the studio lights.",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/c07f72f8f4d8da47b43bec88f6d66fca53dde3ad.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/2a3d71f445e756619b256d6db994d4c20ecfb16c.jpg",
       "animated": true
     },
     {

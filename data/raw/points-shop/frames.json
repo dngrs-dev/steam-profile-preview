@@ -2,15 +2,33 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2252,
-    "saved_count": 2252,
+    "total_count": 2258,
+    "saved_count": 2258,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-25T10:50:23.521484+00:00",
-    "next_cursor": "AoJ448WXz5sDUYDXAQ=="
+    "updated_at": "2026-12-29T11:21:02.719878+00:00",
+    "next_cursor": "AoJ46crE25sDVLrXAQ=="
   },
   "data": [
+    {
+      "id": "4165993",
+      "appid": 3327470,
+      "name": "Popcorn Tub",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/07219b1b9bd77f6eddc5a2c70fea96d61126b98a.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/ae6776eede8a41ad1f14105ee76e8067abc45ccd.png",
+      "animated": true
+    },
+    {
+      "id": "4165992",
+      "appid": 3327470,
+      "name": "Marquee Lights",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/720bce45f5524fa285920d6bc5365f9f2ec6b72d.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/7c1065b9109a6bc7e2a829a31ffddb159e6c1503.png",
+      "animated": true
+    },
     {
       "id": "4157604",
       "appid": 3946810,
@@ -45,6 +63,46 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4697950/f70429fc44cd286fbebb20710ec26928adbef31f.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4697950/d886273985e61c73d0045cb73937113e7ba9e603.png",
+      "animated": true
+    },
+    {
+      "id": "4166252",
+      "appid": 5099290,
+      "name": "Soundwave",
+      "description": "Every edge of your avatar is now an equalizer. Please speak up.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/ff392abc2c9b9dd87368089818bfc690a1a4d5e4.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/17d9560890f708894a3d8c79a80f44c3e1fa824e.png",
+      "animated": true
+    },
+    {
+      "id": "4166251",
+      "appid": 5099290,
+      "name": "On Air",
+      "description": "The red light is on. Everything you say from now on is content.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/bdaf389c73615026f15dfb51415486848c787d26.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/ad48cca782ad74c9cc4a8b7fc8d1ea013bda4d5f.png",
+      "animated": true
+    },
+    {
+      "id": "4166250",
+      "appid": 5099290,
+      "name": "Marquee Lights",
+      "description": "Thirty-six bulbs, one gold frame, and your name in lights (figuratively).",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/d6cdbfcd046c2df7d60f142b462f1cd4f440d076.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/d8f610f5c9d35b4e3a28646b37956089d2ee88b6.png",
+      "animated": true
+    },
+    {
+      "id": "4166242",
+      "appid": 5099290,
+      "name": "Neon Rim",
+      "description": "A cyan and pink neon tube around your avatar. Something bright keeps doing laps.",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/91d0e14fd2ebf0a750473861b5b2d410f5dc3f9d.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/8fb4edd9f50b9cb5949414fa12958af581373de1.png",
       "animated": true
     },
     {

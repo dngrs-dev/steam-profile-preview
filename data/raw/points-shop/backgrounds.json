@@ -2,15 +2,39 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64591,
-    "saved_count": 64591,
+    "total_count": 64642,
+    "saved_count": 64642,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-28T11:55:30.351134+00:00",
-    "next_cursor": "AoJ4m+qzzqEDUvzaDw=="
+    "updated_at": "2026-12-29T11:21:01.142953+00:00",
+    "next_cursor": "AoJwl5uk1aEDUf3qDw=="
   },
   "data": [
+    {
+      "id": "4166064",
+      "appid": 2295520,
+      "name": "The Colosseum",
+      "description": "Where a name is made.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2295520/87d2a30a77d2fa5010c9b82f2800aea281fcea09.jpg"
+    },
+    {
+      "id": "4166063",
+      "appid": 2295520,
+      "name": "Entrance to Etruscan Tombs",
+      "description": "Broken columns and a dark doorway under the cliff.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2295520/1d0c93bbd9adb783c71ebec5d2ac4f7b0aba4b27.jpg"
+    },
+    {
+      "id": "4166062",
+      "appid": 2295520,
+      "name": "Villa at Dawn",
+      "description": "Home. Worth every brick.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2295520/c5c8487d14a2a0310629de3e9dd66a39e6772622.jpg"
+    },
     {
       "id": "4108448",
       "appid": 5001630,
@@ -140,6 +164,181 @@
       "point_cost": 1000,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5612210/4bec076ce77ec00f017da65e9a740314b63f8ab9.jpg",
       "tiled": true
+    },
+    {
+      "id": "4165989",
+      "appid": 3327470,
+      "name": "Opening Night",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/0d0fd2458d51dbc8b66ae660ac12da3d8145124a.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/8e496aa1fcde0b69abaa48e9a95811043058bdee.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/db7cc4394b88580cfe2475eb3cf3ae0f628967bb.mp4",
+      "animated": true
+    },
+    {
+      "id": "4165988",
+      "appid": 3327470,
+      "name": "Popcorn Night",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/b917206b0200d143c0e4d2a3815a01db733432f8.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/2d71516f9cf671acf6f38491db8d389f02d160e3.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/3327470/ca0ef6145892d34f479fa2f2122a00946ea3c5be.mp4",
+      "animated": true
+    },
+    {
+      "id": "4166204",
+      "appid": 5285160,
+      "name": "The Winged Statue",
+      "description": "The winged statue stands at the heart of the store, with the golden sphere slowly turning above it.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5285160/2c71f452715574ee3065e02678aadc0a1587db97.jpg"
+    },
+    {
+      "id": "4166203",
+      "appid": 5285160,
+      "name": "Embroidered Dresses",
+      "description": "Embroidered dresses stand facing each other, waiting to be hung.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5285160/9809ba76f4d476ca1a5c2f10a2397c6b4cb09d89.jpg"
+    },
+    {
+      "id": "4166202",
+      "appid": 5285160,
+      "name": "All in Its Place",
+      "description": "Dresses on one side, shirts on the other, each on the hanger of its own colour.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5285160/e80c3c2a42fc398861dbb4fae397564353a93607.jpg"
+    },
+    {
+      "id": "4166201",
+      "appid": 5285160,
+      "name": "Rain of Silk",
+      "description": "Every garment put back in its place brings a little more silk. Tonight it is raining silk in the store.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5285160/25a83b144ceaa0693ae195dc4e2442672cc2e294.jpg"
+    },
+    {
+      "id": "4166190",
+      "appid": 3484750,
+      "name": "Gown by Candlelight",
+      "description": "The most special order in the shop, under the candle chandelier. The last stitch is done and the gown is ready.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3484750/6808ababe3352523e16052396557ced43980a12e.jpg"
+    },
+    {
+      "id": "4166189",
+      "appid": 3484750,
+      "name": "Evening Break",
+      "description": "The workday is over. The jukebox is playing, and there is time for a short break with a book in the rocking chair.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3484750/9ef367619f8e42c03f1d30056186703558988348.jpg"
+    },
+    {
+      "id": "4166188",
+      "appid": 3484750,
+      "name": "Night Shift",
+      "description": "The shop is closed, but the treadle machine is still clattering. One more bolt of fabric is almost done under the lamp.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3484750/d527c5e4f55595a6db41369dab4631366f1060fe.jpg"
+    },
+    {
+      "id": "4166187",
+      "appid": 3484750,
+      "name": "The Seam",
+      "description": "A golden seam on burgundy damask. You can always tell a good tailor by the stitches.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3484750/0c7963a5ed7a5e205a1e0e7b636830070e3d4a1c.jpg"
+    },
+    {
+      "id": "4166661",
+      "appid": 4456110,
+      "name": "Saturn",
+      "description": "By the way, Sun doesn't look like that from Saturn...",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4456110/68429c4a799107fcfd1ae864b439528f8ca07b95.jpg"
+    },
+    {
+      "id": "4166660",
+      "appid": 4456110,
+      "name": "Nebula",
+      "description": "The eye is watching you from behind the UI.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4456110/7932ce495ebacdb8ded1d9b5068305d9b6258614.jpg"
+    },
+    {
+      "id": "4166659",
+      "appid": 4456110,
+      "name": "Plain Space",
+      "description": "Simple, plain, ordinary space.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4456110/0dd1f2c9d6854921426ecd580d1c5efc953cbb77.jpg"
+    },
+    {
+      "id": "4166658",
+      "appid": 4456110,
+      "name": "Looks Like Earth",
+      "description": "Our home, and our very moon.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4456110/c6cb7ad8c7158856f278648f538801a8e4230936.jpg"
+    },
+    {
+      "id": "4166000",
+      "appid": 5504190,
+      "name": "Quiet Claim",
+      "description": "A few pieces of gold hang in the cut. Across the gap, the miner drifts beside the rock with its engines idling.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5504190/13693f18ccd483f3a9d9d87d3fff6b547bdbf070.jpg"
+    },
+    {
+      "id": "4166002",
+      "appid": 5504190,
+      "name": "Last Light",
+      "description": "Out past the belt, the stars give way to a disk of fire. A scout keeps to the sunlit side of the crossing.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5504190/fd251b2cd3383aa578ca467f3b12ae9a4bdc1437.jpg"
+    },
+    {
+      "id": "4166001",
+      "appid": 5504190,
+      "name": "Aquilo Night Watch",
+      "description": "The last light grazes Aquilo's rings. A lone ship crosses the face of the planet on its way to the docks.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5504190/3c97c518c5c8ab606d226aeef8432ef4cab25a9d.jpg"
+    },
+    {
+      "id": "4165907",
+      "appid": 5168770,
+      "name": "Terracotta",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5168770/0a0c6d298a8b35815acea32ed4e104dbd0fcf4f6.jpg"
+    },
+    {
+      "id": "4165906",
+      "appid": 5168770,
+      "name": "Atlas Green",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5168770/80a5997892a49981115fea2ca0e3816b5d29daca.jpg"
+    },
+    {
+      "id": "4165905",
+      "appid": 5168770,
+      "name": "Arcade Violet",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5168770/deaea6fcf300c10e0fadff0cff89cb886786e54c.jpg"
+    },
+    {
+      "id": "4165904",
+      "appid": 5168770,
+      "name": "Steel and Sand",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5168770/7068492aa70c79d72724066f5525ae6f50dd2cf8.jpg"
+    },
+    {
+      "id": "4165903",
+      "appid": 5168770,
+      "name": "Paper and Ink",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5168770/ca3bbae31a01b049e392e1d6c275eb0d21de2b95.jpg"
     },
     {
       "id": "4157602",
@@ -687,6 +886,30 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3384600/85c62ea868d2cf1640a9d478021caa93da79c60b.jpg"
     },
     {
+      "id": "4166341",
+      "appid": 4466850,
+      "name": "Neighborhood at Night",
+      "description": "Streetlights glow beneath the moon.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4466850/82342f1fffedaca870d5621e952d60804e53c0fe.jpg"
+    },
+    {
+      "id": "4166337",
+      "appid": 4466850,
+      "name": "Neighborhood at Sunset",
+      "description": "The last light catches the rooftops.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4466850/e7fdc73ddfbcbc75c9ead5908e905deb48f71c13.jpg"
+    },
+    {
+      "id": "4166332",
+      "appid": 4466850,
+      "name": "Neighborhood Morning",
+      "description": "Sunlight falls across the neighborhood.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4466850/61766eceab87366a7d9c1219730e0a100cb82d3d.jpg"
+    },
+    {
       "id": "4157010",
       "appid": 3521410,
       "name": "Kitten Drinks",
@@ -886,6 +1109,30 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3894850/66fc0322dfc68eef7889041d9684d66a84e127f9.jpg"
     },
     {
+      "id": "4166344",
+      "appid": 3891400,
+      "name": "Garden Bar",
+      "description": "A quiet bar tucked beneath a canopy of leaves.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3891400/814095c47cf0a732d60abb02e20118c764d1cdcb.jpg"
+    },
+    {
+      "id": "4166342",
+      "appid": 3891400,
+      "name": "Piano Lounge",
+      "description": "Red curtains and a chandelier frame an empty lounge.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3891400/c7b3a6c3edd7bcf5011d34a2438cbaa964ebc014.jpg"
+    },
+    {
+      "id": "4166338",
+      "appid": 3891400,
+      "name": "After Close",
+      "description": "The last guest has left and the city is still lit.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3891400/eb83602990c709057406f7266c065ea706e6c4c9.jpg"
+    },
+    {
       "id": "4157005",
       "appid": 3056580,
       "name": "Festival Island",
@@ -956,6 +1203,30 @@
       "description": "A cat naps by the counter while the shop waits for its next visitor.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3771390/47bcb87a8c7c1744e0f51a312d6177b0a755b035.jpg"
+    },
+    {
+      "id": "4166643",
+      "appid": 4134650,
+      "name": "Twilight Watch",
+      "description": "The Ranger and Shaman keep watch as the battlefield falls quiet.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4134650/78da42635ddd70839088a6bd104b0350fd55978d.jpg"
+    },
+    {
+      "id": "4166642",
+      "appid": 4134650,
+      "name": "Ember Front",
+      "description": "Fire lights the flank as the Barbarian and Pyromancer join the fight.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4134650/c4b71f63484539f18e831f367ca60ac6a57896f8.jpg"
+    },
+    {
+      "id": "4166641",
+      "appid": 4134650,
+      "name": "The Last Stand",
+      "description": "The Crusader faces the Skeleton Death Lord at the edge of the melee.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4134650/ff6c542f917e60f0701c99956798fe2caaffe200.jpg"
     },
     {
       "id": "4152260",
@@ -1057,6 +1328,78 @@
       "name": "Moon Jumper",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1035110/17e22924081381a552cfce00db95a552972f598b.jpg"
+    },
+    {
+      "id": "4166343",
+      "appid": 4045540,
+      "name": "Royal Larder",
+      "description": "Crops for tomorrow's feast, tucked away for the night.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4045540/102ae81019c67a235dcb1e4a4d66d79f4c6f312c.jpg"
+    },
+    {
+      "id": "4166339",
+      "appid": 4045540,
+      "name": "Royal Appetite",
+      "description": "The King is ready to see what's on the menu.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4045540/0cd38b7f9cf22810b4ea300e37340f56f0ce09bd.jpg"
+    },
+    {
+      "id": "4166335",
+      "appid": 4045540,
+      "name": "Harvest Night",
+      "description": "A harvest rolls in for the King after dark.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4045540/750d24df7e0e0cbfca64d833683c36bbc49d30fa.jpg"
+    },
+    {
+      "id": "4166651",
+      "appid": 3702540,
+      "name": "Road to the Keep",
+      "description": "Past the gold and the gear, a distant keep marks the road ahead.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3702540/b41119580962bbe084c9dfa1d6828e1c8f0b795e.jpg"
+    },
+    {
+      "id": "4166650",
+      "appid": 3702540,
+      "name": "Treasure Ridge",
+      "description": "A glint of gold breaks the quiet of the hillside.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3702540/9ef55e0d41e651f0517c7db38e55ada294f5b6da.jpg"
+    },
+    {
+      "id": "4166649",
+      "appid": 3702540,
+      "name": "Between Hunts",
+      "description": "A haul worth hauling waits at the end of the trail.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3702540/ab03568b1ff4b32e9a630f5e367aace93f301d57.jpg"
+    },
+    {
+      "id": "4166336",
+      "appid": 1732750,
+      "name": "The Soul Palace",
+      "description": "The carved desk and the cabinet keep their secrets in the quiet of the Soul Palace.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1732750/e9f8c8a528167c5247a5a781d7a78b2358c44b9b.jpg"
+    },
+    {
+      "id": "4166340",
+      "appid": 1732750,
+      "name": "The Library",
+      "description": "Faded spines line the shelf. Somewhere between their covers is a clue worth keeping.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1732750/2e6d92a95e2c2492ad49e956472814938a3c002b.jpg"
+    },
+    {
+      "id": "4166333",
+      "appid": 1732750,
+      "name": "The Balcony",
+      "description": "Beyond the Soul Palace, a crescent moon hangs over a sea of clouds.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1732750/29979b41785046317c763060b9c2a66bca78b074.jpg"
     },
     {
       "id": "4161356",
@@ -1200,6 +1543,79 @@
       "name": "Lora Noiret",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4884960/017b84a40fdbd8f652c59d5efbb827e72462d8b3.jpg"
+    },
+    {
+      "id": "4166258",
+      "appid": 5099290,
+      "name": "After Hours Booth",
+      "description": "The red light is on. The coffee is cold. One more take.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/0422d0d19579178666335f0886883dd11ac8fee2.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/22fb40e4e11a27791675f8883e6b53ba8a30f867.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/78874e40124417d76466299f61917aaa73fa79d8.mp4",
+      "animated": true
+    },
+    {
+      "id": "4166256",
+      "appid": 5099290,
+      "name": "Broadcast Night",
+      "description": "Every ring is another bad dub going out to the whole city.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/7dddbea60ccb5992eafb584ca8a37093d0a5ce03.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/bbd7fd320c8e35e2d349e5376dad9af04155fd80.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/b8b3be8dc97057978962d09803f3f1b4dfbeccf1.mp4",
+      "animated": true
+    },
+    {
+      "id": "4166240",
+      "appid": 5099290,
+      "name": "Live On Stage",
+      "description": "The spotlights are looking for a volunteer. Act natural.",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/bcfd96d9ef195981e6d3d9f5e68ef0714ec1bb32.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/2d9aa62d1550d8c9a3c8135e91d5a134898999cf.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/80233db272c0d6ecc02b092854f608864bee31c8.mp4",
+      "animated": true
+    },
+    {
+      "id": "4166238",
+      "appid": 5099290,
+      "name": "After Party",
+      "description": "The dubs are done. The replays have just started.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/b70ad6227320e3e1096bd9713e380d36f12fc28c.jpg"
+    },
+    {
+      "id": "4166237",
+      "appid": 5099290,
+      "name": "Backstage",
+      "description": "Bow tie: straightened. Voice: questionable.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/20c3c806ea8b9ebd83a329713b5a30e2ba098001.jpg"
+    },
+    {
+      "id": "4166236",
+      "appid": 5099290,
+      "name": "Neon Skyline",
+      "description": "Somewhere out there, a friend group is warming up their voices.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/85d477fee70c14491c9f2a18df4b0cc00eb8961d.jpg"
+    },
+    {
+      "id": "4166235",
+      "appid": 5099290,
+      "name": "Recording Booth",
+      "description": "Where every great bad dub begins.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/ddb44c4c3c2746be37e21318e5dc385708858ff9.jpg"
+    },
+    {
+      "id": "4166234",
+      "appid": 5099290,
+      "name": "Main Stage",
+      "description": "The curtains are up. The seats are empty. Not for long.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5099290/d9f06be6b97bacea0c8028482d00ac8d9435d588.jpg"
     },
     {
       "id": "4157435",
