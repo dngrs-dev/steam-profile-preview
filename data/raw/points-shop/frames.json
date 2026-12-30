@@ -2,15 +2,60 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2258,
-    "saved_count": 2258,
+    "total_count": 2266,
+    "saved_count": 2266,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-29T11:21:02.719878+00:00",
-    "next_cursor": "AoJ46crE25sDVLrXAQ=="
+    "updated_at": "2026-12-30T10:57:04.272891+00:00",
+    "next_cursor": "AoJwpJuM3JsDU6PYAQ=="
   },
   "data": [
+    {
+      "id": "4167558",
+      "appid": 5478190,
+      "name": "Orbit",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/241ff9498d498f727aeeffef899eefe10f876448.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/0a6f02a5d9cd4a2102063da461311ccecff6530a.png",
+      "animated": true
+    },
+    {
+      "id": "4167557",
+      "appid": 5478190,
+      "name": "Grass",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/63d908b70e7b9554a70590112e28ee1295f8f265.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/c8c1be0d7901001b95c9e9953b80fc0dac65e03c.png",
+      "animated": true
+    },
+    {
+      "id": "4167556",
+      "appid": 5478190,
+      "name": "Elven",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/6a0269d472355eef578abcd2186c4312e90751d2.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/576ca72ba9d26093207be2e44ecffd62432eb724.png",
+      "animated": true
+    },
+    {
+      "id": "4167154",
+      "appid": 3201730,
+      "name": "Christmas treats",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/f35376140f0ad02ff022b7caf4ce614da63b9db7.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3201730/19f4e78f7ee4236699f02d13bc6c4181e37829f4.png",
+      "animated": true
+    },
+    {
+      "id": "4167468",
+      "appid": 1286990,
+      "name": "Rat Race",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1286990/0ec9ac247c6ff414f27ef38cf56c0ebb654b0901.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1286990/644ad89c7eeab7ef73dc8c070c7efd3cc9236347.png",
+      "animated": true
+    },
     {
       "id": "4165993",
       "appid": 3327470,
@@ -54,6 +99,33 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3176850/882280ce34677f7c3007361544c269c187f90f6d.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3176850/8efd4c150cc97fe8f6e2cea1aee7061d15d6b627.png",
+      "animated": true
+    },
+    {
+      "id": "4167329",
+      "appid": 4994890,
+      "name": "Tidal Rift",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/f1e9ce95cdc19e34b9ae7ccbdf363844437ac7ea.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/7a32d2f62ff589ef6ca26ed61c0e797e33bd9f7f.png",
+      "animated": true
+    },
+    {
+      "id": "4167321",
+      "appid": 4994890,
+      "name": "Gravitational Lens",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/a5c365e42f68d45ccbc1c13c5f3e16620629a64e.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/8910f4f9277738875ff07b7274b3a5b052814d72.png",
+      "animated": true
+    },
+    {
+      "id": "4167320",
+      "appid": 4994890,
+      "name": "Debris Orbit",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/45904017e0742d20f4d28502db3c8d0a6cad74b1.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/9285169b3f243f7dfd7ef44b74bbc02b95d690c5.png",
       "animated": true
     },
     {

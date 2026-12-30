@@ -2,15 +2,25 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1399,
-    "saved_count": 1399,
+    "total_count": 1402,
+    "saved_count": 1402,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-29T11:21:02.901910+00:00",
-    "next_cursor": "AoJw8snyx5QDXM+vAQ=="
+    "updated_at": "2026-12-30T10:57:04.663002+00:00",
+    "next_cursor": "AoJ4obyH0ZQDWs+vAQ=="
   },
   "data": [
+    {
+      "id": "4167119",
+      "appid": 4573760,
+      "name": "balloon",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4573760/77466d8ecf146169fc926acc6caa0096e6e4ad93.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4573760/a51fbb2578423f1bc3bd7ce88b09cd3d886e3dc4.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4573760/a66f0c5cf8b1e9718e4b4b77e1ebd1cc81ab9353.mp4",
+      "animated": true
+    },
     {
       "id": "4165991",
       "appid": 3327470,
@@ -149,6 +159,26 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/c4bd8c49352ebaeebc3e1281eb981ef20b990832.jpg",
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/86f5d4fc579294c63279b2277e56c0d3e6e70051.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/b820dc0d831df0324fa562a855ff2396c69d7819.mp4",
+      "animated": true
+    },
+    {
+      "id": "4167331",
+      "appid": 4994890,
+      "name": "Lensed Light",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/e2ad450544507a53f5a8b820e1732fb5cee8f0d6.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/31aecff886b63e675d7a87b384cfe0ac3a5e810b.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/c96991ee31197542470b86b4087cc83ef57aa528.mp4",
+      "animated": true
+    },
+    {
+      "id": "4167323",
+      "appid": 4994890,
+      "name": "Stellar Orbit",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/3ec3c525c9aae78d69addcdd499c88c65ff3e229.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/690423728394cdb1899518a52fefd56d3dfb6408.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/99735ba2b747ec3ec3b8eb1e56b99018cb6ad4b9.mp4",
       "animated": true
     },
     {

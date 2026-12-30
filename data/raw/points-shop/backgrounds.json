@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64642,
-    "saved_count": 64642,
+    "total_count": 64668,
+    "saved_count": 64668,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-29T11:21:01.142953+00:00",
-    "next_cursor": "AoJwl5uk1aEDUf3qDw=="
+    "updated_at": "2026-12-30T10:57:02.823372+00:00",
+    "next_cursor": "AoJw6d3W36EDXdbqDw=="
   },
   "data": [
     {
@@ -89,6 +89,64 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2835780/0184f5ce898ec3305c764c60afe31ef9211f39aa.jpg"
     },
     {
+      "id": "4167566",
+      "appid": 5478190,
+      "name": "Nebula",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/2b6bd8b729f32500782ad9821001019513db03da.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/b487621140f77d3e97c715f07ed4dbb2de7d2774.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/282a58c200ae90f898634cbf0b1c24db0b29ea2a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4167565",
+      "appid": 5478190,
+      "name": "Amethyst",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/1ad35b438a5ba4032b37f3a0d864c3a2004a6cdc.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/1e5844a4ec29ecf72ef161339dac9634a3e9769c.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/96e76923e8401fbfaab3136f53bfb176f204da05.mp4",
+      "animated": true
+    },
+    {
+      "id": "4167564",
+      "appid": 5478190,
+      "name": "Twilight",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/0bb4b4c4f3bbeb659c26d1b0fef394e112837ce4.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/a61f80a2fa97067130ea7391e6ab4b350c9dfb69.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/487971751a5c7c88d51ee669485aa559e137e8dc.mp4",
+      "animated": true
+    },
+    {
+      "id": "4167551",
+      "appid": 5478190,
+      "name": "Nebula Heart",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/6c2de8b120650b1c8abdc151e30bc7f331e04b44.jpg"
+    },
+    {
+      "id": "4167549",
+      "appid": 5478190,
+      "name": "Ember",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/c99da7a5eb90ad61b7469531bcd4d37755cd9768.jpg"
+    },
+    {
+      "id": "4167548",
+      "appid": 5478190,
+      "name": "Aurora",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/052642fa5736b4549f2bb24cbdb5f3661ca17b10.jpg"
+    },
+    {
+      "id": "4167547",
+      "appid": 5478190,
+      "name": "Nebula",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5478190/ec74536962d47274e8aa7d44940e73983346fff4.jpg"
+    },
+    {
       "id": "4157062",
       "appid": 5612210,
       "name": "Frosty Pine",
@@ -164,6 +222,124 @@
       "point_cost": 1000,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5612210/4bec076ce77ec00f017da65e9a740314b63f8ab9.jpg",
       "tiled": true
+    },
+    {
+      "id": "4167166",
+      "appid": 5215090,
+      "name": "Sovereign",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5215090/17839ec7470385458cf177fad0dd531219cf1825.jpg"
+    },
+    {
+      "id": "4167165",
+      "appid": 5215090,
+      "name": "Nightfall",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5215090/73cdaab1d55c235648e5594ba4a13ce6c20c0ade.jpg"
+    },
+    {
+      "id": "4167164",
+      "appid": 5215090,
+      "name": "Sanctum",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5215090/25083963a4bc56d5da2ac1a8c9436757930e4427.jpg"
+    },
+    {
+      "id": "4167162",
+      "appid": 5215090,
+      "name": "Hellfire",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5215090/6eb7376fc4a9d642a3532d52f6771d41ffca6c4d.jpg"
+    },
+    {
+      "id": "4167161",
+      "appid": 5215090,
+      "name": "Verdant",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5215090/4e7b29a13ea5a2cd1003c9ae0291564ae25ec192.jpg"
+    },
+    {
+      "id": "4167160",
+      "appid": 5215090,
+      "name": "Requiem",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5215090/ad0869b21332a345b6811aa2e4ce294c7966ac16.jpg"
+    },
+    {
+      "id": "4167120",
+      "appid": 4573760,
+      "name": "dissolution",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4573760/4fe304196a89dc09780359bd9cfb99751aebf32e.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4573760/3709fe62cd20d0bdae9acab44396326f5d092cd4.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4573760/747cd5fd1194c34e7eba36721764db02d1e6a8cc.mp4",
+      "animated": true
+    },
+    {
+      "id": "4167466",
+      "appid": 1286990,
+      "name": "Trench at Night",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1286990/90f3551798b84b66cc82e6ac60b1b3687a18a13f.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1286990/d86d0c37f6ed57eb8973002a20481e9f28620cdf.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1286990/0a948be497e2b18efc01a42443425788cbb858be.mp4",
+      "animated": true
+    },
+    {
+      "id": "4166986",
+      "appid": 525680,
+      "name": "A Long Way from Home",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/525680/d607d5a1d421a390a75c114c6f7b8b672457855a.jpg"
+    },
+    {
+      "id": "4166985",
+      "appid": 525680,
+      "name": "A little Magic",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/525680/1db5a4734e1e63b21bf0d9d09a3823c1a2ed1a15.jpg"
+    },
+    {
+      "id": "4166984",
+      "appid": 525680,
+      "name": "The King and the Heretic",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/525680/c6707349ba8632839edc756bda9e2173fb21ae1c.jpg"
+    },
+    {
+      "id": "4167021",
+      "appid": 3943310,
+      "name": "Lexi_TradRosey",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3943310/58b62832e116aa8c366ae16add16e34089a06a49.jpg"
+    },
+    {
+      "id": "4167020",
+      "appid": 3943310,
+      "name": "Lucy_Boxing",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3943310/72090bbdaa5261a7345c3a8a24e7f98b31aa0e8b.jpg"
+    },
+    {
+      "id": "4167019",
+      "appid": 3943310,
+      "name": "Beau_Gentle",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3943310/0ef58ca84e0349f81ad830eb2055024200f1d45b.jpg"
+    },
+    {
+      "id": "4167018",
+      "appid": 3943310,
+      "name": "Lexi_Rosey",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3943310/a77e47ca89bc52d040d87c593e1c83578fb60881.jpg"
+    },
+    {
+      "id": "4167017",
+      "appid": 3943310,
+      "name": "Lucy_Cupcake",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3943310/473ed47ed3d8282f7ce4d1d74ee2b0ba24ada36f.jpg"
     },
     {
       "id": "4165989",
@@ -556,6 +732,30 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4732690/9bb5d3138f9803594cd7e9f03898b7dd2e6c3152.jpg"
     },
     {
+      "id": "4168103",
+      "appid": 4042330,
+      "name": "Background 01 Susu",
+      "description": "A profile background themed around Susu.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4042330/02a87e595f3306aeec3063d660297803c13eade4.jpg"
+    },
+    {
+      "id": "4168096",
+      "appid": 4042330,
+      "name": "Background 03 Susu & Risa",
+      "description": "A profile background themed around Susu and Risa.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4042330/6af5b71941c41791112e912f8d1217d890f92b9b.jpg"
+    },
+    {
+      "id": "4168104",
+      "appid": 4042330,
+      "name": "Background 02 Risa",
+      "description": "A profile background themed around Risa.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4042330/b5b8d1f4d1f6328e4736981d47d5b86b771f62bf.jpg"
+    },
+    {
       "id": "4162686",
       "appid": 5416430,
       "name": "Heroes on the March",
@@ -863,6 +1063,50 @@
       "name": "Level !",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1943950/1cfd29ec34e82a4126735da08dde3f42e9e54a12.jpg"
+    },
+    {
+      "id": "4167330",
+      "appid": 4994890,
+      "name": "Horizon Tides",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/daef09d6444c47327c786e115be5aa932c4dbf68.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/672144cdf0cd4b7194826e49850aaf8184e1bf2f.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/ed33735c40b58d8169feb2d158846c74f7f37c93.mp4",
+      "animated": true
+    },
+    {
+      "id": "4167322",
+      "appid": 4994890,
+      "name": "Accretion Halo",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/479e7aa0935802012b274aa9c3910cc443f1cf4e.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/9b486f77d42955380352a7605f41c3d69b03d2c2.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/23779bb7acd863bf1a7528664ccf4142c831e35f.mp4",
+      "animated": true
+    },
+    {
+      "id": "4167317",
+      "appid": 4994890,
+      "name": "Accretion Disk",
+      "description": "The accretion disk curls along one edge. Distant stars fill the rest.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/cec0bbc7ee165ba3aac080bb363e01584c1be765.jpg"
+    },
+    {
+      "id": "4167316",
+      "appid": 4994890,
+      "name": "Planetary Arc",
+      "description": "Starlight grazes the planet, catching a thin band of atmosphere.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/ad66b5346d39b1f47595106cf075bb78bc42718d.jpg"
+    },
+    {
+      "id": "4167315",
+      "appid": 4994890,
+      "name": "Dust Nebula",
+      "description": "The dust has found its orbit. The fragments have yet to follow.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/d3487d333988d40547d5ca8fa5dcd38d53422766.jpg"
     },
     {
       "id": "4153113",
@@ -490456,46 +490700,6 @@
       "description": "Oracle Ceresa Profile Background",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/228260/df3b82d5150e83f6065a6b65d8426ea89df1eafc.jpg"
-    },
-    {
-      "id": "131491",
-      "appid": 228260,
-      "name": "Boneyard",
-      "description": "Boneyard Profile Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/228260/91d38a9e50d08386bc1d5ac6c01a0ccf2a076c3d.jpg"
-    },
-    {
-      "id": "24700",
-      "appid": 204880,
-      "name": "Titan Space Battle",
-      "description": "Titan Space Battle Profile Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/204880/5e8d175832e0add17010d57261d38c7f39494a8a.jpg"
-    },
-    {
-      "id": "24562",
-      "appid": 204880,
-      "name": "Trader Emergency Coalition",
-      "description": "TEC Profile Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/204880/d11a5686a4fa7bf139d0a7a93a7075927fa19ee6.jpg"
-    },
-    {
-      "id": "24588",
-      "appid": 204880,
-      "name": "Eradica",
-      "description": "Eradica Models Profile Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/204880/ad489715efaab93e6007c37c187a1041c97daedc.jpg"
-    },
-    {
-      "id": "24633",
-      "appid": 204880,
-      "name": "Kultorask Exodus",
-      "description": "Vasari Kultorask Titan Exodus Profile Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/204880/ed4bb0787dcb7b4ce2541c3b789d6bdda56490bc.jpg"
     }
   ]
 }

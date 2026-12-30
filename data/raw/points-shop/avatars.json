@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3391,
-    "saved_count": 3391,
+    "total_count": 3396,
+    "saved_count": 3396,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-29T11:21:02.332028+00:00",
-    "next_cursor": "AoJw1oT14p0DXPa2BQ=="
+    "updated_at": "2026-12-30T10:57:03.712864+00:00",
+    "next_cursor": "AoJ4lazC6p0DWbqIBw=="
   },
   "data": [
     {
@@ -19,6 +19,24 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2835780/b79fa7dca179878e268ee3b4eefa066132b5cdc6.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2835780/65c6f928e74b0b934937c817b8a089731a53715c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4167118",
+      "appid": 4573760,
+      "name": "hector_glitch",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4573760/ff50a0ca65e02826c5f0e9948e162fe45d8f317e.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4573760/d0feee6983e6cdab31c3c6d10e34e1e9e6941a29.jpg",
+      "animated": true
+    },
+    {
+      "id": "4167467",
+      "appid": 1286990,
+      "name": "Pest Control",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1286990/939e286e1d50f23ba65f081ce33addd95a643ef9.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1286990/25652f12b6d169df28cd27bc8836d8628133757d.jpg",
       "animated": true
     },
     {
@@ -91,6 +109,33 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/6379780f87fe86f62f02c2ad97d14bd699592fca.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5416430/6f2e2172832396e1b2b546df3c6de53f1de08804.jpg",
+      "animated": true
+    },
+    {
+      "id": "4167328",
+      "appid": 4994890,
+      "name": "Horizon Eye",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/6a104e000d616f3758a2a453b5cd6d32faace69d.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/78abdb51afce0f2c0d65c8b8f94a575fe07f2c17.jpg",
+      "animated": true
+    },
+    {
+      "id": "4167319",
+      "appid": 4994890,
+      "name": "Black Hole Devourer",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/1714e2741fc3df12643338dc495a25f365ba854f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/69ed79053612a445305c55f2acb8d9ad03a4e178.jpg",
+      "animated": true
+    },
+    {
+      "id": "4167318",
+      "appid": 4994890,
+      "name": "Stardust Gathering",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/04faac97127da752494bd8c0db40bd9bc9807794.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/dcc9acc3fdd4d9aca7f44a106eb87f023ea1179d.jpg",
       "animated": true
     },
     {
