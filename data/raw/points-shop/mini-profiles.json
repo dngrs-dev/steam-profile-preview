@@ -2,15 +2,85 @@
   "metadata": {
     "category": "mini-profiles",
     "community_item_class": 13,
-    "total_count": 1402,
-    "saved_count": 1402,
+    "total_count": 1409,
+    "saved_count": 1409,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-30T10:57:04.663002+00:00",
-    "next_cursor": "AoJ4obyH0ZQDWs+vAQ=="
+    "updated_at": "2026-12-31T11:17:13.676898+00:00",
+    "next_cursor": "AoJ457Kw2ZQDUfSwAQ=="
   },
   "data": [
+    {
+      "id": "4168807",
+      "appid": 1970220,
+      "name": "Panel Walk Hero 2",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/5a822eeac49f20377c5e194f0451259321100237.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/a5729a76c44eff0368924ae97f8c935742cc78f6.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/35aec63473b94b3c9f6fb30d694b65ecf1183dde.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168806",
+      "appid": 1970220,
+      "name": "Walk Hero Panel",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/7b905e4533e1bb7be4f2df44c198fd3d6735ea4e.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/c2763235ea3614867476deb92441991eddd3635d.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/f268f09dce315ae20e9d212d9e0d6bdb6198d549.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168804",
+      "appid": 1970220,
+      "name": "Stone Field",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/6e0d2dd8a81d7217e80852e650ea44034795475a.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/d6269456fbbdc537dac30cec483fe2e193c43757.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/8d6474b2b5085a6b6d5ebd8564158f0985591e79.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168803",
+      "appid": 1970220,
+      "name": "Spell icons",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/b4900ad9cd6a8638c3168219c115c1ab3174c260.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/72ef32175380f7a7ae2a4ffdad282b05e4f55382.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/3d55928a20b1c13cdbc9b031c0d1d5c43773f86d.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168789",
+      "appid": 1970220,
+      "name": "Warrior Battle",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/edf57748723bb024b768114a167d8625c22fec51.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/838e702ddc15c966a2d34acfc2c6a7f50cfeec35.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/e4ceec867c58c5b78b168c8bba331b9e0cb55c1a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168788",
+      "appid": 1970220,
+      "name": "Dwarf Battle",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/627626e83dfa2829ea3afb8b17ccd0f88ab6f0eb.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/4c82be48edfc13bf397ddfdc2edd5abdb5595716.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/9d7158cd2ac665d5aa815c0aeefd51a20342108c.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168772",
+      "appid": 1970220,
+      "name": "Mad King Profile",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/2918c3538923368571bb5ebd41b5fd511efa5932.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/b12ad671cfc9cb5140ef5d6546e7289f9a159b94.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/a342c957c246bef325c89d974679e5e7684c6349.mp4",
+      "animated": true
+    },
     {
       "id": "4167119",
       "appid": 4573760,

@@ -2,13 +2,13 @@
   "metadata": {
     "category": "avatars",
     "community_item_class": 15,
-    "total_count": 3396,
-    "saved_count": 3396,
+    "total_count": 3409,
+    "saved_count": 3409,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-30T10:57:03.712864+00:00",
-    "next_cursor": "AoJ4lazC6p0DWbqIBw=="
+    "updated_at": "2026-12-31T11:17:13.109267+00:00",
+    "next_cursor": "AoJw0dGk8J0DWMXaBg=="
   },
   "data": [
     {
@@ -19,6 +19,114 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2835780/b79fa7dca179878e268ee3b4eefa066132b5cdc6.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2835780/65c6f928e74b0b934937c817b8a089731a53715c.jpg",
+      "animated": true
+    },
+    {
+      "id": "4169663",
+      "appid": 1217060,
+      "name": "Lang Yao",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1217060/27b44d8f655e68a5b308ab2f22c5ef14d760289f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1217060/8fce9ffaf8295d432370503f941b416d87f2a080.jpg",
+      "animated": true
+    },
+    {
+      "id": "4169662",
+      "appid": 1217060,
+      "name": "Loong",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1217060/4729965a8b4078c62353f4e81f652462bf3fb78f.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1217060/00bb1b00664990e262cb822fb2a49a4cd5941444.jpg",
+      "animated": true
+    },
+    {
+      "id": "4168785",
+      "appid": 1970220,
+      "name": "Dwarf Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/a25dd80b6565cbf94d63a2f4f054a6dd8ec5d520.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/1973784abd708209612d93d3ee0f7a756890d0b4.jpg",
+      "animated": true
+    },
+    {
+      "id": "4168784",
+      "appid": 1970220,
+      "name": "Kaelis Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/371d9d10ab7bf4a2dc9633ee2e314a5efc4880ef.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/c224760af40e3fb5bd996dafe0cc8ac5f6beb965.jpg",
+      "animated": true
+    },
+    {
+      "id": "4168783",
+      "appid": 1970220,
+      "name": "Karmilla Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/9068e7158dde0de0a24c9273cc56ac29c4904e4e.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/4699783ed1ecc1e58d66459f5b53d0f812c0b4fa.jpg",
+      "animated": true
+    },
+    {
+      "id": "4168782",
+      "appid": 1970220,
+      "name": "Mad King Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/d83bfa0c3ed241aa68e7149c7d0ae07b02ddf79b.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/95342b82015b9d30d0809e37a3ae0d601368c5d4.jpg",
+      "animated": true
+    },
+    {
+      "id": "4168781",
+      "appid": 1970220,
+      "name": "Fairy Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/49436985512d4a474dfc50bdc0b65be97d911020.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/cc63096c9f615ba2acfa67bf9a46f49a97e07171.jpg",
+      "animated": true
+    },
+    {
+      "id": "4168780",
+      "appid": 1970220,
+      "name": "Paladin Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/3af86a70f307a24d0b44af29d753f6c2bf5e43e3.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/09d00249fedf89f7fe3cb3a268ef45d4502c3820.jpg",
+      "animated": true
+    },
+    {
+      "id": "4168779",
+      "appid": 1970220,
+      "name": "Bard Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/0159735ecbe362840cce00430d3f2c15ca69113e.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/fadf9f2e37a9da6b7582ba8934ae1df2f143e88d.jpg",
+      "animated": true
+    },
+    {
+      "id": "4168777",
+      "appid": 1970220,
+      "name": "Rogue Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/e05b46d54d4b7b27cfd5191d391f90f9108a7b24.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/ace48683f7a2d2a34d60ec90ae6c45a0b1e4bc61.jpg",
+      "animated": true
+    },
+    {
+      "id": "4168776",
+      "appid": 1970220,
+      "name": "Sorceress Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/1bacbfdb7073d1aa825ce682177fb8752f667cf9.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/0d48b50dc439feba9c298c6bea396da7341acdb3.jpg",
+      "animated": true
+    },
+    {
+      "id": "4168774",
+      "appid": 1970220,
+      "name": "Warrior Avatar",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/10c83a8de0073ea292313e8826a19623e2cfdf32.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/abf4a4a0510704768036ce75d6a79dfba12cc778.jpg",
       "animated": true
     },
     {
@@ -419,6 +527,15 @@
       "point_cost": 3000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/f2fbea959590ca822c83c50cb4c3b4e1c901e026.gif",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3380950/8e99af3de325f7754c0fc05b8bf5deb27abcd338.jpg",
+      "animated": true
+    },
+    {
+      "id": "4169543",
+      "appid": 2939790,
+      "name": "Enid",
+      "point_cost": 3000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/4ec87165ede4af7d1e5fa561228bba7a922b1da2.gif",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/ac3ca8a75d9c9bdf9c06514b2f206b833dda69d3.jpg",
       "animated": true
     },
     {

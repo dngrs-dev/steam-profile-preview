@@ -2,13 +2,13 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64668,
-    "saved_count": 64668,
+    "total_count": 64741,
+    "saved_count": 64741,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-30T10:57:02.823372+00:00",
-    "next_cursor": "AoJw6d3W36EDXdbqDw=="
+    "updated_at": "2026-12-31T11:17:12.349822+00:00",
+    "next_cursor": "AoJwlvOI9aEDVrzqDw=="
   },
   "data": [
     {
@@ -68,6 +68,20 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5001630/30fa4c1dd850f9b8d143b281682aaaa2622d0107.jpg"
     },
     {
+      "id": "4169542",
+      "appid": 2939790,
+      "name": "Big Win!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/15903e586161de6b77f1567842a4497731adafb6.jpg"
+    },
+    {
+      "id": "4169540",
+      "appid": 2939790,
+      "name": "Our Journey",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/f5d97cf1d527c37cce2494bc3ad0e70c0e5e8602.jpg"
+    },
+    {
       "id": "4158293",
       "appid": 2835780,
       "name": "Crystal Depths",
@@ -87,6 +101,387 @@
       "name": "Lava Cave",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2835780/0184f5ce898ec3305c764c60afe31ef9211f39aa.jpg"
+    },
+    {
+      "id": "4169133",
+      "appid": 5335850,
+      "name": "The Sealed Gate",
+      "description": "An ancient gate bound in heavy chains. No one can say what waits behind it.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/27e84fe4c080d4e8237ab15b617b37c9e4efb307.jpg"
+    },
+    {
+      "id": "4169132",
+      "appid": 5335850,
+      "name": "Camp at the Edge",
+      "description": "While you're away, they light a fire here, cook some soup, mend their clothes and wait for you to come back.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/4b9ff550568efc0482ad598882803e03bc5e6cd8.jpg"
+    },
+    {
+      "id": "4169131",
+      "appid": 5335850,
+      "name": "Rising Lanterns",
+      "description": "Every lantern holds someone who hasn't fallen asleep yet. They drift upward for one more look at the sky.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/4085821109e561bf1bfb43e00c141f8b4b3bdb5f.jpg"
+    },
+    {
+      "id": "4169130",
+      "appid": 5335850,
+      "name": "The Ark over the Abyss",
+      "description": "An ancient ark hangs above a bottomless abyss. The little lanterns on the bridge lead the way to its gate.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/5c53f4db02edf8b06fd11f0187bc55c3fb6c15ec.jpg"
+    },
+    {
+      "id": "4169129",
+      "appid": 5335850,
+      "name": "Eight Princesses",
+      "description": "Fina, Noelle, Cecilia, Lynn, Tia, Igni, Vera and Yunyao. However deep the Abyss goes, they go down together.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/2e44359d78dddcbf3655f173b06a9c8fcf15ec28.jpg"
+    },
+    {
+      "id": "4169362",
+      "appid": 3850230,
+      "name": "Fitness Girl Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3850230/87d7369d68688eef239eec62471dd54102ddfa0e.jpg"
+    },
+    {
+      "id": "4168606",
+      "appid": 1148490,
+      "name": "Faïd Pass",
+      "description": "The contours close around the ridges at Faïd Pass. A single road threads between the heights.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1148490/c64efff70a6763ae655bc1e4a647e930484df0d5.jpg"
+    },
+    {
+      "id": "4168605",
+      "appid": 1148490,
+      "name": "Stalingrad",
+      "description": "Streets and building plots from the Stalingrad Cellars map, drawn in blue-grey ink.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1148490/776eec5d8c0312c96208461dc1731365be590c75.jpg"
+    },
+    {
+      "id": "4168604",
+      "appid": 1148490,
+      "name": "Carentan",
+      "description": "Hedgerows divide the fields southwest of Carentan. A few lanes link the scattered buildings.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1148490/599444bfadb965b29a2def6722dde8d31ca0e3b5.jpg"
+    },
+    {
+      "id": "4168530",
+      "appid": 4815320,
+      "name": "Bumper Rails",
+      "description": "We go on green, remember?\r\nWho took the brakes off this time?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4815320/0dd38b45e5fb078f26ebd9f5d05b55f2ccc2862d.jpg"
+    },
+    {
+      "id": "4168529",
+      "appid": 4815320,
+      "name": "Vault Shift",
+      "description": "One last count before I clock out.\r\nThe gold's all here. Who loaded the chips?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4815320/98f269ca4d4442cd4ebde821624b78394f17caea.jpg"
+    },
+    {
+      "id": "4168528",
+      "appid": 4815320,
+      "name": "Last Light in the Temple",
+      "description": "One more drop before dark.\r\nI can reach that idol!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4815320/11e621b3595bb5516724ecf7fea06d18a8f6dbb1.jpg"
+    },
+    {
+      "id": "4168527",
+      "appid": 4815320,
+      "name": "Under the Vines",
+      "description": "Hold on tight to the rope.\r\nWait, since when does rope grow leaves?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4815320/9565a0e0891687b92f6cda40038a2acf522947c5.jpg"
+    },
+    {
+      "id": "4168526",
+      "appid": 4815320,
+      "name": "Moonlit Pirate Cove",
+      "description": "The tide went out and left a trail of coins.\r\nLook what was waiting at the other end!",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4815320/50f3533718683c498a1c285d9a3944f50d7156ec.jpg"
+    },
+    {
+      "id": "4168525",
+      "appid": 4815320,
+      "name": "Pearl Dive",
+      "description": "I spotted the pearl first.\r\nThe crab called dibs with both claws.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4815320/627208ac17b5628d8d93abb63ebd230f3865f97a.jpg"
+    },
+    {
+      "id": "4168524",
+      "appid": 4815320,
+      "name": "Aurora on Ice",
+      "description": "Found my pickaxe!\r\nCan I borrow yours to chip it out?",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4815320/1707092468f24a2dc74ededc9dbefed5f00fc8eb.jpg"
+    },
+    {
+      "id": "4168523",
+      "appid": 4815320,
+      "name": "Party Crew",
+      "description": "Everyone was supposed to wave for the photo.\r\nThe Merchant won't put down his money bag. At least the Beast Tamer tipped his hat.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4815320/0c4a4b73e7b008ec090b63cdaa6b8e69afc18d52.jpg"
+    },
+    {
+      "id": "4168522",
+      "appid": 4815320,
+      "name": "Volcano Shaft",
+      "description": "The hook's still swinging, and the rails are hot underfoot.\r\nLet the lava pass before you drop the next hook.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4815320/0189069489db7ead8239f7f8b5f3150ee0cfdeb2.jpg"
+    },
+    {
+      "id": "4168521",
+      "appid": 4815320,
+      "name": "Crystal Cavern",
+      "description": "Full cart, still one diamond short.\r\nCheck the mole on the left.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4815320/b958c3278359bc77a54c0acf92e49697b9df8cf7.jpg"
+    },
+    {
+      "id": "4168792",
+      "appid": 1970220,
+      "name": "Sorceress / Vampire Animated",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/b1adfd058f57be52b0b8f629951ecff742ed12e8.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/8c5cfdd40873afeda32306517dd92f18e5ee0ac1.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/aaf19f6f74a8a4abbb4c44ebfb2ae6eb6a8a5193.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168791",
+      "appid": 1970220,
+      "name": "Sorceress / Vampire",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/b1adfd058f57be52b0b8f629951ecff742ed12e8.jpg"
+    },
+    {
+      "id": "4168790",
+      "appid": 1970220,
+      "name": "Mad King Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/79afb74e66dec0857f4492a1f531b086548f8294.jpg"
+    },
+    {
+      "id": "4168775",
+      "appid": 1970220,
+      "name": "Mad King - Walk Hero",
+      "description": "\"People who'll open their gates the moment he knocks. Burn them.\"",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/153802c2f693462f5c8450efd56a15b5a45decd1.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/a75cdd73d981cea690542d0be404e76e4d904c21.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/3669ce51931a296e3dccde92e998104ac207a167.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168553",
+      "appid": 5272700,
+      "name": "Midnight Arcade",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5272700/c77c4f8715bede3a69efbe169806515facdc2946.jpg"
+    },
+    {
+      "id": "4168552",
+      "appid": 5272700,
+      "name": "Midnight Street",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5272700/c0f49885116fad48824a80bc6b847f8e336bf43b.jpg"
+    },
+    {
+      "id": "4168551",
+      "appid": 5272700,
+      "name": "Midnight Bar",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5272700/2e9f0bb04280a266ac84f163663bf001c552c832.jpg"
+    },
+    {
+      "id": "4168771",
+      "appid": 1970220,
+      "name": "Karmilla and Kaelis",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/952720cf3a4ca3bcda3b69a8d02207dfb5cd769a.jpg"
+    },
+    {
+      "id": "4168770",
+      "appid": 1970220,
+      "name": "Dwarf and Paladin",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/c494ad63d0a26ac1f518260391d9db6a8e525c0b.jpg"
+    },
+    {
+      "id": "4168769",
+      "appid": 1970220,
+      "name": "Rogue and Bard",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/8d757c08512d3b7f9d0a4ed584546446bfd50ddb.jpg"
+    },
+    {
+      "id": "4168758",
+      "appid": 1970220,
+      "name": "Warrior and Sorceress",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/366139a518bb24bb6919948cba4b8b98916b056a.jpg"
+    },
+    {
+      "id": "4169179",
+      "appid": 5367010,
+      "name": "Jjamtiger",
+      "description": "From the mess hall roof, the night watch keeps a close eye on the trash cans.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5367010/9dd23b0a49e75dd92ce71853c0eeb2986030b25d.jpg"
+    },
+    {
+      "id": "4169178",
+      "appid": 5367010,
+      "name": "The Wild Boar",
+      "description": "Two green eyes flash in the grass. Then the ground starts to shake.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5367010/66dcee8168e7bffa06885b66e7b13ac13458b201.jpg"
+    },
+    {
+      "id": "4169177",
+      "appid": 5367010,
+      "name": "The Devil Water Deer",
+      "description": "Beneath the village’s sacred tree, a lone figure looks up at the faded ribbons.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5367010/7f820b91013be8c9d831dd7468022a2295f706fa.jpg"
+    },
+    {
+      "id": "4168766",
+      "appid": 1970220,
+      "name": "Walk Hero Cover",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/996986b9c05de2d485c1cbd3f8f17df12f06d878.jpg"
+    },
+    {
+      "id": "4168767",
+      "appid": 1970220,
+      "name": "Walk Hero Madness",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/31873528f4bbbc9ead73a5bc7e9bd49680e29089.jpg"
+    },
+    {
+      "id": "4168768",
+      "appid": 1970220,
+      "name": "Walk Hero VHS",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/ca26ea01c89d75429c3bb2366f68d18476548b51.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/b83624f189e8781a7b089c397fa2f26a228bae0a.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/47b636d5064f12f836e9056b48d05489565890a2.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168765",
+      "appid": 1970220,
+      "name": "Fairy - Walk Hero",
+      "description": "\"A new trick? Hee-hee!\"",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/8c4d926550d7da9295bcab6707a556de095fd73b.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/baf417b6b0a81b5cdd8b145902d62ffc43fa93b1.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/6448aaa35e1fef18f978080f0da62d738d10ab79.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168764",
+      "appid": 1970220,
+      "name": "Paladin - Walk Hero",
+      "description": "\"What's a paladin?\"",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/dd1f7018f4fa08de74e63afdd206f32e859c4c97.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/af608414b1a32afccef77fac52360a1b8b24d1eb.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/2d7e1d80ff4636046a9f5d047b5102a9dfbee5fd.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168762",
+      "appid": 1970220,
+      "name": "Bard - Walk Hero",
+      "description": "\"The song still wants an ending - and the singer wants his supper.\"",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/8b94c84770de73027c1adb8c6562e66d82a470c0.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/a2baa55c23455ad8f26b7928f876aa3dd79ff390.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/5f1eccd7089b3ad53cd2423f861e5869cb30861a.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168763",
+      "appid": 1970220,
+      "name": "Dwarf - Walk Hero",
+      "description": "\"I'm yours till the king falls, my prince.\"",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/03eac518a7278581ab7421c2fc7424bee22dd376.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/0a7180a236d99622ffc5ac3bd6babc7c97272dfe.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/6f3dc2d05dec3d5357ba6812f4740d48178dfc86.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168761",
+      "appid": 1970220,
+      "name": "Rogue - Walk Hero",
+      "description": "\"The crown still pays good gold for my head, my prince.\"",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/493ba787fc8b62cdab7963573f3747807186a466.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/b3efb90a4277275d7dc48729270c9f098e12374e.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/4db8312e93df145460704eb4cc4831c890b01b8f.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168760",
+      "appid": 1970220,
+      "name": "Sorceress - Walk Hero",
+      "description": "\"The Pale Choir used to sing over the dead, my prince, until the king forbade it. I never thought I'd sing them over you.\"",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/2c23e347600a5596e238a6ba9059f00f098f860d.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/607502c2fbf3df13ca52cabe03187922a4babac3.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/3c5f361bcfc20d8a50ed99a2589904aebffbfa3c.mp4",
+      "animated": true
+    },
+    {
+      "id": "4168759",
+      "appid": 1970220,
+      "name": "Warrior - Walk Hero",
+      "description": "\"I've died for you more times than I can count...\"",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/70ae423b1310ba3e93550103093c7ac69ac60f75.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/a6db4fb2e0896fd2814840e9d33b069650b85694.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/f7e8bd42bc40036c6e92befe46d3c78747359b4f.mp4",
+      "animated": true
+    },
+    {
+      "id": "4169292",
+      "appid": 3144010,
+      "name": "Bun Pile",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3144010/eb4a1936d716ff84160a99c65a8418625da8620c.jpg"
+    },
+    {
+      "id": "4169290",
+      "appid": 3144010,
+      "name": "Beach Bunnies",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3144010/e48a375e739b92285a21df930982fabcf64fa654.jpg"
+    },
+    {
+      "id": "4169291",
+      "appid": 3144010,
+      "name": "Picnic Bunnies",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3144010/c3b799721aeb88674461bc8e6546f5576109f183.jpg"
     },
     {
       "id": "4167566",
@@ -266,6 +661,48 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5215090/ad0869b21332a345b6811aa2e4ce294c7966ac16.jpg"
     },
     {
+      "id": "4168440",
+      "appid": 2280360,
+      "name": "The Roof",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280360/4db92eaf7d38fa47e4953c05ca8aa2cc0ee3e7a8.jpg"
+    },
+    {
+      "id": "4168437",
+      "appid": 2280360,
+      "name": "Sunset",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280360/5d1dfe6a2e754f09620eec04127bc9cb5fbe9af8.jpg"
+    },
+    {
+      "id": "4168439",
+      "appid": 2280360,
+      "name": "Night Work",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280360/75a3247a118b40030d49e3c9ff803e04ce5be6f0.jpg"
+    },
+    {
+      "id": "4169289",
+      "appid": 3144010,
+      "name": "Dark Carrots",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3144010/c2c2620aef9bec0586baed94c9f32659b75896a1.jpg"
+    },
+    {
+      "id": "4168278",
+      "appid": 2888540,
+      "name": "Liminal",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2888540/b26a4c55df00cfe96152c058e96195e7e9258c73.jpg"
+    },
+    {
+      "id": "4168276",
+      "appid": 2888540,
+      "name": "AbsoluteDude",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2888540/be1f9ca9e81b8438dc662a752aace5c90f4ea74c.jpg"
+    },
+    {
       "id": "4167120",
       "appid": 4573760,
       "name": "dissolution",
@@ -340,6 +777,41 @@
       "name": "Lucy_Cupcake",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3943310/473ed47ed3d8282f7ce4d1d74ee2b0ba24ada36f.jpg"
+    },
+    {
+      "id": "4168652",
+      "appid": 5467360,
+      "name": "First Light",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5467360/11c6fb33f72da1fbc64bedffb5f7858aaf78963f.jpg"
+    },
+    {
+      "id": "4168651",
+      "appid": 5467360,
+      "name": "Residence Halls",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5467360/1e54b375bad438dfccc98029fbec6b103e4b05d8.jpg"
+    },
+    {
+      "id": "4168650",
+      "appid": 5467360,
+      "name": "Night Quad",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5467360/526c7b77fd4610039f993341c275f1055b336963.jpg"
+    },
+    {
+      "id": "4168649",
+      "appid": 5467360,
+      "name": "Lights On",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5467360/c4401bcb35e2128c0bc0d711a3fdfd64cba3cdfd.jpg"
+    },
+    {
+      "id": "4168648",
+      "appid": 5467360,
+      "name": "Golden Hour",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5467360/bc62c06e2172a4236f71e9386c11778b57a10142.jpg"
     },
     {
       "id": "4165989",
@@ -515,6 +987,36 @@
       "name": "Paper and Ink",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5168770/ca3bbae31a01b049e392e1d6c275eb0d21de2b95.jpg"
+    },
+    {
+      "id": "4169538",
+      "appid": 2939790,
+      "name": "Starlight Vow",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/66534650ad711f26604f0a3c75f26072ed7e5792.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/2f3d1cba2db032ec4dfba49eb11020c1e7e81a46.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/49e8eadde1097f16fee4bb63799542b51421063d.mp4",
+      "animated": true
+    },
+    {
+      "id": "4169522",
+      "appid": 2939790,
+      "name": "Starflower & Magpie",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/246b5a4cee6a9ca14beaee416b0e9eefd0ac71e2.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/e0b539721da01a7036de61bee1bccf33510823dc.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/8d67f489ea22c31cd8da3760077350b02f866ef7.mp4",
+      "animated": true
+    },
+    {
+      "id": "4169521",
+      "appid": 2939790,
+      "name": "Lunarium",
+      "point_cost": 2000,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/eb0054dd2933bc75052fd61f988b17cb37bdc411.jpg",
+      "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/f767ffa59748a4409a9e7095b700075a5950f476.webm",
+      "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/d7c9b5eb969eb458c915b75122c103d562cb67fd.mp4",
+      "animated": true
     },
     {
       "id": "4157602",
@@ -951,6 +1453,69 @@
       "movie_webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/f201254b8e274e8fe2a40341cc23535aa970fad7.webm",
       "movie_mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/4958460/7a3caefcb0d946c0f78a8d7036deed6ce14c0fc4.mp4",
       "animated": true
+    },
+    {
+      "id": "4169363",
+      "appid": 3850230,
+      "name": "Drunkard Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3850230/56182b6be6c4e62beb256091f4ae3e716b63e856.jpg"
+    },
+    {
+      "id": "4169361",
+      "appid": 3850230,
+      "name": "Gamer Girl Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3850230/8929616a74d50ff3ee9dd80c4fe96b148e7842e6.jpg"
+    },
+    {
+      "id": "4169356",
+      "appid": 3850230,
+      "name": "Gamer Girl Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3850230/67c0add7d952f3c4ea4050d515841052517374a2.jpg"
+    },
+    {
+      "id": "4169365",
+      "appid": 3850230,
+      "name": "Katana Girl Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3850230/4e4a80bf2a7d9f351b0106a15d0455baa3e87c7b.jpg"
+    },
+    {
+      "id": "4169367",
+      "appid": 3850230,
+      "name": "Schoolgirl Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3850230/ca202c05745374c72ea4f472b1e26d4863574251.jpg"
+    },
+    {
+      "id": "4169366",
+      "appid": 3850230,
+      "name": "Nurse Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3850230/a11a70e874cacaeec1607a39b0c7af04ef65949d.jpg"
+    },
+    {
+      "id": "4169358",
+      "appid": 3850230,
+      "name": "Maid Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3850230/60e76097826a8cc3a05251b3776a1c659b441b1e.jpg"
+    },
+    {
+      "id": "4169357",
+      "appid": 3850230,
+      "name": "Bunny Girl Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3850230/962a46d7bb8dcaa913092fc070741839041f6e2b.jpg"
+    },
+    {
+      "id": "4169364",
+      "appid": 3850230,
+      "name": "Idol Background",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3850230/6ed34926e5d18ad8a1e79d26202a1b48cc1fe658.jpg"
     },
     {
       "id": "4147440",
@@ -1473,6 +2038,13 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4134650/ff6c542f917e60f0701c99956798fe2caaffe200.jpg"
     },
     {
+      "id": "4168277",
+      "appid": 2888540,
+      "name": "TreeGuy",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2888540/cd017d89075c3fa777aed8b4d471461d19175632.jpg"
+    },
+    {
       "id": "4152260",
       "appid": 4697950,
       "name": "Spirits Of The Beach!",
@@ -1644,6 +2216,13 @@
       "description": "Beyond the Soul Palace, a crescent moon hangs over a sea of clouds.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1732750/29979b41785046317c763060b9c2a66bca78b074.jpg"
+    },
+    {
+      "id": "4169541",
+      "appid": 2939790,
+      "name": "Travel Journal",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/16a589d5edb652dd8189c76f9b67a6602029ecb7.jpg"
     },
     {
       "id": "4161356",

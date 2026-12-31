@@ -2,15 +2,51 @@
   "metadata": {
     "category": "frames",
     "community_item_class": 14,
-    "total_count": 2266,
-    "saved_count": 2266,
+    "total_count": 2274,
+    "saved_count": 2274,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-30T10:57:04.272891+00:00",
-    "next_cursor": "AoJwpJuM3JsDU6PYAQ=="
+    "updated_at": "2026-12-31T11:17:13.362841+00:00",
+    "next_cursor": "AoJ4zoTb6psDXaLYAQ=="
   },
   "data": [
+    {
+      "id": "4168787",
+      "appid": 1970220,
+      "name": "Walk Hero Flaming Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/44d6449879fa9d70dcc2b3dfe35ce999eb8fd06b.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/8999ec23968614260ea7507db0925d8f67927eb8.png",
+      "animated": true
+    },
+    {
+      "id": "4168786",
+      "appid": 1970220,
+      "name": "Walk Hero Frame 3",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/6f5ecb9767dfa4a7be1fa113d6e3cf201de9637b.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/8c2bff6dfef6feafc234d09f2508715cec07bb95.png",
+      "animated": true
+    },
+    {
+      "id": "4168773",
+      "appid": 1970220,
+      "name": "Walk Hero Frame 2",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/c3d236f11fab72243a9e94b3d8ab9e6e093c6460.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/8f8ca213f8a53d85a9c75d911d4bbf13d1fe222a.png",
+      "animated": true
+    },
+    {
+      "id": "4168778",
+      "appid": 1970220,
+      "name": "Walk Hero Frame 1",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/207ba8214a5334f8ba98ccd8d12f5a47142ae509.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1970220/45a15018de9b757db4778f39928c30307e48340a.png",
+      "animated": true
+    },
     {
       "id": "4167558",
       "appid": 5478190,
@@ -126,6 +162,15 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/45904017e0742d20f4d28502db3c8d0a6cad74b1.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/4994890/9285169b3f243f7dfd7ef44b74bbc02b95d690c5.png",
+      "animated": true
+    },
+    {
+      "id": "4168449",
+      "appid": 2280360,
+      "name": "Scarecrow: 90s Crime Story - Avatar Profile Frame",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280360/8d497900a3703e94e034ba531d5bb65697351fa3.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2280360/f2159d675a2c873d2548dd95e8f56696ca587437.png",
       "animated": true
     },
     {
@@ -759,6 +804,33 @@
       "point_cost": 2000,
       "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2068280/919d25b2f275ae2fb29ca9c9f3d64540c5854427.png",
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2068280/3fa13834b494b71345fbc6135184c91db2f3c49d.png",
+      "animated": true
+    },
+    {
+      "id": "4169532",
+      "appid": 2939790,
+      "name": "Major Discovery!",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/0d41a6a737c268bb65826f675d7844e9b08a0cf6.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/33d4f98d7c175e07a86a1361d8e4f43251d6fb48.png",
+      "animated": true
+    },
+    {
+      "id": "4169531",
+      "appid": 2939790,
+      "name": "Bow & Sword Resonance",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/9f93ecf4e1ca56bcc9eb92a1524b3b47f2364da3.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/8d0d11b3df118802188d195636151a079ac02e22.png",
+      "animated": true
+    },
+    {
+      "id": "4169530",
+      "appid": 2939790,
+      "name": "Sanctuary Ruins Little Crow",
+      "point_cost": 2000,
+      "thumbnail_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/a1bf31707f3b6fa603f511fd7d9b7a955ec58578.png",
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2939790/8b56a4a6fe3f5302841cb1688d6678fcb49226eb.png",
       "animated": true
     },
     {
