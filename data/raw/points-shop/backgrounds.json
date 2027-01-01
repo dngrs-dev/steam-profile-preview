@@ -2,15 +2,55 @@
   "metadata": {
     "category": "backgrounds",
     "community_item_class": 3,
-    "total_count": 64741,
-    "saved_count": 64741,
+    "total_count": 64745,
+    "saved_count": 64745,
     "page_size": 500,
     "language": "english",
     "status": "complete",
-    "updated_at": "2026-12-31T11:17:12.349822+00:00",
-    "next_cursor": "AoJwlvOI9aEDVrzqDw=="
+    "updated_at": "2027-01-01T11:28:21.801935+00:00",
+    "next_cursor": "AoJwzKbp96EDWJjrDw=="
   },
   "data": [
+    {
+      "id": "4169133",
+      "appid": 5335850,
+      "name": "The Sealed Gate",
+      "description": "An ancient gate bound in heavy chains. No one can say what waits behind it.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/27e84fe4c080d4e8237ab15b617b37c9e4efb307.jpg"
+    },
+    {
+      "id": "4169132",
+      "appid": 5335850,
+      "name": "Camp at the Edge",
+      "description": "While you're away, they light a fire here, cook some soup, mend their clothes and wait for you to come back.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/4b9ff550568efc0482ad598882803e03bc5e6cd8.jpg"
+    },
+    {
+      "id": "4169131",
+      "appid": 5335850,
+      "name": "Rising Lanterns",
+      "description": "Every lantern holds someone who hasn't fallen asleep yet. They drift upward for one more look at the sky.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/4085821109e561bf1bfb43e00c141f8b4b3bdb5f.jpg"
+    },
+    {
+      "id": "4169130",
+      "appid": 5335850,
+      "name": "The Ark over the Abyss",
+      "description": "An ancient ark hangs above a bottomless abyss. The little lanterns on the bridge lead the way to its gate.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/5c53f4db02edf8b06fd11f0187bc55c3fb6c15ec.jpg"
+    },
+    {
+      "id": "4169129",
+      "appid": 5335850,
+      "name": "Eight Princesses",
+      "description": "Fina, Noelle, Cecilia, Lynn, Tia, Igni, Vera and Yunyao. However deep the Abyss goes, they go down together.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/2e44359d78dddcbf3655f173b06a9c8fcf15ec28.jpg"
+    },
     {
       "id": "4166064",
       "appid": 2295520,
@@ -103,46 +143,6 @@
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2835780/0184f5ce898ec3305c764c60afe31ef9211f39aa.jpg"
     },
     {
-      "id": "4169133",
-      "appid": 5335850,
-      "name": "The Sealed Gate",
-      "description": "An ancient gate bound in heavy chains. No one can say what waits behind it.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/27e84fe4c080d4e8237ab15b617b37c9e4efb307.jpg"
-    },
-    {
-      "id": "4169132",
-      "appid": 5335850,
-      "name": "Camp at the Edge",
-      "description": "While you're away, they light a fire here, cook some soup, mend their clothes and wait for you to come back.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/4b9ff550568efc0482ad598882803e03bc5e6cd8.jpg"
-    },
-    {
-      "id": "4169131",
-      "appid": 5335850,
-      "name": "Rising Lanterns",
-      "description": "Every lantern holds someone who hasn't fallen asleep yet. They drift upward for one more look at the sky.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/4085821109e561bf1bfb43e00c141f8b4b3bdb5f.jpg"
-    },
-    {
-      "id": "4169130",
-      "appid": 5335850,
-      "name": "The Ark over the Abyss",
-      "description": "An ancient ark hangs above a bottomless abyss. The little lanterns on the bridge lead the way to its gate.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/5c53f4db02edf8b06fd11f0187bc55c3fb6c15ec.jpg"
-    },
-    {
-      "id": "4169129",
-      "appid": 5335850,
-      "name": "Eight Princesses",
-      "description": "Fina, Noelle, Cecilia, Lynn, Tia, Igni, Vera and Yunyao. However deep the Abyss goes, they go down together.",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/5335850/2e44359d78dddcbf3655f173b06a9c8fcf15ec28.jpg"
-    },
-    {
       "id": "4169362",
       "appid": 3850230,
       "name": "Fitness Girl Background",
@@ -172,6 +172,30 @@
       "description": "Hedgerows divide the fields southwest of Carentan. A few lanes link the scattered buildings.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/1148490/599444bfadb965b29a2def6722dde8d31ca0e3b5.jpg"
+    },
+    {
+      "id": "4170540",
+      "appid": 3749760,
+      "name": "Sachi’s Counter",
+      "description": "A bowl of chirashi and a few small plates at the end of the day.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749760/047da4adb7302e0f0e4462e90f6984a0c123ea47.jpg"
+    },
+    {
+      "id": "4170539",
+      "appid": 3749760,
+      "name": "Harbor Lanterns",
+      "description": "The crew takes a break between stops, with a little sushi to share.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749760/7a489d3a37a695021e04174495aa5ff2df13e543.jpg"
+    },
+    {
+      "id": "4170537",
+      "appid": 3749760,
+      "name": "Blossom Route",
+      "description": "The sushi truck makes a stop beneath the blossoms.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3749760/16423eeb293d09d7590b0ef02d557d634cb18d41.jpg"
     },
     {
       "id": "4168530",
@@ -2192,6 +2216,30 @@
       "description": "A haul worth hauling waits at the end of the trail.",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/3702540/ab03568b1ff4b32e9a630f5e367aace93f301d57.jpg"
+    },
+    {
+      "id": "4170542",
+      "appid": 2517440,
+      "name": "Crane Yard",
+      "description": "The crane is ready to raise the next block of the neighborhood.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2517440/17aa2668fb21641580d1c5df8b4db4730884b654.jpg"
+    },
+    {
+      "id": "4170541",
+      "appid": 2517440,
+      "name": "Zen Skyline",
+      "description": "A quiet evening settles over the little city.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2517440/bc3918a9befe6ca6ff760397bfd2ee5321933144.jpg"
+    },
+    {
+      "id": "4170538",
+      "appid": 2517440,
+      "name": "Landmark District",
+      "description": "A blue tower watches over the little riverside district.",
+      "point_cost": 500,
+      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/2517440/5da1f8ac1a77d422b42f8e69c03c5361002e0004.jpg"
     },
     {
       "id": "4166336",
@@ -491263,22 +491311,6 @@
       "description": "Juggernaut Profile Background",
       "point_cost": 500,
       "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/228260/cf1734e52190cd3dd854c41113c0d92a06113d8a.jpg"
-    },
-    {
-      "id": "132227",
-      "appid": 228260,
-      "name": "Demons",
-      "description": "Demons Profile Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/228260/4b39e97161f9717a1dc0a564633614971dacc722.jpg"
-    },
-    {
-      "id": "131938",
-      "appid": 228260,
-      "name": "Oracle Ceresa",
-      "description": "Oracle Ceresa Profile Background",
-      "point_cost": 500,
-      "preview_url": "https://shared.fastly.steamstatic.com/community_assets/images/items/228260/df3b82d5150e83f6065a6b65d8426ea89df1eafc.jpg"
     }
   ]
 }
